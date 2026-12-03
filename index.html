@@ -8,9 +8,13 @@
 <meta name="theme-color" content="#d1121c">
 <meta property="og:title" content="River Camp #5">
 <meta property="og:description" content="El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
-<meta property="og:image" content="https://cabrera-ulises.github.io/rivercamp/img/escudo.png">
+<meta property="og:image" content="https://cabrera-ulises.github.io/rivercamp/img/rivercamp-social.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<link rel="icon" href="img/escudo.png">
+<link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="img/rivercamp-marca-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -40,8 +44,19 @@ button{font:inherit;color:inherit}
   background:linear-gradient(var(--rojo),var(--rojo2));transform:skewY(-9deg);transform-origin:left bottom}
 .portada .ancho{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,64px);align-items:end}
 .club{display:flex;flex-direction:column;gap:14px;padding-bottom:clamp(110px,14vw,160px)}
-.club img{width:clamp(92px,12vw,132px);height:auto;filter:drop-shadow(0 8px 14px #0004)}
-.club h1{font-size:clamp(56px,9vw,104px);font-weight:800;letter-spacing:-.015em}
+.club h1.logo{margin:0;line-height:0}
+.club h1.logo img{display:block;width:clamp(280px,40vw,500px);height:auto}
+.en-discord{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border-radius:999px;background:var(--fondo2);
+  color:var(--tinta);text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--linea)}
+.en-discord:hover{border-color:var(--rojo)}
+.en-discord .vivo{width:9px;height:9px;border-radius:50%;background:var(--gana);box-shadow:0 0 0 4px color-mix(in srgb,var(--gana) 22%,transparent)}
+.en-discord .vivo.sin{background:var(--gris);box-shadow:none}
+.discord{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:18px 20px;border-radius:14px;border:1px solid var(--linea);background:var(--fondo2);max-width:640px}
+.discord .que{flex:1;min-width:220px}
+.discord b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;color:var(--tinta)}
+.discord span{color:var(--gris)}
+.discord .cifras{display:flex;gap:18px;margin-top:6px;color:var(--texto)}
+.discord .cifras strong{font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta);margin-right:4px}
 .club p{margin:0;max-width:36ch;color:var(--gris);font-size:19px}
 .campania{display:flex;gap:22px;flex-wrap:wrap;margin-top:6px}
 .campania div{display:flex;flex-direction:column}
@@ -154,15 +169,15 @@ dialog p{color:#fff;text-align:center;margin:10px 0 0;font-weight:600}
 .cerrar:hover,.flecha:hover{background:var(--rojo)}
 
 /* ---------- asistente (abajo a la izquierda) ---------- */
-.burbuja{position:fixed;left:18px;bottom:18px;z-index:20;width:60px;height:60px;border-radius:50%;border:0;padding:0;cursor:pointer;
-  background:var(--rojo);box-shadow:0 10px 24px -8px #000a;display:grid;place-items:center}
-.burbuja img{width:44px;height:44px;border-radius:50%}
+.burbuja{position:fixed;left:18px;bottom:18px;z-index:20;width:60px;height:60px;border-radius:15px;border:0;padding:0;cursor:pointer;
+  background:#0b0b0b;box-shadow:0 10px 24px -8px #000a;display:grid;place-items:center;overflow:hidden}
+.burbuja img{width:60px;height:60px}
 .burbuja[aria-expanded=true]{display:none}
 .chat{position:fixed;left:18px;bottom:18px;z-index:21;width:min(380px,calc(100vw - 36px));height:min(560px,calc(100vh - 36px));
   display:none;flex-direction:column;background:var(--papel);border:1px solid var(--linea);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px -20px #000b}
 .chat.abierto{display:flex}
 .chat header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--rojo);color:#fff}
-.chat header img{width:34px;height:34px;border-radius:50%;background:#fff}
+.chat header img{width:36px;height:36px;border-radius:9px}
 .chat header b{display:block;font:700 19px/1.1 "Barlow Condensed",sans-serif}
 .chat header span{font-size:13px;opacity:.85}
 .chat header button{margin-left:auto;border:0;background:#ffffff26;color:#fff;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}
@@ -189,9 +204,11 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 <header class="franja portada">
   <div class="ancho">
     <div class="club">
-      <img src="img/escudo.png" alt="Escudo de River Camp #5">
-      <h1>River Camp #5</h1>
+      <h1 class="logo"><picture>
+        <source srcset="img/rivercamp-logo-oscuro.svg" media="(prefers-color-scheme: dark)">
+        <img src="img/rivercamp-logo-claro.svg" alt="River Camp #5" width="1200" height="320"></picture></h1>
       <p>El club de River Plate en Haxball. Todo lo que pasa en el Discord, acá.</p>
+      <a class="en-discord" id="en-discord" target="_blank" rel="noopener" hidden><span class="vivo"></span><span id="en-discord-texto"></span></a>
       <div class="campania" id="campania" aria-label="Campaña en oficiales"></div>
     </div>
     <article class="afiche" id="afiche" aria-live="polite"><p class="vacio">Cargando el próximo partido…</p></article>
@@ -273,9 +290,9 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 </dialog>
 
 <button class="burbuja" id="abrir-chat" aria-expanded="false" aria-controls="chat" aria-label="Abrir el asistente de River Camp #5">
-  <img src="img/escudo.png" alt=""></button>
+  <img src="img/rivercamp-marca.svg" alt=""></button>
 <section class="chat" id="chat" role="dialog" aria-label="Asistente de River Camp #5">
-  <header><img src="img/escudo.png" alt=""><div><b>Asistente de River Camp #5</b><span>Partidos, resultados y plantel</span></div>
+  <header><img src="img/rivercamp-marca.svg" alt=""><div><b>Asistente de River Camp #5</b><span>Partidos, resultados y plantel</span></div>
     <button id="cerrar-chat" aria-label="Cerrar el asistente">×</button></header>
   <div class="mensajes" id="mensajes" aria-live="polite"></div>
   <div class="rapidas" id="rapidas">
@@ -367,6 +384,35 @@ function afiche(proximos) {
   };
   tic();
   setInterval(tic, 1000);
+}
+
+/* ---------- Discord: miembros (los publica River Bot) y conectados ahora (widget del server, si está activado) ---------- */
+async function discordDelClub(d) {
+  clearTimeout(discordDelClub.t);
+  discordDelClub.t = setTimeout(() => discordDelClub(d), 60000);  // los conectados se actualizan cada minuto
+  const info = d.discord || {};
+  let conectados = null, invitacion = d.invitacion || null;
+  if (info.id) {
+    try {
+      const r = await fetch(`https://discord.com/api/guilds/${encodeURIComponent(info.id)}/widget.json`, { cache: "no-store" });
+      if (r.ok) { const w = await r.json(); conectados = w.presence_count ?? null; invitacion = invitacion || w.instant_invite || null; }
+    } catch { /* sin widget: se muestra solo la cantidad de miembros */ }
+  }
+  const miembros = info.miembros ?? null;
+  const pill = $("en-discord");
+  if (invitacion && (conectados !== null || miembros !== null)) {
+    pill.href = invitacion;
+    pill.querySelector(".vivo").classList.toggle("sin", conectados === null);
+    $("en-discord-texto").textContent = conectados !== null ? `${conectados} ${conectados === 1 ? "conectado" : "conectados"} en el Discord`
+                                                            : `${miembros} ${miembros === 1 ? "miembro" : "miembros"} en el Discord`;
+    pill.hidden = false;
+  }
+  if (!invitacion) return;
+  const cifra = (n, uno, varios) => n === null ? "" : `<span><strong>${n}</strong>${n === 1 ? uno : varios}</span>`;
+  $("invitacion-sumate").innerHTML = `<div class="discord"><div class="que"><b>El Discord de River Camp #5</b>
+      <span>Ahí se organizan los partidos, las firmas y los avisos.</span>
+      <div class="cifras">${cifra(miembros, "miembro", "miembros")}${cifra(conectados, "conectado ahora", "conectados ahora")}</div></div>
+    <a class="boton" href="${esc(invitacion)}" target="_blank" rel="noopener">Entrar al Discord</a></div>`;
 }
 
 /* ---------- glosario ---------- */
@@ -527,7 +573,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
     $("bloque-notas").hidden = false;
     ranking("lista-notas", d.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
   }
-  if (d.invitacion) $("invitacion-sumate").innerHTML = `<a class="boton" href="${esc(d.invitacion)}" target="_blank" rel="noopener">Entrar al Discord del club</a>`;
+  discordDelClub(d);
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}</b>
     <span>${esc((l.modos || []).join(" y ") || l.abreviacion || "")}</span>
