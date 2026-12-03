@@ -262,6 +262,19 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 button.jugador{font:inherit;color:inherit;cursor:pointer}
 button.jugador:hover,button.jugador:focus-visible{border-color:var(--rojo)}
 #ficha{width:min(92vw,440px)}
+#partido{width:min(94vw,560px)}
+button.ver-partido{margin-top:8px;padding:6px 14px;border:1.5px solid var(--linea);border-radius:999px;background:none;color:var(--tinta);font-weight:600;font-size:14px;font-family:inherit;cursor:pointer}
+button.ver-partido:hover{border-color:var(--rojo)}
+.partido-placa{display:block;width:100%;border-radius:12px;margin:16px 0 4px}
+.lista-goles{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px}
+.lista-goles li{display:flex;gap:10px;align-items:baseline}
+.lista-goles .min{min-width:44px;color:var(--gris);font-variant-numeric:tabular-nums}
+.lista-goles .rival{color:var(--gris)}
+.lista-goles .nuestro b{color:var(--tinta)}
+.barra-pos{display:flex;height:10px;border-radius:999px;overflow:hidden;background:var(--linea);margin:6px 0 2px}
+.barra-pos i{background:var(--rojo)}
+.ficha .acciones a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--rojo);color:#fff;font-weight:700;text-decoration:none}
+.ficha .acciones a.sec{background:none;color:var(--tinta);border:1.5px solid var(--linea)}
 .ficha{background:var(--papel);color:var(--texto);border-radius:18px;padding:22px 22px 18px;border-top:6px solid var(--rojo)}
 .ficha .cabeza{display:flex;align-items:center;gap:14px}
 .ficha .cabeza img{width:72px;height:72px;border-radius:50%;margin:0;max-height:none}
@@ -395,6 +408,9 @@ button.jugador:hover,button.jugador:focus-visible{border-color:var(--rojo)}
   <button class="flecha sig" aria-label="Imagen siguiente">›</button>
 </dialog>
 
+<dialog id="partido" aria-labelledby="partido-titulo">
+  <div class="ficha" id="partido-cuerpo"></div>
+</dialog>
 <dialog id="ficha" aria-labelledby="ficha-nombre">
   <div class="ficha" id="ficha-cuerpo"></div>
 </dialog>
@@ -634,12 +650,13 @@ function resultados() {
     const datos = [];
     if ((r.goleadores || []).length) datos.push(`Goles: ${esc(juntar(r.goleadores))}`);
     if (r.figura) datos.push(`MVP: ${esc(r.figura)}`);
-    if (r.rec) datos.push(`<a href="${esc(r.rec)}" target="_blank" rel="noopener">Ver la rec</a>`);
+    if (r.rec && !r.rec_pagina) datos.push(`<a href="${esc(r.rec)}" target="_blank" rel="noopener">Ver la rec</a>`);
     const titulo = `River ${r.gf} - ${r.gc} ${r.rival || ""}`.trim();
     return `<li class="partido">
       <div class="fecha">${r.ts ? `<b>${corta(r.ts)}</b>${anio(r.ts)}` : ""}</div>
       <div><div class="cruce">River <span class="goles ${clase}" aria-label="${estado}">${r.gf} - ${r.gc}</span> ${esc(r.rival || "?")}</div>
-        <div class="detalle">${esc(competencia(r))}${datos.length ? ". " + datos.join(". ") : ""}</div></div>
+        <div class="detalle">${esc(competencia(r))}${datos.length ? ". " + datos.join(". ") : ""}</div>
+        ${r.id ? `<button type="button" class="ver-partido" data-partido="${esc(r.id)}">${r.rec_pagina ? "Ver el partido y la rec" : "Ver el partido"}</button>` : ""}</div>
       ${r.placa ? `<button class="placa" data-grupo="placas" aria-label="Ver la placa de ${esc(titulo)}">
         <img src="${esc(r.placa)}" alt="${esc(titulo)}" loading="lazy"></button>` : ""}
     </li>`;
@@ -704,6 +721,42 @@ function abrirFicha(clave) {
 }
 $("ficha").addEventListener("close", () => { if (location.hash.startsWith("#jugador/")) history.replaceState(null, "", "#plantel"); });
 $("ficha").addEventListener("click", (e) => { if (e.target === $("ficha")) $("ficha").close(); });
+
+/* ---------- página de cada partido (link para compartir: #partido/id) ---------- */
+const reloj = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+function abrirPartido(id) {
+  const r = todos.find((x) => String(x.id) === String(id));
+  if (!r) return;
+  const titulo = `River ${r.gf} - ${r.gc} ${r.rival || ""}`.trim();
+  const goles = (r.goles_detalle || []).map((g) => `<li class="${g.river ? "nuestro" : "rival"}">
+      <span class="min">${g.t != null ? reloj(g.t) : ""}</span>
+      <span>${g.river ? "⚽" : "·"} <b>${esc(g.autor || "?")}</b>${g.contra ? " (en contra)" : ""}${g.asist ? `, asistencia de ${esc(g.asist)}` : ""}${g.river ? "" : ` <small>(${esc(r.rival || "rival")})</small>`}</span></li>`).join("");
+  const pos = typeof r.posesion === "number" ? r.posesion : null;
+  $("partido-cuerpo").innerHTML = `<p>${esc(competencia(r))}${r.ts ? ` · ${esc(dia(r.ts))}` : ""}</p>
+    <h3 id="partido-titulo">${esc(titulo)}</h3>
+    ${r.placa ? `<img class="partido-placa" src="${esc(r.placa)}" alt="Placa del partido ${esc(titulo)}">` : ""}
+    ${goles ? `<ul class="lista-goles">${goles}</ul>` : (r.goleadores || []).length ? `<p style="margin-top:12px">Goles: ${esc(juntar(r.goleadores))}</p>` : ""}
+    ${pos != null ? `<p style="margin-top:14px">Posesión de River: <b>${pos}%</b></p><div class="barra-pos" aria-hidden="true"><i style="width:${pos}%"></i></div>` : ""}
+    ${r.figura ? `<p style="margin-top:10px">MVP: <b>${esc(r.figura)}</b></p>` : ""}
+    <div class="acciones">
+      ${r.rec_pagina ? `<a href="visor/?rec=${encodeURIComponent(r.rec_pagina.split("/").pop())}" target="_blank" rel="noopener">Ver la rec entera</a>
+        <a class="sec" href="${esc(r.rec_pagina)}" download>Bajar la rec</a>` : ""}
+      <button type="button" id="compartir-partido">Compartir</button><button type="button" id="cerrar-partido">Cerrar</button></div>
+    ${r.rec_pagina ? `<p style="font-size:13px;margin-top:10px">La rec se ve con el visor de <a href="https://github.com/haxball-replay-analyzer/haxball-replay-analyzer.github.io" target="_blank" rel="noopener">Haxball Replay Analyzer</a> (código abierto), con el chat de la sala.</p>` : ""}`;
+  $("cerrar-partido").onclick = () => $("partido").close();
+  $("compartir-partido").onclick = async () => {
+    const url = `${location.origin}${location.pathname}#partido/${encodeURIComponent(id)}`;
+    try {
+      if (navigator.share) await navigator.share({title: `${titulo} · River Camp #5`, url});
+      else { await navigator.clipboard.writeText(url); $("compartir-partido").textContent = "Link copiado"; }
+    } catch { /* se canceló */ }
+  };
+  history.replaceState(null, "", `#partido/${encodeURIComponent(id)}`);
+  $("partido").showModal();
+}
+$("partidos").addEventListener("click", (e) => { const b = e.target.closest("[data-partido]"); if (b) abrirPartido(b.dataset.partido); });
+$("partido").addEventListener("close", () => { if (location.hash.startsWith("#partido/")) history.replaceState(null, "", "#resultados"); });
+$("partido").addEventListener("click", (e) => { if (e.target === $("partido")) $("partido").close(); });
 
 /* ---------- historia del club ---------- */
 function golDeLaFecha(g) {
@@ -838,6 +891,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   eventosParaGoogle(d.proximos);
   todos = d.resultados || [];
   resultados();
+  if (location.hash.startsWith("#partido/")) abrirPartido(decodeURIComponent(location.hash.slice(9)));
   ranking("lista-goles", d.goleadores, "goles", "goles");
   ranking("lista-mvp", d.mvps, "veces", "veces MVP");
   ranking("lista-asist", d.asistidores, "asist", "asistencias");
