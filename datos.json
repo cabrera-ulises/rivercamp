@@ -1,10 +1,11 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796327856,
+ "actualizado": 1796334973,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 30
+  "miembros": 30,
+  "recs": "1577486191622881301"
  },
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
@@ -50,7 +51,8 @@
     "DC"
    ],
    "cargo": "Sub-Capitan",
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "FacuCARP",
@@ -64,7 +66,8 @@
     "EXT"
    ],
    "cargo": "Sub-Capitan",
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "J. Spiff",
@@ -74,7 +77,8 @@
     "DC"
    ],
    "cargo": "Sub-Capitan",
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "Pereyra",
@@ -86,7 +90,8 @@
     "DC"
    ],
    "cargo": "Sub-Capitan",
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "Bounou",
@@ -95,7 +100,8 @@
     "GK"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "Cefee (5´)",
@@ -106,7 +112,8 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "Charles Lecrerc",
@@ -116,7 +123,8 @@
     "DFC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "chino!!",
@@ -131,14 +139,16 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "Drezzo",
    "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "el 5 que le gusta crear juego",
@@ -149,21 +159,24 @@
     "EXT"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "Eze_ʀᴠ",
    "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "F.Ortega💤💤💤",
    "avatar": "https://cdn.discordapp.com/avatars/1489098353500491846/658e792bc30ace77f0001d8e6af5b77d.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "facardo",
@@ -172,7 +185,8 @@
     "EXT"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "fasodeporro",
@@ -182,7 +196,8 @@
     "MC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "H. Acuña",
@@ -191,7 +206,8 @@
     "DFC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "hidrogeno",
@@ -200,7 +216,8 @@
     "MC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "J'apan",
@@ -215,14 +232,16 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "joven anchi",
    "avatar": "https://cdn.discordapp.com/avatars/1229925843753635840/6421bf525dd167e4df9af137845bc804.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "kendry",
@@ -231,14 +250,16 @@
     "MC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "nKozmCerdo. #Cerdo",
    "avatar": "https://cdn.discordapp.com/avatars/1387561563640168610/0bc73a98810511f03f33526d0f1abb4f.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "P R I N C E",
@@ -249,7 +270,8 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "presidentesmuertos",
@@ -258,14 +280,16 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "S̶e̶r̶y ̶f̶o̶r ̶̶o̶̶u̶̶t ̶∆",
    "avatar": "https://cdn.discordapp.com/avatars/1023754248355323935/50d26951a64020cffd8e6f5288d3919a.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "tomi g",
@@ -275,14 +299,16 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "✞𝖘𝖆𝖑𝖛𝖆.𝖌𝖌ᶜᵃʳᵖ✞",
    "avatar": "https://cdn.discordapp.com/avatars/1030254157602496583/96dd21abf216e54ad8d8bd9af8a250bf.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "殿Renato🖤",
@@ -292,7 +318,8 @@
     "LAT"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "𝓢𝓱𝓮𝓷𝓩",
@@ -300,10 +327,12 @@
    "posiciones": [
     "LAT",
     "MC",
-    "MCO"
+    "MCO",
+    "EXT"
    ],
    "cargo": null,
-   "debutante": false
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "riquelme (malo)",
@@ -314,7 +343,8 @@
     "MCO"
    ],
    "cargo": null,
-   "debutante": true
+   "debutante": true,
+   "stats": null
   }
  ],
  "ligas": [
@@ -350,5 +380,8 @@
    ],
    "link": "https://discord.gg/FVEGBfpt5T"
   }
- ]
+ ],
+ "historia": null,
+ "calendario": "partidos.ics",
+ "gol_fecha": null
 }
