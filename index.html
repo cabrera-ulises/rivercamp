@@ -44,6 +44,8 @@ button{font:inherit;color:inherit}
   background:linear-gradient(var(--rojo),var(--rojo2));transform:skewY(-9deg);transform-origin:left bottom}
 .portada .ancho{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,64px);align-items:end}
 .club{display:flex;flex-direction:column;gap:14px;padding-bottom:clamp(110px,14vw,160px)}
+.marca-club{display:flex;align-items:center;gap:clamp(14px,2vw,24px)}
+.escudo-rc{width:clamp(96px,11vw,150px);height:auto;flex:none;filter:drop-shadow(0 8px 14px #0003)}
 .club h1.logo{margin:0;line-height:0}
 .club h1.logo img{display:block;width:clamp(230px,30vw,390px);height:auto}
 .en-discord{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border-radius:999px;background:var(--fondo2);
@@ -204,9 +206,10 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 <header class="franja portada">
   <div class="ancho">
     <div class="club">
+      <div class="marca-club"><img class="escudo-rc" src="img/escudo-rc.png" alt="Escudo de River Camp #5" width="400" height="400">
       <h1 class="logo"><picture>
         <source srcset="img/rivercamp-logo-oscuro.svg" media="(prefers-color-scheme: dark)">
-        <img src="img/rivercamp-logo-claro.svg" alt="River Camp #5" width="801" height="358"></picture></h1>
+        <img src="img/rivercamp-logo-claro.svg" alt="River Camp #5" width="801" height="358"></picture></h1></div>
       <p>El club de River Plate en Haxball. Todo lo que pasa en el Discord, acá.</p>
       <a class="en-discord" id="en-discord" target="_blank" rel="noopener" hidden><span class="vivo"></span><span id="en-discord-texto"></span></a>
       <div class="campania" id="campania" aria-label="Campaña en oficiales"></div>
