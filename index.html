@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>River Camp #5 · Haxball</title>
+<meta name="description" content="River Camp #5, el club de River Plate en Haxball: resultados, próximos partidos, goleadores y plantel.">
+<link rel="icon" href="img/escudo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5d5d5d,#a8a8a8);
+--line:light-dark(#e4e4e4,#2c2c2c);--soft:light-dark(#f6f6f6,#1c1c1c);--red:#d1121c;--win:light-dark(#127a3a,#5bd48a);--draw:light-dark(#9a6400,#f2b84b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(42px,7vw,72px);font-weight:800}
+h2{font-size:clamp(30px,4vw,40px);font-weight:700;margin-bottom:14px}
+a{color:var(--red)}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--soft)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;left:-10%;right:-10%;top:62%;height:110px;background:var(--red);transform:rotate(-12deg);z-index:0}
+.hero .wrap{position:relative;z-index:1;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hero img.escudo{width:clamp(110px,16vw,170px);height:auto;filter:drop-shadow(0 10px 18px #0005)}
+.hero p{color:var(--mut);font-size:18px;margin:8px 0 18px;max-width:46ch}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:92px}
+.kpi b{display:block;font:800 34px/1 "Barlow Condensed",sans-serif}
+.kpi span{font-size:13px;color:var(--mut)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,16px)}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;padding:10px 12px;border-radius:8px}
+nav a:hover{background:var(--soft)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.partido .liga{font-size:13px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.04em}
+.partido .vs{font:700 24px/1.1 "Barlow Condensed",sans-serif;margin:4px 0}
+.partido .cuando{color:var(--mut);font-size:14px}
+.res{display:flex;align-items:center;gap:12px}
+.marcador{font:800 30px/1 "Barlow Condensed",sans-serif;min-width:78px;text-align:center;border-radius:8px;padding:8px 6px;color:#fff;background:var(--red)}
+.marcador.g{background:var(--win)}.marcador.e{background:var(--draw)}
+.res small{display:block;color:var(--mut)}
+.res .det{font-size:14px;color:var(--mut)}
+.card h2{font-size:26px}
+.tabla{width:100%;border-collapse:collapse}
+.tabla td{padding:8px 4px;border-bottom:1px solid var(--line)}
+.tabla td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.squad{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.pl{display:flex;gap:10px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.pl img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:var(--soft)}
+.pl b{display:block;line-height:1.2;overflow-wrap:anywhere}
+.pl span{font-size:13px;color:var(--mut)}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--red);color:#fff;margin-right:4px}
+.tog{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tog button{font:600 15px Barlow,sans-serif;min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tog button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.tactica img{width:100%;max-width:760px;border-radius:12px;display:block}
+.ss{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.ss img{width:100%;border-radius:10px;border:1px solid var(--line)}
+.vacio{color:var(--mut)}
+footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <img class="escudo" src="img/escudo.png" alt="Escudo de River Camp #5">
+    <div>
+      <h1>River Camp #5</h1>
+      <p>El club de River Plate en Haxball. Resultados, partidos y plantel, al día con nuestro Discord.</p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+  </div>
+</header>
+<nav aria-label="Secciones">
+  <a href="#proximos">Próximos</a><a href="#resultados">Resultados</a><a href="#figuras">Goleadores y MVP</a>
+  <a href="#plantel">Plantel</a><a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#guia">Cómo sacar una SS</a>
+</nav>
+
+<section class="band" id="proximos"><div class="wrap"><h2>Próximos partidos</h2><div class="grid" id="lista-proximos"></div></div></section>
+<section class="band alt" id="resultados"><div class="wrap"><h2>Últimos resultados</h2><div class="grid" id="lista-resultados"></div></div></section>
+<section class="band" id="figuras"><div class="wrap grid">
+  <div class="card"><h2>⚽ Goleadores</h2><table class="tabla" id="goleadores"></table></div>
+  <div class="card"><h2>⭐ MVP</h2><table class="tabla" id="mvps"></table></div>
+</div></section>
+<section class="band alt" id="plantel"><div class="wrap"><h2>Plantel</h2><div class="squad" id="lista-plantel"></div></div></section>
+<section class="band" id="tacticas"><div class="wrap tactica"><h2>Tácticas</h2>
+  <div class="tog" role="group" aria-label="Táctica">
+    <button data-t="x5_con" aria-pressed="true">x5 con pelota</button><button data-t="x5_sin" aria-pressed="false">x5 sin pelota</button>
+    <button data-t="x7_con" aria-pressed="false">x7 con pelota</button><button data-t="x7_sin" aria-pressed="false">x7 sin pelota</button>
+  </div>
+  <img id="img-tactica" src="img/tactica_x5_con.png" alt="Táctica x5 con pelota">
+</div></section>
+<section class="band alt" id="ligas"><div class="wrap"><h2>Ligas donde jugamos</h2><div class="grid" id="lista-ligas"></div></div></section>
+<section class="band" id="guia"><div class="wrap"><h2>Cómo sacar una SS</h2>
+  <p class="vacio">Para firmar en las ligas te piden una captura con tu nick y tu avatar. Así se saca en cada versión:</p>
+  <div class="ss">
+    <figure><img src="img/ss_pc_haxball.jpg" alt="SS en Haxball de PC" loading="lazy"><figcaption>PC (haxball.com)</figcaption></figure>
+    <figure><img src="img/ss_pc_haxofi.jpg" alt="SS en HaxOfi de PC" loading="lazy"><figcaption>PC (HaxOfi)</figcaption></figure>
+    <figure><img src="img/ss_celu.jpg" alt="SS desde el celular" loading="lazy"><figcaption>Celular</figcaption></figure>
+  </div>
+</div></section>
+<footer id="pie">Los datos los actualiza River Bot desde el Discord del club.</footer>
+
+<script>
+const TIPO = {ofi: "🏆", amistoso: "🤝"};
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fecha = (ts, hora = true) => new Date(ts * 1000).toLocaleString("es-AR", {timeZone: "America/Argentina/Buenos_Aires",
+  weekday: "short", day: "2-digit", month: "2-digit", ...(hora ? {hour: "2-digit", minute: "2-digit", hour12: false} : {})});
+const juntar = (lista) => Object.entries(lista.reduce((c, n) => (c[n] = (c[n] || 0) + 1, c), {}))
+  .map(([n, v]) => v > 1 ? `${n} x${v}` : n).join(", ");
+const vacio = (texto) => `<p class="vacio">${texto}</p>`;
+
+document.querySelectorAll(".tog button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".tog button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  $("img-tactica").src = `img/tactica_${b.dataset.t}.png`;
+  $("img-tactica").alt = `Táctica ${b.textContent}`;
+}));
+
+fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
+  const rec = d.record || {};
+  $("kpis").innerHTML = [["PJ", rec.pj], ["Ganados", rec.pg], ["Empatados", rec.pe], ["Perdidos", rec.pp], ["Goles", `${rec.gf ?? 0}-${rec.gc ?? 0}`]]
+    .map(([n, v]) => `<div class="kpi"><b>${esc(v ?? 0)}</b><span>${n} en ofis</span></div>`).join("");
+
+  $("lista-proximos").innerHTML = (d.proximos || []).map((e) => `<div class="card partido">
+      <div class="liga">${TIPO[e.tipo] || ""} ${esc(e.liga || (e.tipo === "amistoso" ? "Amistoso" : "Oficial"))}${e.modo ? " · " + esc(e.modo) : ""}</div>
+      <div class="vs">River vs ${esc(e.rival || "a confirmar")}</div><div class="cuando">${fecha(e.ts)} hs</div></div>`).join("")
+    || vacio("No hay partidos programados por ahora.");
+
+  $("lista-resultados").innerHTML = (d.resultados || []).slice(0, 12).map((r) => {
+    const clase = r.gf > r.gc ? "g" : r.gf === r.gc ? "e" : "";
+    const goles = (r.goleadores || []).length ? "⚽ " + esc(juntar(r.goleadores)) : "";
+    return `<div class="card res"><div class="marcador ${clase}">${r.gf}-${r.gc}</div><div>
+      <b>vs ${esc(r.rival || "?")}</b><small>${TIPO[r.tipo] || ""} ${esc(r.liga || (r.tipo === "amistoso" ? "Amistoso" : ""))} · ${r.ts ? fecha(r.ts, false) : ""}</small>
+      <div class="det">${goles}${r.figura ? `<br>⭐ ${esc(r.figura)}` : ""}${r.rec ? `<br><a href="${esc(r.rec)}" target="_blank" rel="noopener">Ver la rec</a>` : ""}</div></div></div>`;
+  }).join("") || vacio("Todavía no hay resultados cargados.");
+
+  const tabla = (lista, campo) => (lista || []).map((x, i) =>
+    `<tr><td>${i + 1}. ${esc(x.nombre)}</td><td>${x[campo]}</td></tr>`).join("") || `<tr><td class="vacio">Todavía nada.</td></tr>`;
+  $("goleadores").innerHTML = tabla(d.goleadores, "goles");
+  $("mvps").innerHTML = tabla(d.mvps, "veces");
+
+  $("lista-plantel").innerHTML = (d.plantel || []).map((j) => `<div class="pl">
+      <img src="${esc(j.avatar)}" alt="" loading="lazy"><div><b>${esc(j.nombre)}</b>
+      <span>${j.cargo ? `<span class="chip">${esc(j.cargo)}</span>` : ""}${j.debutante ? "Debutante " : ""}${esc((j.posiciones || []).join(" · "))}</span></div></div>`).join("")
+    || vacio("El plantel aparece cuando River Bot manda los datos.");
+
+  $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<div class="card partido">
+      <div class="liga">${esc(l.abreviacion || "")}${(l.modos || []).length ? " · " + esc(l.modos.join(" / ")) : ""}</div>
+      <div class="vs">${esc(l.nombre)}</div>${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener">Discord de la liga</a>` : ""}</div>`).join("")
+    || vacio("Sin ligas cargadas.");
+
+  if (d.actualizado) $("pie").textContent = `Datos actualizados por River Bot el ${fecha(d.actualizado)}.`;
+}).catch(() => { $("pie").textContent = "No pude cargar los datos del club. Probá de nuevo en un rato."; });
+</script>
+</body>
+</html>
