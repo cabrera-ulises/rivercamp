@@ -246,6 +246,11 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 .calendario a:hover{border-color:var(--rojo)}
 #historia{margin-top:clamp(36px,5vw,56px)}
 .historia-lead{margin:8px 0 0;color:var(--gris)}
+.gol-fecha{position:relative;overflow:hidden;margin:34px 0 6px;padding:20px 24px 18px 30px;border-radius:16px;background:var(--papel);border:1px solid var(--linea);display:grid;gap:2px;max-width:640px}
+.gol-fecha::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--rojo)}
+.gol-fecha .gf-que{color:var(--rojo);font-weight:700;font-size:15px}
+.gol-fecha b{font-weight:800;font-style:italic;font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.01em}
+.gol-fecha small{color:var(--gris);font-size:14px;margin-top:6px}
 .records{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
 .record{border:1px solid var(--linea);border-radius:14px;padding:14px 16px;background:var(--papel)}
 .record b{display:block;font:800 32px/1.05 "Barlow Condensed",sans-serif;color:var(--tinta)}
@@ -307,6 +312,7 @@ button.jugador:hover,button.jugador:focus-visible{border-color:var(--rojo)}
   <div id="bloque-notas" hidden><h2>Mejor nota promedio</h2>
     <p class="vacio" style="margin:-8px 0 12px">Jugadores con al menos 3 oficiales con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
+  <div class="gol-fecha" id="gol-fecha" hidden></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
     <table class="tabla-ligas" id="tabla-ligas" hidden><caption class="vacio" style="text-align:left;caption-side:top;margin-bottom:4px">Oficiales por liga</caption>
@@ -700,6 +706,15 @@ $("ficha").addEventListener("close", () => { if (location.hash.startsWith("#juga
 $("ficha").addEventListener("click", (e) => { if (e.target === $("ficha")) $("ficha").close(); });
 
 /* ---------- historia del club ---------- */
+function golDeLaFecha(g) {
+  if (!g || !g.autor) return;
+  const datosGol = [g.kmh ? `${g.kmh} km/h` : "", g.dist != null ? `de ${g.dist} metros` : ""].filter(Boolean).join(", ");
+  $("gol-fecha").innerHTML = `<span class="gf-que">Gol de la fecha</span>
+    <b>${esc(g.autor)}</b><span>vs ${esc(g.rival || "rival")}${g.asist ? `, con asistencia de ${esc(g.asist)}` : ""}${datosGol ? ` · ${esc(datosGol)}` : ""}</span>
+    <small>Lo votó el server de Discord${g.ts ? `, partido del ${esc(corta(g.ts))}` : ""}.</small>`;
+  $("gol-fecha").hidden = false;
+}
+
 function historiaClub(h) {
   if (!h || !h.pj) return;
   $("historia").hidden = false;
@@ -831,6 +846,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
     ranking("lista-notas", d.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
   }
   historiaClub(d.historia);
+  golDeLaFecha(d.gol_fecha);
   discordDelClub(d);
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}</b>
