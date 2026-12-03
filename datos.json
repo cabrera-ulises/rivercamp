@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796338580,
+ "actualizado": 1796339240,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -17,13 +17,6 @@
   "gc": 0
  },
  "proximos": [
-  {
-   "ts": 1796338800,
-   "tipo": "amistoso",
-   "liga": null,
-   "rival": "Talleres",
-   "modo": null
-  },
   {
    "ts": 1796344200,
    "tipo": "ofi",
