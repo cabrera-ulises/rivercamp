@@ -15,6 +15,11 @@
 <link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="img/rivercamp-marca-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="River Camp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsTeam","name":"River Camp #5","sport":"Haxball",
+"url":"https://cabrera-ulises.github.io/rivercamp/","logo":"https://cabrera-ulises.github.io/rivercamp/img/rivercamp-marca-512.png",
+"description":"El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -225,6 +230,38 @@ dialog p{color:#fff;text-align:center;margin:10px 0 0;font-weight:600}
 
 footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1px solid var(--linea)}
 @media (max-width:820px){.portada .ancho{grid-template-columns:1fr}.club{padding-bottom:0}}
+/* calendario, historia y ficha de cada jugador */
+.calendario{margin-top:16px;font-size:15px}
+.calendario summary{cursor:pointer;font-weight:600;color:var(--tinta);display:inline-flex;align-items:center;gap:8px;min-height:44px;list-style:none}
+.calendario summary::-webkit-details-marker{display:none}
+.calendario summary::before{content:"";width:18px;height:18px;border:2px solid currentColor;border-top-width:5px;border-radius:4px}
+.calendario ul{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.calendario a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid var(--linea);border-radius:999px;color:var(--tinta);text-decoration:none;font-weight:600}
+.calendario a:hover{border-color:var(--rojo)}
+#historia{margin-top:clamp(36px,5vw,56px)}
+.historia-lead{margin:8px 0 0;color:var(--gris)}
+.records{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.record{border:1px solid var(--linea);border-radius:14px;padding:14px 16px;background:var(--papel)}
+.record b{display:block;font:800 32px/1.05 "Barlow Condensed",sans-serif;color:var(--tinta)}
+.record span{color:var(--gris);font-size:15px}
+.tabla-ligas{width:100%;max-width:640px;border-collapse:collapse;margin-top:22px;font-variant-numeric:tabular-nums;font-size:16px}
+.tabla-ligas th,.tabla-ligas td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--linea)}
+.tabla-ligas th{color:var(--gris);font-weight:600;font-size:14px}
+.tabla-ligas th:first-child,.tabla-ligas td:first-child{text-align:left}
+button.jugador{font:inherit;color:inherit;cursor:pointer}
+button.jugador:hover,button.jugador:focus-visible{border-color:var(--rojo)}
+#ficha{width:min(92vw,440px)}
+.ficha{background:var(--papel);color:var(--texto);border-radius:18px;padding:22px 22px 18px;border-top:6px solid var(--rojo)}
+.ficha .cabeza{display:flex;align-items:center;gap:14px}
+.ficha .cabeza img{width:72px;height:72px;border-radius:50%;margin:0;max-height:none}
+.ficha h3{font-size:34px;font-weight:800;font-style:italic}
+.ficha p{color:var(--gris);text-align:left;font-weight:400;margin:4px 0 0}
+.ficha .numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0 10px;text-align:center}
+.ficha .numeros b{display:block;font:800 32px/1 "Barlow Condensed",sans-serif;color:var(--tinta)}
+.ficha .numeros span{font-size:13px;color:var(--gris)}
+.ficha .acciones{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;align-items:center}
+.ficha .acciones button{border:1.5px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:999px;min-height:44px;padding:0 18px;font:600 16px Barlow,sans-serif;cursor:pointer}
+.ficha .acciones button:hover{border-color:var(--rojo)}
 </style>
 </head>
 <body>
@@ -244,7 +281,7 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 </header>
 
 <nav aria-label="Secciones">
-  <a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#plantel">Plantel</a>
+  <a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#historia">Historia</a><a href="#plantel">Plantel</a>
   <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#sumate">Sumate</a><a href="#guia">Cómo sacar la SS</a><a href="#glosario">Glosario</a>
 </nav>
 
@@ -264,6 +301,10 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
   <div id="bloque-notas" hidden><h2>Mejor nota promedio</h2>
     <p class="vacio" style="margin:-8px 0 12px">Jugadores con al menos 3 oficiales con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
+  <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
+    <div class="records" id="records"></div>
+    <table class="tabla-ligas" id="tabla-ligas" hidden><caption class="vacio" style="text-align:left;caption-side:top;margin-bottom:4px">Oficiales por liga</caption>
+      <thead><tr><th scope="col">Liga</th><th scope="col">PJ</th><th scope="col">G</th><th scope="col">E</th><th scope="col">P</th><th scope="col">Goles</th></tr></thead><tbody></tbody></table></div>
   <p class="vacio" style="margin-top:22px;font-size:15px">Todo es de partidos oficiales. Las asistencias y las notas salen de las recs.</p>
 </div></section>
 
@@ -340,6 +381,10 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
   <button class="flecha ant" aria-label="Imagen anterior">‹</button>
   <img alt=""><p></p>
   <button class="flecha sig" aria-label="Imagen siguiente">›</button>
+</dialog>
+
+<dialog id="ficha" aria-labelledby="ficha-nombre">
+  <div class="ficha" id="ficha-cuerpo"></div>
 </dialog>
 
 <button class="burbuja" id="abrir-chat" aria-expanded="false" aria-controls="chat" aria-label="Abrir el asistente de River Camp #5">
@@ -464,12 +509,23 @@ function previa(p) {
   const n = (x, s, pl) => `${x} ${x === 1 ? s : pl}`;
   return `<p class="previa">Contra ${esc(p.rival)}: <b>${n(h.pj, "partido", "partidos")}</b>, ${n(h.pg, "ganado", "ganados")}, ${n(h.pe, "empatado", "empatados")} y ${n(h.pp, "perdido", "perdidos")}. El último terminó ${esc(h.ultimo)}.</p>`;
 }
+function enlacesCalendario() {
+  if (!club.calendario) return "";
+  const https = new URL(club.calendario, location.href).href;
+  const webcal = https.replace(/^https?:/, "webcal:");
+  return `<details class="calendario"><summary>Agregar los partidos a mi calendario</summary><ul>
+    <li><a href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}" target="_blank" rel="noopener">Google Calendar</a></li>
+    <li><a href="${esc(webcal)}">iPhone y Outlook</a></li>
+    <li><a href="${esc(https)}" download>Bajar el archivo .ics</a></li></ul>
+    <p class="vacio" style="font-size:14px;margin-top:8px">Se actualiza solo: si un partido se mueve o se cancela, cambia en tu calendario.</p></details>`;
+}
+
 function afiche(proximos) {
   const ahora = Date.now() / 1000;
   const lista = (proximos || []).filter((e) => e.ts > ahora - 2 * 3600);
   if (!lista.length) {
     $("afiche").innerHTML = `<small>Próximo partido</small><h3>A confirmar</h3>
-      <p class="cuando">Cuando el staff programe el próximo partido, aparece acá.</p>`;
+      <p class="cuando">Cuando el staff programe el próximo partido, aparece acá.</p>${enlacesCalendario()}`;
     return;
   }
   const [p, ...resto] = lista;
@@ -477,7 +533,8 @@ function afiche(proximos) {
     <h3>River <em>vs</em> ${esc(p.rival || "a confirmar")}</h3>
     <p class="cuando">${esc(dia(p.ts))}, a las ${hora(p.ts)}</p>${previa(p)}<div id="cuenta"></div>
     ${resto.length ? `<ul class="otros">${resto.slice(0, 3).map((e) =>
-      `<li>${esc(competencia(e))} vs ${esc(e.rival || "a confirmar")}<span>${corta(e.ts)} ${hora(e.ts)}</span></li>`).join("")}</ul>` : ""}`;
+      `<li>${esc(competencia(e))} vs ${esc(e.rival || "a confirmar")}<span>${corta(e.ts)} ${hora(e.ts)}</span></li>`).join("")}</ul>` : ""}
+    ${enlacesCalendario()}`;
   const tic = () => {
     const falta = p.ts - Date.now() / 1000;
     if (falta <= 0) {
@@ -597,8 +654,82 @@ function plantel(lista) {
   }
   const claves = [...orden.filter((p) => grupos[p]), ...Object.keys(grupos).filter((p) => !orden.includes(p))];
   $("lista-plantel").innerHTML = claves.map((p) => `<div class="linea-pos"><h3>${esc(nombres[p] || p)}</h3><div class="jugadores">
-    ${grupos[p].map((j) => `<div class="jugador"><img src="${esc(j.avatar)}" alt="" loading="lazy">
-      <b>${esc(j.nombre)}</b>${j.cargo ? `<span class="cargo">${esc(j.cargo)}</span>` : ""}</div>`).join("")}</div></div>`).join("");
+    ${grupos[p].map((j) => `<button type="button" class="jugador" data-jugador="${esc(slug(j.nombre))}" aria-haspopup="dialog"><img src="${esc(j.avatar)}" alt="" loading="lazy">
+      <b>${esc(j.nombre)}</b>${j.cargo ? `<span class="cargo">${esc(j.cargo)}</span>` : ""}</button>`).join("")}</div></div>`).join("");
+  plantelActual = lista;
+  document.querySelectorAll("[data-jugador]").forEach((b) => b.addEventListener("click", () => abrirFicha(b.dataset.jugador)));
+  const enlace = location.hash.match(/^#jugador\/(.+)$/);
+  if (enlace) abrirFicha(decodeURIComponent(enlace[1]));
+}
+
+/* ---------- ficha de cada jugador (link para compartir: #jugador/nombre) ---------- */
+let plantelActual = [];
+const slug = (t) => (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "jugador";
+const NOMBRE_POS = {GK: "Arquero", DFC: "Defensor central", LAT: "Lateral", MC: "Mediocampista", MCO: "Enganche", EXT: "Extremo", DC: "Delantero"};
+function abrirFicha(clave) {
+  const j = plantelActual.find((x) => slug(x.nombre) === clave);
+  if (!j) return;
+  const st = j.stats;
+  const nombreRacha = {G: "ganado", E: "empatado", P: "perdido"};
+  const pos = (j.posiciones || []).map((p) => NOMBRE_POS[p] || p).join(" · ") || (j.debutante ? "Debutante" : "");
+  $("ficha-cuerpo").innerHTML = `<div class="cabeza"><img src="${esc(j.avatar)}" alt="">
+      <div><h3 id="ficha-nombre">${esc(j.nombre)}</h3><p>${esc([j.cargo, pos].filter(Boolean).join(" · "))}</p></div></div>
+    ${st ? `<div class="numeros"><div><b>${st.pj}</b><span>partidos</span></div><div><b>${st.goles}</b><span>goles</span></div>
+      <div><b>${st.asist}</b><span>asistencias</span></div><div><b>${st.mvp}</b><span>MVP</span></div></div>
+      ${(st.racha || []).length ? `<div class="racha" aria-label="Sus últimos partidos, del más viejo al más nuevo: ${st.racha.map((x) => nombreRacha[x]).join(", ")}"><span>Sus últimos partidos</span>${st.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>` : ""}`
+      : `<p style="margin-top:16px">Todavía no tiene partidos con rec, o juega en Haxball con otro nick que el del Discord.</p>`}
+    <div class="acciones"><button type="button" id="compartir-ficha">Compartir</button><button type="button" id="cerrar-ficha">Cerrar</button></div>`;
+  $("cerrar-ficha").onclick = () => $("ficha").close();
+  $("compartir-ficha").onclick = async () => {
+    const url = `${location.origin}${location.pathname}#jugador/${encodeURIComponent(clave)}`;
+    try {
+      if (navigator.share) await navigator.share({title: `${j.nombre} · River Camp #5`, url});
+      else { await navigator.clipboard.writeText(url); $("compartir-ficha").textContent = "Link copiado"; }
+    } catch { /* se canceló */ }
+  };
+  history.replaceState(null, "", `#jugador/${encodeURIComponent(clave)}`);
+  $("ficha").showModal();
+}
+$("ficha").addEventListener("close", () => { if (location.hash.startsWith("#jugador/")) history.replaceState(null, "", "#plantel"); });
+$("ficha").addEventListener("click", (e) => { if (e.target === $("ficha")) $("ficha").close(); });
+
+/* ---------- historia del club ---------- */
+function historiaClub(h) {
+  if (!h || !h.pj) return;
+  $("historia").hidden = false;
+  $("historia-lead").textContent = `Desde el ${dia(h.desde)}: ${h.pj} ${h.pj === 1 ? "partido" : "partidos"} con resultado cargado (${h.ofis} oficiales, ${h.amistosos} amistosos).`;
+  const partido = (x) => `${x.gf}-${x.gc} vs ${x.rival || "rival"}`;
+  const tarjetas = [];
+  if (h.mayor_goleada) tarjetas.push([partido(h.mayor_goleada), `la goleada más grande${h.mayor_goleada.liga ? `, en ${h.mayor_goleada.liga}` : ""}`]);
+  if (h.mas_goles && h.mas_goles.gf + h.mas_goles.gc > 0) tarjetas.push([partido(h.mas_goles), "el partido con más goles"]);
+  if (h.invicto_mas_largo) tarjetas.push([h.invicto_mas_largo, `partidos seguidos sin perder, la racha más larga`]);
+  if (h.ganando_mas_largo > 1) tarjetas.push([h.ganando_mas_largo, "victorias seguidas, la mejor racha"]);
+  if (h.goleador) tarjetas.push([h.goleador.nombre, `goleador histórico, con ${h.goleador.cantidad} goles`]);
+  if (h.asistidor) tarjetas.push([h.asistidor.nombre, `máximo asistidor, con ${h.asistidor.cantidad}`]);
+  if (h.mvp) tarjetas.push([h.mvp.nombre, `más veces MVP: ${h.mvp.cantidad}`]);
+  if (h.mas_partidos) tarjetas.push([h.mas_partidos.nombre, `el que más jugó: ${h.mas_partidos.cantidad} partidos con rec`]);
+  $("records").innerHTML = tarjetas.map(([n, t]) => `<div class="record"><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("");
+  if ((h.por_liga || []).length) {
+    $("tabla-ligas").hidden = false;
+    $("tabla-ligas").querySelector("tbody").innerHTML = h.por_liga.map((l) =>
+      `<tr><td>${esc(l.liga)}</td><td>${l.pj}</td><td>${l.pg}</td><td>${l.pe}</td><td>${l.pp}</td><td>${l.gf}-${l.gc}</td></tr>`).join("");
+  }
+}
+
+/* ---------- datos para Google: los próximos partidos ---------- */
+function eventosParaGoogle(proximos) {
+  const lista = (proximos || []).filter((p) => p.ts * 1000 > Date.now()).map((p) => ({
+    "@type": "SportsEvent", "name": `River Camp #5 vs ${p.rival || "a confirmar"}`, "sport": "Haxball",
+    "startDate": new Date(p.ts * 1000).toISOString(), "endDate": new Date((p.ts + 75 * 60) * 1000).toISOString(),
+    "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+    "location": {"@type": "VirtualLocation", "url": location.origin + location.pathname},
+    "description": [p.liga, p.modo].filter(Boolean).join(" · ") || "Amistoso",
+    "organizer": {"@type": "SportsTeam", "name": "River Camp #5", "url": location.origin + location.pathname}}));
+  if (!lista.length) return;
+  const tag = document.createElement("script");
+  tag.type = "application/ld+json";
+  tag.textContent = JSON.stringify({"@context": "https://schema.org", "@graph": lista});
+  document.head.appendChild(tag);
 }
 
 
@@ -683,6 +814,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   if ((d.racha || []).length) $("campania").insertAdjacentHTML("afterend", `<div class="racha" aria-label="Últimos partidos, del más viejo al más nuevo: ${d.racha.map((x) => nombreRacha[x]).join(", ")}">
     <span>Últimos partidos</span>${d.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>`);
   afiche(d.proximos);
+  eventosParaGoogle(d.proximos);
   todos = d.resultados || [];
   resultados();
   ranking("lista-goles", d.goleadores, "goles", "goles");
@@ -692,6 +824,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
     $("bloque-notas").hidden = false;
     ranking("lista-notas", d.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
   }
+  historiaClub(d.historia);
   discordDelClub(d);
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}</b>
@@ -702,6 +835,17 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
 }).catch(() => {
   $("afiche").innerHTML = `<small>Próximo partido</small><h3>Sin datos</h3><p class="cuando">No se pudieron cargar los datos del club. Recargá la página en un rato.</p>`;
 });
+
+/* que se pueda instalar en el celu (y abra aunque no haya señal, con los últimos datos) */
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+// Si un avatar de Discord no carga, se muestra el logo del club en vez de una imagen rota
+document.addEventListener("error", (e) => {
+  const img = e.target;
+  if (img.tagName === "IMG" && img.closest(".jugador, #ficha") && !img.dataset.repuesto) {
+    img.dataset.repuesto = "1";
+    img.src = "img/rivercamp-marca-192.png";
+  }
+}, true);
 </script>
 </body>
 </html>
