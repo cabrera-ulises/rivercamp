@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796305236,
+ "actualizado": 1796327856,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -15,7 +15,22 @@
   "gf": 0,
   "gc": 0
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1796338800,
+   "tipo": "amistoso",
+   "liga": null,
+   "rival": "Talleres",
+   "modo": null
+  },
+  {
+   "ts": 1796344200,
+   "tipo": "ofi",
+   "liga": "LFH",
+   "rival": "Potrero reserva",
+   "modo": "x5"
+  }
+ ],
  "resultados": [],
  "racha": [],
  "goleadores": [],
