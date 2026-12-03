@@ -1,6 +1,8 @@
 {
  "club": "River Camp #5",
- "actualizado": null,
+ "actualizado": 1796269824,
+ "invitacion": "https://discord.gg/2P8RqzBzkc",
+ "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
   "pj": 0,
   "pg": 0,
@@ -10,9 +12,336 @@
   "gc": 0
  },
  "proximos": [],
- "resultados": [],
+ "resultados": [
+  {
+   "ts": 1796259600,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": null,
+   "rival": "Club de Presidentes",
+   "gf": 0,
+   "gc": 2,
+   "goleadores": [],
+   "figura": "nicolas tagliamonte (ds) (6.5)",
+   "posesion": 55,
+   "rec": null,
+   "placa": null
+  }
+ ],
  "goleadores": [],
  "mvps": [],
- "plantel": [],
- "ligas": []
+ "plantel": [
+  {
+   "nombre": "Arambarri",
+   "avatar": "https://cdn.discordapp.com/avatars/1191667205427961856/764676281bdee4556fef6ac268e80b07.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": "Sub-Capitan",
+   "debutante": false
+  },
+  {
+   "nombre": "FacuCARP",
+   "avatar": "https://cdn.discordapp.com/avatars/1213986065988325487/47fd7d7108d3576c49675e1cf349dac9.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT"
+   ],
+   "cargo": "Sub-Capitan",
+   "debutante": false
+  },
+  {
+   "nombre": "J. Spiff",
+   "avatar": "https://cdn.discordapp.com/avatars/871436739212894288/2783f6ec708f4872c8fd34e21812aaca.png?size=128",
+   "posiciones": [
+    "MC",
+    "DC"
+   ],
+   "cargo": "Sub-Capitan",
+   "debutante": false
+  },
+  {
+   "nombre": "Pereyra",
+   "avatar": "https://cdn.discordapp.com/avatars/902619932255195157/406112ed77cb912f4bfac8dd0a60f1ca.png?size=128",
+   "posiciones": [
+    "LAT",
+    "MC",
+    "EXT",
+    "DC"
+   ],
+   "cargo": "Sub-Capitan",
+   "debutante": false
+  },
+  {
+   "nombre": "Bounou",
+   "avatar": "https://cdn.discordapp.com/avatars/1477532341214773370/ad38a14b1da8ca63de9f6613dd55a7d9.png?size=128",
+   "posiciones": [
+    "GK"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "Cefee (5´)",
+   "avatar": "https://cdn.discordapp.com/avatars/1027410167521869875/ebd3460f04e6b84123a8c6418d679e10.png?size=128",
+   "posiciones": [
+    "MC",
+    "MCO",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "Charles Lecrerc",
+   "avatar": "https://cdn.discordapp.com/avatars/1473890077209006222/76a2f14ff576abb81c8c8d267a62b812.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "chino!!",
+   "avatar": "https://cdn.discordapp.com/avatars/769764891493400578/66d6af188f1986f2492898a5eae4cd8b.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "Drezzo",
+   "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "el 5 que le gusta crear juego",
+   "avatar": "https://cdn.discordapp.com/avatars/737892971067998218/6b2502e3abf0d54962b880454d21f379.png?size=128",
+   "posiciones": [
+    "LAT",
+    "MC",
+    "EXT"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "Eze_ʀᴠ",
+   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "F.Ortega💤💤💤",
+   "avatar": "https://cdn.discordapp.com/avatars/1489098353500491846/658e792bc30ace77f0001d8e6af5b77d.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "facardo",
+   "avatar": "https://cdn.discordapp.com/avatars/736134882631221318/2a38752cac58e62eea9ad1cdf7340ae9.png?size=128",
+   "posiciones": [
+    "EXT"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "fasodeporro",
+   "avatar": "https://cdn.discordapp.com/avatars/651957180710518795/918273c501aaabb9107c835884de959a.png?size=128",
+   "posiciones": [
+    "GK",
+    "MC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "H. Acuña",
+   "avatar": "https://cdn.discordapp.com/avatars/1185737910868246610/cdf7bd48398119a4708ee13e72355cb4.png?size=128",
+   "posiciones": [
+    "DFC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "hidrogeno",
+   "avatar": "https://cdn.discordapp.com/avatars/1514701147582238922/baa8187f57979991d38812e415d41191.png?size=128",
+   "posiciones": [
+    "MC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "J'apan",
+   "avatar": "https://cdn.discordapp.com/avatars/1466976476737048736/b29d7ab2175105db37798a33cb5fce99.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "joven anchi",
+   "avatar": "https://cdn.discordapp.com/avatars/1229925843753635840/6421bf525dd167e4df9af137845bc804.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "kendry",
+   "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
+   "posiciones": [
+    "MC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "nKozmCerdo. #Cerdo",
+   "avatar": "https://cdn.discordapp.com/avatars/1387561563640168610/0bc73a98810511f03f33526d0f1abb4f.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "P R I N C E",
+   "avatar": "https://cdn.discordapp.com/avatars/1548131159945257072/9a8d54c589d4f2cfbbcd0e646a1d4299.png?size=128",
+   "posiciones": [
+    "MC",
+    "MCO",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "presidentesmuertos",
+   "avatar": "https://cdn.discordapp.com/avatars/1085398427849981975/487c42324be98210d17527c0079fbc33.png?size=128",
+   "posiciones": [
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "S̶e̶r̶y ̶f̶o̶r ̶̶o̶̶u̶̶t ̶∆",
+   "avatar": "https://cdn.discordapp.com/avatars/1023754248355323935/50d26951a64020cffd8e6f5288d3919a.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "tomi g",
+   "avatar": "https://cdn.discordapp.com/avatars/1033765909187264664/0363789724a1c3a0de35fb8e8af1aedc.png?size=128",
+   "posiciones": [
+    "MC",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "✞𝖘𝖆𝖑𝖛𝖆.𝖌𝖌ᶜᵃʳᵖ✞",
+   "avatar": "https://cdn.discordapp.com/avatars/1030254157602496583/96dd21abf216e54ad8d8bd9af8a250bf.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "殿Renato🖤",
+   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/a020dfbd4600cb778c5be16564d8bb81.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "𝓢𝓱𝓮𝓷𝓩",
+   "avatar": "https://cdn.discordapp.com/avatars/1211049566225563680/5639cb02fa28e58c875c3d1ddfcbdf86.png?size=128",
+   "posiciones": [
+    "LAT",
+    "MC",
+    "MCO"
+   ],
+   "cargo": null,
+   "debutante": false
+  },
+  {
+   "nombre": "riquelme (malo)",
+   "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
+   "posiciones": [
+    "DFC",
+    "MC",
+    "MCO"
+   ],
+   "cargo": null,
+   "debutante": true
+  }
+ ],
+ "ligas": [
+  {
+   "nombre": "LIHAX",
+   "abreviacion": null,
+   "modos": [
+    "x7"
+   ],
+   "link": "https://discord.gg/ekC8JuWMPV"
+  },
+  {
+   "nombre": "LST",
+   "abreviacion": null,
+   "modos": [
+    "x5"
+   ],
+   "link": "https://discord.gg/wmP7aXAEdK"
+  },
+  {
+   "nombre": "AHPL",
+   "abreviacion": null,
+   "modos": [
+    "x7"
+   ],
+   "link": "https://discord.gg/YGAQAgufPZ"
+  },
+  {
+   "nombre": "LFH",
+   "abreviacion": null,
+   "modos": [
+    "x5"
+   ],
+   "link": "https://discord.gg/FVEGBfpt5T"
+  }
+ ]
 }
