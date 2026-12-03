@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796270655,
+ "actualizado": 1796271315,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
@@ -12,22 +12,7 @@
   "gc": 0
  },
  "proximos": [],
- "resultados": [
-  {
-   "ts": 1796259600,
-   "tipo": "amistoso",
-   "liga": null,
-   "modo": null,
-   "rival": "Club de Presidentes",
-   "gf": 0,
-   "gc": 2,
-   "goleadores": [],
-   "figura": "nicolas tagliamonte (ds) (6.5)",
-   "posesion": 55,
-   "rec": null,
-   "placa": null
-  }
- ],
+ "resultados": [],
  "goleadores": [],
  "mvps": [],
  "plantel": [
