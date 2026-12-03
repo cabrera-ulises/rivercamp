@@ -1,7 +1,11 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796271315,
+ "actualizado": 1796304699,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
+ "discord": {
+  "id": "1541960323425112154",
+  "miembros": 30
+ },
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
   "pj": 0,
@@ -13,7 +17,10 @@
  },
  "proximos": [],
  "resultados": [],
+ "racha": [],
  "goleadores": [],
+ "asistidores": [],
+ "promedios": [],
  "mvps": [],
  "plantel": [
   {
