@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>River Camp #5 · Haxball</title>
-<meta name="description" content="River Camp #5, el club de River Plate en Haxball: próximo partido, resultados, goleadores y plantel.">
+<meta name="description" content="River Camp #5, el club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
 <meta name="theme-color" content="#d1121c">
 <meta property="og:title" content="River Camp #5">
-<meta property="og:description" content="El club de River Plate en Haxball: próximo partido, resultados, goleadores y plantel.">
+<meta property="og:description" content="El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
 <meta property="og:image" content="https://cabrera-ulises.github.io/rivercamp/img/escudo.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/escudo.png">
@@ -47,11 +47,17 @@ button{font:inherit;color:inherit}
 .campania div{display:flex;flex-direction:column}
 .campania b{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
 .campania span{font-size:14px;color:var(--gris)}
+.racha{display:flex;align-items:center;gap:6px;margin-top:2px}
+.racha span{font-size:14px;color:var(--gris);margin-right:4px}
+.racha i{font:800 15px/26px "Barlow Condensed",sans-serif;font-style:normal;width:26px;height:26px;border-radius:6px;text-align:center;color:#fff;background:var(--rojo)}
+.racha i.g{background:var(--gana)}.racha i.e{background:var(--empata)}
 .afiche{background:var(--papel);color:var(--texto);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 24px 48px -24px #0009;position:relative;z-index:1}
 .afiche small{display:block;color:var(--rojo);font-weight:700;font-size:15px}
 .afiche h3{font-size:clamp(40px,5.6vw,64px);font-weight:800;font-style:italic;margin:6px 0 4px;letter-spacing:-.01em}
 .afiche h3 em{font-style:inherit;color:var(--gris);font-weight:600;font-size:.55em;vertical-align:.25em;margin:0 .15em}
 .afiche .cuando{font-size:18px;margin:0 0 18px}
+.afiche .previa{font-size:15px;color:var(--gris);margin:-10px 0 16px}
+.afiche .previa b{color:var(--tinta)}
 .cuenta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .cuenta div{background:var(--fondo2);border-radius:10px;padding:10px 6px;text-align:center}
 .cuenta b{display:block;font:800 clamp(28px,4vw,40px)/1 "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
@@ -91,6 +97,22 @@ nav a:hover{background:var(--fondo2)}
 .ranking li.nada{display:block}.ranking li.nada::before{content:none}
 .barra{height:6px;border-radius:3px;background:var(--rojo);margin-top:4px;opacity:.85}
 .ranking b{font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
+
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(24px,4vw,48px)}
+.ranking .nota{font-size:13px;color:var(--gris)}
+#bloque-notas{margin-top:clamp(28px,4vw,44px)}
+
+/* ---------- cómo sumarse y glosario ---------- */
+.pasos{margin:0 0 28px;padding:0;list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px 28px}
+.pasos li{counter-increment:p;padding-top:12px;border-top:3px solid var(--rojo)}
+.pasos li::before{content:"Paso " counter(p);display:block;font:700 15px "Barlow Condensed",sans-serif;color:var(--rojo)}
+.pasos b{display:block;font:700 22px/1.15 "Barlow Condensed",sans-serif;color:var(--tinta);margin:2px 0 4px}
+.boton{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--rojo);color:#fff;font-weight:700;text-decoration:none}
+.boton:hover{background:var(--rojo2)}
+.glosario{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 28px;margin:0}
+.glosario div{padding:10px 0;border-bottom:1px solid var(--linea)}
+.glosario dt{font:700 20px/1.1 "Barlow Condensed",sans-serif;color:var(--tinta)}
+.glosario dd{margin:2px 0 0;font-size:15px;color:var(--gris)}
 
 /* ---------- plantel ---------- */
 .linea-pos{margin-bottom:20px}
@@ -177,8 +199,8 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 </header>
 
 <nav aria-label="Secciones">
-  <a href="#resultados">Resultados</a><a href="#goleadores">Goleadores y MVP</a><a href="#plantel">Plantel</a>
-  <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#guia">Cómo sacar la SS</a>
+  <a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#plantel">Plantel</a>
+  <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#sumate">Sumate</a><a href="#guia">Cómo sacar la SS</a><a href="#glosario">Glosario</a>
 </nav>
 
 <main>
@@ -188,9 +210,16 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
   <button class="mas" id="ver-mas" hidden>Ver más resultados</button>
 </div></section>
 
-<section class="franja suave" id="goleadores"><div class="ancho dos">
-  <div><h2>Goleadores</h2><ol class="ranking" id="lista-goles"></ol></div>
-  <div><h2>Más veces MVP</h2><ol class="ranking" id="lista-mvp"></ol></div>
+<section class="franja suave" id="goleadores"><div class="ancho">
+  <div class="tres">
+    <div><h2>Goleadores</h2><ol class="ranking" id="lista-goles"></ol></div>
+    <div><h2>Asistencias</h2><ol class="ranking" id="lista-asist"></ol></div>
+    <div><h2>Más veces MVP</h2><ol class="ranking" id="lista-mvp"></ol></div>
+  </div>
+  <div id="bloque-notas" hidden><h2>Mejor nota promedio</h2>
+    <p class="vacio" style="margin:-8px 0 12px">Jugadores con al menos 3 oficiales con rec. La nota la calcula River Bot al analizar cada partido.</p>
+    <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
+  <p class="vacio" style="margin-top:22px;font-size:15px">Todo es de partidos oficiales. Las asistencias y las notas salen de las recs.</p>
 </div></section>
 
 <section class="franja" id="plantel"><div class="ancho"><h2>Plantel</h2><div id="lista-plantel"></div></div></section>
@@ -206,6 +235,17 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 
 <section class="franja" id="ligas"><div class="ancho"><h2>Ligas donde jugamos</h2><ul class="ligas" id="lista-ligas"></ul></div></section>
 
+<section class="franja" id="sumate"><div class="ancho">
+  <h2>Sumate a River Camp #5</h2>
+  <ol class="pasos">
+    <li><b>Entrá al Discord</b>Ahí se organiza todo: partidos, firmas y avisos.</li>
+    <li><b>Presentate</b>Contá en qué posición jugás y desde cuándo jugás Haxball.</li>
+    <li><b>Hacé la prueba</b>El staff te avisa cuándo y cómo te van a ver jugar.</li>
+    <li><b>Firmá en las ligas</b>Con la SS de tu nick y avatar quedás habilitado para los oficiales.</li>
+  </ol>
+  <p id="invitacion-sumate"><a class="boton" href="#guia">Ver cómo sacar la SS</a></p>
+</div></section>
+
 <section class="franja suave" id="guia"><div class="ancho">
   <h2>Cómo sacar la SS</h2>
   <p style="max-width:62ch;margin:0 0 20px">Para firmar en una liga te piden una captura donde se vea tu nick y tu avatar dentro de Haxball. Tocá cada imagen para verla en grande.</p>
@@ -214,6 +254,12 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
     <figure><button class="zoom" data-grupo="ss"><img src="img/ss_pc_haxofi.jpg" alt="Cómo sacar la SS en HaxOfi desde la PC" loading="lazy"></button><figcaption>PC, en HaxOfi</figcaption></figure>
     <figure><button class="zoom" data-grupo="ss"><img src="img/ss_celu.jpg" alt="Cómo sacar la SS desde el celular" loading="lazy"></button><figcaption>Celular</figcaption></figure>
   </div>
+</div></section>
+
+<section class="franja" id="glosario"><div class="ancho">
+  <h2>Glosario</h2>
+  <p style="max-width:62ch;margin:0 0 18px">Las palabras que vas a leer todo el tiempo en el Discord y en las ligas.</p>
+  <dl class="glosario" id="lista-glosario"></dl>
 </div></section>
 </main>
 
@@ -287,6 +333,12 @@ document.querySelectorAll(".selector button").forEach((b) => b.addEventListener(
 }));
 
 /* ---------- el próximo partido, con cuenta regresiva ---------- */
+function previa(p) {
+  const h = p.historial;
+  if (!h || !p.rival) return "";
+  const n = (x, s, pl) => `${x} ${x === 1 ? s : pl}`;
+  return `<p class="previa">Contra ${esc(p.rival)}: <b>${n(h.pj, "partido", "partidos")}</b>, ${n(h.pg, "ganado", "ganados")}, ${n(h.pe, "empatado", "empatados")} y ${n(h.pp, "perdido", "perdidos")}. El último terminó ${esc(h.ultimo)}.</p>`;
+}
 function afiche(proximos) {
   const ahora = Date.now() / 1000;
   const lista = (proximos || []).filter((e) => e.ts > ahora - 2 * 3600);
@@ -298,7 +350,7 @@ function afiche(proximos) {
   const [p, ...resto] = lista;
   $("afiche").innerHTML = `<small>${esc(competencia(p))}${p.modo ? `, ${esc(p.modo)}` : ""}</small>
     <h3>River <em>vs</em> ${esc(p.rival || "a confirmar")}</h3>
-    <p class="cuando">${esc(dia(p.ts))}, a las ${hora(p.ts)}</p><div id="cuenta"></div>
+    <p class="cuando">${esc(dia(p.ts))}, a las ${hora(p.ts)}</p>${previa(p)}<div id="cuenta"></div>
     ${resto.length ? `<ul class="otros">${resto.slice(0, 3).map((e) =>
       `<li>${esc(competencia(e))} vs ${esc(e.rival || "a confirmar")}<span>${corta(e.ts)} ${hora(e.ts)}</span></li>`).join("")}</ul>` : ""}`;
   const tic = () => {
@@ -316,6 +368,28 @@ function afiche(proximos) {
   tic();
   setInterval(tic, 1000);
 }
+
+/* ---------- glosario ---------- */
+const GLOSARIO = [
+  ["Ofi", "Partido oficial de una liga. Cuenta para la tabla."],
+  ["Ami", "Amistoso contra otro club. Sirve para probar jugadores y tácticas."],
+  ["Train", "Entrenamiento interno, solo con gente del club."],
+  ["Host", "La sala de Haxball donde se juega. El link lo pasa el que la crea."],
+  ["Pw", "La contraseña de la sala."],
+  ["Rec", "La grabación del partido (archivo .hbr2). Con ella River Bot saca goles, asistencias y notas."],
+  ["SS", "Captura de pantalla. Las ligas la piden para firmar y como prueba de que jugaste."],
+  ["Firmar", "Anotarse con el club en una liga. Sin firmar no podés jugar los oficiales."],
+  ["Anti-DF / artículo", "Lo que se pide para pasar un partido de fecha. Cada liga da una cantidad por temporada."],
+  ["x5 / x7", "Cuántos jugadores hay por equipo en cancha."],
+  ["Swap", "Cuando los equipos cambian de lado y de color en el segundo tiempo."],
+  ["Kickoff", "El saque del medio, al empezar y después de cada gol."],
+  ["DF", "Desconexión o corte del partido antes de que termine."],
+  ["AFK", "No está en la compu."],
+  ["Sub", "Suplente."],
+  ["GK", "Arquero."], ["DFC", "Defensor central."], ["LAT", "Lateral."], ["MC", "Mediocampista."],
+  ["MCO", "Enganche."], ["EXT", "Extremo."], ["DC", "Delantero centro."],
+];
+$("lista-glosario").innerHTML = GLOSARIO.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("");
 
 /* ---------- resultados ---------- */
 let todos = [], mostrando = 8;
@@ -340,9 +414,9 @@ function resultados() {
 }
 $("ver-mas").addEventListener("click", () => { mostrando += 8; resultados(); });
 
-function ranking(id, lista, campo, unidad) {
+function ranking(id, lista, campo, unidad, extra) {
   const max = Math.max(1, ...(lista || []).map((x) => x[campo]));
-  $(id).innerHTML = (lista || []).map((x) => `<li><div>${esc(x.nombre)}<div class="barra" style="width:${100 * x[campo] / max}%"></div></div>
+  $(id).innerHTML = (lista || []).map((x) => `<li><div>${esc(x.nombre)}${extra ? ` <span class="nota">${esc(extra(x))}</span>` : ""}<div class="barra" style="width:${100 * x[campo] / max}%"></div></div>
     <b aria-label="${x[campo]} ${unidad}">${x[campo]}</b></li>`).join("") || `<li class="nada"><p class="vacio">Todavía no hay datos.</p></li>`;
 }
 
@@ -440,11 +514,20 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   const rec = d.record || {};
   $("campania").innerHTML = [[rec.pj, "oficiales"], [rec.pg, "ganados"], [rec.pe, "empatados"], [rec.pp, "perdidos"],
     [`${rec.gf ?? 0}-${rec.gc ?? 0}`, "goles"]].map(([n, t]) => `<div><b>${esc(n ?? 0)}</b><span>${t}</span></div>`).join("");
+  const nombreRacha = {G: "ganado", E: "empatado", P: "perdido"};
+  if ((d.racha || []).length) $("campania").insertAdjacentHTML("afterend", `<div class="racha" aria-label="Últimos partidos, del más viejo al más nuevo: ${d.racha.map((x) => nombreRacha[x]).join(", ")}">
+    <span>Últimos partidos</span>${d.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>`);
   afiche(d.proximos);
   todos = d.resultados || [];
   resultados();
   ranking("lista-goles", d.goleadores, "goles", "goles");
   ranking("lista-mvp", d.mvps, "veces", "veces MVP");
+  ranking("lista-asist", d.asistidores, "asist", "asistencias");
+  if ((d.promedios || []).length) {
+    $("bloque-notas").hidden = false;
+    ranking("lista-notas", d.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
+  }
+  if (d.invitacion) $("invitacion-sumate").innerHTML = `<a class="boton" href="${esc(d.invitacion)}" target="_blank" rel="noopener">Entrar al Discord del club</a>`;
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}</b>
     <span>${esc((l.modos || []).join(" y ") || l.abreviacion || "")}</span>
