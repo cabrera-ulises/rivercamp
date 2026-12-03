@@ -68,6 +68,10 @@ button{font:inherit;color:inherit}
 .discord .cifras strong{font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta);margin-right:4px}
 .club p{margin:0;max-width:36ch;color:var(--gris);font-size:19px}
 .campania{display:flex;gap:22px;flex-wrap:wrap;margin-top:6px}
+/* lugar reservado para lo que llega con datos.json: así la página no salta al cargar */
+.campania{min-height:56px}@media (max-width:640px){.campania{min-height:133px}}
+@media (min-width:641px){.afiche{min-height:410px}}
+.en-discord{min-height:39px}.en-discord[hidden]{visibility:hidden}
 .campania div{display:flex;flex-direction:column}
 .campania b{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
 .campania span{font-size:14px;color:var(--gris)}
@@ -75,10 +79,10 @@ button{font:inherit;color:inherit}
 .racha span{font-size:14px;color:var(--gris);margin-right:4px}
 .racha i{font:800 15px/26px "Barlow Condensed",sans-serif;font-style:normal;width:26px;height:26px;border-radius:6px;text-align:center;color:#fff;background:var(--rojo)}
 .racha i.g{background:var(--gana)}.racha i.e{background:var(--empata)}
-.afiche{background:var(--papel);color:var(--texto);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 24px 48px -24px #0009;position:relative;z-index:1}
+.afiche{min-height:330px;background:var(--papel);color:var(--texto);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 24px 48px -24px #0009;position:relative;z-index:1}
 .afiche small{display:block;color:var(--rojo);font-weight:700;font-size:15px}
-.afiche h3{font-size:clamp(40px,5.6vw,64px);font-weight:800;font-style:italic;margin:6px 0 4px;letter-spacing:-.01em}
-.afiche h3 em{font-style:inherit;color:var(--gris);font-weight:600;font-size:.55em;vertical-align:.25em;margin:0 .15em}
+.afiche h2{font-size:clamp(40px,5.6vw,64px);font-weight:800;font-style:italic;margin:6px 0 4px;letter-spacing:-.01em}
+.afiche h2 em{font-style:inherit;color:var(--gris);font-weight:600;font-size:.55em;vertical-align:.25em;margin:0 .15em}
 .afiche .cuando{font-size:18px;margin:0 0 18px}
 .afiche .previa{font-size:15px;color:var(--gris);margin:-10px 0 16px}
 .afiche .previa b{color:var(--tinta)}
@@ -234,6 +238,8 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 .calendario{margin-top:16px;font-size:15px}
 .calendario summary{cursor:pointer;font-weight:600;color:var(--tinta);display:inline-flex;align-items:center;gap:8px;min-height:44px;list-style:none}
 .calendario summary::-webkit-details-marker{display:none}
+.calendario summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.calendario[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
 .calendario summary::before{content:"";width:18px;height:18px;border:2px solid currentColor;border-top-width:5px;border-radius:4px}
 .calendario ul{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .calendario a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid var(--linea);border-radius:999px;color:var(--tinta);text-decoration:none;font-weight:600}
@@ -524,13 +530,13 @@ function afiche(proximos) {
   const ahora = Date.now() / 1000;
   const lista = (proximos || []).filter((e) => e.ts > ahora - 2 * 3600);
   if (!lista.length) {
-    $("afiche").innerHTML = `<small>Próximo partido</small><h3>A confirmar</h3>
+    $("afiche").innerHTML = `<small>Próximo partido</small><h2>A confirmar</h2>
       <p class="cuando">Cuando el staff programe el próximo partido, aparece acá.</p>${enlacesCalendario()}`;
     return;
   }
   const [p, ...resto] = lista;
   $("afiche").innerHTML = `<small>${esc(competencia(p))}${p.modo ? `, ${esc(p.modo)}` : ""}</small>
-    <h3>River <em>vs</em> ${esc(p.rival || "a confirmar")}</h3>
+    <h2>River <em>vs</em> ${esc(p.rival || "a confirmar")}</h2>
     <p class="cuando">${esc(dia(p.ts))}, a las ${hora(p.ts)}</p>${previa(p)}<div id="cuenta"></div>
     ${resto.length ? `<ul class="otros">${resto.slice(0, 3).map((e) =>
       `<li>${esc(competencia(e))} vs ${esc(e.rival || "a confirmar")}<span>${corta(e.ts)} ${hora(e.ts)}</span></li>`).join("")}</ul>` : ""}
@@ -833,7 +839,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
     || `<li><p class="vacio">Todavía no hay ligas cargadas.</p></li>`;
   if (d.actualizado) $("pie").textContent = `River Bot actualizó estos datos el ${dia(d.actualizado)}, a las ${hora(d.actualizado)}.`;
 }).catch(() => {
-  $("afiche").innerHTML = `<small>Próximo partido</small><h3>Sin datos</h3><p class="cuando">No se pudieron cargar los datos del club. Recargá la página en un rato.</p>`;
+  $("afiche").innerHTML = `<small>Próximo partido</small><h2>Sin datos</h2><p class="cuando">No se pudieron cargar los datos del club. Recargá la página en un rato.</p>`;
 });
 
 /* que se pueda instalar en el celu (y abra aunque no haya señal, con los últimos datos) */
