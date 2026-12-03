@@ -54,6 +54,7 @@ button{font:inherit;color:inherit}
 .en-discord .vivo{width:9px;height:9px;border-radius:50%;background:var(--gana);box-shadow:0 0 0 4px color-mix(in srgb,var(--gana) 22%,transparent)}
 .en-discord .vivo.sin{background:var(--gris);box-shadow:none}
 .widget-discord{display:block;width:100%;max-width:380px;height:420px;border:0;border-radius:14px;box-shadow:0 18px 40px -26px #000c}
+.entrar-discord{margin-top:14px}
 .discord{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:18px 20px;border-radius:14px;border:1px solid var(--linea);background:var(--fondo2);max-width:640px}
 .discord .que{flex:1;min-width:220px}
 .discord b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;color:var(--tinta)}
@@ -521,7 +522,8 @@ async function discordDelClub(d) {
       $("invitacion-sumate").innerHTML = `<iframe id="widget-discord" class="widget-discord" title="El Discord de River Camp #5"
         src="https://discord.com/widget?id=${encodeURIComponent(info.id)}&theme=${oscuro ? "dark" : "light"}" width="350" height="420"
         allowtransparency="true" frameborder="0" loading="lazy"
-        sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>`;
+        sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+        <a class="boton entrar-discord" href="${esc(invitacion)}" target="_blank" rel="noopener">Entrar al Discord</a>`;
     }
     return;
   }
