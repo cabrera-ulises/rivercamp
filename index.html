@@ -251,7 +251,7 @@ const corta = (ts) => new Date(ts * 1000).toLocaleDateString("es-AR", {...zona, 
 const anio = (ts) => new Date(ts * 1000).toLocaleDateString("es-AR", {...zona, year: "numeric"});
 const juntar = (lista) => Object.entries(lista.reduce((c, n) => (c[n] = (c[n] || 0) + 1, c), {}))
   .map(([n, v]) => v > 1 ? `${n} (${v})` : n).join(", ");
-const competencia = (x) => x.liga || (x.tipo === "amistoso" ? "Amistoso" : "Oficial");
+const competencia = (x) => x.liga || ({amistoso: "Amistoso", ofi: "Oficial"}[x.tipo] || "Partido");
 
 /* ---------- visor de imágenes: tocá una captura y se abre en grande ---------- */
 const visor = $("visor");

@@ -27,7 +27,7 @@ function contexto(d) {
     ...((d.proximos || []).map((e) => `- ${e.tipo === "ofi" ? "Oficial" : "Amistoso"}${e.liga ? ` (${e.liga})` : ""}${e.modo ? `, ${e.modo}` : ""}: River vs ${e.rival || "rival a confirmar"}, ${fecha(e.ts)} (hora de Argentina).`)),
     ...((d.proximos || []).length ? [] : ["- No hay partidos programados por el momento."]),
     "Últimos resultados (goles de River primero):",
-    ...((d.resultados || []).slice(0, 12).map((x) => `- ${dia(x.ts)}: River ${x.gf}-${x.gc} ${x.rival || "?"} (${x.liga || (x.tipo === "amistoso" ? "amistoso" : "oficial")}).${(x.goleadores || []).length ? ` Goles: ${x.goleadores.join(", ")}.` : ""}${x.figura ? ` MVP: ${x.figura}.` : ""}`)),
+    ...((d.resultados || []).slice(0, 12).map((x) => `- ${dia(x.ts)}: River ${x.gf}-${x.gc} ${x.rival || "?"} (${x.liga || ({amistoso: "amistoso", ofi: "oficial"}[x.tipo] || "partido sin programar")}).${(x.goleadores || []).length ? ` Goles: ${x.goleadores.join(", ")}.` : ""}${x.figura ? ` MVP: ${x.figura}.` : ""}`)),
     "Goleadores en oficiales: " + ((d.goleadores || []).map((g) => `${g.nombre} (${g.goles})`).join(", ") || "sin datos todavía") + ".",
     "Más veces MVP en oficiales: " + ((d.mvps || []).map((g) => `${g.nombre} (${g.veces})`).join(", ") || "sin datos todavía") + ".",
     "Plantel: " + ((d.plantel || []).map((j) => `${j.nombre}${j.cargo ? ` (${j.cargo})` : ""}${(j.posiciones || []).length ? ` [${j.posiciones.join("/")}]` : ""}`).join(", ") || "sin datos todavía") + ".",
