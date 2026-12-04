@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796414268,
+ "actualizado": 1796427288,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -16,7 +16,15 @@
   "gf": 4,
   "gc": 3
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1796430600,
+   "tipo": "ofi",
+   "liga": "LIHAX",
+   "rival": "Belgrano",
+   "modo": "x7"
+  }
+ ],
  "noticias": [
   {
    "id": "1577825128564400320",
