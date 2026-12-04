@@ -548,9 +548,19 @@ function enlacesCalendario() {
     <p class="vacio" style="font-size:14px;margin-top:8px">Se actualiza solo: si un partido se mueve o se cancela, cambia en tu calendario.</p></details>`;
 }
 
-function afiche(proximos) {
+// un partido que ya tiene el resultado cargado no es «próximo» (si no, decía «Se está jugando» con el resultado arriba)
+const sinMarcas = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+function mismoRival(a, b) {
+  const x = sinMarcas(a), y = sinMarcas(b);
+  if (!x || !y) return !y;
+  const [corto, largo] = x.length < y.length ? [x, y] : [y, x];
+  return x === y || (corto.length >= 4 && largo.includes(corto));
+}
+const yaJugado = (e, jugados) => (jugados || []).some((r) => r.tipo === e.tipo && Math.abs((r.ts || 0) - e.ts) < 4 * 3600
+  && mismoRival(r.rival, e.rival));
+function afiche(proximos, jugados) {
   const ahora = Date.now() / 1000;
-  const lista = (proximos || []).filter((e) => e.ts > ahora - 2 * 3600);
+  const lista = (proximos || []).filter((e) => e.ts > ahora - 2 * 3600 && !yaJugado(e, jugados));
   if (!lista.length) {
     $("afiche").innerHTML = `<small>Próximo partido</small><h2>A confirmar</h2>
       <p class="cuando">Cuando el staff programe el próximo partido, aparece acá.</p>${enlacesCalendario()}`;
@@ -887,7 +897,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   const nombreRacha = {G: "ganado", E: "empatado", P: "perdido"};
   if ((d.racha || []).length) $("campania").insertAdjacentHTML("afterend", `<div class="racha" aria-label="Últimos partidos, del más viejo al más nuevo: ${d.racha.map((x) => nombreRacha[x]).join(", ")}">
     <span>Últimos partidos</span>${d.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>`);
-  afiche(d.proximos);
+  afiche(d.proximos, d.resultados);
   eventosParaGoogle(d.proximos);
   todos = d.resultados || [];
   resultados();
