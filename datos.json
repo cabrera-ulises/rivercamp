@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796343804,
+ "actualizado": 1796346264,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -9,12 +9,12 @@
  },
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 0,
-  "pg": 0,
+  "pj": 1,
+  "pg": 1,
   "pe": 0,
   "pp": 0,
-  "gf": 0,
-  "gc": 0
+  "gf": 4,
+  "gc": 3
  },
  "proximos": [
   {
@@ -22,15 +22,122 @@
    "tipo": "ofi",
    "liga": "LFH",
    "rival": "Potrero reserva",
-   "modo": "x5"
+   "modo": "x5",
+   "historial": {
+    "pj": 1,
+    "pg": 1,
+    "pe": 0,
+    "pp": 0,
+    "ultimo": "4-3"
+   }
   }
  ],
- "resultados": [],
- "racha": [],
- "goleadores": [],
- "asistidores": [],
+ "resultados": [
+  {
+   "id": "1578215520929456168",
+   "goles_detalle": [
+    {
+     "t": 127.8,
+     "river": false,
+     "autor": "arambarri",
+     "contra": true
+    },
+    {
+     "t": 255.8,
+     "river": false,
+     "autor": "IANN!",
+     "asist": "Lichii",
+     "contra": false
+    },
+    {
+     "t": 359.2,
+     "river": true,
+     "autor": "flam🧉",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 462,
+     "river": false,
+     "autor": "Lichii",
+     "asist": "IANN!",
+     "contra": false
+    },
+    {
+     "t": 474.8,
+     "river": true,
+     "autor": "#CAT Presidentesmuertos",
+     "asist": "Santiago Montiel(Eze_)",
+     "contra": false
+    },
+    {
+     "t": 645.2,
+     "river": true,
+     "autor": "殿Renato🖤",
+     "asist": "Santiago Montiel(Eze_)",
+     "contra": false
+    },
+    {
+     "t": 767.4,
+     "river": true,
+     "autor": "zr",
+     "contra": true
+    }
+   ],
+   "rec_pagina": "recs/1578215520929456168.hbr2",
+   "ts": 1796344200,
+   "tipo": "ofi",
+   "liga": "LFH",
+   "modo": "x5",
+   "rival": "Potrero reserva",
+   "gf": 4,
+   "gc": 3,
+   "goleadores": [
+    "flam🧉",
+    "#CAT Presidentesmuertos",
+    "殿Renato🖤",
+    "zr (en contra)"
+   ],
+   "figura": "Santiago Montiel(Eze_) (6.9)",
+   "posesion": 45,
+   "rec": "https://replay.thehax.pl/e3b356a5-c634-4c38-84d4-484a13b66cf6",
+   "placa": "placas/1578215520929456168.png"
+  }
+ ],
+ "racha": [
+  "G"
+ ],
+ "goleadores": [
+  {
+   "nombre": "flam🧉",
+   "goles": 1
+  },
+  {
+   "nombre": "#CAT Presidentesmuertos",
+   "goles": 1
+  },
+  {
+   "nombre": "殿Renato🖤",
+   "goles": 1
+  }
+ ],
+ "asistidores": [
+  {
+   "nombre": "Santiago Montiel(Eze_)",
+   "asist": 2
+  },
+  {
+   "nombre": "arambarri",
+   "asist": 1
+  }
+ ],
  "promedios": [],
- "mvps": [],
+ "mvps": [
+  {
+   "nombre": "Santiago Montiel(Eze_)",
+   "veces": 1
+  }
+ ],
  "plantel": [
   {
    "nombre": "Arambarri",
@@ -45,7 +152,16 @@
    ],
    "cargo": "Sub-Capitan",
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 1,
+    "mvp": 0,
+    "racha": [
+     "G"
+    ],
+    "ultimo": 1796344200
+   }
   },
   {
    "nombre": "FacuCARP",
@@ -274,7 +390,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 1,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "G"
+    ],
+    "ultimo": 1796344200
+   }
   },
   {
    "nombre": "S̶e̶r̶y ̶f̶o̶r ̶̶o̶̶u̶̶t ̶∆",
@@ -312,7 +437,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 1,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "G"
+    ],
+    "ultimo": 1796344200
+   }
   },
   {
    "nombre": "𝓢𝓱𝓮𝓷𝓩",
@@ -374,7 +508,55 @@
    "link": "https://discord.gg/FVEGBfpt5T"
   }
  ],
- "historia": null,
+ "historia": {
+  "desde": 1796344200,
+  "pj": 1,
+  "ofis": 1,
+  "amistosos": 0,
+  "mayor_goleada": {
+   "ts": 1796344200,
+   "rival": "Potrero reserva",
+   "liga": "LFH",
+   "gf": 4,
+   "gc": 3
+  },
+  "mas_goles": {
+   "ts": 1796344200,
+   "rival": "Potrero reserva",
+   "liga": "LFH",
+   "gf": 4,
+   "gc": 3
+  },
+  "invicto_mas_largo": 1,
+  "ganando_mas_largo": 1,
+  "goleador": {
+   "nombre": "flam🧉",
+   "cantidad": 1
+  },
+  "asistidor": {
+   "nombre": "Santiago Montiel(Eze_)",
+   "cantidad": 2
+  },
+  "mvp": {
+   "nombre": "Santiago Montiel(Eze_)",
+   "cantidad": 1
+  },
+  "mas_partidos": {
+   "nombre": "Santiago Montiel(Eze_)",
+   "cantidad": 1
+  },
+  "por_liga": [
+   {
+    "liga": "LFH",
+    "pj": 1,
+    "pg": 1,
+    "pe": 0,
+    "pp": 0,
+    "gf": 4,
+    "gc": 3
+   }
+  ]
+ },
  "calendario": "partidos.ics",
  "gol_fecha": null
 }
