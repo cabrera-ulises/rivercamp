@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796406458,
+ "actualizado": 1796406589,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -17,7 +17,48 @@
   "gc": 3
  },
  "proximos": [],
- "noticias": [],
+ "noticias": [
+  {
+   "id": "1577825128564400320",
+   "texto": "El bot va a estar muerto por unos mins por las dudas por que voy a subirlo a una nube a ver si puedo hacer que funcione sin depender de mi pc",
+   "ts": 1796253225,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577825128564400320"
+  },
+  {
+   "id": "1577540052701941811",
+   "texto": "@​everyone La implementación de River Bot ayudó a organizar un poco los roles y los canales, agregando comandos útiles a la hora de hacer comunicados o llenar datos.\n\nSIN EMBARGO y es algo IMPORTANTE que sepan que este bot se basa en un host local dentro de mi COMPUTADORA, es decir, que cuando yo no esté online, el bot, TAMPOCO va a estar.\n\nGracias.",
+   "ts": 1796185257,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577540052701941811"
+  },
+  {
+   "id": "1577490119890436147",
+   "texto": "🤍 ❤️ 🤍",
+   "ts": 1796173352,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577490119890436147"
+  },
+  {
+   "id": "1577489946120298577",
+   "texto": "|| @​everyone  ||\nLa verdad, es que si digo que nunca planeaba escribir esta carta mentiría, es mas, la habre escrito muchas veces, pero ahora estoy decidido.\nHace mas de un año que empecé en este club de haxball, como jugador hice goles, asistencias, y gane títulos, como capitán simplemente a mi no se me dio, no siento estar capacitado para este cargo; Y queria pedir disculpas por el nunca haber traido una copa, pasaron jugadores, crisis, epocas, rachas, pero igualmente siento que como capitán ",
+   "ts": 1796173311,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577489946120298577"
+  },
+  {
+   "id": "1577486485026766990",
+   "texto": "## 📢 Anuncios\nSolo anuncios oficiales del club: fichajes, cambios, torneos y novedades del server.\n-# Activá las notificaciones de este canal.",
+   "ts": 1796172486,
+   "autor": "River Bot",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577486485026766990"
+  }
+ ],
  "resultados": [
   {
    "id": "1578215520929456168",
