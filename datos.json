@@ -1,12 +1,14 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796427648,
+ "actualizado": 1796428314,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
   "miembros": 30,
-  "recs": "1577486191622881301"
+  "recs": "1577486191622881301",
+  "app": "1577412528210845717"
  },
+ "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
   "pj": 1,
