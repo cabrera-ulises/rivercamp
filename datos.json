@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796457985,
+ "actualizado": 1796481745,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -631,7 +631,11 @@
   {
    "nombre": "mate",
    "avatar": "https://cdn.discordapp.com/avatars/977654503065153596/f244f8f72924c4c687022333744ca324.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "LAT",
+    "EXT",
+    "DC"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
