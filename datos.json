@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796510364,
+ "actualizado": 1796510664,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -229,7 +229,7 @@
    "tipo": "ofi",
    "liga": "LFH",
    "modo": "x5",
-   "rival": "Potrero Reserva",
+   "rival": "Potrero reserva",
    "gf": 4,
    "gc": 3,
    "goleadores": [
@@ -240,7 +240,7 @@
    ],
    "figura": "Santiago Montiel(Eze_) (6.9)",
    "posesion": 45,
-   "rec": "https://replay.thehax.pl/e3b356a5-c634-4c38-84d4-484a13b66cf6",
+   "rec": "https://replay.thehax.pl/c0689066-2ddc-4625-b811-da030e4db765",
    "placa": "placas/1578215520929456168.png"
   }
  ],
@@ -818,14 +818,14 @@
   "amistosos": 1,
   "mayor_goleada": {
    "ts": 1796344200,
-   "rival": "Potrero Reserva",
+   "rival": "Potrero reserva",
    "liga": "LFH",
    "gf": 4,
    "gc": 3
   },
   "mas_goles": {
    "ts": 1796344200,
-   "rival": "Potrero Reserva",
+   "rival": "Potrero reserva",
    "liga": "LFH",
    "gf": 4,
    "gc": 3
