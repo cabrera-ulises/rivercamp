@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796511624,
+ "actualizado": 1796514924,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -78,6 +78,105 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1578922527542091786",
+   "goles_detalle": [
+    {
+     "t": 45.5,
+     "river": true,
+     "autor": "kendry...",
+     "asist": "gabi",
+     "contra": false
+    },
+    {
+     "t": 132.8,
+     "river": false,
+     "autor": "leo",
+     "asist": "Asadoooo",
+     "contra": false
+    },
+    {
+     "t": 202.9,
+     "river": false,
+     "autor": "arambarri",
+     "contra": true
+    },
+    {
+     "t": 465.8,
+     "river": true,
+     "autor": "gabi",
+     "asist": "Olveiraa 1993",
+     "contra": false
+    },
+    {
+     "t": 501.3,
+     "river": true,
+     "autor": "gabi",
+     "asist": "FacuCARP",
+     "contra": false
+    },
+    {
+     "t": 557.7,
+     "river": false,
+     "autor": "leo",
+     "asist": "op",
+     "contra": false
+    },
+    {
+     "t": 602.2,
+     "river": true,
+     "autor": "gabi",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 722.2,
+     "river": true,
+     "autor": "gabi",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 807.7,
+     "river": false,
+     "autor": "Nacho.st",
+     "asist": "6z6",
+     "contra": false
+    },
+    {
+     "t": 820.4,
+     "river": false,
+     "autor": "leo",
+     "asist": "6z6",
+     "contra": false
+    },
+    {
+     "t": 941.7,
+     "river": false,
+     "autor": "6z6",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1578922527542091786.hbr2",
+   "ts": 1796514852,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": null,
+   "rival": "???",
+   "gf": 5,
+   "gc": 6,
+   "goleadores": [
+    "kendry...",
+    "gabi",
+    "gabi",
+    "gabi",
+    "gabi"
+   ],
+   "figura": "gabi (8.8)",
+   "posesion": 40,
+   "rec": "https://replay.thehax.pl/832882bd-ba97-460c-8024-1852b66e40f0",
+   "placa": "placas/1578922527542091786.png"
+  },
   {
    "id": "1578897183443263550",
    "goles_detalle": [
@@ -247,6 +346,7 @@
  "racha": [
   "G",
   "P",
+  "P",
   "P"
  ],
  "goleadores": [
@@ -307,16 +407,17 @@
    "cargo": "Sub-Capitan",
    "debutante": false,
    "stats": {
-    "pj": 3,
+    "pj": 4,
     "goles": 0,
-    "asist": 2,
+    "asist": 4,
     "mvp": 1,
     "racha": [
      "G",
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796508813
+    "ultimo": 1796514852
    }
   },
   {
@@ -333,14 +434,15 @@
    "cargo": "Capitan",
    "debutante": false,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 0,
-    "asist": 0,
+    "asist": 1,
     "mvp": 0,
     "racha": [
+     "P",
      "P"
     ],
-    "ultimo": 1796430600
+    "ultimo": 1796514852
    }
   },
   {
@@ -539,7 +641,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796514852
+   }
   },
   {
    "nombre": "kendry",
@@ -550,14 +661,15 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 1,
-    "goles": 0,
+    "pj": 2,
+    "goles": 1,
     "asist": 0,
     "mvp": 0,
     "racha": [
+     "P",
      "P"
     ],
-    "ultimo": 1796508813
+    "ultimo": 1796514852
    }
   },
   {
@@ -706,14 +818,15 @@
    "cargo": null,
    "debutante": true,
    "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
+    "pj": 2,
+    "goles": 4,
+    "asist": 1,
+    "mvp": 1,
     "racha": [
+     "P",
      "P"
     ],
-    "ultimo": 1796508813
+    "ultimo": 1796514852
    }
   },
   {
@@ -825,9 +938,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 3,
+  "pj": 4,
   "ofis": 2,
-  "amistosos": 1,
+  "amistosos": 2,
   "mayor_goleada": {
    "ts": 1796344200,
    "rival": "Potrero reserva",
@@ -836,21 +949,21 @@
    "gc": 3
   },
   "mas_goles": {
-   "ts": 1796344200,
-   "rival": "Potrero reserva",
-   "liga": "LFH",
-   "gf": 4,
-   "gc": 3
+   "ts": 1796514852,
+   "rival": "???",
+   "liga": null,
+   "gf": 5,
+   "gc": 6
   },
   "invicto_mas_largo": 1,
   "ganando_mas_largo": 1,
   "goleador": {
-   "nombre": "flam🧉",
-   "cantidad": 2
+   "nombre": "gabi",
+   "cantidad": 4
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 2
+   "cantidad": 4
   },
   "mvp": {
    "nombre": "Santiago Montiel(Eze_)",
@@ -858,7 +971,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 3
+   "cantidad": 4
   },
   "por_liga": [
    {
