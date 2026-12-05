@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796511324,
+ "actualizado": 1796511624,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -530,6 +530,18 @@
    "stats": null
   },
   {
+   "nombre": "Jude Belligol",
+   "avatar": "https://cdn.discordapp.com/avatars/1539355066073350154/a3037ac93b10777828379d11533a8c68.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "stats": null
+  },
+  {
    "nombre": "kendry",
    "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
    "posiciones": [
@@ -674,7 +686,17 @@
    }
   },
   {
-   "nombre": "[AFK] gabi",
+   "nombre": "Drezzo",
+   "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
+   "posiciones": [
+    "DFC"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "gabi",
    "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/5bc7bff2f3b1f4b97d9b1319947e8690.png?size=128",
    "posiciones": [
     "MCO",
@@ -695,16 +717,6 @@
    }
   },
   {
-   "nombre": "Drezzo",
-   "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
-   "posiciones": [
-    "DFC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
    "nombre": "gattusini",
    "avatar": "https://cdn.discordapp.com/avatars/1256795896876896319/f8d078922cf629876e88c5c0837e1bbd.png?size=128",
    "posiciones": [
@@ -721,18 +733,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1514701147582238922/baa8187f57979991d38812e415d41191.png?size=128",
    "posiciones": [
     "MC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "Jude Belligol",
-   "avatar": "https://cdn.discordapp.com/avatars/1539355066073350154/a3037ac93b10777828379d11533a8c68.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT"
    ],
    "cargo": null,
    "debutante": true,
