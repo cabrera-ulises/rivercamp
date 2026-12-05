@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796436556,
+ "actualizado": 1796436916,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -323,7 +323,13 @@
   {
    "nombre": "cachorrao!",
    "avatar": "https://cdn.discordapp.com/avatars/1561070720543359049/64c6c1a36b2d1ddd3cf1550f644cdb7a.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
    "cargo": null,
    "debutante": false,
    "stats": null
