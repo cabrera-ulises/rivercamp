@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796455115,
+ "actualizado": 1796455475,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 38,
+  "miembros": 35,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -374,14 +374,6 @@
    "stats": null
   },
   {
-   "nombre": "Drezzo",
-   "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
    "nombre": "el 5 que le gusta crear juego",
    "avatar": "https://cdn.discordapp.com/avatars/737892971067998218/017b3211e087dfa8745fe89435a22795.png?size=128",
    "posiciones": [
@@ -495,30 +487,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
    "posiciones": [
     "MC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
-   "nombre": "nKozmCerdo. #Cerdo",
-   "avatar": "https://cdn.discordapp.com/avatars/1387561563640168610/0bc73a98810511f03f33526d0f1abb4f.png?size=128",
-   "posiciones": [
-    "GK",
-    "LAT",
-    "EXT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
-   "nombre": "P R I N C E",
-   "avatar": "https://cdn.discordapp.com/avatars/1548131159945257072/9a8d54c589d4f2cfbbcd0e646a1d4299.png?size=128",
-   "posiciones": [
-    "MC",
-    "MCO",
-    "DC"
    ],
    "cargo": null,
    "debutante": false,
