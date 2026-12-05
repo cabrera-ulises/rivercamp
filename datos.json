@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796507991,
+ "actualizado": 1796508411,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -70,6 +70,45 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1578895353443258468",
+   "goles_detalle": [
+    {
+     "t": 504.3,
+     "river": false,
+     "autor": "Nightshade",
+     "asist": "lewa",
+     "contra": false
+    },
+    {
+     "t": 636.4,
+     "river": false,
+     "autor": "Nightshade",
+     "asist": "lewa",
+     "contra": false
+    },
+    {
+     "t": 648.1,
+     "river": false,
+     "autor": "lewa",
+     "asist": "Nightshade",
+     "contra": false
+    }
+   ],
+   "rec_pagina": null,
+   "ts": 1796508366,
+   "tipo": null,
+   "liga": null,
+   "modo": null,
+   "rival": null,
+   "gf": 0,
+   "gc": 3,
+   "goleadores": [],
+   "figura": "arambarri (6.1)",
+   "posesion": 47,
+   "rec": "https://replay.thehax.pl/0189674c-09af-4ebd-8409-33a9ef255e8f",
+   "placa": "placas/1578895353443258468.png"
+  },
   {
    "id": "1578580295819468881",
    "goles_detalle": [
