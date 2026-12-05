@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796510664,
+ "actualizado": 1796511324,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 38,
+  "miembros": 39,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -506,16 +506,6 @@
    "stats": null
   },
   {
-   "nombre": "hidrogeno",
-   "avatar": "https://cdn.discordapp.com/avatars/1514701147582238922/baa8187f57979991d38812e415d41191.png?size=128",
-   "posiciones": [
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
    "nombre": "J'apan",
    "avatar": "https://cdn.discordapp.com/avatars/1466976476737048736/b29d7ab2175105db37798a33cb5fce99.png?size=128",
    "posiciones": [
@@ -721,6 +711,28 @@
     "DFC",
     "MC",
     "MCO"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "hidrogeno",
+   "avatar": "https://cdn.discordapp.com/avatars/1514701147582238922/baa8187f57979991d38812e415d41191.png?size=128",
+   "posiciones": [
+    "MC"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "Jude Belligol",
+   "avatar": "https://cdn.discordapp.com/avatars/1539355066073350154/a3037ac93b10777828379d11533a8c68.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT"
    ],
    "cargo": null,
    "debutante": true,
