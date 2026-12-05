@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796442376,
+ "actualizado": 1796442736,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -624,7 +624,14 @@
   {
    "nombre": "𝘚𝘚𝘍",
    "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/e4cf04454e3a2706848aa8b6863f74f4.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
    "cargo": null,
    "debutante": false,
    "stats": null
