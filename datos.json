@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796433955,
+ "actualizado": 1796434555,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -489,7 +489,11 @@
   {
    "nombre": "nKozmCerdo. #Cerdo",
    "avatar": "https://cdn.discordapp.com/avatars/1387561563640168610/0bc73a98810511f03f33526d0f1abb4f.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "GK",
+    "LAT",
+    "EXT"
+   ],
    "cargo": null,
    "debutante": false,
    "stats": null
