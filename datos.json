@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796509157,
+ "actualizado": 1796509397,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -162,7 +162,7 @@
    ],
    "figura": "romualdo (7.2)",
    "posesion": 39,
-   "rec": "https://replay.thehax.pl/e74a75cd-25cc-4e27-9956-153233c34119",
+   "rec": "https://replay.thehax.pl/563f1dbe-957c-48e7-93aa-b028dfc5c963",
    "placa": "placas/1578580295819468881.png"
   },
   {
@@ -221,7 +221,7 @@
    "tipo": "ofi",
    "liga": "LFH",
    "modo": "x5",
-   "rival": "Potrero reserva",
+   "rival": "Potrero Reserva",
    "gf": 4,
    "gc": 3,
    "goleadores": [
@@ -810,14 +810,14 @@
   "amistosos": 1,
   "mayor_goleada": {
    "ts": 1796344200,
-   "rival": "Potrero reserva",
+   "rival": "Potrero Reserva",
    "liga": "LFH",
    "gf": 4,
    "gc": 3
   },
   "mas_goles": {
    "ts": 1796344200,
-   "rival": "Potrero reserva",
+   "rival": "Potrero Reserva",
    "liga": "LFH",
    "gf": 4,
    "gc": 3
