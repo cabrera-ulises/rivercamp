@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796481745,
+ "actualizado": 1796493985,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -533,7 +533,11 @@
   {
    "nombre": "tucu",
    "avatar": "https://cdn.discordapp.com/avatars/1540143694697598976/b09d6348ae53f11e2643d734bd981287.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "DFC",
+    "LAT",
+    "MC"
+   ],
    "cargo": null,
    "debutante": false,
    "stats": null
