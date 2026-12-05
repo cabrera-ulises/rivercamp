@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796452036,
+ "actualizado": 1796452696,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 35,
+  "miembros": 37,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -639,7 +639,11 @@
   {
    "nombre": "gabi",
    "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/b0c31d318892fadded44fb02e393089a.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "MCO",
+    "EXT",
+    "DC"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
@@ -657,12 +661,30 @@
    "stats": null
   },
   {
+   "nombre": "mate",
+   "avatar": "https://cdn.discordapp.com/avatars/977654503065153596/f244f8f72924c4c687022333744ca324.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
    "nombre": "riquelme (malo)",
    "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
    "posiciones": [
     "DFC",
     "MC",
     "MCO"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "supr",
+   "avatar": "https://cdn.discordapp.com/embed/avatars/2.png?size=128",
+   "posiciones": [
+    "GK"
    ],
    "cargo": null,
    "debutante": true,
