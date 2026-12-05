@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796433234,
+ "actualizado": 1796433475,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -12,11 +12,11 @@
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
   "pj": 2,
-  "pg": 1,
+  "pg": 2,
   "pe": 0,
-  "pp": 1,
-  "gf": 6,
-  "gc": 6
+  "pp": 0,
+  "gf": 7,
+  "gc": 4
  },
  "proximos": [],
  "noticias": [
@@ -67,37 +67,30 @@
    "goles_detalle": [
     {
      "t": 399.4,
-     "river": false,
+     "river": true,
      "autor": "igna!",
      "asist": "chimi",
      "contra": false
     },
     {
      "t": 1058.9,
-     "river": true,
+     "river": false,
      "autor": "flam🧉",
      "asist": "殿Renato🖤",
      "contra": false
     },
     {
      "t": 1109.8,
-     "river": false,
+     "river": true,
      "autor": "igna!",
      "asist": "Ayrton",
      "contra": false
     },
     {
      "t": 1168.9,
-     "river": false,
+     "river": true,
      "autor": "chimi",
      "asist": "igna!",
-     "contra": false
-    },
-    {
-     "t": 1198.6,
-     "river": true,
-     "autor": "𝒮𝒶𝓁𝓋𝒶.",
-     "asist": "arambarri",
      "contra": false
     }
    ],
@@ -107,15 +100,16 @@
    "liga": "LIHAX",
    "modo": "x7",
    "rival": "Belgrano",
-   "gf": 2,
-   "gc": 3,
+   "gf": 3,
+   "gc": 1,
    "goleadores": [
-    "flam🧉",
-    "𝒮𝒶𝓁𝓋𝒶."
+    "igna!",
+    "igna!",
+    "chimi"
    ],
-   "figura": "romualdo (7.2)",
-   "posesion": 39,
-   "rec": "https://replay.thehax.pl/e74a75cd-25cc-4e27-9956-153233c34119",
+   "figura": "igna! (7.8)",
+   "posesion": 62,
+   "rec": "https://replay.thehax.pl/f5f52a92-2013-46a1-8542-b3c9027b5dc1",
    "placa": "placas/1578580295819468881.png"
   },
   {
@@ -191,15 +185,19 @@
  ],
  "racha": [
   "G",
-  "P"
+  "G"
  ],
  "goleadores": [
   {
-   "nombre": "flam🧉",
+   "nombre": "igna!",
    "goles": 2
   },
   {
-   "nombre": "𝒮𝒶𝓁𝓋𝒶.",
+   "nombre": "chimi",
+   "goles": 1
+  },
+  {
+   "nombre": "flam🧉",
    "goles": 1
   },
   {
@@ -213,22 +211,30 @@
  ],
  "asistidores": [
   {
-   "nombre": "arambarri",
-   "asist": 2
-  },
-  {
    "nombre": "Santiago Montiel(Eze_)",
    "asist": 2
   },
   {
-   "nombre": "殿Renato🖤",
+   "nombre": "chimi",
+   "asist": 1
+  },
+  {
+   "nombre": "Ayrton",
+   "asist": 1
+  },
+  {
+   "nombre": "igna!",
+   "asist": 1
+  },
+  {
+   "nombre": "arambarri",
    "asist": 1
   }
  ],
  "promedios": [],
  "mvps": [
   {
-   "nombre": "romualdo",
+   "nombre": "igna!",
    "veces": 1
   },
   {
@@ -251,15 +257,14 @@
    "cargo": "Sub-Capitan",
    "debutante": false,
    "stats": {
-    "pj": 2,
+    "pj": 1,
     "goles": 0,
-    "asist": 2,
+    "asist": 1,
     "mvp": 0,
     "racha": [
-     "G",
-     "P"
+     "G"
     ],
-    "ultimo": 1796430600
+    "ultimo": 1796344200
    }
   },
   {
@@ -275,16 +280,7 @@
    ],
    "cargo": "Sub-Capitan",
    "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796430600
-   }
+   "stats": null
   },
   {
    "nombre": "J. Spiff",
@@ -400,16 +396,7 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796430600
-   }
+   "stats": null
   },
   {
    "nombre": "facardo",
@@ -440,7 +427,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 2,
+    "asist": 1,
+    "mvp": 1,
+    "racha": [
+     "G"
+    ],
+    "ultimo": 1796430600
+   }
   },
   {
    "nombre": "hidrogeno",
@@ -550,16 +546,7 @@
    "posiciones": [],
    "cargo": null,
    "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 1,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796430600
-   }
+   "stats": null
   },
   {
    "nombre": "殿Renato🖤",
@@ -571,15 +558,14 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 2,
+    "pj": 1,
     "goles": 1,
-    "asist": 1,
+    "asist": 0,
     "mvp": 0,
     "racha": [
-     "G",
-     "P"
+     "G"
     ],
-    "ultimo": 1796430600
+    "ultimo": 1796344200
    }
   },
   {
@@ -648,11 +634,11 @@
   "ofis": 2,
   "amistosos": 0,
   "mayor_goleada": {
-   "ts": 1796344200,
-   "rival": "Potrero reserva",
-   "liga": "LFH",
-   "gf": 4,
-   "gc": 3
+   "ts": 1796430600,
+   "rival": "Belgrano",
+   "liga": "LIHAX",
+   "gf": 3,
+   "gc": 1
   },
   "mas_goles": {
    "ts": 1796344200,
@@ -661,14 +647,14 @@
    "gf": 4,
    "gc": 3
   },
-  "invicto_mas_largo": 1,
-  "ganando_mas_largo": 1,
+  "invicto_mas_largo": 2,
+  "ganando_mas_largo": 2,
   "goleador": {
-   "nombre": "flam🧉",
+   "nombre": "igna!",
    "cantidad": 2
   },
   "asistidor": {
-   "nombre": "arambarri",
+   "nombre": "Santiago Montiel(Eze_)",
    "cantidad": 2
   },
   "mvp": {
@@ -676,8 +662,8 @@
    "cantidad": 1
   },
   "mas_partidos": {
-   "nombre": "殿Renato🖤",
-   "cantidad": 2
+   "nombre": "Santiago Montiel(Eze_)",
+   "cantidad": 1
   },
   "por_liga": [
    {
@@ -692,11 +678,11 @@
    {
     "liga": "LIHAX",
     "pj": 1,
-    "pg": 0,
+    "pg": 1,
     "pe": 0,
-    "pp": 1,
-    "gf": 2,
-    "gc": 3
+    "pp": 0,
+    "gf": 3,
+    "gc": 1
    }
   ]
  },
