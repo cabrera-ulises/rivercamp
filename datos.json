@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796453716,
+ "actualizado": 1796454376,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 37,
+  "miembros": 38,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -676,6 +676,14 @@
     "MC",
     "MCO"
    ],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "Rrrracksonmee",
+   "avatar": "https://cdn.discordapp.com/avatars/1447416824957243432/05b4b7ccacda624c69bc47ac8fd3d26a.png?size=128",
+   "posiciones": [],
    "cargo": null,
    "debutante": true,
    "stats": null
