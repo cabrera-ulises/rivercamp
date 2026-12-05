@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796508831,
+ "actualizado": 1796508891,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -95,12 +95,12 @@
      "contra": false
     }
    ],
-   "rec_pagina": null,
+   "rec_pagina": "recs/1578897183443263550.hbr2",
    "ts": 1796508813,
-   "tipo": null,
+   "tipo": "amistoso",
    "liga": null,
    "modo": null,
-   "rival": null,
+   "rival": "OLI",
    "gf": 0,
    "gc": 3,
    "goleadores": [],
@@ -238,6 +238,7 @@
  ],
  "racha": [
   "G",
+  "P",
   "P"
  ],
  "goleadores": [
@@ -298,15 +299,16 @@
    "cargo": "Sub-Capitan",
    "debutante": false,
    "stats": {
-    "pj": 2,
+    "pj": 3,
     "goles": 0,
     "asist": 2,
-    "mvp": 0,
+    "mvp": 1,
     "racha": [
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1796430600
+    "ultimo": 1796508813
    }
   },
   {
@@ -537,7 +539,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796508813
+   }
   },
   {
    "nombre": "presidentesmuertos",
@@ -653,7 +664,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796508813
+   }
   },
   {
    "nombre": "[AFK] gabi",
@@ -665,7 +685,16 @@
    ],
    "cargo": null,
    "debutante": true,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796508813
+   }
   },
   {
    "nombre": "Drezzo",
@@ -776,9 +805,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 2,
+  "pj": 3,
   "ofis": 2,
-  "amistosos": 0,
+  "amistosos": 1,
   "mayor_goleada": {
    "ts": 1796344200,
    "rival": "Potrero reserva",
@@ -808,8 +837,8 @@
    "cantidad": 1
   },
   "mas_partidos": {
-   "nombre": "殿Renato🖤",
-   "cantidad": 2
+   "nombre": "arambarri",
+   "cantidad": 3
   },
   "por_liga": [
    {
