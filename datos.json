@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796503225,
+ "actualizado": 1796503525,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1578874853795172444",
+   "texto": "🟠 #1.9K 🔼 AMERICA CUP | AHPL | [T8] ⚪ #📢┆anuncios-futx7",
+   "ts": 1796503499,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1578874853795172444"
+  },
   {
    "id": "1577825128564400320",
    "texto": "El bot va a estar muerto por unos mins por las dudas por que voy a subirlo a una nube a ver si puedo hacer que funcione sin depender de mi pc",
