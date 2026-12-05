@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796503045,
+ "actualizado": 1796503225,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -62,6 +62,23 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1578873593373134930",
+   "goles_detalle": [],
+   "rec_pagina": null,
+   "ts": 1796503196,
+   "tipo": null,
+   "liga": null,
+   "modo": null,
+   "rival": "OLI",
+   "gf": 0,
+   "gc": 3,
+   "goleadores": [],
+   "figura": null,
+   "posesion": null,
+   "rec": "https://replay.thehax.pl/9705ca7c-350e-42af-a5a7-fa3caf172930",
+   "placa": "placas/1578873593373134930.png"
+  },
   {
    "id": "1578580295819468881",
    "goles_detalle": [
