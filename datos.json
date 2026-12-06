@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796593824,
+ "actualizado": 1796595144,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 32,
+  "miembros": 31,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -615,17 +615,6 @@
     ],
     "ultimo": 1796344200
    }
-  },
-  {
-   "nombre": "Rrrracksonmee",
-   "avatar": "https://cdn.discordapp.com/avatars/1447416824957243432/f124b7335f4cfa8749d23b1f459685bf.png?size=128",
-   "posiciones": [
-    "GK",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
   },
   {
    "nombre": "tomi g",
