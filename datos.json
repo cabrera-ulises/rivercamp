@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796515884,
+ "actualizado": 1796520744,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 34,
+  "miembros": 32,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -559,16 +559,6 @@
    "stats": null
   },
   {
-   "nombre": "H. Acuña",
-   "avatar": "https://cdn.discordapp.com/avatars/1185737910868246610/cdf7bd48398119a4708ee13e72355cb4.png?size=128",
-   "posiciones": [
-    "DFC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
    "nombre": "J'apan",
    "avatar": "https://cdn.discordapp.com/avatars/1466976476737048736/b29d7ab2175105db37798a33cb5fce99.png?size=128",
    "posiciones": [
@@ -643,14 +633,6 @@
     ],
     "ultimo": 1796344200
    }
-  },
-  {
-   "nombre": "S̶e̶r̶y ̶f̶o̶r ̶̶o̶̶u̶̶t ̶∆",
-   "avatar": "https://cdn.discordapp.com/avatars/1023754248355323935/ff13192f473eb1d1252a0b303977b619.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
   },
   {
    "nombre": "tomi g",
@@ -789,7 +771,10 @@
   {
    "nombre": "olveira.",
    "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/57ef6e3045c3004d2afdf742fcac0b55.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "MCO",
+    "EXT"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": {
@@ -807,9 +792,8 @@
    "nombre": "riquelme (malo)",
    "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
    "posiciones": [
-    "DFC",
-    "MC",
-    "MCO"
+    "EXT",
+    "DC"
    ],
    "cargo": null,
    "debutante": true,
@@ -829,14 +813,6 @@
    "posiciones": [
     "GK"
    ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "w1zar!",
-   "avatar": "https://cdn.discordapp.com/avatars/1558615266634764430/2b6d29b2e9a47708d236841fd6ffeb7d.png?size=128",
-   "posiciones": [],
    "cargo": null,
    "debutante": true,
    "stats": null
