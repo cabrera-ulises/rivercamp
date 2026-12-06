@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796520744,
+ "actualizado": 1796521044,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -404,7 +404,7 @@
     "EXT",
     "DC"
    ],
-   "cargo": "Sub-Capitan",
+   "cargo": "Capitan",
    "debutante": false,
    "stats": {
     "pj": 4,
@@ -431,7 +431,7 @@
     "MCO",
     "EXT"
    ],
-   "cargo": "Capitan",
+   "cargo": "Sub-Capitan",
    "debutante": false,
    "stats": {
     "pj": 2,
@@ -494,23 +494,12 @@
    "stats": null
   },
   {
-   "nombre": "Cefee (5´)",
-   "avatar": "https://cdn.discordapp.com/avatars/1027410167521869875/ebd3460f04e6b84123a8c6418d679e10.png?size=128",
-   "posiciones": [
-    "MC",
-    "MCO",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
    "nombre": "Charles Leclerc",
    "avatar": "https://cdn.discordapp.com/avatars/1473890077209006222/2499b03fa69ba741c9f5daab0079cfc6.png?size=128",
    "posiciones": [
     "GK",
-    "DFC"
+    "DFC",
+    "LAT"
    ],
    "cargo": null,
    "debutante": false,
@@ -575,27 +564,6 @@
    "stats": null
   },
   {
-   "nombre": "Jude Belligol",
-   "avatar": "https://cdn.discordapp.com/avatars/1539355066073350154/a3037ac93b10777828379d11533a8c68.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796514852
-   }
-  },
-  {
    "nombre": "kendry",
    "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
    "posiciones": [
@@ -646,18 +614,6 @@
    "stats": null
   },
   {
-   "nombre": "tucu",
-   "avatar": "https://cdn.discordapp.com/avatars/1540143694697598976/b09d6348ae53f11e2643d734bd981287.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
    "nombre": "殿Renato🖤",
    "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/a020dfbd4600cb778c5be16564d8bb81.png?size=128",
    "posiciones": [
@@ -679,28 +635,16 @@
    }
   },
   {
-   "nombre": "𝘚𝘚𝘍",
-   "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/e4cf04454e3a2706848aa8b6863f74f4.png?size=128",
+   "nombre": "Cefee (5´)",
+   "avatar": "https://cdn.discordapp.com/avatars/1027410167521869875/ebd3460f04e6b84123a8c6418d679e10.png?size=128",
    "posiciones": [
-    "GK",
-    "DFC",
-    "LAT",
+    "MC",
     "MCO",
-    "EXT",
     "DC"
    ],
    "cargo": null,
-   "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796508813
-   }
+   "debutante": true,
+   "stats": null
   },
   {
    "nombre": "Drezzo",
@@ -755,6 +699,27 @@
    "cargo": null,
    "debutante": true,
    "stats": null
+  },
+  {
+   "nombre": "Jude Belligol",
+   "avatar": "https://cdn.discordapp.com/avatars/1539355066073350154/a3037ac93b10777828379d11533a8c68.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796514852
+   }
   },
   {
    "nombre": "mate",
@@ -816,6 +781,42 @@
    "cargo": null,
    "debutante": true,
    "stats": null
+  },
+  {
+   "nombre": "tucu",
+   "avatar": "https://cdn.discordapp.com/avatars/1540143694697598976/b09d6348ae53f11e2643d734bd981287.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT",
+    "MC"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "𝘚𝘚𝘍",
+   "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/e4cf04454e3a2706848aa8b6863f74f4.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796508813
+   }
   }
  ],
  "ligas": [
