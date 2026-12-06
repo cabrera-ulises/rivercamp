@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796595144,
+ "actualizado": 1796596224,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -578,6 +578,17 @@
    }
   },
   {
+   "nombre": "NS",
+   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/32d9cc4872541a71f0a3125d290254a1.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "stats": null
+  },
+  {
    "nombre": "olveira.",
    "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/57ef6e3045c3004d2afdf742fcac0b55.png?size=128",
    "posiciones": [
@@ -626,27 +637,6 @@
    "cargo": null,
    "debutante": false,
    "stats": null
-  },
-  {
-   "nombre": "殿Renato🖤",
-   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/a020dfbd4600cb778c5be16564d8bb81.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": {
-    "pj": 2,
-    "goles": 1,
-    "asist": 1,
-    "mvp": 0,
-    "racha": [
-     "G",
-     "P"
-    ],
-    "ultimo": 1796430600
-   }
   },
   {
    "nombre": "𝘚𝘚𝘍",
