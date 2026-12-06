@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796585664,
+ "actualizado": 1796592504,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -526,25 +526,6 @@
    "stats": null
   },
   {
-   "nombre": "F.Ortega💤💤💤",
-   "avatar": "https://cdn.discordapp.com/avatars/1489098353500491846/658e792bc30ace77f0001d8e6af5b77d.png?size=128",
-   "posiciones": [
-    "DFC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796430600
-   }
-  },
-  {
    "nombre": "fasodeporro",
    "avatar": "https://cdn.discordapp.com/avatars/651957180710518795/918273c501aaabb9107c835884de959a.png?size=128",
    "posiciones": [
@@ -556,16 +537,34 @@
    "stats": null
   },
   {
-   "nombre": "J'apan",
-   "avatar": "https://cdn.discordapp.com/avatars/1466976476737048736/b29d7ab2175105db37798a33cb5fce99.png?size=128",
+   "nombre": "gabi",
+   "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/1eaba3fca9b38ee95086dd4ded24dc52.png?size=128",
    "posiciones": [
-    "GK",
-    "DFC",
-    "LAT",
-    "MC",
     "MCO",
     "EXT",
     "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "stats": {
+    "pj": 2,
+    "goles": 4,
+    "asist": 1,
+    "mvp": 1,
+    "racha": [
+     "P",
+     "P"
+    ],
+    "ultimo": 1796514852
+   }
+  },
+  {
+   "nombre": "gattusini",
+   "avatar": "https://cdn.discordapp.com/avatars/1256795896876896319/f8d078922cf629876e88c5c0837e1bbd.png?size=128",
+   "posiciones": [
+    "DFC",
+    "MC",
+    "MCO"
    ],
    "cargo": null,
    "debutante": false,
@@ -592,6 +591,26 @@
    }
   },
   {
+   "nombre": "olveira.",
+   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/57ef6e3045c3004d2afdf742fcac0b55.png?size=128",
+   "posiciones": [
+    "MCO",
+    "EXT"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 1,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796514852
+   }
+  },
+  {
    "nombre": "presidentesmuertos",
    "avatar": "https://cdn.discordapp.com/avatars/1085398427849981975/487c42324be98210d17527c0079fbc33.png?size=128",
    "posiciones": [
@@ -609,6 +628,17 @@
     ],
     "ultimo": 1796344200
    }
+  },
+  {
+   "nombre": "Rrrracksonmee",
+   "avatar": "https://cdn.discordapp.com/avatars/1447416824957243432/f124b7335f4cfa8749d23b1f459685bf.png?size=128",
+   "posiciones": [
+    "GK",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "stats": null
   },
   {
    "nombre": "tomi g",
@@ -643,159 +673,6 @@
    }
   },
   {
-   "nombre": "Cefee (5´)",
-   "avatar": "https://cdn.discordapp.com/avatars/1027410167521869875/ebd3460f04e6b84123a8c6418d679e10.png?size=128",
-   "posiciones": [
-    "MC",
-    "MCO",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "Drezzo",
-   "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
-   "posiciones": [
-    "DFC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "gabi",
-   "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/1eaba3fca9b38ee95086dd4ded24dc52.png?size=128",
-   "posiciones": [
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": {
-    "pj": 2,
-    "goles": 4,
-    "asist": 1,
-    "mvp": 1,
-    "racha": [
-     "P",
-     "P"
-    ],
-    "ultimo": 1796514852
-   }
-  },
-  {
-   "nombre": "gattusini",
-   "avatar": "https://cdn.discordapp.com/avatars/1256795896876896319/f8d078922cf629876e88c5c0837e1bbd.png?size=128",
-   "posiciones": [
-    "DFC",
-    "MC",
-    "MCO"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "hidrogeno",
-   "avatar": "https://cdn.discordapp.com/avatars/1514701147582238922/baa8187f57979991d38812e415d41191.png?size=128",
-   "posiciones": [
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "Jude",
-   "avatar": "https://cdn.discordapp.com/avatars/1322603715185610763/994ad8c22778992bf49a1130764362d1.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796514852
-   }
-  },
-  {
-   "nombre": "mate",
-   "avatar": "https://cdn.discordapp.com/avatars/977654503065153596/f244f8f72924c4c687022333744ca324.png?size=128",
-   "posiciones": [
-    "LAT",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "olveira.",
-   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/57ef6e3045c3004d2afdf742fcac0b55.png?size=128",
-   "posiciones": [
-    "MCO",
-    "EXT"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 1,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796514852
-   }
-  },
-  {
-   "nombre": "riquelme (malo)",
-   "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
-   "posiciones": [
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "Rrrracksonmee",
-   "avatar": "https://cdn.discordapp.com/avatars/1447416824957243432/f124b7335f4cfa8749d23b1f459685bf.png?size=128",
-   "posiciones": [
-    "GK",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "tucu",
-   "avatar": "https://cdn.discordapp.com/avatars/1540143694697598976/b09d6348ae53f11e2643d734bd981287.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
    "nombre": "𝘚𝘚𝘍",
    "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/e4cf04454e3a2706848aa8b6863f74f4.png?size=128",
    "posiciones": [
@@ -807,7 +684,7 @@
     "DC"
    ],
    "cargo": null,
-   "debutante": true,
+   "debutante": false,
    "stats": {
     "pj": 1,
     "goles": 0,
