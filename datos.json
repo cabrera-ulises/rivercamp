@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796529864,
+ "actualizado": 1796530164,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -767,7 +767,10 @@
   {
    "nombre": "Rrrracksonmee",
    "avatar": "https://cdn.discordapp.com/avatars/1447416824957243432/f124b7335f4cfa8749d23b1f459685bf.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "GK",
+    "DC"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
