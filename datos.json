@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796575404,
+ "actualizado": 1796585364,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 31,
+  "miembros": 32,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -707,6 +707,25 @@
    "cargo": null,
    "debutante": true,
    "stats": null
+  },
+  {
+   "nombre": "Jude",
+   "avatar": "https://cdn.discordapp.com/avatars/1322603715185610763/994ad8c22778992bf49a1130764362d1.png?size=128",
+   "posiciones": [
+    "DFC"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796514852
+   }
   },
   {
    "nombre": "Jude Belligol",
