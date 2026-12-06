@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796514924,
+ "actualizado": 1796515224,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 39,
+  "miembros": 40,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -862,6 +862,23 @@
    "cargo": null,
    "debutante": true,
    "stats": null
+  },
+  {
+   "nombre": "olveira.",
+   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/57ef6e3045c3004d2afdf742fcac0b55.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 1,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796514852
+   }
   },
   {
    "nombre": "riquelme (malo)",
