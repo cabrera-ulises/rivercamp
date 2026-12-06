@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796515224,
+ "actualizado": 1796515884,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 40,
+  "miembros": 34,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -517,41 +517,12 @@
    "stats": null
   },
   {
-   "nombre": "chino!!",
-   "avatar": "https://cdn.discordapp.com/avatars/769764891493400578/66d6af188f1986f2492898a5eae4cd8b.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
    "nombre": "el 5 que le gusta crear juego",
    "avatar": "https://cdn.discordapp.com/avatars/737892971067998218/017b3211e087dfa8745fe89435a22795.png?size=128",
    "posiciones": [
     "LAT",
     "MC",
     "EXT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
-   "nombre": "Eze_ʀᴠ",
-   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
-   "posiciones": [
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
    ],
    "cargo": null,
    "debutante": false,
@@ -575,16 +546,6 @@
     ],
     "ultimo": 1796430600
    }
-  },
-  {
-   "nombre": "facardo",
-   "avatar": "https://cdn.discordapp.com/avatars/736134882631221318/2a38752cac58e62eea9ad1cdf7340ae9.png?size=128",
-   "posiciones": [
-    "EXT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
   },
   {
    "nombre": "fasodeporro",
@@ -619,14 +580,6 @@
     "EXT",
     "DC"
    ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
-  },
-  {
-   "nombre": "joven anchi",
-   "avatar": "https://cdn.discordapp.com/avatars/1229925843753635840/6421bf525dd167e4df9af137845bc804.png?size=128",
-   "posiciones": [],
    "cargo": null,
    "debutante": false,
    "stats": null
@@ -723,23 +676,6 @@
    "stats": null
   },
   {
-   "nombre": "✞𝖘𝖆𝖑𝖛𝖆.𝖌𝖌ᶜᵃʳᵖ✞",
-   "avatar": "https://cdn.discordapp.com/avatars/1030254157602496583/96dd21abf216e54ad8d8bd9af8a250bf.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": false,
-   "stats": {
-    "pj": 1,
-    "goles": 1,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796430600
-   }
-  },
-  {
    "nombre": "殿Renato🖤",
    "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/a020dfbd4600cb778c5be16564d8bb81.png?size=128",
    "posiciones": [
@@ -759,19 +695,6 @@
     ],
     "ultimo": 1796430600
    }
-  },
-  {
-   "nombre": "𝓢𝓱𝓮𝓷𝓩",
-   "avatar": "https://cdn.discordapp.com/avatars/1211049566225563680/5639cb02fa28e58c875c3d1ddfcbdf86.png?size=128",
-   "posiciones": [
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "stats": null
   },
   {
    "nombre": "𝘚𝘚𝘍",
