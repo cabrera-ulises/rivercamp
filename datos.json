@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796601687,
+ "actualizado": 1796604384,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 31,
+  "miembros": 32,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -669,6 +669,14 @@
     ],
     "ultimo": 1796508813
    }
+  },
+  {
+   "nombre": "Gonxzz",
+   "avatar": "https://cdn.discordapp.com/avatars/1548131159945257072/9a8d54c589d4f2cfbbcd0e646a1d4299.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
   }
  ],
  "ligas": [
