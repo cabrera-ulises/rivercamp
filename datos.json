@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796678184,
+ "actualizado": 1796678844,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579610198580920472",
+   "texto": "## GOL KENDRY:\n### https://replay.thehax.pl/dc6f6cc4-e246-48fd-9c9b-f5fc1b579448\n---\n## GOL ARAM:\n### https://replay.thehax.pl/97b0ff53-6928-4ca6-9d54-07e66ef40676\n---\n## GOL PRESI:\n### https://replay.thehax.pl/9735a5ac-760e-4214-970c-492859d5d8d6",
+   "ts": 1796678819,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579610198580920472"
+  },
   {
    "id": "1579607531880321124",
    "texto": "# 🗳️ Gol de la fecha\nVotá abajo el gol más lindo de River de la semana. Las fotos van en el mismo orden que la encuesta.\n\n`1.` ⚽ **arambarri** (asistencia de presidentesmuertos) vs Porongoles FC B · 94 km/h, de 29 m, 1% de chance\n`2.` ⚽ **kendry...** (asistencia de gabi) vs ??? · 66 km/h, de 20 m, 2% de chance\n`3.` ⚽ **presidentesmuertos** (asistencia de ns) vs Porongoles FC B · 69 km/h, de 7 m, 18% de chance",
@@ -91,14 +99,6 @@
    "autor": "FacuCARP",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1578903412597067777"
-  },
-  {
-   "id": "1578874853795172444",
-   "texto": "🟠 #1.9K 🔼 AMERICA CUP | AHPL | [T8] ⚪ #📢┆anuncios-futx7",
-   "ts": 1796503499,
-   "autor": "Arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1578874853795172444"
   }
  ],
  "resultados": [
