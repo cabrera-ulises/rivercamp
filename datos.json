@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796620884,
+ "actualizado": 1796621604,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579370098597171334",
+   "texto": "# #ARAMBARRISTAFF2026\nApoyen en https://discord.com/channels/1487977686528692266/1579368777789739008\nReco.\n\n||@​here||",
+   "ts": 1796621574,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579370098597171334"
+  },
   {
    "id": "1579365538528763905",
    "texto": "__# FIRMAS__\n__**Firmen aquellos mencionados**__\n### - **LFH (https://discord.com/channels/1570599177128255548/1572349855227977738/1579340547309441107):**\n @gabi @gattusini @𝘚𝘚𝘍 \n\n### - **LST (https://discord.com/channels/1531375855761358990/1579212866182185080/1579339540307517573):**\n @Cefee (5´) @gabi @fasodeporro @NS @olveira. @gattusini @cachorrao´!\n\n### - **AHPL (https://discord.com/channels/1515403691212148806/1571605952636129310/1579340175920857231):**\n @gattusini @gabi @NS @fasodeporro @",
@@ -91,14 +99,6 @@
    "autor": "FacuCARP",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577489946120298577"
-  },
-  {
-   "id": "1577486485026766990",
-   "texto": "## 📢 Anuncios\nSolo anuncios oficiales del club: fichajes, cambios, torneos y novedades del server.\n-# Activá las notificaciones de este canal.",
-   "ts": 1796172486,
-   "autor": "River Bot",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577486485026766990"
   }
  ],
  "resultados": [
