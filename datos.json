@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796648484,
+ "actualizado": 1796659944,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,22 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579530878508605485",
+   "texto": "@Debutantes",
+   "ts": 1796659907,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579530878508605485"
+  },
+  {
+   "id": "1579530839757295837",
+   "texto": "@Jugador de River Plate \nMUCHACHOS, ES DE MI AGRADO INFORMALRES, QUE RIVER CLASIFICO A LA COPA HAXMEBOL LIBERTADORES 2026\nEl mensaje:\nHola buenas, cómo estás, tu equipo acaba de clasificar a la Haxmebol Libertadores 2027\n\nTe invitamos al servidor para que puedas estar al tanto de cuando juega tu equipo\n\n(River Plate) ➡️ 🟡Libertadores🟡",
+   "ts": 1796659898,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579530839757295837"
+  },
   {
    "id": "1579482714682294273",
    "texto": "# 📅 Semana de River · 07/12 al 13/12\n## Esta semana\nTodavía no hay partidos programados.\n\n## La semana pasada\n✅ 4-3 vs Potrero reserva (LFH)\n❌ 2-3 vs Belgrano (LIHAX)\n❌ 0-3 vs OLI\n❌ 5-6 vs ???\n✅ 5-0 vs Porongoles FC B (LFH)\n❌ 0-1 vs Rival\n**Balance:** ✅ 2 · 🤝 0 · ❌ 4\n**Goleadores:** gabi (4) · flam🧉 (2) · presidentesmuertos (2) · #CAT Presidentesmuertos · 殿Renato🖤 · 𝒮𝒶𝓁𝓋𝒶. · kendry... · arambarri\n**Mejor nota de la semana:** ⭐ gabi (8.8)\n**El tiro más fuerte:** 🚀 kendry..., a 109 km/h\n**El que m",
@@ -83,22 +99,6 @@
    "autor": "Arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577825128564400320"
-  },
-  {
-   "id": "1577540052701941811",
-   "texto": "@​everyone La implementación de River Bot ayudó a organizar un poco los roles y los canales, agregando comandos útiles a la hora de hacer comunicados o llenar datos.\n\nSIN EMBARGO y es algo IMPORTANTE que sepan que este bot se basa en un host local dentro de mi COMPUTADORA, es decir, que cuando yo no esté online, el bot, TAMPOCO va a estar.\n\nGracias.",
-   "ts": 1796185257,
-   "autor": "Arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577540052701941811"
-  },
-  {
-   "id": "1577490119890436147",
-   "texto": "🤍 ❤️ 🤍",
-   "ts": 1796173352,
-   "autor": "FacuCARP",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1577490119890436147"
   }
  ],
  "resultados": [
