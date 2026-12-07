@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796680044,
+ "actualizado": 1796680224,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579615986099822623",
+   "texto": "@Jugador de River Plate @Reserva",
+   "ts": 1796680198,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615986099822623"
+  },
   {
    "id": "1579615176209207367",
    "texto": "## Aviso: el gol de kendry que esta en las capturas y la potencia del tiro o la distancia son de otro gol de kendry, sin embargo usen el video publicado para basarse en la nominacion de kendry.",
@@ -91,14 +99,6 @@
    "autor": "Arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579370098597171334"
-  },
-  {
-   "id": "1579365538528763905",
-   "texto": "__# FIRMAS__\n__**Firmen aquellos mencionados**__\n### - **LFH (https://discord.com/channels/1570599177128255548/1572349855227977738/1579340547309441107):**\n @gabi @gattusini @𝘚𝘚𝘍 \n\n### - **LST (https://discord.com/channels/1531375855761358990/1579212866182185080/1579339540307517573):**\n @Cefee (5´) @gabi @fasodeporro @NS @olveira. @gattusini @cachorrao´!\n\n### - **AHPL (https://discord.com/channels/1515403691212148806/1571605952636129310/1579340175920857231):**\n @gattusini @gabi @NS @fasodeporro @",
-   "ts": 1796620487,
-   "autor": "Arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579365538528763905"
   }
  ],
  "resultados": [
