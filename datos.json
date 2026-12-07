@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796596224,
+ "actualizado": 1796601687,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -18,7 +18,15 @@
   "gf": 6,
   "gc": 6
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1796603400,
+   "tipo": "ofi",
+   "liga": "LFH",
+   "rival": "Porongoles FC B",
+   "modo": "x5"
+  }
+ ],
  "noticias": [
   {
    "id": "1579005346448548004",
