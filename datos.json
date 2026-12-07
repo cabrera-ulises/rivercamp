@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796679744,
+ "actualizado": 1796680044,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579615176209207367",
+   "texto": "## Aviso: el gol de kendry que esta en las capturas y la potencia del tiro o la distancia son de otro gol de kendry, sin embargo usen el video publicado para basarse en la nominacion de kendry.",
+   "ts": 1796680005,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615176209207367"
+  },
   {
    "id": "1579614037250019378",
    "texto": "# GOL ARAM",
@@ -91,14 +99,6 @@
    "autor": "Arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579365538528763905"
-  },
-  {
-   "id": "1579361262431641601",
-   "texto": "# IMPORTANTE\nSegun este anuncio de **LIHAX**, si quedamos entre los 5 mejores equipos de la liga seremos convocados a este torneo interligas:\n## LA HAXMEBOL 2026/27\n\n\n**Esto nos puede impulsar como equipo, asi que una vez arranque LIHAX, demos todo lo que podamos para quedar entre los 5 convocados.**\n\n||@Jugador de River Plate @Reserva ||",
-   "ts": 1796619468,
-   "autor": "Arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579361262431641601"
   }
  ],
  "resultados": [
