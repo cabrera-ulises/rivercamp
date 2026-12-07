@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796609364,
+ "actualizado": 1796616384,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -86,6 +86,31 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1579348207274696734",
+   "goles_detalle": [
+    {
+     "t": 442.1,
+     "river": false,
+     "autor": "norn",
+     "asist": "ultra instinto...",
+     "contra": false
+    }
+   ],
+   "rec_pagina": null,
+   "ts": 1796616347,
+   "tipo": null,
+   "liga": null,
+   "modo": null,
+   "rival": null,
+   "gf": 0,
+   "gc": 1,
+   "goleadores": [],
+   "figura": "Riquelme (malo) (8.1)",
+   "posesion": 43,
+   "rec": "https://replay.thehax.pl/1767fdc4-b293-429e-b057-7c1619e26a60",
+   "placa": "placas/1579348207274696734.png"
+  },
   {
    "id": "1579300924994756699",
    "goles_detalle": [
