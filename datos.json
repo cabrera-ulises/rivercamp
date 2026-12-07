@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796605104,
+ "actualizado": 1796609064,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 32,
+  "miembros": 33,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -694,7 +694,7 @@
   },
   {
    "nombre": "olveira.",
-   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/57ef6e3045c3004d2afdf742fcac0b55.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/8ea196a8ce28345269647b26b725d15b.png?size=128",
    "posiciones": [
     "MCO",
     "EXT"
@@ -766,6 +766,14 @@
     ],
     "ultimo": 1796508813
    }
+  },
+  {
+   "nombre": "Eze_ʀᴠ",
+   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
   },
   {
    "nombre": "Gonxzz",
