@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796679324,
+ "actualizado": 1796679384,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579612400934453278",
+   "texto": "# GOL PRESI",
+   "ts": 1796679344,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579612400934453278"
+  },
   {
    "id": "1579612129995259916",
    "texto": "# GOL KENDRY",
@@ -91,14 +99,6 @@
    "autor": "Arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579005346448548004"
-  },
-  {
-   "id": "1578903412597067777",
-   "texto": "@Jugador de River Plate",
-   "ts": 1796510308,
-   "autor": "FacuCARP",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1578903412597067777"
   }
  ],
  "resultados": [
