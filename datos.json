@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796616384,
+ "actualizado": 1796619024,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -633,6 +633,14 @@
    "stats": null
   },
   {
+   "nombre": "Eze_ʀᴠ",
+   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false,
+   "stats": null
+  },
+  {
    "nombre": "fasodeporro",
    "avatar": "https://cdn.discordapp.com/avatars/651957180710518795/918273c501aaabb9107c835884de959a.png?size=128",
    "posiciones": [
@@ -791,22 +799,6 @@
     ],
     "ultimo": 1796508813
    }
-  },
-  {
-   "nombre": "Eze_ʀᴠ",
-   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
-  },
-  {
-   "nombre": "Gonxzz",
-   "avatar": "https://cdn.discordapp.com/avatars/1548131159945257072/9a8d54c589d4f2cfbbcd0e646a1d4299.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "stats": null
   }
  ],
  "ligas": [
