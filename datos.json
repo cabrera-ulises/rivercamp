@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796679384,
+ "actualizado": 1796679744,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -20,6 +20,14 @@
  },
  "proximos": [],
  "noticias": [
+  {
+   "id": "1579614037250019378",
+   "texto": "# GOL ARAM",
+   "ts": 1796679734,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579614037250019378"
+  },
   {
    "id": "1579612400934453278",
    "texto": "# GOL PRESI",
@@ -91,14 +99,6 @@
    "autor": "Arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579361262431641601"
-  },
-  {
-   "id": "1579005346448548004",
-   "texto": "# 🤍♥️ ACTUALIZACIONES ♥️🤍 - @Jugador de River Plate \n## RIVER BOT\nYa funciona en la nube, sin necesidad de que yo este conectado. Se dividió en 2 para evitar el consumo excesivo de ram en los hosts y evitar crasheos o apagones.\n## CAPITANÍA\nMe da mucha alegría decirles que **asumo como capitán del club oficialmente**, acompañado y respaldado por el ya **EX-DT** del club @FacuCARP como **sub-capitán**.\nVoy a dar lo mejor de mi y espero que ustedes también.\n## CLUB\nSe terminó la renovación del pla",
-   "ts": 1796534611,
-   "autor": "Arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579005346448548004"
   }
  ],
  "resultados": [
