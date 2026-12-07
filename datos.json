@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796604384,
+ "actualizado": 1796605104,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -11,22 +11,14 @@
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 2,
-  "pg": 1,
+  "pj": 3,
+  "pg": 2,
   "pe": 0,
   "pp": 1,
-  "gf": 6,
+  "gf": 11,
   "gc": 6
  },
- "proximos": [
-  {
-   "ts": 1796603400,
-   "tipo": "ofi",
-   "liga": "LFH",
-   "rival": "Porongoles FC B",
-   "modo": "x5"
-  }
- ],
+ "proximos": [],
  "noticias": [
   {
    "id": "1579005346448548004",
@@ -94,6 +86,63 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1579300924994756699",
+   "goles_detalle": [
+    {
+     "t": 157.2,
+     "river": true,
+     "autor": "chicho",
+     "contra": true
+    },
+    {
+     "t": 458.8,
+     "river": true,
+     "autor": "drhipotenuzza!",
+     "contra": true
+    },
+    {
+     "t": 552.6,
+     "river": true,
+     "autor": "presidentesmuertos",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 650.1,
+     "river": true,
+     "autor": "presidentesmuertos",
+     "asist": "ns",
+     "contra": false
+    },
+    {
+     "t": 784,
+     "river": true,
+     "autor": "arambarri",
+     "asist": "presidentesmuertos",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1579300924994756699.hbr2",
+   "ts": 1796603400,
+   "tipo": "ofi",
+   "liga": "LFH",
+   "modo": "x5",
+   "rival": "Porongoles FC B",
+   "gf": 5,
+   "gc": 0,
+   "goleadores": [
+    "chicho (en contra)",
+    "drhipotenuzza! (en contra)",
+    "presidentesmuertos",
+    "presidentesmuertos",
+    "arambarri"
+   ],
+   "figura": "presidentesmuertos (8.1)",
+   "posesion": 61,
+   "rec": "https://replay.thehax.pl/1e6ba870-f7e1-4da4-9b6f-3fd12a8e531f",
+   "placa": "placas/1579300924994756699.png"
+  },
   {
    "id": "1578922527542091786",
    "goles_detalle": [
@@ -363,12 +412,21 @@
   "G",
   "P",
   "P",
-  "P"
+  "P",
+  "G"
  ],
  "goleadores": [
   {
+   "nombre": "presidentesmuertos",
+   "goles": 2
+  },
+  {
    "nombre": "flam🧉",
    "goles": 2
+  },
+  {
+   "nombre": "arambarri",
+   "goles": 1
   },
   {
    "nombre": "𝒮𝒶𝓁𝓋𝒶.",
@@ -386,19 +444,47 @@
  "asistidores": [
   {
    "nombre": "arambarri",
-   "asist": 2
+   "asist": 3
   },
   {
    "nombre": "Santiago Montiel(Eze_)",
    "asist": 2
   },
   {
+   "nombre": "ns",
+   "asist": 1
+  },
+  {
+   "nombre": "presidentesmuertos",
+   "asist": 1
+  },
+  {
    "nombre": "殿Renato🖤",
    "asist": 1
   }
  ],
- "promedios": [],
+ "promedios": [
+  {
+   "nombre": "romualdo",
+   "nota": 6.7,
+   "pj": 3
+  },
+  {
+   "nombre": "arambarri",
+   "nota": 6.5,
+   "pj": 3
+  },
+  {
+   "nombre": "flam🧉",
+   "nota": 6.3,
+   "pj": 3
+  }
+ ],
  "mvps": [
+  {
+   "nombre": "presidentesmuertos",
+   "veces": 1
+  },
   {
    "nombre": "romualdo",
    "veces": 1
@@ -422,17 +508,18 @@
    "cargo": "Capitan",
    "debutante": false,
    "stats": {
-    "pj": 4,
-    "goles": 0,
-    "asist": 4,
+    "pj": 5,
+    "goles": 1,
+    "asist": 5,
     "mvp": 1,
     "racha": [
      "G",
      "P",
      "P",
-     "P"
+     "P",
+     "G"
     ],
-    "ultimo": 1796514852
+    "ultimo": 1796603400
    }
   },
   {
@@ -594,7 +681,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 1,
+    "mvp": 0,
+    "racha": [
+     "G"
+    ],
+    "ultimo": 1796603400
+   }
   },
   {
    "nombre": "olveira.",
@@ -625,14 +721,15 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 1,
-    "goles": 1,
-    "asist": 0,
-    "mvp": 0,
+    "pj": 2,
+    "goles": 3,
+    "asist": 1,
+    "mvp": 1,
     "racha": [
+     "G",
      "G"
     ],
-    "ultimo": 1796344200
+    "ultimo": 1796603400
    }
   },
   {
@@ -715,15 +812,15 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 4,
-  "ofis": 2,
+  "pj": 5,
+  "ofis": 3,
   "amistosos": 2,
   "mayor_goleada": {
-   "ts": 1796344200,
-   "rival": "Potrero reserva",
+   "ts": 1796603400,
+   "rival": "Porongoles FC B",
    "liga": "LFH",
-   "gf": 4,
-   "gc": 3
+   "gf": 5,
+   "gc": 0
   },
   "mas_goles": {
    "ts": 1796514852,
@@ -740,7 +837,7 @@
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 4
+   "cantidad": 5
   },
   "mvp": {
    "nombre": "Santiago Montiel(Eze_)",
@@ -748,16 +845,16 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 4
+   "cantidad": 5
   },
   "por_liga": [
    {
     "liga": "LFH",
-    "pj": 1,
-    "pg": 1,
+    "pj": 2,
+    "pg": 2,
     "pe": 0,
     "pp": 0,
-    "gf": 4,
+    "gf": 9,
     "gc": 3
    },
    {
