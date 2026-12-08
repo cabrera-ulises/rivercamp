@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796709347,
+ "actualizado": 1796711387,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 36,
+  "miembros": 39,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -548,6 +548,7 @@
    "nombre": "Arambarri",
    "avatar": "https://cdn.discordapp.com/avatars/1191667205427961856/764676281bdee4556fef6ac268e80b07.png?size=128",
    "posiciones": [
+    "DFC",
     "LAT",
     "MC",
     "MCO",
@@ -833,9 +834,35 @@
    "stats": null
   },
   {
+   "nombre": "bufa",
+   "avatar": "https://cdn.discordapp.com/avatars/1341630076592197672/ac7bdd928f691a7f0d18e84697d9b1e1.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "gaara",
+   "avatar": "https://cdn.discordapp.com/avatars/1355949017095213216/78dbd05a765adb1219cfbadc9cf8abd5.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
    "nombre": "mago Love Sosa",
    "avatar": "https://cdn.discordapp.com/avatars/1500615018528636979/788783e30daff1bc657c183f3eaafd08.png?size=128",
    "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "Nachoxd67pro",
+   "avatar": "https://cdn.discordapp.com/avatars/1534999325019471915/178fb13150cc007028d33b53d50c650f.png?size=128",
+   "posiciones": [
+    "GK"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
