@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796711747,
+ "actualizado": 1796712107,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -860,7 +860,9 @@
   {
    "nombre": "Laavys",
    "avatar": "https://cdn.discordapp.com/avatars/1129495720588750879/6837d478017b510a713814f0bc9fd35b.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "EXT"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
