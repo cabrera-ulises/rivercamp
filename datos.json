@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796707607,
+ "actualizado": 1796707967,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -835,7 +835,14 @@
   {
    "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
    "avatar": "https://cdn.discordapp.com/avatars/938087933523677266/5f52573ffad2f23d34735da43634d08b.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
