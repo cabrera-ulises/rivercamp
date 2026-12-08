@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796689848,
+ "actualizado": 1796693567,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -28,6 +28,14 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1579671960403845131",
+   "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :CAP: \n- 🇦🇷 2. @Arambarri :CAP: \n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. - @1bauzz \n- 🇦🇷 6. @H. Acuña\n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. @tomi g\n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @Drezzo\n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @cachorrao´!\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️**",
+   "ts": 1796693544,
+   "autor": "Arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579671960403845131"
+  },
   {
    "id": "1579615986099822623",
    "texto": "@Jugador de River Plate @Reserva",
@@ -99,14 +107,6 @@
    "autor": "River Bot",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579482714682294273"
-  },
-  {
-   "id": "1579370098597171334",
-   "texto": "# #ARAMBARRISTAFF2026\nApoyen en https://discord.com/channels/1487977686528692266/1579368777789739008\nReco.\n\n||@​here||",
-   "ts": 1796621574,
-   "autor": "Arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579370098597171334"
   }
  ],
  "resultados": [
