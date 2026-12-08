@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796693567,
+ "actualizado": 1796693867,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -30,7 +30,7 @@
  "noticias": [
   {
    "id": "1579671960403845131",
-   "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :CAP: \n- 🇦🇷 2. @Arambarri :CAP: \n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. - @1bauzz \n- 🇦🇷 6. @H. Acuña\n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. @tomi g\n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @Drezzo\n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @cachorrao´!\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️**",
+   "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :CAP: \n- 🇦🇷 2. @Arambarri :CAP: \n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. @1bauzz \n- 🇦🇷 6. @presidentesmuertos \n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. @el 5 que le gusta crear juego \n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @mate \n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @cachorrao´!\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️",
    "ts": 1796693544,
    "autor": "Arambarri",
    "imagen": false,
@@ -573,7 +573,7 @@
   },
   {
    "nombre": "FacuCARP",
-   "avatar": "https://cdn.discordapp.com/avatars/1213986065988325487/47fd7d7108d3576c49675e1cf349dac9.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1213986065988325487/6cf85802d275037b2f8716d00ab5cbdc.png?size=128",
    "posiciones": [
     "GK",
     "DFC",
@@ -865,6 +865,14 @@
     "x5"
    ],
    "link": "https://discord.gg/FVEGBfpt5T"
+  },
+  {
+   "nombre": "Haxmebol FUT 5",
+   "abreviacion": "HF5",
+   "modos": [
+    "x5"
+   ],
+   "link": "https://discord.gg/6MuRnxR6Nz"
   }
  ],
  "historia": {
