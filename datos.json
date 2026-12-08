@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796680727,
+ "actualizado": 1796689848,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -18,7 +18,15 @@
   "gf": 11,
   "gc": 6
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1796778000,
+   "tipo": "ofi",
+   "liga": "LIHAX",
+   "rival": "EDLP",
+   "modo": "x7"
+  }
+ ],
  "noticias": [
   {
    "id": "1579615986099822623",
