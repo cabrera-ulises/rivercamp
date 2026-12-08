@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796733587,
+ "actualizado": 1796735627,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -836,7 +836,11 @@
   {
    "nombre": "1bauzz",
    "avatar": "https://cdn.discordapp.com/avatars/965704855991758940/26832086fe587fa35dd2543cf80f5e74.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "LAT",
+    "MCO",
+    "EXT"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
