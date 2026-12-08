@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796755428,
+ "actualizado": 1796762327,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -25,6 +25,20 @@
    "liga": "LIHAX",
    "rival": "EDLP",
    "modo": "x7"
+  },
+  {
+   "ts": 1796778000,
+   "tipo": "amistoso",
+   "liga": null,
+   "rival": "???",
+   "modo": null
+  },
+  {
+   "ts": 1796862600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Stade Brestois 29",
+   "modo": "x5"
   }
  ],
  "noticias": [
