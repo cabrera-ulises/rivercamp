@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796711387,
+ "actualizado": 1796711747,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 39,
+  "miembros": 40,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -121,12 +121,12 @@
      "contra": false
     }
    ],
-   "rec_pagina": null,
+   "rec_pagina": "recs/1579348207274696734.hbr2",
    "ts": 1796616347,
-   "tipo": null,
+   "tipo": "amistoso",
    "liga": null,
-   "modo": null,
-   "rival": null,
+   "modo": "x5",
+   "rival": "CC",
    "gf": 0,
    "gc": 1,
    "goleadores": [],
@@ -458,11 +458,11 @@
   }
  ],
  "racha": [
+  "P",
+  "P",
+  "P",
   "G",
-  "P",
-  "P",
-  "P",
-  "G"
+  "P"
  ],
  "goleadores": [
   {
@@ -558,18 +558,18 @@
    "cargo": "Capitan",
    "debutante": false,
    "stats": {
-    "pj": 5,
+    "pj": 6,
     "goles": 1,
     "asist": 5,
     "mvp": 1,
     "racha": [
+     "P",
+     "P",
+     "P",
      "G",
-     "P",
-     "P",
-     "P",
-     "G"
+     "P"
     ],
-    "ultimo": 1796603400
+    "ultimo": 1796616347
    }
   },
   {
@@ -719,15 +719,16 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 2,
+    "pj": 3,
     "goles": 1,
     "asist": 0,
     "mvp": 0,
     "racha": [
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796514852
+    "ultimo": 1796616347
    }
   },
   {
@@ -740,14 +741,15 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
     "racha": [
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796603400
+    "ultimo": 1796616347
    }
   },
   {
@@ -779,15 +781,16 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 2,
+    "pj": 3,
     "goles": 3,
     "asist": 1,
     "mvp": 1,
     "racha": [
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796603400
+    "ultimo": 1796616347
    }
   },
   {
@@ -836,7 +839,12 @@
   {
    "nombre": "bufa",
    "avatar": "https://cdn.discordapp.com/avatars/1341630076592197672/ac7bdd928f691a7f0d18e84697d9b1e1.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "DFC",
+    "MC",
+    "MCO",
+    "EXT"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
@@ -844,6 +852,14 @@
   {
    "nombre": "gaara",
    "avatar": "https://cdn.discordapp.com/avatars/1355949017095213216/78dbd05a765adb1219cfbadc9cf8abd5.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "Laavys",
+   "avatar": "https://cdn.discordapp.com/avatars/1129495720588750879/6837d478017b510a713814f0bc9fd35b.png?size=128",
    "posiciones": [],
    "cargo": null,
    "debutante": true,
@@ -927,9 +943,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 5,
+  "pj": 6,
   "ofis": 3,
-  "amistosos": 2,
+  "amistosos": 3,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -960,7 +976,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 5
+   "cantidad": 6
   },
   "por_liga": [
    {
