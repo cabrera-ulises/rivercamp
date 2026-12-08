@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796712107,
+ "actualizado": 1796712467,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -870,7 +870,13 @@
   {
    "nombre": "mago Love Sosa",
    "avatar": "https://cdn.discordapp.com/avatars/1500615018528636979/788783e30daff1bc657c183f3eaafd08.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
