@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796791847,
+ "actualizado": 1796791907,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -152,8 +152,8 @@
    "rec_pagina": "recs/1580083915639754842.hbr2",
    "ts": 1796781600,
    "tipo": "ofi",
-   "liga": null,
-   "modo": null,
+   "liga": "LIHAX",
+   "modo": "x7",
    "rival": "EDLP",
    "gf": 2,
    "gc": 3,
@@ -1108,12 +1108,12 @@
    },
    {
     "liga": "LIHAX",
-    "pj": 1,
+    "pj": 2,
     "pg": 0,
     "pe": 0,
-    "pp": 1,
-    "gf": 2,
-    "gc": 3
+    "pp": 2,
+    "gf": 4,
+    "gc": 6
    }
   ]
  },
