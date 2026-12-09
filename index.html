@@ -129,6 +129,10 @@ nav a:hover{background:var(--fondo2)}
 .tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(24px,4vw,48px)}
 .ranking .nota{font-size:13px;color:var(--gris)}
 #bloque-notas{margin-top:clamp(28px,4vw,44px)}
+.que-partidos{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--linea);border-radius:999px;background:var(--papel);margin:0 0 clamp(20px,3vw,30px)}
+.que-partidos button{min-height:40px;padding:0 18px;border:0;border-radius:999px;background:none;color:var(--texto);font-family:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.que-partidos button[aria-pressed="true"]{background:var(--rojo);color:#fff}
+.que-partidos button:focus-visible{outline:2px solid var(--rojo);outline-offset:2px}
 
 /* ---------- cómo sumarse y glosario ---------- */
 .pasos{margin:0 0 28px;padding:0;list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px 28px}
@@ -317,20 +321,25 @@ button.ver-partido:hover{border-color:var(--rojo)}
 </div></section>
 
 <section class="franja suave" id="goleadores"><div class="ancho">
+  <div class="que-partidos" id="que-partidos" role="group" aria-label="Qué partidos cuentan" hidden>
+    <button type="button" data-tipo="ofi" aria-pressed="false">Oficiales</button>
+    <button type="button" data-tipo="amistoso" aria-pressed="false">Amistosos</button>
+    <button type="button" data-tipo="todos" aria-pressed="true">Todos</button>
+  </div>
   <div class="tres">
     <div><h2>Goleadores</h2><ol class="ranking" id="lista-goles"></ol></div>
     <div><h2>Asistencias</h2><ol class="ranking" id="lista-asist"></ol></div>
     <div><h2>Más veces MVP</h2><ol class="ranking" id="lista-mvp"></ol></div>
   </div>
   <div id="bloque-notas" hidden><h2>Mejor nota promedio</h2>
-    <p class="vacio" style="margin:-8px 0 12px">Jugadores con al menos 3 oficiales con rec. La nota la calcula River Bot al analizar cada partido.</p>
+    <p class="vacio" style="margin:-8px 0 12px" id="notas-lead">Jugadores con al menos 3 partidos con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
   <div class="gol-fecha" id="gol-fecha" hidden></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
     <table class="tabla-ligas" id="tabla-ligas" hidden><caption class="vacio" style="text-align:left;caption-side:top;margin-bottom:4px">Oficiales por liga</caption>
       <thead><tr><th scope="col">Liga</th><th scope="col">PJ</th><th scope="col">G</th><th scope="col">E</th><th scope="col">P</th><th scope="col">Goles</th></tr></thead><tbody></tbody></table></div>
-  <p class="vacio" style="margin-top:22px;font-size:15px">Todo es de partidos oficiales. Las asistencias y las notas salen de las recs.</p>
+  <p class="vacio" style="margin-top:22px;font-size:15px" id="que-cuenta">Las asistencias y las notas salen de las recs.</p>
 </div></section>
 
 <section class="franja" id="plantel"><div class="ancho"><h2>Plantel</h2><div id="lista-plantel"></div></div></section>
@@ -768,6 +777,32 @@ $("partidos").addEventListener("click", (e) => { const b = e.target.closest("[da
 $("partido").addEventListener("close", () => { if (location.hash.startsWith("#partido/")) history.replaceState(null, "", "#resultados"); });
 $("partido").addEventListener("click", (e) => { if (e.target === $("partido")) $("partido").close(); });
 
+/* ---------- estadísticas: oficiales, amistosos o todos ---------- */
+const NOMBRE_TIPO = {ofi: "partidos oficiales", amistoso: "amistosos", todos: "todos los partidos (oficiales y amistosos)"};
+function estadisticas(d, tipo) {
+  const hay = d.por_tipo && d.por_tipo.todos;
+  if (!tipo) {
+    try { tipo = localStorage.getItem("riverTipoStats"); } catch (e) { tipo = null; }
+    if (!NOMBRE_TIPO[tipo]) tipo = "todos";
+  }
+  // datos viejos (sin por_tipo): sólo están los de oficiales
+  const s = hay ? d.por_tipo[tipo] : {goleadores: d.goleadores, mvps: d.mvps, asistidores: d.asistidores, promedios: d.promedios, historia: d.historia};
+  if (!hay) tipo = "ofi";
+  $("que-partidos").hidden = !hay;
+  document.querySelectorAll("#que-partidos button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tipo === tipo)));
+  ranking("lista-goles", s.goleadores, "goles", "goles");
+  ranking("lista-mvp", s.mvps, "veces", "veces MVP");
+  ranking("lista-asist", s.asistidores, "asist", "asistencias");
+  $("bloque-notas").hidden = !(s.promedios || []).length;
+  ranking("lista-notas", s.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
+  historiaClub(s.historia);
+  $("que-cuenta").textContent = `Cuentan ${NOMBRE_TIPO[tipo]}. Las asistencias y las notas salen de las recs.`;
+}
+document.querySelectorAll("#que-partidos button").forEach((b) => b.addEventListener("click", () => {
+  try { localStorage.setItem("riverTipoStats", b.dataset.tipo); } catch (e) { /* sin almacenamiento: igual cambia */ }
+  estadisticas(club, b.dataset.tipo);
+}));
+
 /* ---------- historia del club ---------- */
 function golDeLaFecha(g) {
   if (!g || !g.autor) return;
@@ -779,9 +814,10 @@ function golDeLaFecha(g) {
 }
 
 function historiaClub(h) {
+  $("historia").hidden = !(h && h.pj);
+  $("tabla-ligas").hidden = true;
   if (!h || !h.pj) return;
-  $("historia").hidden = false;
-  $("historia-lead").textContent = `Desde el ${dia(h.desde)}: ${h.pj} ${h.pj === 1 ? "partido" : "partidos"} con resultado cargado (${h.ofis} oficiales, ${h.amistosos} amistosos).`;
+  $("historia-lead").textContent = `Desde el ${dia(h.desde)}: ${h.pj} ${h.pj === 1 ? "partido" : "partidos"} con resultado cargado${h.ofis && h.amistosos ? ` (${h.ofis} oficiales, ${h.amistosos} amistosos)` : ""}.`;
   const partido = (x) => `${x.gf}-${x.gc} vs ${x.rival || "rival"}`;
   const tarjetas = [];
   if (h.mayor_goleada) tarjetas.push([partido(h.mayor_goleada), `la goleada más grande${h.mayor_goleada.liga ? `, en ${h.mayor_goleada.liga}` : ""}`]);
@@ -902,14 +938,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   todos = d.resultados || [];
   resultados();
   if (location.hash.startsWith("#partido/")) abrirPartido(decodeURIComponent(location.hash.slice(9)));
-  ranking("lista-goles", d.goleadores, "goles", "goles");
-  ranking("lista-mvp", d.mvps, "veces", "veces MVP");
-  ranking("lista-asist", d.asistidores, "asist", "asistencias");
-  if ((d.promedios || []).length) {
-    $("bloque-notas").hidden = false;
-    ranking("lista-notas", d.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
-  }
-  historiaClub(d.historia);
+  estadisticas(d);
   golDeLaFecha(d.gol_fecha);
   discordDelClub(d);
   plantel(d.plantel);
