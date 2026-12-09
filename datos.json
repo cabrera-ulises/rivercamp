@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796793241,
+ "actualizado": 1796793301,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -110,6 +110,120 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580090244357824603",
+   "goles_detalle": [
+    {
+     "t": 77.1,
+     "river": false,
+     "autor": "nyyxx!!",
+     "asist": "AGUARO.",
+     "contra": false
+    },
+    {
+     "t": 108.9,
+     "river": true,
+     "autor": "magolindo",
+     "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "contra": false
+    },
+    {
+     "t": 182.5,
+     "river": false,
+     "autor": "AGUARO.",
+     "asist": "iaN",
+     "contra": false
+    },
+    {
+     "t": 235,
+     "river": false,
+     "autor": "nyyxx!!",
+     "asist": "iaN",
+     "contra": false
+    },
+    {
+     "t": 324.7,
+     "river": true,
+     "autor": "magolindo",
+     "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "contra": false
+    },
+    {
+     "t": 438.4,
+     "river": false,
+     "autor": "nyyxx!!",
+     "asist": "iaN",
+     "contra": false
+    },
+    {
+     "t": 533.6,
+     "river": false,
+     "autor": "magolindo",
+     "contra": true
+    },
+    {
+     "t": 556,
+     "river": false,
+     "autor": "AGUARO.",
+     "asist": "z'¿",
+     "contra": false
+    },
+    {
+     "t": 590.7,
+     "river": false,
+     "autor": "AGUARO.",
+     "asist": "z'¿",
+     "contra": false
+    },
+    {
+     "t": 610.8,
+     "river": true,
+     "autor": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "asist": "magolindo",
+     "contra": false
+    },
+    {
+     "t": 637.2,
+     "river": true,
+     "autor": "magolindo",
+     "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "contra": false
+    },
+    {
+     "t": 768.5,
+     "river": true,
+     "autor": "kendry...",
+     "asist": "magolindo",
+     "contra": false
+    },
+    {
+     "t": 792.9,
+     "river": true,
+     "autor": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580090244357824603.hbr2",
+   "ts": 1796781600,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": null,
+   "rival": "???",
+   "gf": 6,
+   "gc": 7,
+   "goleadores": [
+    "magolindo",
+    "magolindo",
+    "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "magolindo",
+    "kendry...",
+    "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊"
+   ],
+   "figura": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (8.6)",
+   "posesion": 44,
+   "rec": "https://replay.thehax.pl/447c8bd4-fb2f-4844-9b9f-42d840c43f2f",
+   "placa": "placas/1580090244357824603.png"
+  },
   {
    "id": "1580089894988947466",
    "goles_detalle": [
@@ -515,8 +629,8 @@
  ],
  "racha": [
   "P",
-  "P",
   "G",
+  "P",
   "P",
   "P"
  ],
@@ -702,14 +816,15 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 0,
     "asist": 0,
     "mvp": 0,
     "racha": [
+     "P",
      "P"
     ],
-    "ultimo": 1796778000
+    "ultimo": 1796781600
    }
   },
   {
@@ -792,17 +907,18 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 4,
-    "goles": 1,
+    "pj": 5,
+    "goles": 2,
     "asist": 1,
     "mvp": 0,
     "racha": [
      "P",
      "P",
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796778000
+    "ultimo": 1796781600
    }
   },
   {
@@ -815,16 +931,17 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 3,
+    "pj": 4,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
     "racha": [
      "G",
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796778000
+    "ultimo": 1796781600
    }
   },
   {
@@ -929,7 +1046,16 @@
    ],
    "cargo": null,
    "debutante": true,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796781600
+   }
   },
   {
    "nombre": "gaara",
@@ -1014,7 +1140,16 @@
    ],
    "cargo": null,
    "debutante": true,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 2,
+    "asist": 3,
+    "mvp": 1,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796781600
+   }
   }
  ],
  "ligas": [
@@ -1061,9 +1196,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 7,
+  "pj": 8,
   "ofis": 4,
-  "amistosos": 3,
+  "amistosos": 4,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -1072,11 +1207,11 @@
    "gc": 0
   },
   "mas_goles": {
-   "ts": 1796514852,
+   "ts": 1796781600,
    "rival": "???",
    "liga": null,
-   "gf": 5,
-   "gc": 6
+   "gf": 6,
+   "gc": 7
   },
   "invicto_mas_largo": 1,
   "ganando_mas_largo": 1,
