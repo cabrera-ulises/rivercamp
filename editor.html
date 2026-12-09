@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de recs · River Camp #5</title>
+<meta name="description" content="Recortá una rec de Haxball, marcá el 1T y el 2T y arreglá las recs de HaxOfi que se buguean.">
+<meta name="theme-color" content="#d1121c">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --papel:light-dark(#ffffff,#141414);--tinta:light-dark(#000000,#f4f4f4);--texto:light-dark(#2a2a2a,#d9d9d9);
+  --gris:light-dark(#6b6b6b,#a3a3a3);--linea:light-dark(#e6e6e6,#2e2e2e);--fondo2:light-dark(#f5f5f5,#1d1d1d);
+  --rojo:#d1121c;--rojo2:#9e0b13;--azul:#2f6fdb;--gana:light-dark(#0f7a3a,#4fd086)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--papel);color:var(--texto);font:17px/1.55 Barlow,system-ui,sans-serif}
+h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;color:var(--tinta);line-height:1;margin:0}
+h1{font-size:clamp(40px,6vw,64px);font-weight:800}
+h2{font-size:28px;font-weight:800;margin-bottom:10px}
+a{color:var(--rojo);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}
+.franja{padding:clamp(28px,4vw,48px) max(5vw,18px)}
+.ancho{max-width:1000px;margin:0 auto}
+.suave{background:var(--fondo2)}
+.gris{color:var(--gris)}
+header.franja{position:relative;overflow:hidden;padding-bottom:clamp(56px,7vw,80px)}
+header.franja::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-40px;height:70px;background:linear-gradient(var(--rojo),var(--rojo2));transform:skewY(-3deg)}
+header p{max-width:62ch;margin:10px 0 0}
+.volver{display:inline-block;margin-bottom:14px;font-weight:600;font-size:15px}
+.cargar{display:grid;gap:12px;justify-items:start}
+.boton{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--rojo);color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+.boton:hover{background:var(--rojo2)}
+.boton[disabled]{opacity:.45;cursor:not-allowed}
+.boton.sec{background:none;color:var(--tinta);border:1.5px solid var(--linea)}
+.boton.sec:hover{border-color:var(--rojo)}
+.soltar{width:100%;border:2px dashed var(--linea);border-radius:16px;padding:26px;text-align:center;background:var(--papel)}
+.soltar.encima{border-color:var(--rojo)}
+.aviso{border-left:6px solid var(--rojo);background:var(--papel);border-radius:10px;padding:12px 16px;margin:0 0 18px}
+.aviso.bien{border-left-color:var(--gana)}
+.error{color:var(--rojo);font-weight:600}
+/* la línea de tiempo: cada partido de la rec es un bloque de color, los goles son marcas arriba */
+.linea{position:relative;height:84px;margin:18px 0 6px;user-select:none}
+.pista{position:absolute;left:0;right:0;top:30px;height:34px;border-radius:8px;background:var(--linea);overflow:hidden}
+.seg{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:700 15px "Barlow Condensed",sans-serif;color:#fff;border-right:2px solid var(--papel);cursor:pointer}
+.fuera{position:absolute;top:0;bottom:0;background:color-mix(in srgb,var(--papel) 72%,transparent);pointer-events:none}
+.gol{position:absolute;top:8px;width:4px;height:18px;border-radius:2px;transform:translateX(-2px)}
+.gol.r{background:var(--rojo)}.gol.b{background:var(--azul)}
+.tope{position:absolute;top:24px;bottom:12px;width:4px;background:var(--tinta);transform:translateX(-2px);border-radius:2px}
+.escala{display:flex;justify-content:space-between;font-size:13px;color:var(--gris)}
+.recorte{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:16px}
+.recorte label{display:grid;gap:2px;font-weight:600}
+.recorte input[type=range]{width:100%;accent-color:var(--rojo)}
+.recorte output{font-variant-numeric:tabular-nums;color:var(--gris);font-weight:500}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--linea);vertical-align:middle}
+th{color:var(--gris);font-weight:600;font-size:14px}
+td .muestra{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:8px}
+td select{min-height:38px;border:1.5px solid var(--linea);border-radius:8px;background:var(--papel);padding:0 8px}
+td button{border:1.5px solid var(--linea);border-radius:999px;background:none;min-height:36px;padding:0 12px;cursor:pointer;font-size:15px}
+td button:hover{border-color:var(--rojo)}
+tr.afuera td{opacity:.45}
+.salida{display:grid;gap:14px;margin-top:8px}
+.tiempos{font:800 26px "Barlow Condensed",sans-serif;color:var(--tinta)}
+code{background:var(--fondo2);border:1px solid var(--linea);border-radius:6px;padding:1px 6px;font-size:15px}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+@media (max-width:640px){.recorte{grid-template-columns:1fr} .ocultar-chico{display:none}}
+</style>
+</head>
+<body>
+<header class="franja"><div class="ancho">
+  <a class="volver" href="./">← River Camp #5</a>
+  <h1>Editor de recs</h1>
+  <p>Recortá la rec para dejar solo el partido, marcá cuál es el 1T y cuál el 2T, y bajala lista para subir con
+    <code>/subir-rec</code>. Si es de una sala de HaxOfi que se bugueó, se arregla sola.</p>
+</div></header>
+
+<main>
+<section class="franja"><div class="ancho">
+  <div class="cargar" id="cargar">
+    <div class="soltar" id="soltar">
+      <p style="margin:0 0 12px">Arrastrá la rec acá o</p>
+      <label class="boton" for="archivo">Elegir la rec (.hbr2)</label>
+      <input type="file" id="archivo" accept=".hbr2,.hbr" hidden>
+    </div>
+    <p class="gris" id="estado" role="status">Todo se hace en tu navegador: la rec no se sube a ningún lado.</p>
+  </div>
+</div></section>
+
+<section class="franja suave" id="editor" hidden><div class="ancho">
+  <div id="avisos"></div>
+  <h2 id="titulo-rec">La rec</h2>
+  <p class="gris" id="resumen"></p>
+  <div class="linea" id="linea" aria-hidden="true"><div class="pista" id="pista"></div></div>
+  <div class="escala"><span>0:00</span><span id="largo"></span></div>
+  <div class="recorte">
+    <label>Empieza en <output id="ver-ini">0:00</output><input type="range" id="ini" min="0" value="0"></label>
+    <label>Termina en <output id="ver-fin"></output><input type="range" id="fin" min="0"></label>
+  </div>
+  <table>
+    <thead><tr><th scope="col">Partido</th><th scope="col">Desde</th><th scope="col" class="ocultar-chico">Reloj</th>
+      <th scope="col">Goles</th><th scope="col">Es el…</th><th scope="col"><span class="ocultar-chico">Recortar</span></th></tr></thead>
+    <tbody id="partidos"></tbody>
+  </table>
+  <p class="gris" style="font-size:15px;margin-top:10px">Los partidos están contados igual que los cuenta River Bot. «Reloj» es lo que marcó el reloj del partido; los goles son rojo-azul, con los colores de ese partido.</p>
+</div></section>
+
+<section class="franja" id="listo" hidden><div class="ancho">
+  <h2>Cómo queda</h2>
+  <div class="salida">
+    <p id="queda" style="margin:0"></p>
+    <div id="caja-tiempos" hidden>
+      <span class="gris">En <code>/subir-rec</code>, poné en <code>tiempos</code>:</span>
+      <div class="tiempos" id="tiempos"></div>
+    </div>
+    <div class="acciones">
+      <button class="boton" id="bajar" type="button">Bajar la rec editada</button>
+      <button class="boton sec" id="otra" type="button">Abrir otra rec</button>
+    </div>
+    <p class="gris" style="font-size:15px;margin:0">Después subila en Discord con <code>/subir-rec</code>: elegís el partido
+      (o el rival) y, si marcaste los tiempos, los ponés en <code>tiempos</code>. Si solo la arreglaste, la podés ver en
+      <a href="https://www.haxball.com/replay" target="_blank" rel="noopener">haxball.com/replay</a>.</p>
+  </div>
+</div></section>
+</main>
+
+<script src="editor/pako.min.js"></script>
+<script src="editor/hax-api.js"></script>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const FPS = 60;
+const COMPLETO = (6 * 60 + 45) * FPS; // como en tiempos.js del analizador: un tiempo completo dura 6:45 o más de reloj
+// sin rojos ni azules: esos son los de los goles
+const COLORES = ["#7a3fb8", "#0f8a7a", "#c26a00", "#55606e", "#b0306a", "#4f7d1f", "#8a5a3c", "#9a7b00"];
+const reloj = (f) => { const s = Math.max(0, Math.round(f / FPS)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+
+window.JSON5 = window.JSON5 || {parse: JSON.parse, stringify: JSON.stringify};
+let API = null;
+try { API = abcHaxballAPI(window); } catch (e) { console.error(e); }
+
+let rec = null; // {nombre, bytes, total, segmentos, raros, marcas}
+const elegido = new Map(); // índice de segmento -> "1T" | "2T" | "no"
+
+// Reproduce la rec a toda velocidad (como el analizador del bot) para ver dónde empieza y termina cada partido,
+// cuánto duró en el reloj y quién hizo los goles. Así los partidos quedan numerados igual que los cuenta el bot.
+const inmediato = (() => {
+  const canal = new MessageChannel(), cola = [];
+  canal.port1.onmessage = () => { const cb = cola.shift(); if (cb) cb(performance.now()); };
+  return (cb) => { cola.push(cb); canal.port2.postMessage(0); return cola.length; };
+})();
+
+function leer(bytes, avance) {
+  return new Promise((listo, fallo) => {
+    globalThis.__hxRaros = [];
+    const partidos = [];
+    let actual = null, terminado = false, lector, total = 0;
+    try { total = new DataView(bytes.buffer, bytes.byteOffset).getUint32(8); } catch (e) { /* sin total: sin progreso */ }
+    const cuadro = () => lector.getCurrentFrameNo();
+    const nuevo = () => { actual = {x: cuadro(), y: cuadro(), tiempo: 0, goles: [], marcador: [0, 0]}; };
+    const cerrar = () => {
+      if (actual && actual.tiempo > 1) partidos.push(actual);
+      actual = null;
+    };
+    try {
+      lector = API.Replay.read(bytes.slice(), {
+        onGameStart: () => { cerrar(); nuevo(); terminado = false; },
+        onGameStop: () => { cerrar(); terminado = false; },
+        onGameEnd: () => { cerrar(); terminado = true; },
+        onTeamGoal: (equipo) => { if (actual) actual.goles.push({f: cuadro(), lado: equipo === 1 ? "r" : "b"}); },
+        onGameTick: () => {
+          const gs = lector.gameState;
+          if (!gs) return;
+          if (!actual) { if (terminado) return; nuevo(); } // la rec empezó con el partido en juego
+          actual.tiempo = gs.timeElapsed;
+          actual.y = cuadro();
+          actual.marcador = [gs.redScore, gs.blueScore];
+          if (total && avance) avance(actual.y / total);
+        },
+      }, {requestAnimationFrame: inmediato, cancelAnimationFrame: () => {}});
+    } catch (e) { fallo(e); return; }
+    lector.onEnd = () => {
+      cerrar();
+      const raros = (globalThis.__hxRaros || []).length;
+      const fin = lector.maxFrameNo || total;
+      try { lector.destroy(); } catch (e) { /* ya está */ }
+      listo({total: fin, segmentos: partidos, raros});
+    };
+    lector.setSpeed(5000);
+  });
+}
+
+async function abrir(nombre, buffer) {
+  $("estado").classList.remove("error");
+  if (!API) { $("estado").textContent = "No se pudo cargar el lector de recs. Recargá la página."; return; }
+  const bytes = new Uint8Array(buffer);
+  if (bytes.length < 12 || String.fromCharCode(...bytes.slice(0, 4)) !== "HBR2") {
+    $("estado").textContent = "Eso no es una rec de Haxball (.hbr2).";
+    $("estado").classList.add("error");
+    return;
+  }
+  $("estado").textContent = "Leyendo la rec…";
+  await new Promise((r) => setTimeout(r, 30));
+  try {
+    const datos = await leer(bytes, (x) => { $("estado").textContent = `Leyendo la rec… ${Math.min(99, Math.round(100 * x))}%`; });
+    // dónde estaban los eventos raros de HaxOfi (para avisar)
+    globalThis.__hxRaros = [];
+    const todo = API.Replay.readAll(new Uint8Array(bytes));
+    datos.raros = todo.hW.filter((e) => e.__raro).map((e) => e.frameNo);
+    rec = {nombre, bytes, ...datos};
+  } catch (e) {
+    console.error(e);
+    $("estado").textContent = "No pude leer la rec: está dañada o es de una versión que no conozco.";
+    $("estado").classList.add("error");
+    return;
+  }
+  elegido.clear();
+  // lo que haría el bot solo: los dos primeros partidos largos son el 1T y el 2T (aproximado: acá se cuentan las pausas)
+  rec.segmentos.map((s, i) => [i, s]).filter(([, s]) => s.tiempo >= COMPLETO / FPS).slice(0, 2)
+    .forEach(([i], k) => elegido.set(i, k === 0 ? "1T" : "2T"));
+  $("ini").max = $("fin").max = rec.total;
+  $("ini").value = 0;
+  $("fin").value = rec.total;
+  $("estado").textContent = `Abriste ${nombre}.`;
+  $("editor").hidden = $("listo").hidden = false;
+  dibujar();
+  $("editor").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+}
+
+function rango() {
+  const a = +$("ini").value, b = +$("fin").value;
+  return a <= b ? [a, b] : [b, a];
+}
+
+function dibujar() {
+  const {total, segmentos, raros} = rec;
+  const marcas = segmentos.flatMap((s) => s.goles);
+  const pc = (f) => `${(100 * f / total).toFixed(3)}%`;
+  const [a, b] = rango();
+  $("titulo-rec").textContent = rec.nombre;
+  $("largo").textContent = reloj(total);
+  $("ver-ini").textContent = reloj(a);
+  $("ver-fin").textContent = reloj(b);
+  $("resumen").textContent = `Dura ${reloj(total)}, tiene ${segmentos.length} ${segmentos.length === 1 ? "partido" : "partidos"} y ${marcas.length} ${marcas.length === 1 ? "gol" : "goles"}.`;
+  $("avisos").innerHTML = raros.length
+    ? `<p class="aviso bien">🔧 Esta rec tenía el bug de las salas de HaxOfi (en ${raros.map(reloj).join(", ")}): desde ahí la pelota se quedaba y los jugadores se iban a cualquier lado. Al bajarla, ya va arreglada.</p>`
+    : "";
+  $("pista").innerHTML =
+    segmentos.map(({x, y}, i) => `<div class="seg" data-i="${i}" title="Partido ${i + 1}" style="left:${pc(x)};width:${pc(y - x)};background:${COLORES[i % COLORES.length]}">${(y - x) / total > 0.04 ? i + 1 : ""}</div>`).join("") +
+    `<div class="fuera" style="left:0;width:${pc(a)}"></div><div class="fuera" style="left:${pc(b)};right:0"></div>`;
+  $("linea").querySelectorAll(".gol,.tope").forEach((n) => n.remove());
+  $("linea").insertAdjacentHTML("beforeend", marcas.map((m) => `<div class="gol ${m.lado}" style="left:${pc(m.f)}"></div>`).join("") +
+    `<div class="tope" style="left:${pc(a)}"></div><div class="tope" style="left:${pc(b)}"></div>`);
+  $("pista").querySelectorAll(".seg").forEach((s) => s.addEventListener("click", () => recortarA(+s.dataset.i)));
+
+  $("partidos").innerHTML = segmentos.map(({x, y, tiempo, marcador}, i) => {
+    const [rojo, azul] = marcador;
+    const adentro = y > a && x < b;
+    const v = elegido.get(i) || "";
+    return `<tr class="${adentro ? "" : "afuera"}"><td><span class="muestra" style="background:${COLORES[i % COLORES.length]}"></span>${i + 1}</td>
+      <td>${reloj(x)}</td><td class="ocultar-chico">${reloj(tiempo * FPS)}</td><td>${rojo}-${azul}</td>
+      <td><select data-i="${i}" aria-label="Qué es el partido ${i + 1}" ${adentro ? "" : "disabled"}>
+        <option value="" ${v === "" ? "selected" : ""}>—</option><option value="1T" ${v === "1T" ? "selected" : ""}>1T</option>
+        <option value="2T" ${v === "2T" ? "selected" : ""}>2T</option></select></td>
+      <td><button type="button" data-solo="${i}">Solo este</button></td></tr>`;
+  }).join("") || `<tr><td colspan="6" class="gris">La rec no tiene ningún partido (nadie le dio a empezar).</td></tr>`;
+  $("partidos").querySelectorAll("select").forEach((s) => s.addEventListener("change", () => {
+    if (s.value) elegido.set(+s.dataset.i, s.value); else elegido.delete(+s.dataset.i);
+    resultado();
+  }));
+  $("partidos").querySelectorAll("[data-solo]").forEach((btn) => btn.addEventListener("click", () => recortarA(+btn.dataset.solo)));
+  resultado();
+}
+
+function recortarA(i) {
+  const {x, y} = rec.segmentos[i];
+  $("ini").value = Math.max(0, x - 2 * FPS);
+  $("fin").value = Math.min(rec.total, y + 2 * FPS);
+  dibujar();
+}
+
+// los partidos que quedan después de recortar, numerados como los va a contar el analizador
+function quedan() {
+  const [a, b] = rango();
+  return rec.segmentos.map((s, i) => ({i, x: Math.max(s.x, a), y: Math.min(s.y, b)})).filter((s) => s.y - s.x > FPS);
+}
+
+function resultado() {
+  const [a, b] = rango();
+  const lista = quedan();
+  const recortada = a > 0 || b < rec.total;
+  const partes = [];
+  partes.push(recortada ? `Queda de ${reloj(a)} a ${reloj(b)} (${reloj(b - a)}), con ${lista.length} ${lista.length === 1 ? "partido" : "partidos"}.`
+                        : `La rec queda entera, con ${lista.length} ${lista.length === 1 ? "partido" : "partidos"}.`);
+  const de = (t) => lista.map((s, n) => elegido.get(s.i) === t ? n + 1 : null).filter(Boolean).join("+");
+  const t1 = de("1T"), t2 = de("2T");
+  if (t1 && t2) {
+    $("tiempos").textContent = `${t1},${t2}`;
+    $("caja-tiempos").hidden = false;
+    partes.push(`El 1T es el partido ${t1.replace("+", " y ")} y el 2T el ${t2.replace("+", " y ")} de la rec editada.`);
+  } else {
+    $("caja-tiempos").hidden = true;
+    partes.push(t1 || t2 ? "Marcá el 1T y el 2T (los dos) para decírselo al bot; si no, decide solo."
+                         : "No marcaste tiempos: el bot decide solo cuál es el 1T y cuál el 2T.");
+  }
+  if (!recortada && !rec.raros.length) partes.push("No cambiaste nada: si la bajás, es la misma rec.");
+  $("queda").textContent = partes.join(" ");
+}
+
+function bajar() {
+  const [a, b] = rango();
+  try {
+    globalThis.__hxRaros = [];
+    const r = API.Replay.readAll(new Uint8Array(rec.bytes));
+    r.hW = r.hW.filter((e) => !e.__raro); // el evento raro de HaxOfi no va
+    if (a > 0 || b < rec.total) API.Replay.trim(r, {beginFrameNo: a, endFrameNo: b});
+    const salida = API.Replay.writeAll(r);
+    const url = URL.createObjectURL(new Blob([salida], {type: "application/octet-stream"}));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = rec.nombre.replace(/\.hbr2?$/i, "") + "-editada.hbr2";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+  } catch (e) {
+    console.error(e);
+    alert("No pude armar la rec editada: " + (e.message || e));
+  }
+}
+
+$("ini").addEventListener("input", dibujar);
+$("fin").addEventListener("input", dibujar);
+$("bajar").addEventListener("click", bajar);
+$("otra").addEventListener("click", () => { $("archivo").value = ""; $("archivo").click(); });
+$("archivo").addEventListener("change", async () => {
+  const f = $("archivo").files[0];
+  if (f) abrir(f.name, await f.arrayBuffer());
+});
+const zona = $("soltar");
+zona.addEventListener("dragover", (e) => { e.preventDefault(); zona.classList.add("encima"); });
+zona.addEventListener("dragleave", () => zona.classList.remove("encima"));
+zona.addEventListener("drop", async (e) => {
+  e.preventDefault();
+  zona.classList.remove("encima");
+  const f = e.dataTransfer.files[0];
+  if (f) abrir(f.name, await f.arrayBuffer());
+});
+
+// desde la página de un partido: editor.html?rec=recs/123.hbr2
+const desde = new URLSearchParams(location.search).get("rec");
+if (desde && /^recs\/[\w-]+\.hbr2$/.test(desde)) {
+  $("estado").textContent = "Bajando la rec del partido…";
+  fetch(desde).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+    .then((b) => abrir(desde.split("/").pop(), b))
+    .catch(() => { $("estado").textContent = "No pude bajar la rec de ese partido. Elegila a mano."; });
+}
+</script>
+</body>
+</html>

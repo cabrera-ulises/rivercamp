@@ -762,7 +762,8 @@ function abrirPartido(id) {
     ${r.figura ? `<p style="margin-top:10px">MVP: <b>${esc(r.figura)}</b></p>` : ""}
     <div class="acciones">
       ${r.rec_pagina ? `<a href="visor/?rec=${encodeURIComponent(r.rec_pagina.split("/").pop())}" target="_blank" rel="noopener">Ver la rec entera</a>
-        <a class="sec" href="${esc(r.rec_pagina)}" download>Bajar la rec</a>` : ""}
+        <a class="sec" href="${esc(r.rec_pagina)}" download>Bajar la rec</a>
+        <a class="sec" href="editor.html?rec=${encodeURIComponent(r.rec_pagina)}">Editar la rec</a>` : ""}
       <button type="button" id="compartir-partido">Compartir</button><button type="button" id="cerrar-partido">Cerrar</button></div>
     ${r.rec_pagina ? `<p style="font-size:13px;margin-top:10px">La rec se ve con el visor de <a href="https://github.com/haxball-replay-analyzer/haxball-replay-analyzer.github.io" target="_blank" rel="noopener">Haxball Replay Analyzer</a> (código abierto), con el chat de la sala.</p>` : ""}`;
   $("cerrar-partido").onclick = () => $("partido").close();
