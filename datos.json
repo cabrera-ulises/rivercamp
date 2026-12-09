@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796854569,
+ "actualizado": 1796855792,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -17,6 +17,644 @@
   "pp": 2,
   "gf": 13,
   "gc": 9
+ },
+ "goleadores": [
+  {
+   "nombre": "presidentesmuertos",
+   "goles": 2
+  },
+  {
+   "nombre": "flam🧉",
+   "goles": 2
+  },
+  {
+   "nombre": "Riquelme (Malo)",
+   "goles": 1
+  },
+  {
+   "nombre": "gabi",
+   "goles": 1
+  },
+  {
+   "nombre": "arambarri",
+   "goles": 1
+  },
+  {
+   "nombre": "𝒮𝒶𝓁𝓋𝒶.",
+   "goles": 1
+  },
+  {
+   "nombre": "#CAT Presidentesmuertos",
+   "goles": 1
+  },
+  {
+   "nombre": "殿Renato🖤",
+   "goles": 1
+  }
+ ],
+ "asistidores": [
+  {
+   "nombre": "arambarri",
+   "asist": 4
+  },
+  {
+   "nombre": "Santiago Montiel(Eze_)",
+   "asist": 2
+  },
+  {
+   "nombre": "kendry...",
+   "asist": 1
+  },
+  {
+   "nombre": "ns",
+   "asist": 1
+  },
+  {
+   "nombre": "presidentesmuertos",
+   "asist": 1
+  },
+  {
+   "nombre": "殿Renato🖤",
+   "asist": 1
+  }
+ ],
+ "promedios": [
+  {
+   "nombre": "arambarri",
+   "nota": 6.6,
+   "pj": 4
+  },
+  {
+   "nombre": "romualdo",
+   "nota": 6.5,
+   "pj": 4
+  },
+  {
+   "nombre": "flam🧉",
+   "nota": 6.3,
+   "pj": 3
+  }
+ ],
+ "mvps": [
+  {
+   "nombre": "arambarri",
+   "veces": 1
+  },
+  {
+   "nombre": "presidentesmuertos",
+   "veces": 1
+  },
+  {
+   "nombre": "romualdo",
+   "veces": 1
+  },
+  {
+   "nombre": "Santiago Montiel(Eze_)",
+   "veces": 1
+  }
+ ],
+ "por_tipo": {
+  "ofi": {
+   "record": {
+    "pj": 4,
+    "pg": 2,
+    "pe": 0,
+    "pp": 2,
+    "gf": 13,
+    "gc": 9
+   },
+   "goleadores": [
+    {
+     "nombre": "presidentesmuertos",
+     "goles": 2
+    },
+    {
+     "nombre": "flam🧉",
+     "goles": 2
+    },
+    {
+     "nombre": "Riquelme (Malo)",
+     "goles": 1
+    },
+    {
+     "nombre": "gabi",
+     "goles": 1
+    },
+    {
+     "nombre": "arambarri",
+     "goles": 1
+    },
+    {
+     "nombre": "𝒮𝒶𝓁𝓋𝒶.",
+     "goles": 1
+    },
+    {
+     "nombre": "#CAT Presidentesmuertos",
+     "goles": 1
+    },
+    {
+     "nombre": "殿Renato🖤",
+     "goles": 1
+    }
+   ],
+   "asistidores": [
+    {
+     "nombre": "arambarri",
+     "asist": 4
+    },
+    {
+     "nombre": "Santiago Montiel(Eze_)",
+     "asist": 2
+    },
+    {
+     "nombre": "kendry...",
+     "asist": 1
+    },
+    {
+     "nombre": "ns",
+     "asist": 1
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "asist": 1
+    },
+    {
+     "nombre": "殿Renato🖤",
+     "asist": 1
+    }
+   ],
+   "promedios": [
+    {
+     "nombre": "arambarri",
+     "nota": 6.6,
+     "pj": 4
+    },
+    {
+     "nombre": "romualdo",
+     "nota": 6.5,
+     "pj": 4
+    },
+    {
+     "nombre": "flam🧉",
+     "nota": 6.3,
+     "pj": 3
+    }
+   ],
+   "mvps": [
+    {
+     "nombre": "arambarri",
+     "veces": 1
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "veces": 1
+    },
+    {
+     "nombre": "romualdo",
+     "veces": 1
+    },
+    {
+     "nombre": "Santiago Montiel(Eze_)",
+     "veces": 1
+    }
+   ],
+   "historia": {
+    "desde": 1796344200,
+    "pj": 4,
+    "ofis": 4,
+    "amistosos": 0,
+    "mayor_goleada": {
+     "ts": 1796603400,
+     "rival": "Porongoles FC B",
+     "liga": "LFH",
+     "gf": 5,
+     "gc": 0
+    },
+    "mas_goles": {
+     "ts": 1796344200,
+     "rival": "Potrero reserva",
+     "liga": "LFH",
+     "gf": 4,
+     "gc": 3
+    },
+    "invicto_mas_largo": 1,
+    "ganando_mas_largo": 1,
+    "goleador": {
+     "nombre": "flam🧉",
+     "cantidad": 2
+    },
+    "asistidor": {
+     "nombre": "arambarri",
+     "cantidad": 4
+    },
+    "mvp": {
+     "nombre": "Santiago Montiel(Eze_)",
+     "cantidad": 1
+    },
+    "mas_partidos": {
+     "nombre": "romualdo",
+     "cantidad": 4
+    },
+    "por_liga": [
+     {
+      "liga": "LFH",
+      "pj": 2,
+      "pg": 2,
+      "pe": 0,
+      "pp": 0,
+      "gf": 9,
+      "gc": 3
+     },
+     {
+      "liga": "LIHAX",
+      "pj": 2,
+      "pg": 0,
+      "pe": 0,
+      "pp": 2,
+      "gf": 4,
+      "gc": 6
+     }
+    ]
+   }
+  },
+  "amistoso": {
+   "record": {
+    "pj": 6,
+    "pg": 1,
+    "pe": 0,
+    "pp": 5,
+    "gf": 14,
+    "gc": 20
+   },
+   "goleadores": [
+    {
+     "nombre": "magolindo",
+     "goles": 4
+    },
+    {
+     "nombre": "gabi",
+     "goles": 4
+    },
+    {
+     "nombre": "kendry...",
+     "goles": 3
+    },
+    {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "goles": 2
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "goles": 1
+    }
+   ],
+   "asistidores": [
+    {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "asist": 5
+    },
+    {
+     "nombre": "magolindo",
+     "asist": 2
+    },
+    {
+     "nombre": "arambarri",
+     "asist": 2
+    },
+    {
+     "nombre": "Mateee_",
+     "asist": 1
+    },
+    {
+     "nombre": "gabi",
+     "asist": 1
+    },
+    {
+     "nombre": "Olveiraa 1993",
+     "asist": 1
+    },
+    {
+     "nombre": "FacuCARP",
+     "asist": 1
+    }
+   ],
+   "promedios": [
+    {
+     "nombre": "magolindo",
+     "nota": 6.8,
+     "pj": 3
+    },
+    {
+     "nombre": "kendry...",
+     "nota": 6.1,
+     "pj": 6
+    },
+    {
+     "nombre": "arambarri",
+     "nota": 6.0,
+     "pj": 5
+    },
+    {
+     "nombre": "ns",
+     "nota": 5.9,
+     "pj": 3
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "nota": 5.9,
+     "pj": 3
+    }
+   ],
+   "mvps": [
+    {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "veces": 2
+    },
+    {
+     "nombre": "kendry...",
+     "veces": 1
+    },
+    {
+     "nombre": "Riquelme (malo)",
+     "veces": 1
+    },
+    {
+     "nombre": "gabi",
+     "veces": 1
+    },
+    {
+     "nombre": "arambarri",
+     "veces": 1
+    }
+   ],
+   "historia": {
+    "desde": 1796508813,
+    "pj": 6,
+    "ofis": 0,
+    "amistosos": 6,
+    "mayor_goleada": {
+     "ts": 1796841000,
+     "rival": "Independiente",
+     "liga": null,
+     "gf": 2,
+     "gc": 1
+    },
+    "mas_goles": {
+     "ts": 1796781600,
+     "rival": "???",
+     "liga": null,
+     "gf": 6,
+     "gc": 7
+    },
+    "invicto_mas_largo": 1,
+    "ganando_mas_largo": 1,
+    "goleador": {
+     "nombre": "gabi",
+     "cantidad": 4
+    },
+    "asistidor": {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "cantidad": 5
+    },
+    "mvp": {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "cantidad": 2
+    },
+    "mas_partidos": {
+     "nombre": "kendry...",
+     "cantidad": 6
+    },
+    "por_liga": []
+   }
+  },
+  "todos": {
+   "record": {
+    "pj": 10,
+    "pg": 3,
+    "pe": 0,
+    "pp": 7,
+    "gf": 27,
+    "gc": 29
+   },
+   "goleadores": [
+    {
+     "nombre": "gabi",
+     "goles": 5
+    },
+    {
+     "nombre": "magolindo",
+     "goles": 4
+    },
+    {
+     "nombre": "kendry...",
+     "goles": 3
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "goles": 3
+    },
+    {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "goles": 2
+    },
+    {
+     "nombre": "flam🧉",
+     "goles": 2
+    },
+    {
+     "nombre": "Riquelme (Malo)",
+     "goles": 1
+    },
+    {
+     "nombre": "arambarri",
+     "goles": 1
+    },
+    {
+     "nombre": "𝒮𝒶𝓁𝓋𝒶.",
+     "goles": 1
+    },
+    {
+     "nombre": "#CAT Presidentesmuertos",
+     "goles": 1
+    }
+   ],
+   "asistidores": [
+    {
+     "nombre": "arambarri",
+     "asist": 6
+    },
+    {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "asist": 5
+    },
+    {
+     "nombre": "magolindo",
+     "asist": 2
+    },
+    {
+     "nombre": "Santiago Montiel(Eze_)",
+     "asist": 2
+    },
+    {
+     "nombre": "Mateee_",
+     "asist": 1
+    },
+    {
+     "nombre": "kendry...",
+     "asist": 1
+    },
+    {
+     "nombre": "ns",
+     "asist": 1
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "asist": 1
+    },
+    {
+     "nombre": "gabi",
+     "asist": 1
+    },
+    {
+     "nombre": "Olveiraa 1993",
+     "asist": 1
+    }
+   ],
+   "promedios": [
+    {
+     "nombre": "gabi",
+     "nota": 7.0,
+     "pj": 3
+    },
+    {
+     "nombre": "magolindo",
+     "nota": 6.8,
+     "pj": 3
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "nota": 6.5,
+     "pj": 4
+    },
+    {
+     "nombre": "romualdo",
+     "nota": 6.5,
+     "pj": 4
+    },
+    {
+     "nombre": "arambarri",
+     "nota": 6.3,
+     "pj": 9
+    },
+    {
+     "nombre": "flam🧉",
+     "nota": 6.3,
+     "pj": 3
+    },
+    {
+     "nombre": "ns",
+     "nota": 6.2,
+     "pj": 5
+    },
+    {
+     "nombre": "kendry...",
+     "nota": 6.1,
+     "pj": 7
+    }
+   ],
+   "mvps": [
+    {
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "veces": 2
+    },
+    {
+     "nombre": "arambarri",
+     "veces": 2
+    },
+    {
+     "nombre": "kendry...",
+     "veces": 1
+    },
+    {
+     "nombre": "Riquelme (malo)",
+     "veces": 1
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "veces": 1
+    },
+    {
+     "nombre": "gabi",
+     "veces": 1
+    },
+    {
+     "nombre": "romualdo",
+     "veces": 1
+    },
+    {
+     "nombre": "Santiago Montiel(Eze_)",
+     "veces": 1
+    }
+   ],
+   "historia": {
+    "desde": 1796344200,
+    "pj": 10,
+    "ofis": 4,
+    "amistosos": 6,
+    "mayor_goleada": {
+     "ts": 1796603400,
+     "rival": "Porongoles FC B",
+     "liga": "LFH",
+     "gf": 5,
+     "gc": 0
+    },
+    "mas_goles": {
+     "ts": 1796781600,
+     "rival": "???",
+     "liga": null,
+     "gf": 6,
+     "gc": 7
+    },
+    "invicto_mas_largo": 1,
+    "ganando_mas_largo": 1,
+    "goleador": {
+     "nombre": "gabi",
+     "cantidad": 5
+    },
+    "asistidor": {
+     "nombre": "arambarri",
+     "cantidad": 6
+    },
+    "mvp": {
+     "nombre": "arambarri",
+     "cantidad": 2
+    },
+    "mas_partidos": {
+     "nombre": "arambarri",
+     "cantidad": 9
+    },
+    "por_liga": [
+     {
+      "liga": "LFH",
+      "pj": 2,
+      "pg": 2,
+      "pe": 0,
+      "pp": 0,
+      "gf": 9,
+      "gc": 3
+     },
+     {
+      "liga": "LIHAX",
+      "pj": 2,
+      "pg": 0,
+      "pe": 0,
+      "pp": 2,
+      "gf": 4,
+      "gc": 6
+     }
+    ]
+   }
+  }
  },
  "proximos": [
   {
@@ -716,101 +1354,6 @@
   "G",
   "P"
  ],
- "goleadores": [
-  {
-   "nombre": "presidentesmuertos",
-   "goles": 2
-  },
-  {
-   "nombre": "flam🧉",
-   "goles": 2
-  },
-  {
-   "nombre": "Riquelme (Malo)",
-   "goles": 1
-  },
-  {
-   "nombre": "gabi",
-   "goles": 1
-  },
-  {
-   "nombre": "arambarri",
-   "goles": 1
-  },
-  {
-   "nombre": "𝒮𝒶𝓁𝓋𝒶.",
-   "goles": 1
-  },
-  {
-   "nombre": "#CAT Presidentesmuertos",
-   "goles": 1
-  },
-  {
-   "nombre": "殿Renato🖤",
-   "goles": 1
-  }
- ],
- "asistidores": [
-  {
-   "nombre": "arambarri",
-   "asist": 4
-  },
-  {
-   "nombre": "Santiago Montiel(Eze_)",
-   "asist": 2
-  },
-  {
-   "nombre": "kendry...",
-   "asist": 1
-  },
-  {
-   "nombre": "ns",
-   "asist": 1
-  },
-  {
-   "nombre": "presidentesmuertos",
-   "asist": 1
-  },
-  {
-   "nombre": "殿Renato🖤",
-   "asist": 1
-  }
- ],
- "promedios": [
-  {
-   "nombre": "arambarri",
-   "nota": 6.6,
-   "pj": 4
-  },
-  {
-   "nombre": "romualdo",
-   "nota": 6.5,
-   "pj": 4
-  },
-  {
-   "nombre": "flam🧉",
-   "nota": 6.3,
-   "pj": 3
-  }
- ],
- "mvps": [
-  {
-   "nombre": "arambarri",
-   "veces": 1
-  },
-  {
-   "nombre": "presidentesmuertos",
-   "veces": 1
-  },
-  {
-   "nombre": "romualdo",
-   "veces": 1
-  },
-  {
-   "nombre": "Santiago Montiel(Eze_)",
-   "veces": 1
-  }
- ],
  "plantel": [
   {
    "nombre": "arambarri",
@@ -825,6 +1368,7 @@
    ],
    "cargo": "Capitan",
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 9,
     "goles": 1,
@@ -853,6 +1397,7 @@
    ],
    "cargo": "Sub-Capitan",
    "debutante": false,
+   "reserva": true,
    "stats": {
     "pj": 2,
     "goles": 0,
@@ -874,6 +1419,7 @@
    ],
    "cargo": "Sub-Capitan",
    "debutante": false,
+   "reserva": true,
    "stats": null
   },
   {
@@ -887,6 +1433,7 @@
    ],
    "cargo": "Sub-Capitan",
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -897,6 +1444,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 2,
     "goles": 0,
@@ -919,6 +1467,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -932,6 +1481,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -943,6 +1493,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -955,6 +1506,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 3,
     "goles": 5,
@@ -978,6 +1530,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -988,6 +1541,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 7,
     "goles": 3,
@@ -1012,6 +1566,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 5,
     "goles": 0,
@@ -1036,6 +1591,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 1,
     "goles": 0,
@@ -1055,6 +1611,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 5,
     "goles": 4,
@@ -1082,6 +1639,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1093,6 +1651,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1108,6 +1667,7 @@
    ],
    "cargo": null,
    "debutante": false,
+   "reserva": false,
    "stats": {
     "pj": 2,
     "goles": 0,
@@ -1131,6 +1691,7 @@
    ],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": {
     "pj": 1,
     "goles": 0,
@@ -1152,6 +1713,7 @@
    ],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1162,6 +1724,7 @@
    ],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1176,6 +1739,7 @@
    ],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1186,6 +1750,7 @@
    ],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1194,6 +1759,7 @@
    "posiciones": [],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1202,6 +1768,7 @@
    "posiciones": [],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1210,6 +1777,7 @@
    "posiciones": [],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -1225,6 +1793,7 @@
    ],
    "cargo": null,
    "debutante": true,
+   "reserva": false,
    "stats": {
     "pj": 2,
     "goles": 2,
@@ -1245,7 +1814,8 @@
    "modos": [
     "x7"
    ],
-   "link": "https://discord.gg/ekC8JuWMPV"
+   "link": "https://discord.gg/ekC8JuWMPV",
+   "equipo": "primera"
   },
   {
    "nombre": "LST",
@@ -1253,7 +1823,8 @@
    "modos": [
     "x5"
    ],
-   "link": "https://discord.gg/wmP7aXAEdK"
+   "link": "https://discord.gg/wmP7aXAEdK",
+   "equipo": "primera"
   },
   {
    "nombre": "AHPL",
@@ -1261,7 +1832,8 @@
    "modos": [
     "x7"
    ],
-   "link": "https://discord.gg/YGAQAgufPZ"
+   "link": "https://discord.gg/YGAQAgufPZ",
+   "equipo": "primera"
   },
   {
    "nombre": "LFH",
@@ -1269,7 +1841,8 @@
    "modos": [
     "x5"
    ],
-   "link": "https://discord.gg/FVEGBfpt5T"
+   "link": "https://discord.gg/FVEGBfpt5T",
+   "equipo": "primera"
   },
   {
    "nombre": "Haxmebol FUT 5",
@@ -1277,7 +1850,8 @@
    "modos": [
     "x5"
    ],
-   "link": "https://discord.gg/6MuRnxR6Nz"
+   "link": "https://discord.gg/6MuRnxR6Nz",
+   "equipo": "primera"
   }
  ],
  "historia": {
