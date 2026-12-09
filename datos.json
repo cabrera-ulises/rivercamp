@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796777687,
+ "actualizado": 1796777987,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 42,
+  "miembros": 43,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -929,6 +929,14 @@
   {
    "nombre": "pry",
    "avatar": "https://cdn.discordapp.com/embed/avatars/1.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "stats": null
+  },
+  {
+   "nombre": "sl394",
+   "avatar": "https://cdn.discordapp.com/avatars/1071294426527318126/9c404b74b254a5582971dc4a60a9b42d.png?size=128",
    "posiciones": [],
    "cargo": null,
    "debutante": true,
