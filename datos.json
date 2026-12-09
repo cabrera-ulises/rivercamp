@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796793061,
+ "actualizado": 1796793241,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -11,12 +11,12 @@
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 3,
+  "pj": 4,
   "pg": 2,
   "pe": 0,
-  "pp": 1,
-  "gf": 11,
-  "gc": 6
+  "pp": 2,
+  "gf": 13,
+  "gc": 9
  },
  "proximos": [
   {
@@ -110,6 +110,62 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580089894988947466",
+   "goles_detalle": [
+    {
+     "t": 326.2,
+     "river": true,
+     "autor": "Riquelme (Malo)",
+     "asist": "kendry...",
+     "contra": false
+    },
+    {
+     "t": 502.2,
+     "river": true,
+     "autor": "gabi",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 960.6,
+     "river": false,
+     "autor": "edwuin",
+     "asist": "L. Blanco³",
+     "contra": false
+    },
+    {
+     "t": 1097.2,
+     "river": false,
+     "autor": "Buzzinho",
+     "asist": "1bauzz",
+     "contra": false
+    },
+    {
+     "t": 1193.6,
+     "river": false,
+     "autor": "edwuin",
+     "asist": "Buzzinho",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580089894988947466.hbr2",
+   "ts": 1796778000,
+   "tipo": "ofi",
+   "liga": "LIHAX",
+   "modo": "x7",
+   "rival": "EDLP",
+   "gf": 2,
+   "gc": 3,
+   "goleadores": [
+    "Riquelme (Malo)",
+    "gabi"
+   ],
+   "figura": "arambarri (6.7)",
+   "posesion": 52,
+   "rec": "https://replay.thehax.pl/6ddb497d-9ac3-42ea-8b92-f2c4f8ceb5da",
+   "placa": "placas/1580089894988947466.png"
+  },
   {
    "id": "1579348207274696734",
    "goles_detalle": [
@@ -460,8 +516,8 @@
  "racha": [
   "P",
   "P",
-  "P",
   "G",
+  "P",
   "P"
  ],
  "goleadores": [
@@ -472,6 +528,14 @@
   {
    "nombre": "flam🧉",
    "goles": 2
+  },
+  {
+   "nombre": "Riquelme (Malo)",
+   "goles": 1
+  },
+  {
+   "nombre": "gabi",
+   "goles": 1
   },
   {
    "nombre": "arambarri",
@@ -493,11 +557,15 @@
  "asistidores": [
   {
    "nombre": "arambarri",
-   "asist": 3
+   "asist": 4
   },
   {
    "nombre": "Santiago Montiel(Eze_)",
    "asist": 2
+  },
+  {
+   "nombre": "kendry...",
+   "asist": 1
   },
   {
    "nombre": "ns",
@@ -514,14 +582,14 @@
  ],
  "promedios": [
   {
-   "nombre": "romualdo",
-   "nota": 6.7,
-   "pj": 3
+   "nombre": "arambarri",
+   "nota": 6.6,
+   "pj": 4
   },
   {
-   "nombre": "arambarri",
+   "nombre": "romualdo",
    "nota": 6.5,
-   "pj": 3
+   "pj": 4
   },
   {
    "nombre": "flam🧉",
@@ -530,6 +598,10 @@
   }
  ],
  "mvps": [
+  {
+   "nombre": "arambarri",
+   "veces": 1
+  },
   {
    "nombre": "presidentesmuertos",
    "veces": 1
@@ -558,18 +630,18 @@
    "cargo": "Capitan",
    "debutante": false,
    "stats": {
-    "pj": 6,
+    "pj": 7,
     "goles": 1,
-    "asist": 5,
-    "mvp": 1,
+    "asist": 6,
+    "mvp": 2,
     "racha": [
      "P",
      "P",
-     "P",
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1796616347
+    "ultimo": 1796778000
    }
   },
   {
@@ -629,7 +701,16 @@
    ],
    "cargo": null,
    "debutante": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796778000
+   }
   },
   {
    "nombre": "el 5 que le gusta crear juego",
@@ -678,15 +759,16 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 2,
-    "goles": 4,
+    "pj": 3,
+    "goles": 5,
     "asist": 1,
     "mvp": 1,
     "racha": [
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796514852
+    "ultimo": 1796778000
    }
   },
   {
@@ -710,16 +792,17 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 3,
+    "pj": 4,
     "goles": 1,
-    "asist": 0,
+    "asist": 1,
     "mvp": 0,
     "racha": [
      "P",
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796616347
+    "ultimo": 1796778000
    }
   },
   {
@@ -732,15 +815,16 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 2,
+    "pj": 3,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
     "racha": [
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1796616347
+    "ultimo": 1796778000
    }
   },
   {
@@ -823,14 +907,15 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 0,
     "asist": 0,
     "mvp": 0,
     "racha": [
+     "P",
      "P"
     ],
-    "ultimo": 1796508813
+    "ultimo": 1796778000
    }
   },
   {
@@ -976,8 +1061,8 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 6,
-  "ofis": 3,
+  "pj": 7,
+  "ofis": 4,
   "amistosos": 3,
   "mayor_goleada": {
    "ts": 1796603400,
@@ -997,19 +1082,19 @@
   "ganando_mas_largo": 1,
   "goleador": {
    "nombre": "gabi",
-   "cantidad": 4
+   "cantidad": 5
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 5
+   "cantidad": 6
   },
   "mvp": {
-   "nombre": "Santiago Montiel(Eze_)",
-   "cantidad": 1
+   "nombre": "arambarri",
+   "cantidad": 2
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 6
+   "cantidad": 7
   },
   "por_liga": [
    {
@@ -1023,12 +1108,12 @@
    },
    {
     "liga": "LIHAX",
-    "pj": 1,
+    "pj": 2,
     "pg": 0,
     "pe": 0,
-    "pp": 1,
-    "gf": 2,
-    "gc": 3
+    "pp": 2,
+    "gf": 4,
+    "gc": 6
    }
   ]
  },
