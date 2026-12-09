@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796848028,
+ "actualizado": 1796848149,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -110,6 +110,47 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580320374753857628",
+   "goles_detalle": [
+    {
+     "t": 114.3,
+     "river": false,
+     "autor": "Santiago Montiel(Eze_)",
+     "asist": "drizzy",
+     "contra": false
+    },
+    {
+     "t": 353.8,
+     "river": true,
+     "autor": "kendry...",
+     "asist": "Mateee_",
+     "contra": false
+    },
+    {
+     "t": 598.2,
+     "river": false,
+     "autor": "drizzy",
+     "asist": "5 q",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580320374753857628.hbr2",
+   "ts": 1796842200,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": "x5",
+   "rival": "Independiente",
+   "gf": 1,
+   "gc": 2,
+   "goleadores": [
+    "kendry..."
+   ],
+   "figura": "kendry... (6.4)",
+   "posesion": 38,
+   "rec": "https://replay.thehax.pl/eca0ed2d-c62f-48b9-9d3b-f2b0a6f2c542",
+   "placa": "placas/1580320374753857628.png"
+  },
   {
    "id": "1580319684274946219",
    "goles_detalle": [
@@ -669,11 +710,11 @@
   }
  ],
  "racha": [
+  "P",
+  "P",
+  "P",
   "G",
-  "P",
-  "P",
-  "P",
-  "G"
+  "P"
  ],
  "goleadores": [
   {
@@ -785,18 +826,18 @@
    "cargo": "Capitan",
    "debutante": false,
    "stats": {
-    "pj": 8,
+    "pj": 9,
     "goles": 1,
     "asist": 6,
     "mvp": 2,
     "racha": [
-     "P",
      "G",
      "P",
      "P",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796841000
+    "ultimo": 1796842200
    }
   },
   {
@@ -948,18 +989,18 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 6,
-    "goles": 2,
+    "pj": 7,
+    "goles": 3,
     "asist": 1,
-    "mvp": 0,
+    "mvp": 1,
     "racha": [
      "P",
      "P",
      "P",
-     "P",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796841000
+    "ultimo": 1796842200
    }
   },
   {
@@ -972,7 +1013,7 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 4,
+    "pj": 5,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
@@ -980,9 +1021,10 @@
      "G",
      "P",
      "P",
+     "P",
      "P"
     ],
-    "ultimo": 1796781600
+    "ultimo": 1796842200
    }
   },
   {
@@ -1014,7 +1056,7 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 4,
+    "pj": 5,
     "goles": 4,
     "asist": 1,
     "mvp": 1,
@@ -1022,9 +1064,10 @@
      "G",
      "G",
      "P",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796841000
+    "ultimo": 1796842200
    }
   },
   {
@@ -1239,9 +1282,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 9,
+  "pj": 10,
   "ofis": 4,
-  "amistosos": 5,
+  "amistosos": 6,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -1272,7 +1315,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 8
+   "cantidad": 9
   },
   "por_liga": [
    {
