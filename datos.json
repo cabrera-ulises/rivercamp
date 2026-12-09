@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796847669,
+ "actualizado": 1796848028,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -110,6 +110,47 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580319684274946219",
+   "goles_detalle": [
+    {
+     "t": 431,
+     "river": true,
+     "autor": "presidentesmuertos",
+     "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "contra": false
+    },
+    {
+     "t": 1054.7,
+     "river": false,
+     "autor": "h. acuña",
+     "contra": true
+    },
+    {
+     "t": 1171.2,
+     "river": true,
+     "autor": "magolindo",
+     "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580319684274946219.hbr2",
+   "ts": 1796841000,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": "x7",
+   "rival": "Independiente",
+   "gf": 2,
+   "gc": 1,
+   "goleadores": [
+    "presidentesmuertos",
+    "magolindo"
+   ],
+   "figura": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (6.9)",
+   "posesion": 44,
+   "rec": null,
+   "placa": "placas/1580319684274946219.png"
+  },
   {
    "id": "1580090244357824603",
    "goles_detalle": [
@@ -628,11 +669,11 @@
   }
  ],
  "racha": [
-  "P",
   "G",
   "P",
   "P",
-  "P"
+  "P",
+  "G"
  ],
  "goleadores": [
   {
@@ -744,18 +785,18 @@
    "cargo": "Capitan",
    "debutante": false,
    "stats": {
-    "pj": 7,
+    "pj": 8,
     "goles": 1,
     "asist": 6,
     "mvp": 2,
     "racha": [
      "P",
-     "P",
      "G",
      "P",
-     "P"
+     "P",
+     "G"
     ],
-    "ultimo": 1796778000
+    "ultimo": 1796841000
    }
   },
   {
@@ -907,7 +948,7 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 5,
+    "pj": 6,
     "goles": 2,
     "asist": 1,
     "mvp": 0,
@@ -916,9 +957,9 @@
      "P",
      "P",
      "P",
-     "P"
+     "G"
     ],
-    "ultimo": 1796781600
+    "ultimo": 1796841000
    }
   },
   {
@@ -973,16 +1014,17 @@
    "cargo": null,
    "debutante": false,
    "stats": {
-    "pj": 3,
-    "goles": 3,
+    "pj": 4,
+    "goles": 4,
     "asist": 1,
     "mvp": 1,
     "racha": [
      "G",
      "G",
-     "P"
+     "P",
+     "G"
     ],
-    "ultimo": 1796616347
+    "ultimo": 1796841000
    }
   },
   {
@@ -1141,14 +1183,15 @@
    "cargo": null,
    "debutante": true,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 2,
-    "asist": 3,
-    "mvp": 1,
+    "asist": 5,
+    "mvp": 2,
     "racha": [
-     "P"
+     "P",
+     "G"
     ],
-    "ultimo": 1796781600
+    "ultimo": 1796841000
    }
   }
  ],
@@ -1196,9 +1239,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 8,
+  "pj": 9,
   "ofis": 4,
-  "amistosos": 4,
+  "amistosos": 5,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -1229,7 +1272,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 7
+   "cantidad": 8
   },
   "por_liga": [
    {
