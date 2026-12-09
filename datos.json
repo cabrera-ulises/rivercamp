@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796791787,
+ "actualizado": 1796791847,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -11,12 +11,12 @@
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 3,
+  "pj": 4,
   "pg": 2,
   "pe": 0,
-  "pp": 1,
-  "gf": 11,
-  "gc": 6
+  "pp": 2,
+  "gf": 13,
+  "gc": 9
  },
  "proximos": [
   {
@@ -151,10 +151,10 @@
    ],
    "rec_pagina": "recs/1580083915639754842.hbr2",
    "ts": 1796781600,
-   "tipo": "amistoso",
+   "tipo": "ofi",
    "liga": null,
    "modo": null,
-   "rival": "???",
+   "rival": "EDLP",
    "gf": 2,
    "gc": 3,
    "goleadores": [
@@ -530,6 +530,14 @@
    "goles": 2
   },
   {
+   "nombre": "Riquelme (Malo)",
+   "goles": 1
+  },
+  {
+   "nombre": "gabi",
+   "goles": 1
+  },
+  {
    "nombre": "arambarri",
    "goles": 1
   },
@@ -549,11 +557,15 @@
  "asistidores": [
   {
    "nombre": "arambarri",
-   "asist": 3
+   "asist": 4
   },
   {
    "nombre": "Santiago Montiel(Eze_)",
    "asist": 2
+  },
+  {
+   "nombre": "kendry...",
+   "asist": 1
   },
   {
    "nombre": "ns",
@@ -570,14 +582,14 @@
  ],
  "promedios": [
   {
-   "nombre": "romualdo",
-   "nota": 6.7,
-   "pj": 3
+   "nombre": "arambarri",
+   "nota": 6.6,
+   "pj": 4
   },
   {
-   "nombre": "arambarri",
+   "nombre": "romualdo",
    "nota": 6.5,
-   "pj": 3
+   "pj": 4
   },
   {
    "nombre": "flam🧉",
@@ -586,6 +598,10 @@
   }
  ],
  "mvps": [
+  {
+   "nombre": "arambarri",
+   "veces": 1
+  },
   {
    "nombre": "presidentesmuertos",
    "veces": 1
@@ -1046,8 +1062,8 @@
  "historia": {
   "desde": 1796344200,
   "pj": 7,
-  "ofis": 3,
-  "amistosos": 4,
+  "ofis": 4,
+  "amistosos": 3,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
