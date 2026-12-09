@@ -697,10 +697,13 @@ function plantel(lista) {
                    EXT: "Extremos", DC: "Delanteros"};
   const grupos = {};
   for (const j of lista) {
-    const pos = j.debutante ? "Debutantes" : [...(j.posiciones || [])].sort((a, b) => orden.indexOf(a) - orden.indexOf(b))[0] || "Sin posición";
+    const pos = j.reserva ? "Reserva" : j.debutante ? "Debutantes" : [...(j.posiciones || [])].sort((a, b) => orden.indexOf(a) - orden.indexOf(b))[0] || "Sin posición";
     (grupos[pos] = grupos[pos] || []).push(j);
   }
-  const claves = [...orden.filter((p) => grupos[p]), ...Object.keys(grupos).filter((p) => !orden.includes(p))];
+  // la reserva va al final, después de los debutantes y los que no eligieron posición
+  const fin = (p) => (p === "Reserva" ? 1 : 0);
+  const claves = [...orden.filter((p) => grupos[p]),
+                  ...Object.keys(grupos).filter((p) => !orden.includes(p)).sort((a, b) => fin(a) - fin(b))];
   $("lista-plantel").innerHTML = claves.map((p) => `<div class="linea-pos"><h3>${esc(nombres[p] || p)}</h3><div class="jugadores">
     ${grupos[p].map((j) => `<button type="button" class="jugador" data-jugador="${esc(slug(j.nombre))}" aria-haspopup="dialog"><img src="${esc(j.avatar)}" alt="" loading="lazy">
       <b>${esc(j.nombre)}</b>${j.cargo ? `<span class="cargo">${esc(j.cargo)}</span>` : ""}</button>`).join("")}</div></div>`).join("");
@@ -942,7 +945,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   golDeLaFecha(d.gol_fecha);
   discordDelClub(d);
   plantel(d.plantel);
-  $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}</b>
+  $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}${l.equipo === "reserva" ? " · Reserva" : ""}</b>
     <span>${esc((l.modos || []).join(" y ") || l.abreviacion || "")}</span>
     ${l.link ? `<br><a href="${esc(l.link)}" target="_blank" rel="noopener">Entrar al Discord de la liga</a>` : ""}</li>`).join("")
     || `<li><p class="vacio">Todavía no hay ligas cargadas.</p></li>`;
