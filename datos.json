@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796848809,
+ "actualizado": 1796851209,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -28,6 +28,14 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1580333004675481642",
+   "texto": "🏆 **Gol de la fecha:** ⚽ **arambarri** (asistencia de presidentesmuertos) vs Porongoles FC B · 94 km/h, de 29 m, 1% de chance · 10 votos. ¡Golazo!",
+   "ts": 1796851149,
+   "autor": "River Bot",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1580333004675481642"
+  },
   {
    "id": "1579671960403845131",
    "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :emoji_3: \n- 🇦🇷 2. @arambarri :emoji_3:\n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. \n- 🇦🇷 6. @presidentesmuertos \n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. \n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @tomi g \n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @tobías.ramirez\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️**",
@@ -99,14 +107,6 @@
    "autor": "FacuCARP",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579530839757295837"
-  },
-  {
-   "id": "1579482714682294273",
-   "texto": "# 📅 Semana de River · 07/12 al 13/12\n## Esta semana\nTodavía no hay partidos programados.\n\n## La semana pasada\n✅ 4-3 vs Potrero reserva (LFH)\n❌ 2-3 vs Belgrano (LIHAX)\n❌ 0-3 vs OLI\n❌ 5-6 vs ???\n✅ 5-0 vs Porongoles FC B (LFH)\n❌ 0-1 vs Rival\n**Balance:** ✅ 2 · 🤝 0 · ❌ 4\n**Goleadores:** gabi (4) · flam🧉 (2) · presidentesmuertos (2) · #CAT Presidentesmuertos · 殿Renato🖤 · 𝒮𝒶𝓁𝓋𝒶. · kendry... · arambarri\n**Mejor nota de la semana:** ⭐ gabi (8.8)\n**El tiro más fuerte:** 🚀 kendry..., a 109 km/h\n**El que m",
-   "ts": 1796648424,
-   "autor": "River Bot",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579482714682294273"
   }
  ],
  "resultados": [
@@ -1339,5 +1339,12 @@
   ]
  },
  "calendario": "partidos.ics",
- "gol_fecha": null
+ "gol_fecha": {
+  "autor": "arambarri",
+  "asist": "presidentesmuertos",
+  "rival": "Porongoles FC B",
+  "ts": 1796603400,
+  "kmh": 94,
+  "dist": 29
+ }
 }
