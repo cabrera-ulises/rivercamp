@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796777327,
+ "actualizado": 1796777687,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -875,7 +875,11 @@
   {
    "nombre": "gaara",
    "avatar": "https://cdn.discordapp.com/avatars/1355949017095213216/78dbd05a765adb1219cfbadc9cf8abd5.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "DFC",
+    "MCO",
+    "DC"
+   ],
    "cargo": null,
    "debutante": true,
    "stats": null
