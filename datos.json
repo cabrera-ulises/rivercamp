@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796763347,
+ "actualizado": 1796777327,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -44,9 +44,9 @@
  "noticias": [
   {
    "id": "1579671960403845131",
-   "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :emoji_3: \n- 🇦🇷 2. @Arambarri :emoji_3:\n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. @1bauzz \n- 🇦🇷 6. @presidentesmuertos \n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. @H. Acuña  \n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @tomi g \n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @tobías.ramirez\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️**",
+   "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :emoji_3: \n- 🇦🇷 2. @arambarri :emoji_3:\n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. @1bauzz \n- 🇦🇷 6. @presidentesmuertos \n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. @H. Acuña  \n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @tomi g \n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @tobías.ramirez\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️**",
    "ts": 1796693544,
-   "autor": "Arambarri",
+   "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579671960403845131"
   },
@@ -54,7 +54,7 @@
    "id": "1579615986099822623",
    "texto": "@Jugador de River Plate @Reserva",
    "ts": 1796680198,
-   "autor": "Arambarri",
+   "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615986099822623"
   },
@@ -62,7 +62,7 @@
    "id": "1579615176209207367",
    "texto": "## Aviso: El gol de kendry en la encuesta figura como «kendry... vs ??? · 66 km/h».",
    "ts": 1796680005,
-   "autor": "Arambarri",
+   "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615176209207367"
   },
@@ -70,7 +70,7 @@
    "id": "1579614037250019378",
    "texto": "# GOL ARAM",
    "ts": 1796679734,
-   "autor": "Arambarri",
+   "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579614037250019378"
   },
@@ -78,7 +78,7 @@
    "id": "1579612400934453278",
    "texto": "# GOL PRESI",
    "ts": 1796679344,
-   "autor": "Arambarri",
+   "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579612400934453278"
   },
@@ -86,7 +86,7 @@
    "id": "1579612129995259916",
    "texto": "# GOL KENDRY",
    "ts": 1796679279,
-   "autor": "Arambarri",
+   "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579612129995259916"
   },
@@ -559,7 +559,7 @@
  ],
  "plantel": [
   {
-   "nombre": "Arambarri",
+   "nombre": "arambarri",
    "avatar": "https://cdn.discordapp.com/avatars/1191667205427961856/764676281bdee4556fef6ac268e80b07.png?size=128",
    "posiciones": [
     "DFC",
