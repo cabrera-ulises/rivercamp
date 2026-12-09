@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796780687,
+ "actualizado": 1796785307,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -19,13 +19,6 @@
   "gc": 6
  },
  "proximos": [
-  {
-   "ts": 1796778000,
-   "tipo": "ofi",
-   "liga": "LIHAX",
-   "rival": "EDLP",
-   "modo": "x7"
-  },
   {
    "ts": 1796781600,
    "tipo": "amistoso",
@@ -852,9 +845,9 @@
    "avatar": "https://cdn.discordapp.com/avatars/1341630076592197672/ac7bdd928f691a7f0d18e84697d9b1e1.png?size=128",
    "posiciones": [
     "DFC",
+    "LAT",
     "MC",
-    "MCO",
-    "EXT"
+    "MCO"
    ],
    "cargo": null,
    "debutante": true,
