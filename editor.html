@@ -4,206 +4,294 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Editor de recs · River Camp #5</title>
-<meta name="description" content="Mirá y recortá una rec de Haxball, marcá el 1T y el 2T y arreglá las recs de HaxOfi que se buguean.">
-<meta name="theme-color" content="#d1121c">
+<meta name="description" content="Mirá una rec de Haxball como en el juego, marcá el 1T y el 2T, recortala y arreglá las recs de HaxOfi que se buguean.">
+<meta name="theme-color" content="#0a0e15">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
-  --papel:light-dark(#ffffff,#141414);--tinta:light-dark(#000000,#f4f4f4);--texto:light-dark(#2a2a2a,#d9d9d9);
-  --gris:light-dark(#6b6b6b,#a3a3a3);--linea:light-dark(#e6e6e6,#2e2e2e);--fondo2:light-dark(#f5f5f5,#1d1d1d);
-  --rojo:#d1121c;--rojo2:#9e0b13;--azul:#2f6fdb;--gana:light-dark(#0f7a3a,#4fd086)}
+:root{color-scheme:dark;
+  --fondo:#0a0e15;--panel:#111723;--panel2:#18202f;--linea:#253047;--texto:#d7deea;--gris:#8995a9;--tinta:#fff;
+  --rojo:#d1121c;--rojo2:#a50d16;--r:#e5534b;--b:#4f80e1;--corte:#f2a33a;--bien:#4fd086}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--papel);color:var(--texto);font:17px/1.55 Barlow,system-ui,sans-serif}
-h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;color:var(--tinta);line-height:1;margin:0}
-h1{font-size:clamp(40px,6vw,64px);font-weight:800}
-h2{font-size:28px;font-weight:800;margin-bottom:10px}
-a{color:var(--rojo);text-underline-offset:3px}
+html{background:var(--fondo)}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.5 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;color:var(--tinta);line-height:1.05;margin:0}
+a{color:#ff6b72;text-underline-offset:3px}
 button,select,input{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}
-.franja{padding:clamp(28px,4vw,48px) max(5vw,18px)}
-.ancho{max-width:1000px;margin:0 auto}
-.suave{background:var(--fondo2)}
+:focus-visible{outline:2px solid var(--corte);outline-offset:2px;border-radius:6px}
+code{background:var(--panel2);border:1px solid var(--linea);border-radius:6px;padding:0 6px;font-size:.92em}
 .gris{color:var(--gris)}
-header.franja{position:relative;overflow:hidden;padding-bottom:clamp(56px,7vw,80px)}
-header.franja::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-40px;height:70px;background:linear-gradient(var(--rojo),var(--rojo2));transform:skewY(-3deg)}
-header p{max-width:62ch;margin:10px 0 0}
-.volver{display:inline-block;margin-bottom:14px;font-weight:600;font-size:15px}
-.cargar{display:grid;gap:12px;justify-items:start}
-.boton{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--rojo);color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+.ancho{max-width:1400px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+
+/* barra de arriba */
+.barra{display:flex;align-items:center;gap:18px;padding:14px clamp(14px,3vw,32px);border-bottom:1px solid var(--linea);max-width:1400px;margin:0 auto}
+.barra .marca{font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta)}
+.barra .marca b{color:var(--rojo)}
+.barra a{color:var(--gris);text-decoration:none;font-weight:600}
+.barra a:hover{color:var(--tinta)}
+.esp{flex:1}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;border:1.5px solid transparent;background:var(--rojo);color:#fff;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap}
 .boton:hover{background:var(--rojo2)}
-.boton[disabled]{opacity:.45;cursor:not-allowed}
-.boton.sec{background:none;color:var(--tinta);border:1.5px solid var(--linea)}
-.boton.sec:hover{border-color:var(--rojo)}
-.soltar{width:100%;border:2px dashed var(--linea);border-radius:16px;padding:26px;text-align:center;background:var(--papel)}
-.soltar.encima{border-color:var(--rojo)}
-.cargada .soltar{display:none}
-.cargada #estado{color:var(--texto);font-weight:600}
-.aviso{border-left:6px solid var(--rojo);background:var(--papel);border-radius:10px;padding:12px 16px;margin:0 0 18px}
-.aviso.bien{border-left-color:var(--gana)}
-.error{color:var(--rojo);font-weight:600}
-/* la línea de tiempo: cada partido de la rec es un bloque de color, los goles son marcas arriba */
-.linea{position:relative;height:84px;margin:18px 0 6px;user-select:none}
-.pista{position:absolute;left:0;right:0;top:30px;height:34px;border-radius:8px;background:var(--linea);overflow:hidden}
-.seg{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:700 15px "Barlow Condensed",sans-serif;color:#fff;border-right:2px solid var(--papel);cursor:pointer}
-.fuera{position:absolute;top:0;bottom:0;background:color-mix(in srgb,var(--papel) 72%,transparent);pointer-events:none}
-.gol{position:absolute;top:8px;width:4px;height:18px;border-radius:2px;transform:translateX(-2px)}
-.gol.r{background:var(--rojo)}.gol.b{background:var(--azul)}
-.tope{position:absolute;top:24px;bottom:12px;width:4px;background:var(--tinta);transform:translateX(-2px);border-radius:2px}
-.escala{display:flex;justify-content:space-between;font-size:13px;color:var(--gris)}
-.recorte{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:16px}
-.recorte label{display:grid;gap:2px;font-weight:600}
-.recorte input[type=range]{width:100%;accent-color:var(--rojo)}
-.recorte output{font-variant-numeric:tabular-nums;color:var(--gris);font-weight:500}
-table{width:100%;border-collapse:collapse;margin-top:20px;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--linea);vertical-align:middle}
-th{color:var(--gris);font-weight:600;font-size:14px}
-td .muestra{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:8px}
-.tabla{overflow-x:auto}
-td select{min-width:76px;min-height:38px;border:1.5px solid var(--linea);border-radius:8px;background:var(--papel);padding:0 8px}
-td button{border:1.5px solid var(--linea);border-radius:999px;background:none;min-height:36px;padding:0 12px;cursor:pointer;font-size:15px}
-td button:hover{border-color:var(--rojo)}
-tr.afuera td{opacity:.45}
-.salida{display:grid;gap:14px;margin-top:8px}
-code{background:var(--fondo2);border:1px solid var(--linea);border-radius:6px;padding:1px 6px;font-size:15px}
-.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.paso{display:flex;align-items:center;gap:12px}
-.paso .num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--rojo);color:#fff;font-size:22px;flex:none}
-.opcional{font:600 14px Barlow,sans-serif;color:var(--gris);border:1.5px solid var(--linea);border-radius:999px;padding:2px 10px}
-.explica{max-width:70ch;margin:0 0 6px}
-.leyenda{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--gris)}
-.leyenda li{display:flex;align-items:center;gap:8px}
-.leyenda .ej{display:inline-block;flex:none}
-.leyenda .bloque{width:22px;height:12px;border-radius:3px;background:linear-gradient(90deg,#7a3fb8 50%,#0f8a7a 50%)}
-.leyenda .goles{width:10px;height:14px;background:linear-gradient(90deg,var(--rojo) 40%,transparent 40% 60%,var(--azul) 60%)}
-.leyenda .cab{width:3px;height:16px;background:var(--rojo)}
-.boton.grande{min-height:54px;font-size:19px;padding:0 30px}
-.discord{border:1.5px solid var(--linea);border-radius:14px;padding:14px 18px;max-width:640px}
+.boton.sec{background:var(--panel2);border-color:var(--linea);color:var(--texto)}
+.boton.sec:hover{border-color:var(--gris)}
+.boton.corte{background:none;border-color:var(--corte);color:var(--corte)}
+.boton.corte:hover{background:color-mix(in srgb,var(--corte) 14%,transparent)}
+.boton[disabled]{opacity:.4;cursor:not-allowed}
+.boton.grande{min-height:52px;font-size:18px;padding:0 28px}
+
+/* abrir la rec */
+.cargar{padding:clamp(28px,6vw,70px) 0}
+.cargar h1{font-size:clamp(40px,6vw,64px);font-weight:800}
+.cargar>p{max-width:62ch;margin:10px 0 24px;color:var(--gris)}
+.soltar{border:2px dashed var(--linea);border-radius:18px;padding:clamp(30px,6vw,64px) 20px;text-align:center;background:var(--panel)}
+.soltar.encima{border-color:var(--corte);background:var(--panel2)}
+.soltar .icono{font-size:40px;line-height:1}
+#estado{margin:14px 0 0;color:var(--gris)}
+#estado.error{color:#ff6b72;font-weight:600}
+
+/* la rec abierta */
+.cabeza{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:22px 0 14px}
+.cabeza h1{font-size:clamp(26px,3.4vw,38px);font-weight:800;word-break:break-word}
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin:6px 0 0;padding:0;list-style:none;color:var(--gris);font-size:15px}
+.aviso{border:1px solid color-mix(in srgb,var(--bien) 40%,var(--linea));background:color-mix(in srgb,var(--bien) 8%,var(--panel));border-radius:12px;padding:10px 14px;margin:0 0 14px}
+
+/* pestañas de partidos */
+.pestanas{display:flex;gap:6px;overflow-x:auto;padding:4px;margin:0 0 14px;background:var(--panel);border:1px solid var(--linea);border-radius:14px;width:max-content;max-width:100%}
+.pestanas button{flex:none;display:flex;align-items:center;gap:8px;border:0;background:none;border-radius:10px;padding:8px 14px;cursor:pointer;color:var(--gris);font-weight:600}
+.pestanas button:hover{color:var(--tinta)}
+.pestanas button.activo{background:var(--panel2);color:var(--tinta);box-shadow:inset 0 0 0 1px var(--linea)}
+.pestanas .punto{width:9px;height:9px;border-radius:50%}
+.pestanas .res{font-variant-numeric:tabular-nums;color:var(--tinta)}
+.chip{font:700 12px Barlow,sans-serif;border-radius:999px;padding:1px 7px;background:var(--rojo);color:#fff}
+
+/* el reproductor */
+.escenario{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:stretch}
+.reproductor{border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--linea)}
+.visor{position:relative;background:#1a1d21;outline:none}
+.visor canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer}
+.marcador{position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:6px 16px;
+  background:rgba(12,16,24,.9);border-radius:0 0 12px 12px;color:#fff;font:800 26px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;pointer-events:none;white-space:nowrap}
+.marcador .cuad{width:22px;height:22px;border-radius:5px}
+.marcador .cuad.r{background:var(--r)}.marcador .cuad.b{background:var(--b)}
+.marcador .reloj{margin-left:18px;letter-spacing:.5px}
+.marcador .etiqueta{font:700 13px Barlow,sans-serif;background:var(--rojo);border-radius:999px;padding:1px 8px}
+.arriba{position:absolute;top:10px;right:10px;display:flex;gap:6px}
+.arriba button,.fila button{border:1px solid rgba(255,255,255,.14);background:rgba(12,16,24,.78);color:#fff;border-radius:9px;min-width:38px;height:36px;padding:0 10px;cursor:pointer;font-weight:700}
+.arriba button:hover,.fila button:hover{border-color:rgba(255,255,255,.4)}
+.buscando{position:absolute;inset:auto 0 14px;text-align:center;color:#fff;font-weight:600;pointer-events:none;text-shadow:0 1px 4px #000}
+.controles{background:#0c1018;padding:8px 12px 10px;border-top:1px solid var(--linea)}
+.fila{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fila .play{min-width:48px;background:var(--rojo);border-color:var(--rojo);font-size:16px}
+.fila .play:hover{background:var(--rojo2)}
+.fila .hora{font-variant-numeric:tabular-nums;font-weight:700;color:#fff;margin:0 6px}
+.fila .hora span{color:var(--gris);font-weight:500}
+.fila button.corte{color:var(--corte);border-color:color-mix(in srgb,var(--corte) 55%,transparent)}
+.atajos{font-size:13px;color:var(--gris);margin:6px 2px 0}
+
+/* la barra de tiempo: partidos, goles, recorte y dónde estás */
+.linea{position:relative;height:40px;margin:2px 0 8px;cursor:pointer;touch-action:none;user-select:none}
+.pista{position:absolute;left:0;right:0;top:16px;height:14px;border-radius:7px;background:#232b3a;overflow:hidden}
+.seg{position:absolute;top:0;bottom:0;opacity:.85;border-right:2px solid #0c1018;display:flex;align-items:center;justify-content:center;font:700 11px Barlow,sans-serif;color:#fff}
+.visto{position:absolute;left:0;top:0;bottom:0;background:rgba(255,255,255,.22);pointer-events:none}
+.fuera{position:absolute;top:0;bottom:0;background:rgba(5,7,11,.72);pointer-events:none}
+.sel{position:absolute;top:12px;height:22px;border:2px solid var(--corte);border-radius:6px;pointer-events:none}
+.tirador{position:absolute;top:8px;width:14px;height:30px;margin-left:-7px;border-radius:5px;background:var(--corte);cursor:ew-resize;box-shadow:0 1px 4px rgba(0,0,0,.6)}
+.tirador::after{content:"";position:absolute;left:5px;top:8px;width:4px;height:14px;border-left:1.5px solid rgba(0,0,0,.45);border-right:1.5px solid rgba(0,0,0,.45)}
+.gol{position:absolute;top:2px;width:3px;height:11px;border-radius:2px;transform:translateX(-1px);pointer-events:none}
+.gol.r{background:var(--r)}.gol.b{background:var(--b)}
+.cabezal{position:absolute;top:13px;width:16px;height:20px;margin-left:-8px;pointer-events:none}
+.cabezal::before{content:"";position:absolute;left:7px;top:-3px;bottom:-3px;width:2px;background:#fff}
+.cabezal::after{content:"";position:absolute;left:2px;top:3px;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(0,0,0,.35)}
+.fantasma{position:absolute;top:-6px;transform:translateX(-50%);background:#fff;color:#000;font:700 12px Barlow,sans-serif;border-radius:6px;padding:0 6px;pointer-events:none}
+
+/* pantalla completa */
+.reproductor:fullscreen{display:flex;flex-direction:column;border:0;border-radius:0}
+.reproductor:fullscreen .visor{flex:1;min-height:0}
+.reproductor:fullscreen canvas{height:100%;aspect-ratio:auto}
+
+/* goles y chat al costado */
+.lado{position:relative;min-height:420px}
+.lado-dentro{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--linea);border-radius:16px;overflow:hidden}
+.lado-pestanas{display:flex;gap:4px;padding:6px;border-bottom:1px solid var(--linea)}
+.lado-pestanas button{flex:1;border:0;background:none;border-radius:9px;padding:8px;cursor:pointer;color:var(--gris);font-weight:700}
+.lado-pestanas button.activo{background:var(--panel2);color:var(--tinta)}
+.lado-pestanas .cuenta{color:var(--gris);font-weight:500;margin-left:4px}
+.lista{list-style:none;margin:0;padding:6px;overflow-y:auto;flex:1}
+.lista li{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;padding:7px 8px;border-radius:9px;cursor:pointer;font-size:15px}
+.lista li:hover{background:var(--panel2)}
+.lista .t{font-variant-numeric:tabular-nums;color:var(--gris);font-size:13px;padding-top:2px}
+.lista .quien{font-weight:700}
+.lista .quien.r{color:#ff8a83}.lista .quien.b{color:#86aaf0}
+.lista li.futuro{opacity:.45}
+.lista li.ahora{background:color-mix(in srgb,var(--corte) 13%,transparent);box-shadow:inset 3px 0 0 var(--corte)}
+.lista .vacia{display:block;color:var(--gris);cursor:default;padding:16px}
+.lista .vacia:hover{background:none}
+.gol-fila .linea2{grid-column:2;color:var(--gris);font-size:13px}
+.bola{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.bola.r{background:var(--r)}.bola.b{background:var(--b)}
+
+/* tarjetas de abajo */
+.tarjetas{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin:16px 0 48px}
+.col{display:grid;gap:16px;align-content:start}
+.tarjeta{background:var(--panel);border:1px solid var(--linea);border-radius:16px;padding:18px 20px}
+.tarjeta h2{font-size:24px;font-weight:800;display:flex;align-items:center;gap:10px}
+.tarjeta h2 .opcional{font:600 13px Barlow,sans-serif;color:var(--gris);border:1px solid var(--linea);border-radius:999px;padding:1px 9px}
+.tarjeta .explica{color:var(--gris);margin:6px 0 12px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--linea);vertical-align:middle}
+th{color:var(--gris);font-weight:600;font-size:13px}
+td .muestra{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:8px}
+td select{min-width:72px;min-height:36px;border:1.5px solid var(--linea);border-radius:8px;background:var(--panel2);padding:0 8px}
+td select.tiene{border-color:var(--rojo);font-weight:700;color:#fff}
+td button{border:1px solid var(--linea);border-radius:999px;background:var(--panel2);min-height:34px;padding:0 12px;cursor:pointer}
+td button:hover{border-color:var(--gris)}
+tr.afuera td{opacity:.4}
+.rango{font:800 28px "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums;margin:2px 0 12px}
+.rango small{font:500 15px Barlow,sans-serif;color:var(--gris)}
+.acciones{display:flex;flex-wrap:wrap;gap:8px}
+.discord{border-top:1px solid var(--linea);margin-top:16px;padding-top:12px}
 .discord ol{margin:8px 0 0;padding-left:22px;display:grid;gap:6px}
-.tiempos{display:inline-block;font:800 24px "Barlow Condensed",sans-serif;color:var(--tinta);background:var(--fondo2);border:1px solid var(--linea);border-radius:8px;padding:0 10px;vertical-align:middle}
-td select.tiene{border-color:var(--rojo);font-weight:700}
-/* el visor: la rec se ve como en el juego */
-.visor{position:relative;margin:16px 0 4px;border-radius:12px;overflow:hidden;background:#1a1d21;outline-offset:3px}
-.visor canvas{display:block;width:100%;aspect-ratio:16/9}
-.marcador{position:absolute;top:10px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;
-  padding:4px 14px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:700 20px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;pointer-events:none}
-.marcador .r{color:#ff6b6b}.marcador .b{color:#7fb0ff}
-.buscando{position:absolute;inset:auto 0 12px;text-align:center;color:#fff;font-weight:600;pointer-events:none;text-shadow:0 1px 3px #000}
-.controles{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
-.controles button,.controles select{min-height:40px;border:1.5px solid var(--linea);border-radius:999px;background:var(--papel);padding:0 14px;cursor:pointer;font-weight:600}
-.controles button:hover,.controles select:hover{border-color:var(--rojo)}
-.controles .play{background:var(--rojo);border-color:var(--rojo);color:#fff;min-width:52px;font-size:18px}
-.controles .play:hover{background:var(--rojo2)}
-.controles .hora{font-variant-numeric:tabular-nums;font-weight:600;margin:0 6px}
-.controles .empuje{flex:1}
-.linea{cursor:pointer}
-.cabezal{position:absolute;top:20px;bottom:6px;width:2px;background:var(--rojo);transform:translateX(-1px);pointer-events:none}
-.cabezal::before{content:"";position:absolute;top:-6px;left:-5px;border:6px solid transparent;border-top:8px solid var(--rojo)}
-@media (max-width:640px){.recorte{grid-template-columns:1fr} .ocultar-chico{display:none}}
+.tiempos{display:inline-block;font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta);background:var(--panel2);border:1px solid var(--corte);border-radius:8px;padding:0 10px;vertical-align:middle}
+
+@media (max-width:980px){
+  .escenario,.tarjetas{grid-template-columns:1fr}
+  .lado{min-height:0;height:340px}
+}
+@media (max-width:640px){
+  .ocultar-chico{display:none !important}
+  .barra{gap:12px}
+  .barra .marca{font-size:20px}
+  .marcador{font-size:19px;padding:4px 10px;gap:7px}
+  .marcador .cuad{width:16px;height:16px}
+  .marcador .reloj{margin-left:8px}
+  .arriba{top:auto;bottom:8px;right:8px}
+}
+@media (prefers-reduced-motion:no-preference){.pestanas button,.boton{transition:background .15s,border-color .15s,color .15s}}
 </style>
 </head>
 <body>
-<header class="franja"><div class="ancho">
-  <a class="volver" href="./">← River Camp #5</a>
+<header class="barra">
+  <a href="./" aria-label="Volver a River Camp #5">←<span class="ocultar-chico"> River Camp #5</span></a>
+  <span class="marca"><b>|</b> Editor de recs</span>
+  <span class="esp"></span>
+  <button class="boton sec" id="otra" type="button" hidden>Abrir otra rec</button>
+</header>
+
+<main class="ancho">
+<section class="cargar" id="cargar">
   <h1>Editor de recs</h1>
-  <p>Abrí una rec, mirala, decí cuál fue el primer y el segundo tiempo y bajala lista para subir al bot con
+  <p>Mirá la rec como en el juego, marcá cuál es el 1T y el 2T, recortala y bajala lista para subir al bot con
     <code>/subir-rec</code>. Si es de una sala de HaxOfi que se bugueó, se arregla sola.</p>
-</div></header>
-
-<main>
-<section class="franja"><div class="ancho">
-  <h2 class="paso"><span class="num">1</span>Abrí la rec</h2>
-  <div class="cargar" id="cargar">
-    <div class="soltar" id="soltar">
-      <p style="margin:0 0 12px">Arrastrá el archivo <code>.hbr2</code> acá, o</p>
-      <label class="boton" for="archivo">Elegir la rec</label>
-      <input type="file" id="archivo" accept=".hbr2,.hbr" hidden>
-    </div>
-    <p class="gris" id="estado" role="status">Todo pasa en tu navegador: la rec no se sube a ningún lado.</p>
+  <div class="soltar" id="soltar">
+    <div class="icono" aria-hidden="true">📼</div>
+    <p style="margin:10px 0 14px">Arrastrá la rec (<code>.hbr2</code>) acá, o</p>
+    <label class="boton" for="archivo">Elegir la rec</label>
+    <input type="file" id="archivo" accept=".hbr2,.hbr" hidden>
   </div>
-</div></section>
+  <p id="estado" role="status">Todo pasa en tu navegador: la rec no se sube a ningún lado.</p>
+</section>
 
-<div id="editor" hidden>
-<section class="franja suave"><div class="ancho">
+<section id="editor" hidden>
+  <div class="cabeza">
+    <div>
+      <h1 id="titulo">La rec</h1>
+      <ul class="meta" id="meta"></ul>
+    </div>
+  </div>
   <div id="avisos"></div>
-  <h2 class="paso"><span class="num">2</span>Mirala</h2>
-  <p class="gris" style="margin:0" id="resumen"></p>
-  <div class="visor" id="visor" tabindex="0" aria-label="La rec: espacio para pausar, flechas para adelantar o volver">
-    <canvas id="cancha"></canvas>
-    <div class="marcador" id="marcador" hidden></div>
-    <div class="buscando" id="buscando" hidden>Buscando…</div>
-  </div>
-  <div class="controles">
-    <button type="button" class="play" id="play" aria-label="Reproducir">▶</button>
-    <button type="button" id="atras" title="Volver 5 segundos (←)">−5 s</button>
-    <button type="button" id="adelante" title="Adelantar 5 segundos (→)">+5 s</button>
-    <span class="hora" id="hora">0:00</span>
-    <span class="empuje"></span>
-    <label class="gris" style="font-size:15px">Velocidad
-      <select id="velocidad">
-        <option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option>
-      </select></label>
-    <button type="button" id="camara" title="Cambiar la cámara">🗺️ Ver toda la cancha</button>
-  </div>
-  <div class="linea" id="linea" title="Tocá para ir a ese momento"><div class="pista" id="pista"></div><div class="cabezal" id="cabezal"></div></div>
-  <div class="escala"><span>0:00</span><span id="largo"></span></div>
-  <ul class="leyenda">
-    <li><span class="ej bloque"></span>cada bloque es un partido (uno nuevo cada vez que le dieron a empezar)</li>
-    <li><span class="ej goles"></span>goles</li>
-    <li><span class="ej cab"></span>dónde estás viendo: tocá la barra para ir a otro momento</li>
-  </ul>
-</div></section>
+  <nav class="pestanas" id="pestanas" aria-label="Partidos de la rec"></nav>
 
-<section class="franja"><div class="ancho">
-  <h2 class="paso"><span class="num">3</span>¿Cuál es el primer y el segundo tiempo?</h2>
-  <p class="explica">En la rec hay un partido por cada vez que le dieron a empezar (también las pruebas y los reinicios).
-    Ya marcamos los que parecen, que son los dos más largos: fijate con <b>Ver</b> y cambialo si no es así.</p>
-  <div class="tabla"><table>
-    <thead><tr><th scope="col">Partido</th><th scope="col">Arranca</th><th scope="col" class="ocultar-chico">Duró</th>
-      <th scope="col">Terminó</th><th scope="col">¿Qué es?</th><th scope="col"><span class="ocultar-chico">Mirarlo</span></th></tr></thead>
-    <tbody id="partidos"></tbody>
-  </table></div>
-</div></section>
-
-<section class="franja suave"><div class="ancho">
-  <h2 class="paso"><span class="num">4</span>Sacale lo que sobra <span class="opcional">opcional</span></h2>
-  <p class="explica">Cortá lo de antes y después del partido (la espera, las pruebas, el festejo eterno). Si no lo hacés no pasa nada:
-    el bot igual sabe cuáles son los tiempos.</p>
-  <div class="acciones">
-    <button type="button" class="boton" id="solo-tiempos">Dejar solo el 1T y el 2T</button>
-    <button type="button" class="boton sec" id="poner-ini">Que empiece donde estoy viendo</button>
-    <button type="button" class="boton sec" id="poner-fin">Que termine donde estoy viendo</button>
-    <button type="button" class="boton sec" id="sin-recorte">Sin recortar</button>
-  </div>
-  <div class="recorte">
-    <label>Empieza en <output id="ver-ini">0:00</output><input type="range" id="ini" min="0" value="0"></label>
-    <label>Termina en <output id="ver-fin"></output><input type="range" id="fin" min="0"></label>
-  </div>
-  <p class="gris" style="font-size:15px;margin:8px 0 0">Lo que queda afuera se ve más clarito en la barra de arriba, entre las dos líneas negras.</p>
-</div></section>
-
-<section class="franja" id="listo"><div class="ancho">
-  <h2 class="paso"><span class="num">5</span>Bajala y subila</h2>
-  <div class="salida">
-    <p id="queda" style="margin:0"></p>
-    <div class="acciones">
-      <button class="boton grande" id="bajar" type="button">⬇ Bajar la rec</button>
-      <button class="boton sec" id="otra" type="button">Abrir otra rec</button>
+  <div class="escenario">
+    <div class="reproductor" id="reproductor">
+      <div class="visor" id="visor" tabindex="0" aria-label="La rec. Espacio: pausa. Flechas: 5 segundos. F: pantalla completa.">
+        <canvas id="cancha"></canvas>
+        <div class="marcador" id="marcador" aria-live="off">
+          <span class="cuad r"></span><span id="gr">0</span><span>-</span><span id="gb">0</span><span class="cuad b"></span>
+          <span class="reloj" id="reloj">00:00</span><span class="etiqueta" id="etiqueta" hidden></span>
+        </div>
+        <div class="arriba">
+          <button type="button" id="camara" title="Ver toda la cancha">🗺️</button>
+          <button type="button" id="pantalla" title="Pantalla completa (F)">⛶</button>
+        </div>
+        <div class="buscando" id="buscando" hidden>Buscando…</div>
+      </div>
+      <div class="controles">
+        <div class="linea" id="linea" aria-label="Línea de tiempo: tocá para ir a ese momento">
+          <div class="pista" id="pista"></div>
+          <div id="marcas"></div>
+          <div class="cabezal" id="cabezal"></div>
+          <div class="fantasma" id="fantasma" hidden></div>
+        </div>
+        <div class="fila">
+          <button type="button" id="inicio" title="Ir al principio">⏮</button>
+          <button type="button" class="play" id="play" aria-label="Reproducir">▶</button>
+          <button type="button" id="atras" title="Volver 5 segundos (←)">−5s</button>
+          <button type="button" id="adelante" title="Adelantar 5 segundos (→)">+5s</button>
+          <button type="button" id="velocidad" title="Velocidad">1x</button>
+          <span class="hora" id="hora">0:00 <span>/ 0:00</span></span>
+          <span class="esp"></span>
+          <button type="button" class="corte" id="poner-ini" title="El recorte empieza acá">[ Inicio</button>
+          <button type="button" class="corte" id="poner-fin" title="El recorte termina acá">Fin ]</button>
+          <button type="button" id="zoom-menos" class="ocultar-chico" title="Alejar">−</button>
+          <button type="button" id="zoom-mas" class="ocultar-chico" title="Acercar">+</button>
+        </div>
+        <p class="atajos ocultar-chico">Espacio: pausa · ← →: 5 segundos · F: pantalla completa · las manijas naranjas de la barra marcan el recorte</p>
+      </div>
     </div>
-    <div class="discord">
-      <b>Después, en Discord:</b>
-      <ol>
-        <li>Escribí <code>/subir-rec</code> y en <code>rec</code> poné el archivo que bajaste.</li>
-        <li>Elegí el partido (o el rival).</li>
-        <li id="paso-tiempos">En <code>tiempos</code> poné <span class="tiempos" id="tiempos"></span></li>
-      </ol>
+
+    <aside class="lado">
+      <div class="lado-dentro">
+        <div class="lado-pestanas" role="tablist">
+          <button type="button" class="activo" data-lado="goles" role="tab" aria-selected="true">⚽ Goles<span class="cuenta" id="n-goles"></span></button>
+          <button type="button" data-lado="chat" role="tab" aria-selected="false">💬 Chat<span class="cuenta" id="n-chat"></span></button>
+        </div>
+        <ol class="lista" id="lista-goles"></ol>
+        <ol class="lista" id="lista-chat" hidden></ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="tarjetas">
+    <section class="tarjeta">
+      <h2>¿Cuál es el 1T y el 2T?</h2>
+      <p class="explica">En la rec hay un partido por cada vez que le dieron a empezar (también las pruebas y los reinicios).
+        Ya marcamos los dos más largos: fijate con ▶ y cambialo si no es así.</p>
+      <div style="overflow-x:auto"><table>
+        <thead><tr><th scope="col">Partido</th><th scope="col">Arranca</th><th scope="col" class="ocultar-chico">Duró</th>
+          <th scope="col">Terminó</th><th scope="col">¿Qué es?</th><th scope="col"><span class="ocultar-chico">Mirar</span></th></tr></thead>
+        <tbody id="partidos"></tbody>
+      </table></div>
+    </section>
+    <div class="col">
+      <section class="tarjeta">
+        <h2>Recorte <span class="opcional">opcional</span></h2>
+        <p class="explica">Sacale lo de antes y después (la espera, las pruebas). Si no lo hacés no pasa nada: el bot igual sabe cuáles son los tiempos.</p>
+        <div class="rango" id="rango"></div>
+        <div class="acciones">
+          <button type="button" class="boton corte" id="solo-tiempos">Dejar solo el 1T y el 2T</button>
+          <button type="button" class="boton sec" id="sin-recorte">Sin recortar</button>
+        </div>
+      </section>
+      <section class="tarjeta">
+        <h2>Bajar y subir</h2>
+        <p id="queda" style="margin:8px 0 14px"></p>
+        <button class="boton grande" id="bajar" type="button">⬇ Bajar la rec</button>
+        <div class="discord">
+          <b>Después, en Discord:</b>
+          <ol>
+            <li>Escribí <code>/subir-rec</code> y en <code>rec</code> poné el archivo que bajaste.</li>
+            <li>Elegí el partido (o el rival).</li>
+            <li id="paso-tiempos"></li>
+          </ol>
+        </div>
+      </section>
     </div>
   </div>
-</div></section>
-</div>
+</section>
 </main>
 
 <script src="editor/pako.min.js"></script>
@@ -215,19 +303,21 @@ const $ = (id) => document.getElementById(id);
 const FPS = 60;
 const COMPLETO = (6 * 60 + 45) * FPS; // como en tiempos.js del analizador: un tiempo completo dura 6:45 o más de reloj
 // sin rojos ni azules: esos son los de los goles
-const COLORES = ["#7a3fb8", "#0f8a7a", "#c26a00", "#55606e", "#b0306a", "#4f7d1f", "#8a5a3c", "#9a7b00"];
+const COLORES = ["#7a3fb8", "#0f8a7a", "#b0306a", "#4f7d1f", "#5a4fcf", "#55606e", "#8a5a3c", "#6d7a2a"]; // sin naranja (el recorte)
 const reloj = (f) => { const s = Math.max(0, Math.round(f / FPS)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const reloj2 = (seg) => { const s = Math.max(0, Math.floor(seg)); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
 const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const lado = (team) => (team === 1 ? "r" : team === 2 ? "b" : "");
 
 window.JSON5 = window.JSON5 || {parse: JSON.parse, stringify: JSON.stringify};
 let API = null;
 try { API = abcHaxballAPI(window); } catch (e) { console.error(e); }
 
-let rec = null; // {nombre, bytes, total, segmentos, raros, marcas}
-const elegido = new Map(); // índice de segmento -> "1T" | "2T" | "no"
+let rec = null; // {nombre, bytes, total, segmentos, raros, chat, goles, estadio}
+const elegido = new Map(); // índice de partido -> "1T" | "2T"
+const corte = {a: 0, b: 0}; // el recorte, en cuadros
 
-// Reproduce la rec a toda velocidad (como el analizador del bot) para ver dónde empieza y termina cada partido,
-// cuánto duró en el reloj y quién hizo los goles. Así los partidos quedan numerados igual que los cuenta el bot.
+// ---------- leer la rec de una (como el analizador del bot): partidos, goles con autor, chat ----------
 const inmediato = (() => {
   const canal = new MessageChannel(), cola = [];
   canal.port1.onmessage = () => { const cb = cola.shift(); if (cb) cb(performance.now()); };
@@ -237,24 +327,36 @@ const inmediato = (() => {
 function leer(bytes, avance) {
   return new Promise((listo, fallo) => {
     globalThis.__hxRaros = [];
-    const partidos = [];
-    let actual = null, terminado = false, lector, total = 0;
+    const partidos = [], chat = [];
+    let actual = null, terminado = false, lector, total = 0, estadio = "", ultimo = null, remate = null;
     try { total = new DataView(bytes.buffer, bytes.byteOffset).getUint32(8); } catch (e) { /* sin total: sin progreso */ }
     const cuadro = () => lector.getCurrentFrameNo();
-    const nuevo = () => { actual = {x: cuadro(), y: cuadro(), tiempo: 0, goles: [], marcador: [0, 0]}; };
-    const cerrar = () => {
-      if (actual && actual.tiempo > 1) partidos.push(actual);
-      actual = null;
-    };
+    const jugador = (id) => { try { const p = lector.state.getPlayer(id); return p ? {nombre: String(p.name).trim(), team: p.team && p.team.id !== undefined ? p.team.id : p.team} : null; } catch (e) { return null; } };
+    const nuevo = () => { actual = {x: cuadro(), y: cuadro(), tiempo: 0, goles: [], marcador: [0, 0]}; ultimo = null; };
+    const cerrar = () => { if (actual && actual.tiempo > 1) partidos.push(actual); actual = null; };
+    const toco = (id) => { if (typeof id === "number" && id >= 0) { const j = jugador(id); if (j) ultimo = j; } };
     try {
       lector = API.Replay.read(bytes.slice(), {
         onGameStart: () => { cerrar(); nuevo(); terminado = false; },
         onGameStop: () => { cerrar(); terminado = false; },
         onGameEnd: () => { cerrar(); terminado = true; },
-        onTeamGoal: (equipo) => { if (actual) actual.goles.push({f: cuadro(), lado: equipo === 1 ? "r" : "b"}); },
+        onPlayerBallKick: (id) => { toco(id); const j = jugador(id); if (j) remate = {...j, f: cuadro()}; },
+        onCollisionDiscVsDisc: (d1, p1, d2, p2) => { if (d1 === 0) toco(p2); else if (d2 === 0) toco(p1); },
+        onPositionsReset: () => { ultimo = remate = null; },
+        onTeamGoal: (equipo) => {
+          if (!actual) return;
+          const gs = lector.gameState;
+          // como el bot: si la tocó un rival justo después de un remate, el gol es del que pateó
+          if (ultimo && ultimo.team !== equipo && remate && remate.team === equipo && cuadro() - remate.f <= FPS) ultimo = remate;
+          const enContra = !!ultimo && ultimo.team !== equipo;
+          actual.goles.push({f: cuadro(), lado: lado(equipo), autor: ultimo ? ultimo.nombre : "", enContra,
+                             reloj: gs ? gs.timeElapsed : 0, marcador: gs ? [gs.redScore, gs.blueScore] : null});
+        },
+        onPlayerChat: (id, texto) => { const j = jugador(id); chat.push({f: cuadro(), nombre: j ? j.nombre : "?", lado: lado(j?.team), texto: String(texto)}); },
         onGameTick: () => {
           const gs = lector.gameState;
           if (!gs) return;
+          if (!estadio) estadio = gs.stadium?.name || "";
           if (!actual) { if (terminado) return; nuevo(); } // la rec empezó con el partido en juego
           actual.tiempo = gs.timeElapsed;
           actual.y = cuadro();
@@ -265,10 +367,9 @@ function leer(bytes, avance) {
     } catch (e) { fallo(e); return; }
     lector.onEnd = () => {
       cerrar();
-      const raros = (globalThis.__hxRaros || []).length;
       const fin = lector.maxFrameNo || total;
       try { lector.destroy(); } catch (e) { /* ya está */ }
-      listo({total: fin, segmentos: partidos, raros});
+      listo({total: fin, segmentos: partidos, chat, estadio});
     };
     lector.setSpeed(5000);
   });
@@ -281,17 +382,19 @@ async function abrir(nombre, buffer) {
   if (bytes.length < 12 || String.fromCharCode(...bytes.slice(0, 4)) !== "HBR2") {
     $("estado").textContent = "Eso no es una rec de Haxball (.hbr2).";
     $("estado").classList.add("error");
+    $("cargar").hidden = false;
     return;
   }
+  $("cargar").hidden = false;
   $("estado").textContent = "Leyendo la rec…";
   await new Promise((r) => setTimeout(r, 30));
   try {
     const datos = await leer(bytes, (x) => { $("estado").textContent = `Leyendo la rec… ${Math.min(99, Math.round(100 * x))}%`; });
-    // dónde estaban los eventos raros de HaxOfi (para avisar)
-    globalThis.__hxRaros = [];
+    globalThis.__hxRaros = []; // dónde estaban los eventos raros de HaxOfi (para avisar)
     const todo = API.Replay.readAll(new Uint8Array(bytes));
     datos.raros = todo.hW.filter((e) => e.__raro).map((e) => e.frameNo);
     rec = {nombre, bytes, ...datos};
+    rec.goles = rec.segmentos.flatMap((s, i) => s.goles.map((g) => ({...g, partido: i})));
   } catch (e) {
     console.error(e);
     $("estado").textContent = "No pude leer la rec: está dañada o es de una versión que no conozco.";
@@ -302,110 +405,119 @@ async function abrir(nombre, buffer) {
   // lo que haría el bot solo: los dos primeros partidos largos son el 1T y el 2T (aproximado: acá se cuentan las pausas)
   rec.segmentos.map((s, i) => [i, s]).filter(([, s]) => s.tiempo >= COMPLETO / FPS).slice(0, 2)
     .forEach(([i], k) => elegido.set(i, k === 0 ? "1T" : "2T"));
-  abrirVisor(bytes);
-  $("ini").max = $("fin").max = rec.total;
-  $("ini").value = 0;
-  $("fin").value = rec.total;
-  $("estado").innerHTML = `✅ Abriste <b>${esc(nombre)}</b>. <a href="#" id="cambiar">Abrir otra</a>`;
-  $("cargar").classList.add("cargada");
-  $("cambiar").addEventListener("click", (e) => { e.preventDefault(); $("archivo").value = ""; $("archivo").click(); });
+  corte.a = 0; corte.b = rec.total;
+  $("cargar").hidden = true;
   $("editor").hidden = false;
+  $("otra").hidden = false;
+  listas();
   dibujar();
-  $("editor").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  abrirVisor(bytes);
+  scrollTo({top: 0});
 }
 
-function rango() {
-  const a = +$("ini").value, b = +$("fin").value;
-  return a <= b ? [a, b] : [b, a];
+// ---------- lo que no cambia mientras se mira: título, goles y chat ----------
+function listas() {
+  const {segmentos, goles, chat} = rec;
+  $("titulo").textContent = rec.nombre.replace(/\.hbr2?$/i, "");
+  $("meta").innerHTML = [rec.estadio && `🏟️ ${esc(rec.estadio)}`, `⏱️ ${reloj(rec.total)} grabados`,
+    `${segmentos.length} ${segmentos.length === 1 ? "partido" : "partidos"}`, `${goles.length} ${goles.length === 1 ? "gol" : "goles"}`]
+    .filter(Boolean).map((x) => `<li>${x}</li>`).join("");
+  $("avisos").innerHTML = rec.raros.length
+    ? `<p class="aviso">🔧 Esta rec tenía el bug de las salas de HaxOfi (en ${rec.raros.map(reloj).join(", ")}): desde ahí la pelota se quedaba y los jugadores se iban a cualquier lado. Acá ya se ve bien y al bajarla va arreglada.</p>` : "";
+  $("n-goles").textContent = goles.length;
+  $("n-chat").textContent = chat.length;
+  $("lista-goles").innerHTML = goles.map((g, k) => `<li class="gol-fila" data-k="${k}" data-f="${g.f}">
+      <span class="t">${reloj2(g.reloj)}</span>
+      <span class="quien ${g.lado}"><span class="bola ${g.lado}"></span>${esc(g.autor || "Gol")}${g.enContra ? " (en contra)" : ""}</span>
+      <span class="linea2">${g.marcador ? `${g.marcador[0]}-${g.marcador[1]} · ` : ""}partido ${g.partido + 1}</span></li>`).join("")
+    || `<li class="vacia">Esta rec no tiene goles.</li>`;
+  $("lista-chat").innerHTML = chat.map((m, k) => `<li data-k="${k}" data-f="${m.f}"><span class="t">${reloj(m.f)}</span>
+      <span><span class="quien ${m.lado}">${esc(m.nombre)}</span>: ${esc(m.texto)}</span></li>`).join("")
+    || `<li class="vacia">Nadie escribió en el chat.</li>`;
+  for (const id of ["lista-goles", "lista-chat"]) {
+    $(id).querySelectorAll("li[data-f]").forEach((li) => li.addEventListener("click", () =>
+      irA(+li.dataset.f - (id === "lista-goles" ? 6 * FPS : FPS), true)));
+  }
+  marcado.gol = marcado.chat = -2;
 }
 
+// ---------- lo que cambia al marcar 1T/2T o recortar ----------
 function dibujar() {
-  const {total, segmentos, raros} = rec;
-  const marcas = segmentos.flatMap((s) => s.goles);
+  const {total, segmentos} = rec;
   const pc = (f) => `${(100 * f / total).toFixed(3)}%`;
-  const [a, b] = rango();
-  $("largo").textContent = reloj(total);
-  $("ver-ini").textContent = reloj(a);
-  $("ver-fin").textContent = reloj(b);
-  $("resumen").textContent = `${rec.nombre} · dura ${reloj(total)} · ${segmentos.length} ${segmentos.length === 1 ? "partido" : "partidos"} · ${marcas.length} ${marcas.length === 1 ? "gol" : "goles"}`;
-  $("avisos").innerHTML = raros.length
-    ? `<p class="aviso bien">🔧 Esta rec tenía el bug de las salas de HaxOfi (en ${raros.map(reloj).join(", ")}): desde ahí la pelota se quedaba y los jugadores se iban a cualquier lado. Al bajarla, ya va arreglada.</p>`
-    : "";
-  $("pista").innerHTML =
-    segmentos.map(({x, y}, i) => `<div class="seg" data-i="${i}" title="Partido ${i + 1}" style="left:${pc(x)};width:${pc(y - x)};background:${COLORES[i % COLORES.length]}">${(y - x) / total > 0.04 ? i + 1 : ""}</div>`).join("") +
-    `<div class="fuera" style="left:0;width:${pc(a)}"></div><div class="fuera" style="left:${pc(b)};right:0"></div>`;
-  $("linea").querySelectorAll(".gol,.tope").forEach((n) => n.remove());
-  $("linea").insertAdjacentHTML("beforeend", marcas.map((m) => `<div class="gol ${m.lado}" style="left:${pc(m.f)}"></div>`).join("") +
-    `<div class="tope" style="left:${pc(a)}"></div><div class="tope" style="left:${pc(b)}"></div>`);
+  const {a, b} = corte;
+
+  $("pestanas").innerHTML = `<button type="button" data-f="0" data-i="-1">Rec entera <span class="gris">${reloj(total)}</span></button>` +
+    segmentos.map(({x, marcador}, i) => `<button type="button" data-f="${x}" data-i="${i}">
+      <span class="punto" style="background:${COLORES[i % COLORES.length]}"></span>Partido ${i + 1}
+      <span class="res">${marcador[0]}-${marcador[1]}</span>${elegido.get(i) ? `<span class="chip">${elegido.get(i)}</span>` : ""}</button>`).join("");
+  $("pestanas").querySelectorAll("button").forEach((btn) => btn.addEventListener("click", () => irA(+btn.dataset.f)));
+  pestanaActiva = -2;
+
+  $("pista").innerHTML = segmentos.map(({x, y}, i) =>
+      `<div class="seg" style="left:${pc(x)};width:${pc(y - x)};background:${COLORES[i % COLORES.length]}">${(y - x) / total > 0.05 ? i + 1 : ""}</div>`).join("") +
+    `<div class="visto" id="visto"></div><div class="fuera" style="left:0;width:${pc(a)}"></div><div class="fuera" style="left:${pc(b)};right:0"></div>`;
+  $("marcas").innerHTML = rec.goles.map((g) => `<div class="gol ${g.lado}" style="left:${pc(g.f)}"></div>`).join("") +
+    `<div class="sel" style="left:${pc(a)};width:${pc(b - a)}"></div>` +
+    `<div class="tirador" data-t="a" style="left:${pc(a)}" title="Inicio del recorte: arrastralo"></div>` +
+    `<div class="tirador" data-t="b" style="left:${pc(b)}" title="Fin del recorte: arrastralo"></div>`;
 
   $("partidos").innerHTML = segmentos.map(({x, y, tiempo, marcador}, i) => {
-    const [rojo, azul] = marcador;
     const adentro = y > a && x < b;
     const v = elegido.get(i) || "";
     const op = (valor, texto) => `<option value="${valor}" ${v === valor ? "selected" : ""}>${texto}</option>`;
     return `<tr class="${adentro ? "" : "afuera"}">
-      <td><span class="muestra" style="background:${COLORES[i % COLORES.length]}"></span><span class="ocultar-chico">Partido </span>${i + 1}${adentro ? "" : '<br><small class="gris">queda afuera del recorte</small>'}</td>
+      <td><span class="muestra" style="background:${COLORES[i % COLORES.length]}"></span><span class="ocultar-chico">Partido </span>${i + 1}${adentro ? "" : '<br><small class="gris">afuera del recorte</small>'}</td>
       <td>${reloj(x)}</td><td class="ocultar-chico">${reloj(tiempo * FPS)}</td>
-      <td><b style="color:var(--rojo)">${rojo}</b> - <b style="color:var(--azul)">${azul}</b></td>
+      <td><b style="color:#ff8a83">${marcador[0]}</b> - <b style="color:#86aaf0">${marcador[1]}</b></td>
       <td><select data-i="${i}" class="${v ? "tiene" : ""}" aria-label="Qué es el partido ${i + 1}" ${adentro ? "" : "disabled"}>
         ${op("", "—")}${op("1T", "1T")}${op("2T", "2T")}</select></td>
       <td><button type="button" data-ver="${x}" aria-label="Ver el partido ${i + 1}">▶<span class="ocultar-chico"> Ver</span></button></td></tr>`;
   }).join("") || `<tr><td colspan="6" class="gris">La rec no tiene ningún partido (nadie le dio a empezar).</td></tr>`;
   $("partidos").querySelectorAll("select").forEach((s) => s.addEventListener("change", () => {
     if (s.value) {
-      for (const [k, t] of elegido) if (t === s.value && s.value !== "") elegido.delete(k); // un solo 1T y un solo 2T
+      for (const [k, t] of elegido) if (t === s.value) elegido.delete(k); // un solo 1T y un solo 2T
       elegido.set(+s.dataset.i, s.value);
     } else elegido.delete(+s.dataset.i);
     dibujar();
   }));
   $("partidos").querySelectorAll("[data-ver]").forEach((btn) => btn.addEventListener("click", () => {
     irA(+btn.dataset.ver, true);
-    $("visor").scrollIntoView({behavior: "smooth", block: "center"});
+    $("reproductor").scrollIntoView({behavior: "smooth", block: "center"});
   }));
+
+  const recortada = a > 0 || b < total;
+  $("rango").innerHTML = recortada ? `${reloj(a)} → ${reloj(b)} <small>(queda ${reloj(b - a)} de ${reloj(total)})</small>`
+                                   : `Sin recortar <small>(${reloj(total)})</small>`;
   const marcados = [...elegido.values()];
   $("solo-tiempos").disabled = !(marcados.includes("1T") && marcados.includes("2T"));
-  $("solo-tiempos").title = $("solo-tiempos").disabled ? "Primero marcá cuál es el 1T y cuál el 2T (paso 3)" : "";
+  $("solo-tiempos").title = $("solo-tiempos").disabled ? "Primero marcá cuál es el 1T y cuál el 2T" : "";
   resultado();
 }
 
 // los partidos que quedan después de recortar, numerados como los va a contar el analizador
 function quedan() {
-  const [a, b] = rango();
-  return rec.segmentos.map((s, i) => ({i, x: Math.max(s.x, a), y: Math.min(s.y, b)})).filter((s) => s.y - s.x > FPS);
+  return rec.segmentos.map((s, i) => ({i, x: Math.max(s.x, corte.a), y: Math.min(s.y, corte.b)})).filter((s) => s.y - s.x > FPS);
 }
 
 function resultado() {
-  const [a, b] = rango();
+  const {a, b} = corte;
   const lista = quedan();
   const recortada = a > 0 || b < rec.total;
-  const partes = [recortada ? `Vas a bajar la rec de <b>${reloj(a)}</b> a <b>${reloj(b)}</b> (dura ${reloj(b - a)}).`
-                            : `Vas a bajar la rec entera (${reloj(rec.total)}).`];
+  const partes = [recortada ? `Vas a bajar la rec de <b>${reloj(a)}</b> a <b>${reloj(b)}</b>.` : `Vas a bajar la rec entera.`];
   if (rec.raros.length) partes.push("Va arreglada: ya no tiene el bug de HaxOfi.");
   if (!recortada && !rec.raros.length) partes.push("No le cambiaste nada, así que también podés subir directamente la que abriste.");
-  // el bot cuenta los partidos de la rec editada: los números pueden cambiar si se recortó
   const de = (t) => lista.map((s, n) => elegido.get(s.i) === t ? n + 1 : null).filter(Boolean).join("+");
   const t1 = de("1T"), t2 = de("2T");
-  if (t1 && t2) {
-    $("paso-tiempos").innerHTML = `En <code>tiempos</code> poné <span class="tiempos">${t1},${t2}</span>
-      <br><small class="gris">Así el bot sabe que el 1T es el partido ${t1} y el 2T el ${t2} de la rec que bajaste.</small>`;
-  } else {
-    $("paso-tiempos").innerHTML = (t1 || t2)
-      ? `Te falta marcar ${t1 ? "el 2T" : "el 1T"} en el paso 3. Si no, dejá <code>tiempos</code> vacío y el bot elige solo.`
-      : `Dejá <code>tiempos</code> vacío: el bot elige solo cuál es el 1T y cuál el 2T.`;
-  }
+  $("paso-tiempos").innerHTML = t1 && t2
+    ? `En <code>tiempos</code> poné <span class="tiempos">${t1},${t2}</span><br><small class="gris">Así el bot sabe que el 1T es el partido ${t1} y el 2T el ${t2} de la rec que bajaste.</small>`
+    : (t1 || t2) ? `Te falta marcar ${t1 ? "el 2T" : "el 1T"}. Si no, dejá <code>tiempos</code> vacío y el bot elige solo.`
+                 : `Dejá <code>tiempos</code> vacío: el bot elige solo cuál es el 1T y cuál el 2T.`;
   $("queda").innerHTML = partes.join(" ");
 }
 
-function soloTiempos() {
-  const marcados = [...elegido].filter(([, t]) => t === "1T" || t === "2T").map(([i]) => rec.segmentos[i]);
-  if (!marcados.length) return;
-  $("ini").value = Math.max(0, Math.min(...marcados.map((s) => s.x)) - 2 * FPS);
-  $("fin").value = Math.min(rec.total, Math.max(...marcados.map((s) => s.y)) + 3 * FPS);
-  dibujar();
-}
-
 function bajar() {
-  const [a, b] = rango();
+  const {a, b} = corte;
   try {
     globalThis.__hxRaros = [];
     const r = API.Replay.readAll(new Uint8Array(rec.bytes));
@@ -426,8 +538,26 @@ function bajar() {
   }
 }
 
-// ---------- el visor: la rec se ve como en el juego, con play, pausa, velocidad y saltos ----------
-const visor = {lector: null, renderer: null, reproduciendo: false, buscando: false, destino: null, sigue: true};
+function ponerCorte(cual, f) {
+  f = Math.max(0, Math.min(rec.total, Math.round(f)));
+  if (cual === "a") { corte.a = Math.min(f, corte.b - FPS); corte.a = Math.max(0, corte.a); }
+  else { corte.b = Math.max(f, corte.a + FPS); corte.b = Math.min(rec.total, corte.b); }
+  dibujar();
+}
+
+function soloTiempos() {
+  const marcados = [...elegido].map(([i]) => rec.segmentos[i]);
+  if (!marcados.length) return;
+  corte.a = Math.max(0, Math.min(...marcados.map((s) => s.x)) - 2 * FPS);
+  corte.b = Math.min(rec.total, Math.max(...marcados.map((s) => s.y)) + 3 * FPS);
+  dibujar();
+}
+
+// ---------- el visor: la rec como en el juego ----------
+const visor = {lector: null, renderer: null, reproduciendo: false, buscando: false, destino: null, sigue: true, zoom: 1};
+const VELOCIDADES = [0.5, 1, 2, 4, 8];
+let velocidad = 1, pestanaActiva = -2;
+const marcado = {gol: -2, chat: -2};
 
 function textura(base) {
   const c = document.createElement("canvas"); c.width = c.height = 64;
@@ -459,7 +589,7 @@ function abrirVisor(bytes) {
       $("buscando").hidden = true;
       centrarCamara();
       if (visor.destino != null) { const f = visor.destino; visor.destino = null; irA(f); return; } // pidieron otro mientras buscaba
-      lector.setSpeed(visor.reproduciendo ? +$("velocidad").value : 0);
+      lector.setSpeed(visor.reproduciendo ? velocidad : 0);
     };
     lector.onEnd = () => { visor.reproduciendo = false; lector.setSpeed(0); botonPlay(); };
     Object.assign(visor, {lector, renderer, reproduciendo: false, buscando: false, destino: null});
@@ -487,12 +617,42 @@ function pintar() {
     if (!visor.sigue) renderer.setOrigin({x: 0, y: 0});
     renderer.render();
     const gs = lector.gameState, f = lector.getCurrentFrameNo();
-    $("marcador").hidden = !gs;
-    if (gs) $("marcador").innerHTML = `<span class="r">${gs.redScore}</span><span>–</span><span class="b">${gs.blueScore}</span><span class="gris" style="color:#ccc">· ${reloj(gs.timeElapsed * FPS)}</span>`;
-    $("hora").textContent = `${reloj(f)} / ${reloj(rec.total)}`;
-    $("cabezal").style.left = `${(100 * Math.min(f, rec.total) / rec.total).toFixed(3)}%`;
+    $("gr").textContent = gs ? gs.redScore : 0;
+    $("gb").textContent = gs ? gs.blueScore : 0;
+    $("reloj").textContent = reloj2(gs ? gs.timeElapsed : 0);
+    $("hora").innerHTML = `${reloj(f)} <span>/ ${reloj(rec.total)}</span>`;
+    const pc = `${(100 * Math.min(f, rec.total) / rec.total).toFixed(3)}%`;
+    $("cabezal").style.left = pc;
+    if ($("visto")) $("visto").style.width = pc;
+    // en qué partido estás
+    const i = rec.segmentos.findIndex((s) => f >= s.x && f <= s.y);
+    if (i !== pestanaActiva) {
+      pestanaActiva = i;
+      $("pestanas").querySelectorAll("button").forEach((btn) => btn.classList.toggle("activo", +btn.dataset.i === i));
+      const t = elegido.get(i);
+      $("etiqueta").hidden = !t;
+      $("etiqueta").textContent = t || "";
+    }
+    seguirLista("lista-goles", "gol", rec.goles, f);
+    seguirLista("lista-chat", "chat", rec.chat, f);
   } catch (e) { /* un cuadro que no se pudo dibujar: sigue con el próximo */ }
   requestAnimationFrame(pintar);
+}
+
+// marca en la lista lo que ya pasó y lo último que pasó, y la va moviendo sola
+function seguirLista(id, clave, items, f) {
+  let k = -1;
+  for (let j = 0; j < items.length && items[j].f <= f; j++) k = j;
+  if (k === marcado[clave]) return;
+  marcado[clave] = k;
+  const caja = $(id);
+  caja.querySelectorAll("li[data-k]").forEach((li) => {
+    const j = +li.dataset.k;
+    li.classList.toggle("futuro", j > k);
+    li.classList.toggle("ahora", j === k);
+  });
+  const actual = caja.querySelector("li.ahora");
+  if (actual && !caja.hidden) caja.scrollTop = actual.offsetTop - caja.clientHeight / 2;
 }
 
 function centrarCamara() {
@@ -508,7 +668,8 @@ function irA(f, reproducir) {
   if (reproducir) { visor.reproduciendo = true; botonPlay(); }
   if (visor.buscando) { visor.destino = f; return; }
   visor.buscando = true;
-  $("buscando").hidden = Math.abs(f - lector.getCurrentFrameNo()) < 10 * FPS && f > lector.getCurrentFrameNo();
+  const ahora = lector.getCurrentFrameNo();
+  $("buscando").hidden = f > ahora && f - ahora < 10 * FPS;
   lector.setSpeed(0);
   lector.setCurrentFrameNo(f);
 }
@@ -524,52 +685,116 @@ function playPausa() {
   visor.reproduciendo = !visor.reproduciendo;
   if (visor.reproduciendo && lector.getCurrentFrameNo() >= rec.total - FPS) { irA(0, true); return; }
   botonPlay();
-  if (!visor.buscando) lector.setSpeed(visor.reproduciendo ? +$("velocidad").value : 0);
+  if (!visor.buscando) lector.setSpeed(visor.reproduciendo ? velocidad : 0);
 }
 
 function camara(sigue) {
   visor.sigue = sigue;
-  $("camara").textContent = sigue ? "🗺️ Ver toda la cancha" : "🎥 Seguir la pelota";
+  $("camara").textContent = sigue ? "🗺️" : "🎥";
+  $("camara").title = sigue ? "Ver toda la cancha" : "Seguir la pelota";
   const r = visor.renderer, gs = visor.lector?.gameState;
   if (!r) return;
   r.followMode = sigue;
-  if (sigue) { r.zoomCoeff = 1; centrarCamara(); return; }
-  // que entre la cancha entera en el ancho del visor
-  const ancho = $("cancha").getBoundingClientRect().width || 900;
-  const cancha = gs?.stadium?.width || 700;
-  r.zoomCoeff = ancho / (2 * cancha + 60);
+  if (sigue) { r.zoomCoeff = visor.zoom; centrarCamara(); return; }
+  // que entre la cancha entera
+  const caja = $("cancha").getBoundingClientRect();
+  const cancha = gs?.stadium || {width: 700, height: 320};
+  r.zoomCoeff = Math.min((caja.width || 900) / (2 * cancha.width + 60), (caja.height || 500) / (2 * cancha.height + 60));
 }
 
-const cuadroDe = (e) => {
+function zoom(k) {
+  if (!visor.renderer) return;
+  if (!visor.sigue) camara(true);
+  visor.zoom = Math.max(0.35, Math.min(3, visor.zoom * k));
+  visor.renderer.zoomCoeff = visor.zoom;
+}
+
+// ---------- la barra de tiempo: tocar para ir, arrastrar las manijas para recortar ----------
+let arrastre = null;
+const cuadroDe = (x) => {
   const caja = $("linea").getBoundingClientRect();
-  return Math.max(0, Math.min(1, (e.clientX - caja.left) / caja.width)) * rec.total;
+  return Math.max(0, Math.min(1, (x - caja.left) / caja.width)) * rec.total;
 };
-$("linea").addEventListener("click", (e) => irA(cuadroDe(e)));
+$("linea").addEventListener("pointerdown", (e) => {
+  if (!rec) return;
+  arrastre = e.target.classList.contains("tirador") ? e.target.dataset.t : "ir";
+  $("linea").setPointerCapture(e.pointerId);
+  mover(e);
+});
+$("linea").addEventListener("pointermove", (e) => {
+  if (arrastre) return mover(e);
+  if (!rec || e.pointerType !== "mouse") return;
+  const f = cuadroDe(e.clientX);
+  $("fantasma").hidden = false;
+  $("fantasma").style.left = `${(100 * f / rec.total).toFixed(3)}%`;
+  $("fantasma").textContent = reloj(f);
+});
+$("linea").addEventListener("pointerleave", () => { if (!arrastre) $("fantasma").hidden = true; });
+function mover(e) {
+  const f = cuadroDe(e.clientX);
+  if (arrastre === "a" || arrastre === "b") ponerCorte(arrastre, f);
+  $("fantasma").hidden = false;
+  $("fantasma").style.left = `${(100 * f / rec.total).toFixed(3)}%`;
+  $("fantasma").textContent = reloj(f);
+}
+const soltar = (e) => {
+  if (!arrastre) return;
+  if (arrastre === "ir") irA(cuadroDe(e.clientX));
+  arrastre = null;
+  if (e.pointerType !== "mouse") $("fantasma").hidden = true;
+};
+$("linea").addEventListener("pointerup", soltar);
+$("linea").addEventListener("pointercancel", () => { arrastre = null; $("fantasma").hidden = true; });
+
+// ---------- botones y teclas ----------
+const cuadroActual = () => visor.lector ? visor.lector.getCurrentFrameNo() : 0;
 $("play").addEventListener("click", playPausa);
-$("atras").addEventListener("click", () => visor.lector && irA(visor.lector.getCurrentFrameNo() - 5 * FPS));
-$("adelante").addEventListener("click", () => visor.lector && irA(visor.lector.getCurrentFrameNo() + 5 * FPS));
-$("velocidad").addEventListener("change", () => { if (visor.lector && visor.reproduciendo && !visor.buscando) visor.lector.setSpeed(+$("velocidad").value); });
+$("cancha").addEventListener("click", playPausa);
+$("inicio").addEventListener("click", () => irA(0));
+$("atras").addEventListener("click", () => irA(cuadroActual() - 5 * FPS));
+$("adelante").addEventListener("click", () => irA(cuadroActual() + 5 * FPS));
+$("velocidad").addEventListener("click", () => {
+  velocidad = VELOCIDADES[(VELOCIDADES.indexOf(velocidad) + 1) % VELOCIDADES.length];
+  $("velocidad").textContent = `${String(velocidad).replace(".", ",")}x`;
+  if (visor.lector && visor.reproduciendo && !visor.buscando) visor.lector.setSpeed(velocidad);
+});
 $("camara").addEventListener("click", () => camara(!visor.sigue));
-$("poner-ini").addEventListener("click", () => { if (visor.lector) { $("ini").value = visor.lector.getCurrentFrameNo(); dibujar(); } });
-$("poner-fin").addEventListener("click", () => { if (visor.lector) { $("fin").value = visor.lector.getCurrentFrameNo(); dibujar(); } });
-addEventListener("resize", () => { if (!visor.sigue) camara(false); });
-$("visor").addEventListener("click", () => $("visor").focus());
-$("visor").addEventListener("keydown", (e) => {
-  if (!visor.lector) return;
-  const f = visor.lector.getCurrentFrameNo();
+$("zoom-mas").addEventListener("click", () => zoom(1.2));
+$("zoom-menos").addEventListener("click", () => zoom(1 / 1.2));
+$("pantalla").addEventListener("click", () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else $("reproductor").requestFullscreen?.().catch(() => {});
+});
+const reencuadrar = () => { if (!visor.sigue) setTimeout(() => camara(false), 60); };
+addEventListener("resize", reencuadrar);
+document.addEventListener("fullscreenchange", reencuadrar);
+$("poner-ini").addEventListener("click", () => rec && ponerCorte("a", cuadroActual()));
+$("poner-fin").addEventListener("click", () => rec && ponerCorte("b", cuadroActual()));
+$("solo-tiempos").addEventListener("click", soloTiempos);
+$("sin-recorte").addEventListener("click", () => { corte.a = 0; corte.b = rec.total; dibujar(); });
+$("bajar").addEventListener("click", bajar);
+document.querySelectorAll(".lado-pestanas button").forEach((btn) => btn.addEventListener("click", () => {
+  document.querySelectorAll(".lado-pestanas button").forEach((x) => { x.classList.toggle("activo", x === btn); x.setAttribute("aria-selected", x === btn); });
+  $("lista-goles").hidden = btn.dataset.lado !== "goles";
+  $("lista-chat").hidden = btn.dataset.lado !== "chat";
+  marcado.gol = marcado.chat = -2; // para que se acomode la lista que se ve
+}));
+document.addEventListener("keydown", (e) => {
+  if (!visor.lector || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+  if (e.target.tagName === "BUTTON" && (e.key === " " || e.key === "Enter")) return;
+  const f = cuadroActual();
   if (e.key === " " || e.key === "k") playPausa();
   else if (e.key === "ArrowLeft") irA(f - 5 * FPS);
   else if (e.key === "ArrowRight") irA(f + 5 * FPS);
+  else if (e.key === "f" || e.key === "F") $("pantalla").click();
   else return;
   e.preventDefault();
 });
 
-$("ini").addEventListener("input", dibujar);
-$("fin").addEventListener("input", dibujar);
-$("bajar").addEventListener("click", bajar);
-$("solo-tiempos").addEventListener("click", soloTiempos);
-$("sin-recorte").addEventListener("click", () => { $("ini").value = 0; $("fin").value = rec.total; dibujar(); });
-$("otra").addEventListener("click", () => { $("archivo").value = ""; $("archivo").click(); });
+// ---------- abrir la rec ----------
+const elegir = () => { $("archivo").value = ""; $("archivo").click(); };
+$("otra").addEventListener("click", elegir);
 $("archivo").addEventListener("change", async () => {
   const f = $("archivo").files[0];
   if (f) abrir(f.name, await f.arrayBuffer());
@@ -582,6 +807,14 @@ zona.addEventListener("drop", async (e) => {
   zona.classList.remove("encima");
   const f = e.dataTransfer.files[0];
   if (f) abrir(f.name, await f.arrayBuffer());
+});
+// con la rec ya abierta también se puede soltar otra encima de la página
+document.addEventListener("dragover", (e) => { if (rec) e.preventDefault(); });
+document.addEventListener("drop", async (e) => {
+  if (!rec || zona.contains(e.target)) return;
+  e.preventDefault();
+  const f = e.dataTransfer.files[0];
+  if (f && /\.hbr2?$/i.test(f.name)) abrir(f.name, await f.arrayBuffer());
 });
 
 // desde la página de un partido: editor.html?rec=recs/123.hbr2
