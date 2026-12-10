@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796904611,
+ "actualizado": 1796906156,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3325,23 +3325,23 @@
    "ganador": {
     "r": "1579300924994756699",
     "i": 4,
-    "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h)"
+    "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), al ángulo, con el arquero lejos"
    },
    "votados": [
     {
      "r": "1579300924994756699",
      "i": 4,
-     "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h)"
+     "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), al ángulo, con el arquero lejos"
     },
     {
      "r": "1578922527542091786",
      "i": 0,
-     "por": "arrancó con una recuperación, se desmarcó para recibir, casi sin chance (2% de xG), fuerte (66 km/h)"
+     "por": "se desmarcó para recibir, arrancó con una recuperación, casi sin chance (2% de xG), fuerte (66 km/h)"
     },
     {
      "r": "1579300924994756699",
      "i": 3,
-     "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), fuerte (69 km/h)"
+     "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), al ángulo"
     }
    ],
    "propuestos": 13
@@ -3350,14 +3350,14 @@
    "abierta": true,
    "candidatos": [
     {
-     "r": "1580089894988947466",
+     "r": "1580090244357824603",
      "i": 1,
-     "por": "salió jugando con 2 encima, ganaron un cuerpo a cuerpo en la jugada, casi sin chance (4% de xG), un misil (95 km/h)"
+     "por": "tiraron una pared, ganaron un cuerpo a cuerpo en la jugada"
     },
     {
-     "r": "1580090244357824603",
-     "i": 11,
-     "por": "jugada de 6 pases, dejó atrás a 2 rivales, casi sin chance (6% de xG), fuerte (82 km/h)"
+     "r": "1580395481727762506",
+     "i": 0,
+     "por": "de primera, casi sin chance (3% de xG), al ángulo, con el arquero lejos, un misil (98 km/h)"
     },
     {
      "r": "1580395481727762506",
