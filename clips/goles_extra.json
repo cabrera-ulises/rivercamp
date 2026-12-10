@@ -33,11 +33,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.94,
      "arquero": 30,
      "rivales": 0
     },
-    "por": "casi sin chance (6% de xG), fuerte (89 km/h), al ángulo"
+    "por": "arrancó con una recuperación, casi sin chance (6% de xG), fuerte (89 km/h), al ángulo"
    }
   ],
   "reemplaza": [
@@ -72,11 +76,15 @@
      "olePared": 0,
      "afk": 0,
      "amagues": 0,
-     "controlesPared": 0,
+     "controlesPared": 1,
      "salidasPresion": 0,
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.92,
      "arquero": 152,
      "rivales": 0
@@ -111,6 +119,10 @@
      "filtrado": 2,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.79,
      "arquero": 103,
      "rivales": 0
@@ -143,8 +155,13 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.87,
      "arquero": 53,
      "rivales": 1
@@ -182,11 +199,15 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.69,
      "arquero": 24,
      "rivales": 0
     },
-    "por": "dejó atrás a 1 rival, un misil (100 km/h)"
+    "por": "arrancó con una recuperación, dejó atrás a 1 rival, un misil (100 km/h)"
    }
   ],
   "1580319684274946219": [
@@ -218,11 +239,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.91,
      "arquero": 65,
      "rivales": 2
     },
-    "por": "entre 2 rivales, difícil (16% de xG), fuerte (72 km/h), al ángulo, con el arquero lejos"
+    "por": "arrancó con una recuperación, entre 2 rivales, difícil (16% de xG), fuerte (72 km/h)"
    },
    {
     "i": 2,
@@ -250,13 +275,18 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.41,
      "arquero": 67,
      "rivales": 1
     },
-    "por": ""
+    "por": "arrancó con una recuperación"
    }
   ],
   "1580090244357824603": [
@@ -287,6 +317,10 @@
      "filtrado": 2,
      "desmarque": false,
      "cuerpeo": true,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.67,
      "arquero": 25,
      "rivales": 1
@@ -321,11 +355,15 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.33,
      "arquero": 43,
      "rivales": 0
     },
-    "por": "fuerte (70 km/h)"
+    "por": "arrancó con una recuperación, fuerte (70 km/h)"
    },
    {
     "i": 9,
@@ -355,6 +393,10 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.02,
      "arquero": 205,
      "rivales": 0
@@ -389,11 +431,15 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.73,
      "arquero": 286,
      "rivales": 0
     },
-    "por": "casi sin chance (2% de xG), fuerte (83 km/h), de lejos (21 m), al ángulo, con el arquero lejos"
+    "por": "arrancó con una recuperación, casi sin chance (2% de xG), fuerte (83 km/h), de lejos (21 m)"
    },
    {
     "i": 11,
@@ -423,6 +469,10 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.58,
      "arquero": 25,
      "rivales": 1
@@ -456,11 +506,15 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.21,
      "arquero": 305,
      "rivales": 0
     },
-    "por": "difícil (11% de xG), fuerte (87 km/h) (con 2 rivales AFK)"
+    "por": "arrancó con una recuperación, difícil (11% de xG), fuerte (87 km/h) (con 2 rivales AFK)"
    }
   ],
   "1580089894988947466": [
@@ -492,11 +546,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.16,
      "arquero": 32,
      "rivales": 0
     },
-    "por": "casi sin chance (9% de xG), fuerte (74 km/h)"
+    "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (74 km/h)"
    },
    {
     "i": 1,
@@ -527,6 +585,10 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": true,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.12,
      "arquero": 4,
      "rivales": 1
@@ -578,14 +640,19 @@
      "amagues": 0,
      "controlesPared": 0,
      "salidasPresion": 0,
-     "filtrado": 0,
+     "filtrado": 2,
+     "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.92,
      "arquero": 6,
      "rivales": 1
     },
-    "por": "dejó atrás a 2 rivales, al ángulo"
+    "por": "dejó atrás a 2 rivales, pase filtrado entre 2 rivales, al ángulo"
    },
    {
     "i": 3,
@@ -612,14 +679,19 @@
      "amagues": 0,
      "controlesPared": 0,
      "salidasPresion": 0,
-     "filtrado": 0,
+     "filtrado": 4,
+     "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.91,
      "arquero": 29,
      "rivales": 1
     },
-    "por": "de primera, difícil (18% de xG), fuerte (69 km/h), al ángulo"
+    "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), fuerte (69 km/h)"
    },
    {
     "i": 4,
@@ -650,6 +722,10 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.92,
      "arquero": 37,
      "rivales": 1
@@ -683,13 +759,17 @@
      "controlesPared": 1,
      "salidasPresion": 0,
      "filtrado": 0,
-     "desmarque": false,
+     "desmarque": true,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.27,
      "arquero": 113,
      "rivales": 1
     },
-    "por": "de primera, casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
+    "por": "arrancó con una recuperación, se desmarcó para recibir, casi sin chance (2% de xG), fuerte (66 km/h)"
    },
    {
     "i": 3,
@@ -718,11 +798,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.8,
      "arquero": 30,
      "rivales": 1
     },
-    "por": "dejó atrás a 1 rival, casi sin chance (2% de xG), fuerte (89 km/h), de lejos (21 m) (con 1 rival AFK)"
+    "por": "arrancó con una recuperación, dejó atrás a 1 rival, casi sin chance (2% de xG), fuerte (89 km/h) (con 1 rival AFK)"
    },
    {
     "i": 4,
@@ -751,11 +835,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.11,
      "arquero": 22,
      "rivales": 2
     },
-    "por": "dejó atrás a 1 rival, entre 2 rivales, casi sin chance (0% de xG), de lejos (49 m) (con 1 rival AFK)"
+    "por": "arrancó con una recuperación, dejó atrás a 1 rival, casi sin chance (0% de xG), de lejos (49 m) (con 1 rival AFK)"
    },
    {
     "i": 6,
@@ -784,6 +872,10 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.56,
      "arquero": 213,
      "rivales": 0
@@ -817,11 +909,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.05,
      "arquero": 36,
      "rivales": 0
     },
-    "por": "de primera, casi sin chance (7% de xG), un misil (104 km/h)"
+    "por": "arrancó con una recuperación, de primera, casi sin chance (7% de xG), un misil (104 km/h)"
    }
   ],
   "1578580295819468881": [
@@ -854,11 +950,15 @@
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.46,
      "arquero": 54,
      "rivales": 0
     },
-    "por": "fuerte (69 km/h) (con 1 rival AFK)"
+    "por": "arrancó con una recuperación, fuerte (69 km/h) (con 1 rival AFK)"
    },
    {
     "i": 4,
@@ -884,15 +984,19 @@
      "amagues": 0,
      "controlesPared": 1,
      "salidasPresion": 1,
-     "filtrado": 0,
-     "centroPared": false,
+     "filtrado": 2,
+     "centroPared": true,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.65,
      "arquero": 9,
      "rivales": 1
     },
-    "por": "salió jugando con 2 encima, dejó atrás a 1 rival, difícil (13% de xG), fuerte (72 km/h)"
+    "por": "salió jugando con 2 encima, centro con la pared, difícil (13% de xG), fuerte (72 km/h)"
    }
   ],
   "1578215520929456168": [
@@ -918,18 +1022,22 @@
      "rfPase": false,
      "olePared": 0,
      "afk": 0,
-     "amagues": 0,
+     "amagues": 1,
      "controlesPared": 1,
      "salidasPresion": 1,
-     "filtrado": 0,
+     "filtrado": 3,
      "centroPared": false,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.59,
      "arquero": 27,
      "rivales": 1
     },
-    "por": "salió jugando con 2 encima, de primera, fuerte (68 km/h)"
+    "por": "pase filtrado entre 3 rivales, con un falseo, fuerte (68 km/h)"
    },
    {
     "i": 4,
@@ -959,6 +1067,10 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": false,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.49,
      "arquero": 67,
      "rivales": 1
@@ -993,11 +1105,15 @@
      "filtrado": 0,
      "desmarque": false,
      "cuerpeo": false,
+     "recuperacion": true,
+     "toqueToque": false,
+     "aguantada": false,
+     "dejada": false,
      "angulo": 0.82,
      "arquero": 4,
      "rivales": 1
     },
-    "por": "difícil (10% de xG)"
+    "por": "arrancó con una recuperación, difícil (10% de xG)"
    },
    {
     "i": 6,
