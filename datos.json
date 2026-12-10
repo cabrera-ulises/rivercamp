@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796882328,
+ "actualizado": 1796882628,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -2005,6 +2005,17 @@
     ],
     "ultimo": 1796862600
    }
+  },
+  {
+   "nombre": "agus",
+   "avatar": "https://cdn.discordapp.com/avatars/796600543711199273/8a0d7119034901f49ed6456e129d5315.png?size=128",
+   "posiciones": [
+    "MCO"
+   ],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
   },
   {
    "nombre": "bufa",
