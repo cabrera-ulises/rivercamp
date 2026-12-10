@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796895589,
+ "actualizado": 1796897390,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -859,7 +859,9 @@
      "h": 386,
      "g": 236,
      "kmh": 98,
-     "contra": false
+     "contra": false,
+     "xg": 0.034,
+     "dist": 18
     },
     {
      "i": 1,
@@ -870,7 +872,9 @@
      "h": 2852,
      "g": 2702,
      "kmh": 93,
-     "contra": false
+     "contra": false,
+     "xg": 0.08,
+     "dist": 11
     },
     {
      "i": 4,
@@ -881,7 +885,9 @@
      "h": 42469,
      "g": 42319,
      "kmh": 73,
-     "contra": false
+     "contra": false,
+     "xg": 0.047,
+     "dist": 16
     }
    ],
    "semana": "2026-50",
@@ -2364,6 +2370,26 @@
     }
    ],
    "propuestos": 13
+  },
+  "2026-50": {
+   "abierta": true,
+   "candidatos": [
+    {
+     "r": "1580395481727762506",
+     "i": 0,
+     "por": "casi sin chance (3% de xG), un misil (98 km/h), de lejos (18 m)"
+    },
+    {
+     "r": "1580395481727762506",
+     "i": 1,
+     "por": "casi sin chance (8% de xG), un misil (93 km/h)"
+    },
+    {
+     "r": "1580395481727762506",
+     "i": 4,
+     "por": "casi sin chance (5% de xG), fuerte (73 km/h)"
+    }
+   ]
   }
  }
 }
