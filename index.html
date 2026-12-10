@@ -326,7 +326,8 @@ button.ver-partido:hover{border-color:var(--rojo)}
 .bloque .c4{transform:rotateY(-90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
 .bloque .c5{transform:rotateX(90deg) translateZ(calc(var(--l)/2))}
 .bloque .c6{transform:rotateX(-90deg) translateZ(calc(var(--l)/2));background:#0a0a0a}
-.mc-aviso{font-size:13px;color:#8fae83;margin:18px 0 0}
+.mc-aviso{font-size:13px;color:#a9c69d;margin:18px 0 0;max-width:60ch}
+.mc-aviso b{color:#e3f1db;font-weight:600}
 .sombra-bloque{width:150px;height:22px;border-radius:50%;background:radial-gradient(#0006,transparent 70%);margin-top:24px;animation:sombra 3.2s ease-in-out infinite}
 .suelo{position:absolute;left:4%;right:4%;bottom:0}
 .isla{display:block;width:100%;height:auto}
@@ -489,9 +490,9 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 
 <section class="franja" id="minecraft"><div class="ancho mc">
   <div>
-    <p class="mc-cartel">River Camp #5 presenta</p>
-    <h2>Minecraft</h2>
-    <p class="lead">El club también se junta fuera de la cancha. Estamos armando un server de Minecraft para los de River Camp: se organiza en el canal #minecraft del Discord.</p>
+    <p class="mc-cartel">Un server de Minecraft para el club</p>
+    <h2>River Camp Craft</h2>
+    <p class="lead">El club también se junta fuera de la cancha. Estamos armando un server de Minecraft (Java) para los de River Camp: se organiza en el canal #minecraft del Discord.</p>
     <dl class="mc-datos">
       <div><dt>Edición</dt><dd id="mc-edicion">Java</dd></div>
       <div><dt>Versión</dt><dd id="mc-version">A confirmar</dd></div>
@@ -500,7 +501,8 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
     <div class="mc-ip" id="mc-ip"><span class="vacio">La IP aparece acá apenas el server esté listo.</span></div>
     <p class="vacio" id="mc-nota" hidden></p>
     <p><a class="boton" id="mc-discord" href="#sumate" target="_blank" rel="noopener">Ir a #minecraft en Discord</a></p>
-    <p class="mc-aviso">Server de la comunidad de River Camp #5. No es oficial de Minecraft ni está afiliado a Mojang ni a Microsoft.</p>
+    <p class="mc-aviso"><b>No es un server oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos.</b>
+      Lo arma y lo administra el staff de River Camp #5, que es el responsable del server.</p>
   </div>
   <div class="mc-escena" aria-hidden="true">
     <div class="bloque"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i></div>
