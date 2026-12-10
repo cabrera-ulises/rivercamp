@@ -673,7 +673,7 @@ function resultados() {
     const titulo = `River ${r.gf} - ${r.gc} ${r.rival || ""}`.trim();
     return `<li class="partido">
       <div class="fecha">${r.ts ? `<b>${corta(r.ts)}</b>${anio(r.ts)}` : ""}</div>
-      <div><div class="cruce">River <span class="goles ${clase}" aria-label="${estado}">${r.gf} - ${r.gc}</span> ${esc(r.rival || "?")}</div>
+      <div><div class="cruce">River <span class="goles ${clase}" aria-label="${estado}">${r.gf} - ${r.gc}</span> ${esc(r.rival || "Rival sin nombre")}</div>
         <div class="detalle">${esc(competencia(r))}${datos.length ? ". " + datos.join(". ") : ""}</div>
         ${r.id ? `<button type="button" class="ver-partido" data-partido="${esc(r.id)}">${r.rec_pagina ? "Ver el partido y la rec" : "Ver el partido"}</button>` : ""}</div>
       ${r.placa ? `<button class="placa" data-grupo="placas" aria-label="Ver la placa de ${esc(titulo)}">
@@ -822,11 +822,11 @@ function historiaClub(h) {
   $("tabla-ligas").hidden = true;
   if (!h || !h.pj) return;
   $("historia-lead").textContent = `Desde el ${dia(h.desde)}: ${h.pj} ${h.pj === 1 ? "partido" : "partidos"} con resultado cargado${h.ofis && h.amistosos ? ` (${h.ofis} oficiales, ${h.amistosos} amistosos)` : ""}.`;
-  const partido = (x) => `${x.gf}-${x.gc} vs ${x.rival || "rival"}`;
+  const partido = (x) => `${x.gf}-${x.gc} vs ${x.rival || "rival sin nombre"}`;
   const tarjetas = [];
   if (h.mayor_goleada) tarjetas.push([partido(h.mayor_goleada), `la goleada más grande${h.mayor_goleada.liga ? `, en ${h.mayor_goleada.liga}` : ""}`]);
   if (h.mas_goles && h.mas_goles.gf + h.mas_goles.gc > 0) tarjetas.push([partido(h.mas_goles), "el partido con más goles"]);
-  if (h.invicto_mas_largo) tarjetas.push([h.invicto_mas_largo, `partidos seguidos sin perder, la racha más larga`]);
+  if (h.invicto_mas_largo) tarjetas.push([h.invicto_mas_largo, `${h.invicto_mas_largo === 1 ? "partido" : "partidos seguidos"} sin perder, la racha más larga`]);
   if (h.ganando_mas_largo > 1) tarjetas.push([h.ganando_mas_largo, "victorias seguidas, la mejor racha"]);
   if (h.goleador) tarjetas.push([h.goleador.nombre, `goleador histórico, con ${h.goleador.cantidad} goles`]);
   if (h.asistidor) tarjetas.push([h.asistidor.nombre, `máximo asistidor, con ${h.asistidor.cantidad}`]);
@@ -930,6 +930,10 @@ $("form-chat").addEventListener("submit", async (e) => {
 });
 
 fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
+  // un rival cargado como "???" (amistoso sin nombre) se muestra como "rival sin nombre", no con signos de pregunta
+  const sinNombre = (x) => { if (x && /^\s*\?+\s*$/.test(x.rival || "")) x.rival = ""; };
+  (d.resultados || []).forEach(sinNombre);
+  ["mayor_goleada", "mas_goles"].forEach((k) => sinNombre(d.historia && d.historia[k]));
   club = d;
   const rec = d.record || {};
   $("campania").innerHTML = [[rec.pj, "oficiales"], [rec.pg, "ganados"], [rec.pe, "empatados"], [rec.pp, "perdidos"],
