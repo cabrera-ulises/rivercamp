@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796882628,
+ "actualizado": 1796883195,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -2268,6 +2268,14 @@
   ]
  },
  "calendario": "partidos.ics",
+ "minecraft": {
+  "edicion": "Java",
+  "version": null,
+  "ip": null,
+  "estado": null,
+  "nota": null,
+  "canal": null
+ },
  "gol_fecha": {
   "autor": "arambarri",
   "asist": "presidentesmuertos",
