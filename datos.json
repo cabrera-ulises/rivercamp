@@ -1,24 +1,28 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796861656,
+ "actualizado": 1796866096,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 42,
+  "miembros": 43,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 4,
+  "pj": 5,
   "pg": 2,
-  "pe": 0,
+  "pe": 1,
   "pp": 2,
-  "gf": 13,
-  "gc": 9
+  "gf": 16,
+  "gc": 12
  },
  "goleadores": [
+  {
+   "nombre": "gabi",
+   "goles": 2
+  },
   {
    "nombre": "presidentesmuertos",
    "goles": 2
@@ -28,11 +32,15 @@
    "goles": 2
   },
   {
-   "nombre": "Riquelme (Malo)",
+   "nombre": "𝘚𝘚𝘍",
    "goles": 1
   },
   {
-   "nombre": "gabi",
+   "nombre": "hola soy tomi g",
+   "goles": 1
+  },
+  {
+   "nombre": "Riquelme (Malo)",
    "goles": 1
   },
   {
@@ -55,11 +63,15 @@
  "asistidores": [
   {
    "nombre": "arambarri",
-   "asist": 4
+   "asist": 6
   },
   {
    "nombre": "Santiago Montiel(Eze_)",
    "asist": 2
+  },
+  {
+   "nombre": "hola soy tomi g",
+   "asist": 1
   },
   {
    "nombre": "kendry...",
@@ -81,8 +93,8 @@
  "promedios": [
   {
    "nombre": "arambarri",
-   "nota": 6.6,
-   "pj": 4
+   "nota": 6.7,
+   "pj": 5
   },
   {
    "nombre": "romualdo",
@@ -90,15 +102,20 @@
    "pj": 4
   },
   {
+   "nombre": "ns",
+   "nota": 6.4,
+   "pj": 3
+  },
+  {
    "nombre": "flam🧉",
    "nota": 6.3,
-   "pj": 3
+   "pj": 4
   }
  ],
  "mvps": [
   {
    "nombre": "arambarri",
-   "veces": 1
+   "veces": 2
   },
   {
    "nombre": "presidentesmuertos",
@@ -116,14 +133,18 @@
  "por_tipo": {
   "ofi": {
    "record": {
-    "pj": 4,
+    "pj": 5,
     "pg": 2,
-    "pe": 0,
+    "pe": 1,
     "pp": 2,
-    "gf": 13,
-    "gc": 9
+    "gf": 16,
+    "gc": 12
    },
    "goleadores": [
+    {
+     "nombre": "gabi",
+     "goles": 2
+    },
     {
      "nombre": "presidentesmuertos",
      "goles": 2
@@ -133,11 +154,15 @@
      "goles": 2
     },
     {
-     "nombre": "Riquelme (Malo)",
+     "nombre": "𝘚𝘚𝘍",
      "goles": 1
     },
     {
-     "nombre": "gabi",
+     "nombre": "hola soy tomi g",
+     "goles": 1
+    },
+    {
+     "nombre": "Riquelme (Malo)",
      "goles": 1
     },
     {
@@ -160,11 +185,15 @@
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 4
+     "asist": 6
     },
     {
      "nombre": "Santiago Montiel(Eze_)",
      "asist": 2
+    },
+    {
+     "nombre": "hola soy tomi g",
+     "asist": 1
     },
     {
      "nombre": "kendry...",
@@ -186,8 +215,8 @@
    "promedios": [
     {
      "nombre": "arambarri",
-     "nota": 6.6,
-     "pj": 4
+     "nota": 6.7,
+     "pj": 5
     },
     {
      "nombre": "romualdo",
@@ -195,15 +224,20 @@
      "pj": 4
     },
     {
+     "nombre": "ns",
+     "nota": 6.4,
+     "pj": 3
+    },
+    {
      "nombre": "flam🧉",
      "nota": 6.3,
-     "pj": 3
+     "pj": 4
     }
    ],
    "mvps": [
     {
      "nombre": "arambarri",
-     "veces": 1
+     "veces": 2
     },
     {
      "nombre": "presidentesmuertos",
@@ -220,8 +254,8 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 4,
-    "ofis": 4,
+    "pj": 5,
+    "ofis": 5,
     "amistosos": 0,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -245,15 +279,15 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 4
+     "cantidad": 6
     },
     "mvp": {
-     "nombre": "Santiago Montiel(Eze_)",
-     "cantidad": 1
+     "nombre": "arambarri",
+     "cantidad": 2
     },
     "mas_partidos": {
-     "nombre": "romualdo",
-     "cantidad": 4
+     "nombre": "arambarri",
+     "cantidad": 5
     },
     "por_liga": [
      {
@@ -273,6 +307,15 @@
       "pp": 2,
       "gf": 4,
       "gc": 6
+     },
+     {
+      "liga": "LST",
+      "pj": 1,
+      "pg": 0,
+      "pe": 1,
+      "pp": 0,
+      "gf": 3,
+      "gc": 3
      }
     ]
    }
@@ -429,17 +472,17 @@
   },
   "todos": {
    "record": {
-    "pj": 10,
+    "pj": 11,
     "pg": 3,
-    "pe": 0,
+    "pe": 1,
     "pp": 7,
-    "gf": 27,
-    "gc": 29
+    "gf": 30,
+    "gc": 32
    },
    "goleadores": [
     {
      "nombre": "gabi",
-     "goles": 5
+     "goles": 6
     },
     {
      "nombre": "magolindo",
@@ -462,26 +505,26 @@
      "goles": 2
     },
     {
+     "nombre": "𝘚𝘚𝘍",
+     "goles": 1
+    },
+    {
+     "nombre": "hola soy tomi g",
+     "goles": 1
+    },
+    {
      "nombre": "Riquelme (Malo)",
      "goles": 1
     },
     {
      "nombre": "arambarri",
      "goles": 1
-    },
-    {
-     "nombre": "𝒮𝒶𝓁𝓋𝒶.",
-     "goles": 1
-    },
-    {
-     "nombre": "#CAT Presidentesmuertos",
-     "goles": 1
     }
    ],
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 6
+     "asist": 8
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -494,6 +537,10 @@
     {
      "nombre": "Santiago Montiel(Eze_)",
      "asist": 2
+    },
+    {
+     "nombre": "hola soy tomi g",
+     "asist": 1
     },
     {
      "nombre": "Mateee_",
@@ -514,27 +561,18 @@
     {
      "nombre": "gabi",
      "asist": 1
-    },
-    {
-     "nombre": "Olveiraa 1993",
-     "asist": 1
     }
    ],
    "promedios": [
     {
      "nombre": "gabi",
-     "nota": 7.0,
-     "pj": 3
+     "nota": 6.9,
+     "pj": 4
     },
     {
      "nombre": "magolindo",
      "nota": 6.8,
      "pj": 3
-    },
-    {
-     "nombre": "presidentesmuertos",
-     "nota": 6.5,
-     "pj": 4
     },
     {
      "nombre": "romualdo",
@@ -543,32 +581,47 @@
     },
     {
      "nombre": "arambarri",
-     "nota": 6.3,
-     "pj": 9
+     "nota": 6.4,
+     "pj": 10
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "nota": 6.4,
+     "pj": 5
+    },
+    {
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "nota": 6.4,
+     "pj": 3
     },
     {
      "nombre": "flam🧉",
      "nota": 6.3,
-     "pj": 3
+     "pj": 4
     },
     {
-     "nombre": "ns",
+     "nombre": "𝘚𝘚𝘍",
      "nota": 6.2,
-     "pj": 5
+     "pj": 3
     },
     {
      "nombre": "kendry...",
      "nota": 6.1,
      "pj": 7
+    },
+    {
+     "nombre": "ns",
+     "nota": 6.1,
+     "pj": 6
     }
    ],
    "mvps": [
     {
-     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
-     "veces": 2
+     "nombre": "arambarri",
+     "veces": 3
     },
     {
-     "nombre": "arambarri",
+     "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 2
     },
     {
@@ -598,8 +651,8 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 10,
-    "ofis": 4,
+    "pj": 11,
+    "ofis": 5,
     "amistosos": 6,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -619,19 +672,19 @@
     "ganando_mas_largo": 1,
     "goleador": {
      "nombre": "gabi",
-     "cantidad": 5
+     "cantidad": 6
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 6
+     "cantidad": 8
     },
     "mvp": {
      "nombre": "arambarri",
-     "cantidad": 2
+     "cantidad": 3
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 9
+     "cantidad": 10
     },
     "por_liga": [
      {
@@ -651,20 +704,21 @@
       "pp": 2,
       "gf": 4,
       "gc": 6
+     },
+     {
+      "liga": "LST",
+      "pj": 1,
+      "pg": 0,
+      "pe": 1,
+      "pp": 0,
+      "gf": 3,
+      "gc": 3
      }
     ]
    }
   }
  },
- "proximos": [
-  {
-   "ts": 1796862600,
-   "tipo": "ofi",
-   "liga": "LST",
-   "rival": "Stade Brestois 29",
-   "modo": "x5"
-  }
- ],
+ "proximos": [],
  "noticias": [
   {
    "id": "1580333004675481642",
@@ -748,6 +802,70 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580395481727762506",
+   "goles_detalle": [
+    {
+     "t": 13.6,
+     "river": true,
+     "autor": "𝘚𝘚𝘍",
+     "asist": "hola soy tomi g",
+     "contra": false
+    },
+    {
+     "t": 47.2,
+     "river": true,
+     "autor": "hola soy tomi g",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 283,
+     "river": false,
+     "autor": "ɢᴏɴ rebirth",
+     "asist": "D.messi",
+     "contra": false
+    },
+    {
+     "t": 463.4,
+     "river": false,
+     "autor": "k7°",
+     "asist": "vrtalexis",
+     "contra": false
+    },
+    {
+     "t": 612.7,
+     "river": true,
+     "autor": "gabi",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 792.8,
+     "river": false,
+     "autor": "k7°",
+     "asist": "vrtalexis",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580395481727762506.hbr2",
+   "ts": 1796862600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "modo": "x5",
+   "rival": "Stade Brestois 29",
+   "gf": 3,
+   "gc": 3,
+   "goleadores": [
+    "𝘚𝘚𝘍",
+    "hola soy tomi g",
+    "gabi"
+   ],
+   "figura": "arambarri (7.2)",
+   "posesion": 47,
+   "rec": "https://replay.thehax.pl/85f7a1e6-e163-4b1d-8045-5d0cafc16048",
+   "placa": "placas/1580395481727762506.png"
+  },
   {
    "id": "1580320374753857628",
    "goles_detalle": [
@@ -1350,9 +1468,9 @@
  "racha": [
   "P",
   "P",
-  "P",
   "G",
-  "P"
+  "P",
+  "E"
  ],
  "plantel": [
   {
@@ -1370,18 +1488,18 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 9,
+    "pj": 10,
     "goles": 1,
-    "asist": 6,
-    "mvp": 2,
+    "asist": 8,
+    "mvp": 3,
     "racha": [
-     "G",
      "P",
      "P",
      "G",
-     "P"
+     "P",
+     "E"
     ],
-    "ultimo": 1796842200
+    "ultimo": 1796862600
    }
   },
   {
@@ -1446,15 +1564,16 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 2,
+    "pj": 3,
     "goles": 0,
     "asist": 0,
     "mvp": 0,
     "racha": [
      "P",
-     "P"
+     "P",
+     "E"
     ],
-    "ultimo": 1796781600
+    "ultimo": 1796862600
    }
   },
   {
@@ -1508,16 +1627,17 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 3,
-    "goles": 5,
+    "pj": 4,
+    "goles": 6,
     "asist": 1,
     "mvp": 1,
     "racha": [
      "P",
      "P",
-     "P"
+     "P",
+     "E"
     ],
-    "ultimo": 1796778000
+    "ultimo": 1796862600
    }
   },
   {
@@ -1568,18 +1688,18 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 5,
+    "pj": 6,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
     "racha": [
-     "G",
      "P",
      "P",
      "P",
-     "P"
+     "P",
+     "E"
     ],
-    "ultimo": 1796842200
+    "ultimo": 1796862600
    }
   },
   {
@@ -1613,18 +1733,18 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 5,
+    "pj": 6,
     "goles": 4,
     "asist": 1,
     "mvp": 1,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
-     "P"
+     "P",
+     "E"
     ],
-    "ultimo": 1796842200
+    "ultimo": 1796862600
    }
   },
   {
@@ -1652,7 +1772,16 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 1,
+    "asist": 1,
+    "mvp": 0,
+    "racha": [
+     "E"
+    ],
+    "ultimo": 1796862600
+   }
   },
   {
    "nombre": "𝘚𝘚𝘍",
@@ -1669,15 +1798,16 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 2,
-    "goles": 0,
+    "pj": 3,
+    "goles": 1,
     "asist": 0,
     "mvp": 0,
     "racha": [
      "P",
-     "P"
+     "P",
+     "E"
     ],
-    "ultimo": 1796778000
+    "ultimo": 1796862600
    }
   },
   {
@@ -1748,6 +1878,15 @@
    "posiciones": [
     "GK"
    ],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "night",
+   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
+   "posiciones": [],
    "cargo": null,
    "debutante": true,
    "reserva": false,
@@ -1856,8 +1995,8 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 10,
-  "ofis": 4,
+  "pj": 11,
+  "ofis": 5,
   "amistosos": 6,
   "mayor_goleada": {
    "ts": 1796603400,
@@ -1877,19 +2016,19 @@
   "ganando_mas_largo": 1,
   "goleador": {
    "nombre": "gabi",
-   "cantidad": 5
+   "cantidad": 6
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 6
+   "cantidad": 8
   },
   "mvp": {
    "nombre": "arambarri",
-   "cantidad": 2
+   "cantidad": 3
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 9
+   "cantidad": 10
   },
   "por_liga": [
    {
@@ -1909,6 +2048,15 @@
     "pp": 2,
     "gf": 4,
     "gc": 6
+   },
+   {
+    "liga": "LST",
+    "pj": 1,
+    "pg": 0,
+    "pe": 1,
+    "pp": 0,
+    "gf": 3,
+    "gc": 3
    }
   ]
  },
