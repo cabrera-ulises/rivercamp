@@ -1109,6 +1109,15 @@ function pixeles(svg, filas, colores) {
   const arriba = svg(["nmnnnmnn", "nnnmnnnm", "mnnnnmnn", "nnmnnnnn", "nnnnmnnm", "mnnnnnmn", "nnmnmnnn", "nnnnnnmn"], C);
   const caras = document.querySelectorAll(".bloque i");
   [cara, banda, cara, banda, arriba].forEach((img, i) => { if (caras[i]) caras[i].style.backgroundImage = img; });
+  // una textura propia: si en img/ hay un bloque-cara.png (cuadrado, por ejemplo 16x16 o 512x512), va en el frente y
+  // atrás del bloque; con bloque-lado.png también se cambian los costados. Si no están, queda la gallina.
+  const propia = (archivo, lados) => {
+    const im = new Image();
+    im.onload = () => lados.forEach((i) => { if (caras[i]) caras[i].style.backgroundImage = `url("${archivo}")`; });
+    im.src = archivo;
+  };
+  propia("img/bloque-cara.png", [0, 2]);
+  propia("img/bloque-lado.png", [1, 3]);
 })();
 pixeles($("isla"), [
   "ppPpPPppPpPPppPpPPpPpPPp", "PpppPpPPppPpppPpPPppPpPP", "ttTtttTtTttTtttTttTtTttt",
