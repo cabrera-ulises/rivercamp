@@ -14,7 +14,18 @@
     "ts": 1796542860,
     "kmh": 89,
     "nominado": true,
-    "nota": "La rec del partido se cortó y no se pudo cargar: este es el gol que fue nominado."
+    "nota": "La rec del partido se cortó y no se pudo cargar: este es el gol que fue nominado.",
+    "xg": 0.064,
+    "dist": 13,
+    "estilo": {
+     "pases": 2,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 9,
+     "rivales": 0
+    },
+    "por": "casi sin chance (6% de xG), fuerte (89 km/h)"
    }
   ],
   "reemplaza": [
@@ -35,7 +46,18 @@
     "h": 386,
     "g": 236,
     "kmh": 98,
-    "contra": false
+    "contra": false,
+    "xg": 0.034,
+    "dist": 18,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 0,
+     "primera": true,
+     "control": 4,
+     "rivales": 0
+    },
+    "por": "casi sin chance (3% de xG), un misil (98 km/h), de lejos (18 m)"
    },
    {
     "i": 1,
@@ -46,7 +68,18 @@
     "h": 2852,
     "g": 2702,
     "kmh": 93,
-    "contra": false
+    "contra": false,
+    "xg": 0.08,
+    "dist": 11,
+    "estilo": {
+     "pases": 3,
+     "paredes": 0,
+     "superados": 2,
+     "primera": false,
+     "control": 12,
+     "rivales": 0
+    },
+    "por": "casi sin chance (8% de xG), un misil (93 km/h), dejó atrás a 2 rivales"
    },
    {
     "i": 4,
@@ -57,7 +90,18 @@
     "h": 42469,
     "g": 42319,
     "kmh": 73,
-    "contra": false
+    "contra": false,
+    "xg": 0.047,
+    "dist": 16,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 5,
+     "rivales": 1
+    },
+    "por": "casi sin chance (5% de xG), fuerte (73 km/h)"
    }
   ],
   "1580320374753857628": [
@@ -70,7 +114,18 @@
     "h": 21005,
     "g": 20855,
     "kmh": 100,
-    "contra": false
+    "contra": false,
+    "xg": 0.717,
+    "dist": 2,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": false,
+     "control": 0,
+     "rivales": 0
+    },
+    "por": "un misil (100 km/h), dejó atrás a 1 rival"
    }
   ],
   "1580319684274946219": [
@@ -83,7 +138,18 @@
     "h": 18297,
     "g": 18147,
     "kmh": 72,
-    "contra": false
+    "contra": false,
+    "xg": 0.162,
+    "dist": 8,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 28,
+     "rivales": 2
+    },
+    "por": "difícil (16% de xG), fuerte (72 km/h), entre 2 rivales"
    },
    {
     "i": 2,
@@ -94,7 +160,18 @@
     "h": 68737,
     "g": 68587,
     "kmh": 56,
-    "contra": false
+    "contra": false,
+    "xg": 0.446,
+    "dist": 5,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 0,
+     "rivales": 1
+    },
+    "por": ""
    }
   ],
   "1580090244357824603": [
@@ -106,7 +183,18 @@
     "h": 7745,
     "g": 7595,
     "kmh": 60,
-    "contra": false
+    "contra": false,
+    "xg": 0.347,
+    "dist": 5,
+    "estilo": {
+     "pases": 5,
+     "paredes": 1,
+     "superados": 3,
+     "primera": false,
+     "control": null,
+     "rivales": 1
+    },
+    "por": "dejó atrás a 3 rivales, jugada de 5 pases, tiraron una pared"
    },
    {
     "i": 4,
@@ -116,7 +204,18 @@
     "h": 21984,
     "g": 21834,
     "kmh": 70,
-    "contra": false
+    "contra": false,
+    "xg": 0.355,
+    "dist": 5,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 3,
+     "rivales": 0
+    },
+    "por": "fuerte (70 km/h)"
    },
    {
     "i": 9,
@@ -126,7 +225,18 @@
     "h": 40992,
     "g": 40842,
     "kmh": 82,
-    "contra": false
+    "contra": false,
+    "xg": 0.028,
+    "dist": 17,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": false,
+     "control": 20,
+     "rivales": 0
+    },
+    "por": "casi sin chance (3% de xG), fuerte (82 km/h), dejó atrás a 1 rival"
    },
    {
     "i": 10,
@@ -136,7 +246,18 @@
     "h": 42874,
     "g": 42724,
     "kmh": 83,
-    "contra": false
+    "contra": false,
+    "xg": 0.024,
+    "dist": 21,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 0,
+     "rivales": 0
+    },
+    "por": "casi sin chance (2% de xG), fuerte (83 km/h), de lejos (21 m)"
    },
    {
     "i": 11,
@@ -146,7 +267,18 @@
     "h": 51045,
     "g": 50895,
     "kmh": 82,
-    "contra": false
+    "contra": false,
+    "xg": 0.063,
+    "dist": 13,
+    "estilo": {
+     "pases": 6,
+     "paredes": 0,
+     "superados": 2,
+     "primera": true,
+     "control": 0,
+     "rivales": 1
+    },
+    "por": "casi sin chance (6% de xG), fuerte (82 km/h), jugada de 6 pases"
    },
    {
     "i": 12,
@@ -155,7 +287,18 @@
     "h": 52819,
     "g": 52669,
     "kmh": 87,
-    "contra": false
+    "contra": false,
+    "xg": 0.111,
+    "dist": 10,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 379,
+     "rivales": 0
+    },
+    "por": "difícil (11% de xG), fuerte (87 km/h)"
    }
   ],
   "1580089894988947466": [
@@ -168,7 +311,18 @@
     "h": 20397,
     "g": 20247,
     "kmh": 74,
-    "contra": false
+    "contra": false,
+    "xg": 0.088,
+    "dist": 11,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 0,
+     "rivales": 0
+    },
+    "por": "casi sin chance (9% de xG), fuerte (74 km/h)"
    },
    {
     "i": 1,
@@ -179,7 +333,18 @@
     "h": 32329,
     "g": 32179,
     "kmh": 95,
-    "contra": false
+    "contra": false,
+    "xg": 0.038,
+    "dist": 17,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": true,
+     "control": 6,
+     "rivales": 1
+    },
+    "por": "casi sin chance (4% de xG), un misil (95 km/h), dejó atrás a 1 rival"
    }
   ],
   "1579300924994756699": [
@@ -210,7 +375,18 @@
     "h": 36053,
     "g": 35903,
     "kmh": 37,
-    "contra": false
+    "contra": false,
+    "xg": 0.806,
+    "dist": 3,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 2,
+     "primera": false,
+     "control": 1,
+     "rivales": 1
+    },
+    "por": "dejó atrás a 2 rivales"
    },
    {
     "i": 3,
@@ -221,7 +397,18 @@
     "h": 42227,
     "g": 42077,
     "kmh": 69,
-    "contra": false
+    "contra": false,
+    "xg": 0.18,
+    "dist": 7,
+    "estilo": {
+     "pases": 2,
+     "paredes": 0,
+     "superados": 0,
+     "primera": true,
+     "control": 0,
+     "rivales": 1
+    },
+    "por": "difícil (18% de xG), fuerte (69 km/h), de primera"
    },
    {
     "i": 4,
@@ -232,7 +419,18 @@
     "h": 51063,
     "g": 50913,
     "kmh": 94,
-    "contra": false
+    "contra": false,
+    "xg": 0.012,
+    "dist": 29,
+    "estilo": {
+     "pases": 4,
+     "paredes": 0,
+     "superados": 2,
+     "primera": true,
+     "control": 3,
+     "rivales": 1
+    },
+    "por": "casi sin chance (1% de xG), un misil (94 km/h), jugada de 4 pases"
    }
   ],
   "1578922527542091786": [
@@ -244,7 +442,18 @@
     "h": 17429,
     "g": 17279,
     "kmh": 66,
-    "contra": false
+    "contra": false,
+    "xg": 0.021,
+    "dist": 20,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 0,
+     "primera": true,
+     "control": 0,
+     "rivales": 1
+    },
+    "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
    },
    {
     "i": 3,
@@ -254,7 +463,18 @@
     "h": 43875,
     "g": 43725,
     "kmh": 89,
-    "contra": false
+    "contra": false,
+    "xg": 0.024,
+    "dist": 21,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": false,
+     "control": 234,
+     "rivales": 1
+    },
+    "por": "casi sin chance (2% de xG), fuerte (89 km/h), de lejos (21 m)"
    },
    {
     "i": 4,
@@ -264,7 +484,18 @@
     "h": 47850,
     "g": 47700,
     "kmh": 5,
-    "contra": false
+    "contra": false,
+    "xg": 0.002,
+    "dist": 49,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": false,
+     "control": 134,
+     "rivales": 2
+    },
+    "por": "casi sin chance (0% de xG), de lejos (49 m), dejó atrás a 1 rival"
    },
    {
     "i": 6,
@@ -274,7 +505,18 @@
     "h": 54626,
     "g": 54476,
     "kmh": 86,
-    "contra": false
+    "contra": false,
+    "xg": 0.022,
+    "dist": 20,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": false,
+     "control": 36,
+     "rivales": 0
+    },
+    "por": "casi sin chance (2% de xG), fuerte (86 km/h), de lejos (20 m)"
    },
    {
     "i": 7,
@@ -284,7 +526,18 @@
     "h": 62231,
     "g": 62081,
     "kmh": 104,
-    "contra": false
+    "contra": false,
+    "xg": 0.07,
+    "dist": 13,
+    "estilo": {
+     "pases": 2,
+     "paredes": 0,
+     "superados": 0,
+     "primera": true,
+     "control": 0,
+     "rivales": 0
+    },
+    "por": "casi sin chance (7% de xG), un misil (104 km/h), de primera"
    }
   ],
   "1578580295819468881": [
@@ -297,7 +550,18 @@
     "h": 69868,
     "g": 69718,
     "kmh": 69,
-    "contra": false
+    "contra": false,
+    "xg": 0.326,
+    "dist": 6,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 0,
+     "rivales": 0
+    },
+    "por": "fuerte (69 km/h)"
    },
    {
     "i": 4,
@@ -307,7 +571,18 @@
     "d": 80039,
     "g": 80399,
     "kmh": 72,
-    "contra": false
+    "contra": false,
+    "xg": 0.128,
+    "dist": 8,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 1,
+     "primera": true,
+     "control": 0,
+     "rivales": 1
+    },
+    "por": "difícil (13% de xG), fuerte (72 km/h), dejó atrás a 1 rival"
    }
   ],
   "1578215520929456168": [
@@ -320,7 +595,18 @@
     "h": 25389,
     "g": 25239,
     "kmh": 68,
-    "contra": false
+    "contra": false,
+    "xg": 0.354,
+    "dist": 5,
+    "estilo": {
+     "pases": 1,
+     "paredes": 0,
+     "superados": 0,
+     "primera": true,
+     "control": 0,
+     "rivales": 1
+    },
+    "por": "fuerte (68 km/h), de primera"
    },
    {
     "i": 4,
@@ -331,7 +617,18 @@
     "h": 37638,
     "g": 37488,
     "kmh": 75,
-    "contra": false
+    "contra": false,
+    "xg": 0.135,
+    "dist": 9,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 38,
+     "rivales": 1
+    },
+    "por": "difícil (14% de xG), fuerte (75 km/h)"
    },
    {
     "i": 5,
@@ -342,7 +639,18 @@
     "h": 48272,
     "g": 48122,
     "kmh": 61,
-    "contra": false
+    "contra": false,
+    "xg": 0.098,
+    "dist": 9,
+    "estilo": {
+     "pases": 0,
+     "paredes": 0,
+     "superados": 0,
+     "primera": false,
+     "control": 17,
+     "rivales": 1
+    },
+    "por": "difícil (10% de xG)"
    },
    {
     "i": 6,
@@ -361,7 +669,7 @@
    {
     "r": "1580395481727762506",
     "i": 0,
-    "por": "casi sin chance (3% de xG), un misil (98 km/h)"
+    "por": "casi sin chance (3% de xG), un misil (98 km/h), de lejos (18 m)"
    },
    {
     "r": "1580395481727762506",
@@ -371,7 +679,7 @@
    {
     "r": "1580090244357824603",
     "i": 1,
-    "por": "difícil (35% de xG), fuerte (60 km/h)"
+    "por": "dejó atrás a 3 rivales, jugada de 5 pases, tiraron una pared"
    }
   ],
   "_nota": "Candidatos por ahora que eligió el staff (la semana sigue). Pisan a los que calcula el bot."
