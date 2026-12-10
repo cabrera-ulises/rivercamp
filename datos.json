@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796908641,
+ "actualizado": 1796909001,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -2638,8 +2638,8 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "falseos": 25,
-     "olesPared": 5,
+     "falseos": 21,
+     "olesPared": 4,
      "salidasPresion": 23,
      "rf": 15,
      "pasesFiltrados": 77,
@@ -2888,7 +2888,6 @@
     "ultimo": 1796862600,
     "lujos": {
      "falseos": 1,
-     "olesPared": 1,
      "rf": 6,
      "pasesFiltrados": 8,
      "desmarques": 6,
@@ -3031,7 +3030,6 @@
     ],
     "ultimo": 1796842200,
     "lujos": {
-     "olesPared": 5,
      "salidasPresion": 11,
      "rf": 6,
      "pasesFiltrados": 20,
@@ -3072,7 +3070,6 @@
     ],
     "ultimo": 1796842200,
     "lujos": {
-     "falseos": 1,
      "salidasPresion": 1,
      "pasesFiltrados": 2,
      "centrosPared": 1,
@@ -3107,7 +3104,6 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "olesPared": 2,
      "salidasPresion": 3,
      "pasesFiltrados": 20,
      "intercepciones": 61,
@@ -3116,13 +3112,13 @@
      "duelosGanados": 5,
      "dejadas": 4,
      "toqueToque": 3,
-     "falseos": 5,
      "pasesAtras": 7,
      "cuerpeosGanados": 2,
      "tirosCortados": 4,
      "desmarques": 11,
      "rf": 4,
-     "aguantadas": 2
+     "aguantadas": 2,
+     "falseos": 4
     },
     "pj_lujos": 6
    }
@@ -3197,11 +3193,9 @@
     "ultimo": 1796862600,
     "lujos": {
      "tirosCortados": 3,
-     "olesPared": 2,
      "intercepciones": 44,
      "intercepcionesPeligrosas": 11,
      "despejes": 3,
-     "falseos": 1,
      "salidasPresion": 7,
      "rf": 5,
      "pasesFiltrados": 17,
@@ -3211,7 +3205,8 @@
      "dejadas": 2,
      "pasesAtras": 2,
      "cuerpeosGanados": 2,
-     "aguantadas": 2
+     "aguantadas": 2,
+     "olesPared": 1
     },
     "pj_lujos": 6
    }
@@ -3240,7 +3235,7 @@
     ],
     "ultimo": 1796778000,
     "lujos": {
-     "falseos": 2,
+     "falseos": 1,
      "rf": 1,
      "pasesFiltrados": 5,
      "centrosPared": 1,
@@ -3292,7 +3287,6 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "olesPared": 1,
      "pasesFiltrados": 2,
      "pasesAtras": 1,
      "intercepciones": 9,
@@ -3355,10 +3349,10 @@
      "dejadas": 2,
      "toqueToque": 1,
      "aguantadas": 2,
-     "falseos": 2,
      "salidasPresion": 1,
      "pasesAtras": 4,
      "tirosCortados": 3,
+     "falseos": 1,
      "olesPared": 1
     },
     "pj_lujos": 3
@@ -3397,7 +3391,6 @@
     ],
     "ultimo": 1796781600,
     "lujos": {
-     "olesPared": 1,
      "pasesFiltrados": 3,
      "desmarques": 1,
      "cuerpeosGanados": 1,
@@ -3521,8 +3514,7 @@
     ],
     "ultimo": 1796841000,
     "lujos": {
-     "falseos": 3,
-     "olesPared": 5,
+     "falseos": 2,
      "salidasPresion": 3,
      "rf": 13,
      "pasesFiltrados": 7,
@@ -3743,30 +3735,35 @@
     ]
    },
    {
-    "r": "1580089894988947466",
-    "tipo": "ole",
-    "nombre": "Ole con la pared",
-    "jugador": "kendry...",
-    "texto": "ole con la pared",
-    "desde": 3207,
-    "hasta": 3419,
-    "frame": 3329,
+    "r": "1580395481727762506",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "𝘚𝘚𝘍",
+    "texto": "toque-toque (𝘚𝘚𝘍 y ns)",
+    "desde": 60162,
+    "hasta": 60472,
+    "frame": 60382,
     "valor": 1.0,
-    "rival": "EDLP",
-    "ts": 1796778000
+    "rival": "Stade Brestois 29",
+    "ts": 1796862600,
+    "con": [
+     "𝘚𝘚𝘍",
+     "ns"
+    ]
    },
    {
-    "r": "1580090244357824603",
-    "tipo": "ole",
-    "nombre": "Ole con la pared",
+    "r": "1580319684274946219",
+    "tipo": "rf",
+    "nombre": "RF",
     "jugador": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
-    "texto": "ole con la pared",
-    "desde": 12196,
-    "hasta": 12407,
-    "frame": 12317,
-    "valor": 1.0,
-    "rival": "???",
-    "ts": 1796781600
+    "texto": "RF",
+    "desde": 12435,
+    "hasta": 12623,
+    "frame": 12533,
+    "valor": 0.95,
+    "rival": "Independiente",
+    "ts": 1796841000,
+    "kmh": 100
    }
   ],
   "2026-49": [
