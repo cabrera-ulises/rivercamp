@@ -1,0 +1,27 @@
+{
+ "_que_es": "Correcciones del archivo de goles que no salen de River Bot. Cada semana (ISO, como el gol de la fecha) puede sumar goles de recs que no se cargaron y reemplazar a un nominado.",
+ "2026-49": {
+  "agregados": [
+   {
+    "id": "kendry-belgrano-2026-12-06",
+    "rec": "clips/kendry-belgrano-2026-12-06.hbr2",
+    "d": 692,
+    "h": 1202,
+    "g": 1052,
+    "autor": "kendry...",
+    "asist": "presidentesmuertos",
+    "rival": "Belgrano",
+    "ts": 1796542860,
+    "kmh": 89,
+    "nominado": true,
+    "nota": "La rec del partido se cortó y no se pudo cargar: este es el gol que fue nominado."
+   }
+  ],
+  "reemplaza": [
+   {
+    "r": "1578922527542091786",
+    "autor": "kendry..."
+   }
+  ]
+ }
+}

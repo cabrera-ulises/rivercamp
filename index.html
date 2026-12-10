@@ -377,10 +377,63 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
     animation:progreso linear both;animation-timeline:scroll(root)}
   @keyframes progreso{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 }
+
+/* ---------- goles de River vistos desde las recs ---------- */
+.portada::before{z-index:1}
+.portada .ancho{z-index:2}
+.fondo-goles{position:absolute;inset:0;z-index:0;opacity:0;transition:opacity .6s ease;background:#0d130d;pointer-events:none}
+.fondo-goles canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fondo-goles::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070a07f2 0%,#070a07cc 38%,#070a0780 70%,#070a0766 100%),
+  linear-gradient(0deg,#070a07aa,transparent 45%)}
+.portada.con-video .fondo-goles{opacity:1}
+.portada.con-video .fondo-goles.cambiando{opacity:.15}
+.portada.con-video .club{--tinta:#fff;--gris:#e2e2e2;--fondo2:#ffffff1c;--linea:#ffffff40;color:#fff}
+.portada.con-video .club p{color:#e2e2e2}
+.que-gol{position:absolute;z-index:3;top:14px;right:clamp(12px,3vw,32px);display:flex;align-items:center;gap:8px;max-width:calc(100% - 24px);
+  padding:5px 5px 5px 14px;border-radius:999px;background:#000a;color:#fff;font-size:14px;font-weight:600;backdrop-filter:blur(6px)}
+.que-gol span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.que-gol button{flex:none;width:32px;height:32px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:13px;cursor:pointer}
+.que-gol button:hover{background:#ffffff40}
+.que-gol button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.gol-fecha .ver{justify-self:start;margin-top:10px;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;border:0;
+  background:var(--rojo);color:#fff;font:700 16px Barlow,sans-serif;cursor:pointer}
+.gol-fecha .ver:hover{filter:brightness(1.08)}
+.archivo-goles{margin-top:30px}
+.archivo-goles h2{margin-bottom:6px}
+.semanas{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
+.semanas button{border:1.5px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:999px;min-height:38px;padding:0 14px;font:600 15px Barlow,sans-serif;cursor:pointer}
+.semanas button[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.lista-goles-semana{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.gol-tarjeta{width:100%;height:100%;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;padding:12px 14px;border-radius:14px;
+  border:1px solid var(--linea);background:var(--papel);color:var(--texto);cursor:pointer;font:inherit}
+.gol-tarjeta:hover{border-color:var(--rojo)}
+.gol-tarjeta .play{grid-row:span 3;width:40px;height:40px;border-radius:50%;background:var(--fondo2);display:grid;place-items:center;color:var(--rojo);font-size:15px}
+.gol-tarjeta b{font-weight:800;font-size:19px;color:var(--tinta);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gol-tarjeta span,.gol-tarjeta small{color:var(--gris);font-size:14px}
+.gol-tarjeta .sello{justify-self:start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--fondo2);color:var(--tinta)}
+.gol-tarjeta.ganador{border-color:var(--rojo);box-shadow:inset 4px 0 0 var(--rojo)}
+.gol-tarjeta.ganador .sello{background:var(--rojo);color:#fff}
+dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;overflow:hidden}
+.vg-cabeza{display:flex;align-items:center;gap:12px;padding:12px 14px 10px 18px;color:#fff}
+.vg-cabeza div{display:grid;min-width:0}
+.vg-cabeza b{font-size:20px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vg-cabeza span{color:#cfcfcf;font-size:14px}
+.vg-cabeza button{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:22px;cursor:pointer}
+.vg-cancha{position:relative;aspect-ratio:16/9;background:#0d130d}
+.vg-cancha canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vg-cancha p{position:absolute;inset:auto 0 50%;margin:0;color:#fff;text-align:center;font-weight:600}
+.vg-controles{display:flex;justify-content:center;gap:8px;padding:10px}
+.vg-controles button{min-width:44px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#ffffff1f;color:#fff;font:600 16px Barlow,sans-serif;cursor:pointer}
+.vg-controles button:hover{background:#ffffff33}
+.vg-controles button:disabled{opacity:.35;cursor:default}
+.vg-controles button:focus-visible,.vg-cabeza button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 </style>
 </head>
 <body>
-<header class="franja portada">
+<header class="franja portada" id="portada">
+  <div class="fondo-goles" id="fondo-goles" aria-hidden="true"><canvas id="lienzo-portada"></canvas></div>
+  <div class="que-gol" id="que-gol" hidden><span id="que-gol-texto"></span>
+    <button type="button" id="pausa-portada" aria-label="Pausar los goles de fondo">❚❚</button></div>
   <div class="ancho">
     <div class="club">
       <div class="marca-club"><img class="escudo-rc" src="img/escudo-rc.png" alt="Escudo de River Camp #5" width="400" height="400">
@@ -396,7 +449,7 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 </header>
 
 <nav aria-label="Secciones">
-  <a href="#sumate">Sumate</a><a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#historia">Historia</a><a href="#plantel">Plantel</a>
+  <a href="#sumate">Sumate</a><a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#archivo-goles">Goles</a><a href="#historia">Historia</a><a href="#plantel">Plantel</a>
   <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#guia">Cómo sacar la SS</a><a href="#minecraft">Minecraft</a><a href="#glosario">Glosario</a><a href="editor.html">Editor de recs</a>
 </nav>
 
@@ -433,6 +486,10 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
     <p class="vacio" style="margin:-8px 0 12px" id="notas-lead">Jugadores con al menos 3 partidos con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
   <div class="gol-fecha" id="gol-fecha" hidden></div>
+  <div class="archivo-goles" id="archivo-goles" hidden><h2>Goles de la fecha</h2>
+    <p class="vacio" style="margin:0">Todos los goles de River de cada semana, sacados de las recs. Tocá uno para verlo.</p>
+    <div class="semanas" id="semanas" role="group" aria-label="Semana"></div>
+    <ul class="lista-goles-semana" id="lista-goles-semana"></ul></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
     <table class="tabla-ligas" id="tabla-ligas" hidden><caption class="vacio" style="text-align:left;caption-side:top;margin-bottom:4px">Oficiales por liga</caption>
@@ -533,6 +590,16 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 
 <dialog id="partido" aria-labelledby="partido-titulo">
   <div class="ficha" id="partido-cuerpo"></div>
+</dialog>
+<dialog id="ver-gol" class="ver-gol" aria-labelledby="vg-titulo">
+  <div class="vg-cabeza"><div><b id="vg-titulo"></b><span id="vg-sub"></span></div><button type="button" id="vg-cerrar" aria-label="Cerrar">×</button></div>
+  <div class="vg-cancha"><canvas id="lienzo-gol"></canvas><p id="vg-cargando">Cargando la rec…</p></div>
+  <div class="vg-controles">
+    <button type="button" id="vg-ant" aria-label="Gol anterior">‹</button>
+    <button type="button" id="vg-pausa" aria-label="Pausar">❚❚</button>
+    <button type="button" id="vg-repetir">↺ Repetir</button>
+    <button type="button" id="vg-sig" aria-label="Gol siguiente">›</button>
+  </div>
 </dialog>
 <dialog id="ficha" aria-labelledby="ficha-nombre">
   <div class="ficha" id="ficha-cuerpo"></div>
@@ -933,6 +1000,280 @@ function golDeLaFecha(g) {
   $("gol-fecha").hidden = false;
 }
 
+/* ---------- goles de River vistos desde las recs: el fondo de la portada, el gol de la fecha y el archivo por semana ---------- */
+// Se dibujan con el mismo lector y dibujante que el editor de recs (se cargan recién cuando hacen falta).
+// Cada gol: {rec, d, h} = desde y hasta la jugada en cuadros de la rec (60 por segundo), sacados del análisis de River Bot.
+const Goles = (() => {
+  let api = null, texturas = null;
+  const recs = new Map();
+  const script = (src) => new Promise((ok, mal) => {
+    const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => mal(new Error(src)); document.head.appendChild(s);
+  });
+  const libs = () => api || (api = (async () => {
+    for (const s of ["editor/pako.min.js", "editor/hax-api.js", "editor/visor-renderer.js"]) await script(s);
+    window.JSON5 = window.JSON5 || {parse: JSON.parse, stringify: JSON.stringify};
+    return abcHaxballAPI(window);
+  })().catch((e) => { api = null; throw e; }));
+  const bajar = (url) => {
+    if (!recs.has(url)) recs.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.arrayBuffer(); })
+      .then((b) => new Uint8Array(b)).catch((e) => { recs.delete(url); throw e; }));
+    return recs.get(url);
+  };
+  const textura = (base) => {
+    const c = document.createElement("canvas"); c.width = c.height = 64;
+    const x = c.getContext("2d");
+    x.fillStyle = base; x.fillRect(0, 0, 64, 64);
+    let semilla = 7;
+    const azar = () => ((semilla = (semilla * 16807) % 2147483647) / 2147483647);
+    for (let i = 0; i < 700; i++) { x.fillStyle = azar() < 0.5 ? "rgba(0,0,0,0.05)" : "rgba(255,255,255,0.04)"; x.fillRect(azar() * 64, azar() * 64, 2, 2); }
+    return c;
+  };
+  const todos = new Set();
+  addEventListener("resize", () => todos.forEach((r) => r.ajustar()));
+
+  class Repro {
+    constructor(canvas, op = {}) {
+      Object.assign(this, {canvas, op, token: 0, pausado: false, corriendo: false, lector: null, renderer: null});
+      this.paso = this.paso.bind(this);
+      todos.add(this);
+    }
+    async jugar(clip) {
+      const token = ++this.token;
+      const API = await libs();
+      const bytes = await bajar(clip.rec);
+      if (token !== this.token) return false;
+      this.soltar();
+      texturas = texturas || {grass: textura("#718C5A"), concrete: textura("#555555"), concrete2: textura("#4A4A4A")};
+      const renderer = new RendererHaxball(API, {canvas: this.canvas, paintGame: true, images: texturas});
+      globalThis.__hxRaros = []; // las recs de HaxOfi traen un evento raro: el lector parchado lo saltea
+      const si = (n) => (...a) => { if (!this.buscando) try { renderer[n](...a); } catch (e) { /* solo es el cartel */ } };
+      const lector = API.Replay.read(bytes.slice(), {onTeamGoal: si("onTeamGoal"), onGameStart: si("onGameStart"),
+        onGameEnd: si("onGameEnd"), onTimeIsUp: si("onTimeIsUp")}, {});
+      renderer.room = lector;
+      renderer.initialize();
+      renderer.followMode = true;
+      renderer.resolutionScale = Math.min(1, (this.op.calidad || 1.5) / (window.devicePixelRatio || 1));
+      Object.assign(this, {lector, renderer, clip, buscando: true, fin: false});
+      this.ajustar();
+      await new Promise((ok) => { lector.onDestinationTimeReached = ok; lector.setSpeed(0); lector.setCurrentFrameNo(Math.max(0, clip.d)); });
+      if (token !== this.token || this.lector !== lector) return false;
+      this.buscando = false;
+      lector.onDestinationTimeReached = null;
+      const pelota = lector.gameState?.physicsState?.discs?.[0];
+      if (pelota) renderer.setOrigin({x: pelota.pos.x, y: pelota.pos.y});
+      lector.onEnd = () => this.termino();
+      lector.setSpeed(this.pausado ? 0 : 1);
+      this.corriendo = false;
+      this.arrancar(true);
+      return true;
+    }
+    // el zoom según el ancho: que la cancha llene el lienzo siguiendo la pelota
+    ajustar() {
+      if (!this.renderer) return;
+      const w = this.canvas.getBoundingClientRect().width || 800;
+      this.renderer.zoomCoeff = Math.max(this.op.zoomMin || 0.6, w / (this.op.ancho || 820));
+      if (this.pausado || this.fin) try { this.renderer.render(); } catch (e) { /* un cuadro */ }
+    }
+    arrancar(uno) {
+      if (this.corriendo || !this.lector) return;
+      if (this.pausado && !uno) return;
+      this.corriendo = true;
+      requestAnimationFrame(this.paso);
+    }
+    paso() {
+      if (!this.lector) { this.corriendo = false; return; }
+      try { this.renderer.render(); } catch (e) { /* un cuadro que no se pudo dibujar */ }
+      if (!this.buscando && !this.fin && this.lector.getCurrentFrameNo() >= this.clip.h) this.termino();
+      if (this.pausado || this.fin) { this.corriendo = false; return; }
+      requestAnimationFrame(this.paso);
+    }
+    termino() {
+      if (this.fin) return;
+      this.fin = true;
+      try { this.lector.setSpeed(0); } catch (e) { /* ya está */ }
+      if (this.op.alTerminar) this.op.alTerminar(this.clip);
+    }
+    pausar() { this.pausado = true; try { this.lector?.setSpeed(0); } catch (e) { /* ya está */ } }
+    seguir() {
+      this.pausado = false;
+      if (this.lector && !this.buscando && !this.fin) this.lector.setSpeed(1);
+      this.arrancar();
+    }
+    soltar() { if (this.lector) try { this.lector.destroy(); } catch (e) { /* ya está */ } this.lector = this.renderer = null; }
+    cerrar() { this.token++; this.soltar(); }
+  }
+  return {Repro, libs};
+})();
+
+// los goles de River que se pueden ver: los de cada partido con rec, más los que se agregan a mano (clips/goles_extra.json)
+function listaDeGoles(d, extra) {
+  const lista = [];
+  for (const r of d.resultados || []) {
+    if (!r.rec_pagina) continue;
+    for (const c of r.clips || []) lista.push({...c, rec: r.rec_pagina, rival: r.rival, ts: r.ts, semana: r.semana, r: r.id, k: `${r.id}:${c.i}`});
+  }
+  for (const [semana, e] of Object.entries(extra || {})) {
+    if (semana.startsWith("_")) continue;
+    for (const c of e.agregados || []) lista.push({...c, semana, k: `extra:${c.id}`});
+  }
+  return lista;
+}
+
+// qué goles ganaron o fueron nominados al gol de la fecha de cada semana (con las correcciones a mano)
+function marcarGolesDeLaFecha(lista, porSemana, extra) {
+  const clave = (x) => (x ? `${x.r}:${x.i}` : "");
+  const porClave = new Map(lista.map((c) => [c.k, c]));
+  for (const [semana, info] of Object.entries(porSemana || {})) {
+    const fuera = (extra?.[semana]?.reemplaza || []);
+    const quitar = (c) => c && fuera.some((q) => q.r === c.r && q.autor === c.autor);
+    for (const v of info.votados || []) { const c = porClave.get(clave(v)); if (c && !quitar(c)) c.nominado = true; }
+    const g = porClave.get(clave(info.ganador));
+    if (g) { g.ganador = true; g.nominado = true; }
+  }
+  return lista;
+}
+
+const lunesDeSemana = (semana) => { // «2026-49» -> el lunes de esa semana ISO (fecha de Argentina)
+  const [a, s] = semana.split("-").map(Number);
+  const d = new Date(Date.UTC(a, 0, 4));
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7) + (s - 1) * 7);
+  return d;
+};
+const ddmm = (d) => `${String(d.getUTCDate()).padStart(2, "0")}/${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+const nombreSemana = (semana) => { const l = lunesDeSemana(semana), dom = new Date(l); dom.setUTCDate(l.getUTCDate() + 6); return `${ddmm(l)} al ${ddmm(dom)}`; };
+const textoGol = (c) => `${c.contra ? "En contra de " : "Gol de "}${c.autor || "?"} vs ${c.rival || "rival sin nombre"}`;
+const detalleGol = (c) => [c.ts ? corta(c.ts) : "", c.asist ? `asist. ${c.asist}` : "", c.kmh ? `${c.kmh} km/h` : ""].filter(Boolean).join(" · ");
+
+// ----- el reproductor de un gol (ventana) -----
+let verGol = null;
+function abrirGol(lista, k) {
+  const v = $("ver-gol");
+  if (!verGol) {
+    verGol = {lista: [], k: 0, repro: new Goles.Repro($("lienzo-gol"), {ancho: 1150, zoomMin: 0.35, calidad: 2,
+      alTerminar: () => { verGol.repetir = setTimeout(() => { if (v.open && !verGol.repro.pausado) mostrarGol(); }, 1500); }})};
+    const ir = (paso) => { verGol.k = (verGol.k + paso + verGol.lista.length) % verGol.lista.length; mostrarGol(); };
+    $("vg-ant").addEventListener("click", () => ir(-1));
+    $("vg-sig").addEventListener("click", () => ir(1));
+    $("vg-repetir").addEventListener("click", () => { verGol.repro.pausado = false; mostrarGol(); });
+    $("vg-pausa").addEventListener("click", () => {
+      const r = verGol.repro;
+      if (r.pausado) r.seguir(); else r.pausar();
+      $("vg-pausa").textContent = r.pausado ? "▶" : "❚❚";
+      $("vg-pausa").setAttribute("aria-label", r.pausado ? "Seguir" : "Pausar");
+    });
+    $("vg-cerrar").addEventListener("click", () => v.close());
+    v.addEventListener("click", (e) => { if (e.target === v) v.close(); });
+    v.addEventListener("close", () => { clearTimeout(verGol.repetir); verGol.repro.cerrar(); Portada.volver(); });
+    v.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") ir(-1); if (e.key === "ArrowRight") ir(1); });
+  }
+  verGol.lista = lista;
+  verGol.k = Math.max(0, lista.findIndex((c) => c.k === k));
+  $("vg-ant").disabled = $("vg-sig").disabled = lista.length < 2;
+  Portada.pausar(); // no dos goles a la vez
+  if (!v.open) v.showModal();
+  mostrarGol();
+}
+async function mostrarGol() {
+  clearTimeout(verGol.repetir);
+  const c = verGol.lista[verGol.k];
+  $("vg-titulo").textContent = `${c.ganador ? "🏆 " : ""}${textoGol(c)}`;
+  $("vg-sub").textContent = [detalleGol(c), c.nota || ""].filter(Boolean).join(" · ");
+  $("vg-cargando").hidden = false;
+  $("vg-cargando").textContent = "Cargando la rec…";
+  $("vg-pausa").textContent = "❚❚";
+  verGol.repro.pausado = false;
+  try {
+    if (await verGol.repro.jugar(c)) $("vg-cargando").hidden = true;
+  } catch (e) {
+    console.error(e);
+    $("vg-cargando").textContent = "No se pudo cargar la rec de este gol.";
+  }
+}
+
+// ----- el fondo de la portada: goles de River uno atrás del otro -----
+const Portada = (() => {
+  let repro = null, lista = [], k = 0, enPantalla = true, delUsuario = false, enVentana = false;
+  const fondo = () => $("fondo-goles");
+  const pausaBoton = () => {
+    const b = $("pausa-portada");
+    b.textContent = delUsuario ? "▶" : "❚❚";
+    b.setAttribute("aria-label", delUsuario ? "Seguir los goles de fondo" : "Pausar los goles de fondo");
+  };
+  const decidir = () => {
+    if (!repro) return;
+    if (delUsuario || enVentana || !enPantalla || document.hidden) repro.pausar(); else repro.seguir();
+  };
+  async function siguiente() {
+    for (let intentos = 0; intentos < lista.length; intentos++) {
+      const c = lista[k++ % lista.length];
+      try {
+        if (!(await repro.jugar(c))) return;
+        $("portada").classList.add("con-video");
+        const logo = document.querySelector(".club h1.logo picture");
+        if (logo) { logo.querySelector("source")?.setAttribute("srcset", "img/rivercamp-logo-oscuro.svg"); logo.querySelector("img").src = "img/rivercamp-logo-oscuro.svg"; }
+        $("que-gol-texto").textContent = `${c.ganador ? "🏆 " : ""}${textoGol(c)} · ${corta(c.ts)}`;
+        $("que-gol").hidden = false;
+        fondo().classList.remove("cambiando");
+        decidir();
+        return;
+      } catch (e) { console.warn("Fondo de la portada:", e); }
+    }
+  }
+  function empezar(goles) {
+    // sin animaciones pedidas o ahorrando datos: la portada queda como siempre
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData) return;
+    lista = goles.filter((c) => !c.contra);
+    if (!lista.length) return;
+    repro = new Goles.Repro($("lienzo-portada"), {ancho: 1000, zoomMin: 0.5, calidad: 1.25,
+      alTerminar: () => { fondo().classList.add("cambiando"); setTimeout(siguiente, 650); }});
+    $("pausa-portada").addEventListener("click", () => { delUsuario = !delUsuario; pausaBoton(); decidir(); });
+    new IntersectionObserver(([e]) => { enPantalla = e.isIntersecting; decidir(); }).observe($("portada"));
+    document.addEventListener("visibilitychange", decidir);
+    const arranque = () => siguiente();
+    if ("requestIdleCallback" in window) requestIdleCallback(arranque, {timeout: 2500}); else setTimeout(arranque, 1200);
+  }
+  return {empezar, pausar: () => { enVentana = true; decidir(); }, volver: () => { enVentana = false; decidir(); }};
+})();
+
+// ----- el archivo: una pestaña por semana con todos los goles de River -----
+function archivoDeGoles(lista) {
+  const semanas = [...new Set(lista.map((c) => c.semana).filter(Boolean))].sort().reverse();
+  if (!semanas.length) return;
+  const orden = (a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || ((a.ts || 0) - (b.ts || 0)) || ((a.min || 0) - (b.min || 0));
+  const mostrar = (semana) => {
+    document.querySelectorAll("#semanas button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === semana));
+    const goles = lista.filter((c) => c.semana === semana).sort(orden);
+    $("lista-goles-semana").innerHTML = goles.map((c) => `<li><button type="button" class="gol-tarjeta${c.ganador ? " ganador" : ""}" data-k="${esc(c.k)}">
+      <span class="play" aria-hidden="true">▶</span>
+      ${c.ganador ? `<em class="sello">🏆 Gol de la fecha</em>` : c.nominado ? `<em class="sello">Nominado</em>` : ""}
+      <b>${esc(c.contra ? `En contra de ${c.autor}` : c.autor)}</b>
+      <span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span></button></li>`).join("");
+    $("lista-goles-semana").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => abrirGol(goles, b.dataset.k)));
+  };
+  $("semanas").innerHTML = semanas.map((s) => `<button type="button" data-s="${esc(s)}" aria-pressed="false">${esc(nombreSemana(s))}</button>`).join("");
+  $("semanas").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => mostrar(b.dataset.s)));
+  $("archivo-goles").hidden = false;
+  mostrar(semanas[0]);
+}
+
+async function goles(d) {
+  let extra = {};
+  try { const r = await fetch("clips/goles_extra.json", {cache: "no-cache"}); if (r.ok) extra = await r.json(); } catch (e) { /* sin correcciones */ }
+  const lista = marcarGolesDeLaFecha(listaDeGoles(d, extra), d.goles_semana, extra);
+  if (!lista.length) return;
+  archivoDeGoles(lista);
+  // el gol de la fecha: el botón para verlo
+  const gf = d.gol_fecha;
+  const suyo = gf && gf.r != null ? lista.find((c) => c.r === gf.r && c.i === gf.i) : null;
+  if (suyo && !$("gol-fecha").hidden) {
+    $("gol-fecha").insertAdjacentHTML("beforeend", `<button type="button" class="ver" id="ver-gol-fecha">▶ Ver el gol</button>`);
+    $("ver-gol-fecha").addEventListener("click", () => abrirGol(lista.filter((c) => c.semana === suyo.semana).sort((a, b) => !!b.ganador - !!a.ganador), suyo.k));
+  }
+  // la portada: primero los goles de la fecha y los nominados, después los más recientes
+  const fondo = [...lista].sort((a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || ((b.ts || 0) - (a.ts || 0))).slice(0, 12);
+  Portada.empezar(fondo);
+}
+
 function historiaClub(h) {
   $("historia").hidden = !(h && h.pj);
   $("tabla-ligas").hidden = true;
@@ -1064,6 +1405,7 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   if (location.hash.startsWith("#partido/")) abrirPartido(decodeURIComponent(location.hash.slice(9)));
   estadisticas(d);
   golDeLaFecha(d.gol_fecha);
+  goles(d);
   discordDelClub(d);
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}${l.equipo === "reserva" ? " · Reserva" : ""}</b>
