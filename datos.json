@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796906842,
+ "actualizado": 1796907201,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -1769,6 +1769,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 2,
+      "filtradoHueco": 120,
       "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
@@ -1778,6 +1779,9 @@
       "dejada": false,
       "angulo": 0.92,
       "arquero": 6,
+      "arqueroFuera": 59,
+      "contrapie": true,
+      "tiroEntre": 0,
       "rivales": 1
      }
     },
@@ -1807,6 +1811,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 4,
+      "filtradoHueco": 116,
       "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
@@ -1816,6 +1821,9 @@
       "dejada": false,
       "angulo": 0.91,
       "arquero": 29,
+      "arqueroFuera": 110,
+      "contrapie": false,
+      "tiroEntre": 2,
       "rivales": 1
      }
     },
@@ -1845,6 +1853,7 @@
       "controlesPared": 2,
       "salidasPresion": 0,
       "filtrado": 2,
+      "filtradoHueco": 242,
       "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
@@ -1854,6 +1863,9 @@
       "dejada": false,
       "angulo": 0.92,
       "arquero": 37,
+      "arqueroFuera": 282,
+      "contrapie": false,
+      "tiroEntre": 1,
       "rivales": 1
      }
     }
@@ -1985,6 +1997,7 @@
       "controlesPared": 1,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": true,
       "cuerpeo": false,
       "recuperacion": true,
@@ -1993,6 +2006,9 @@
       "dejada": false,
       "angulo": 0.27,
       "arquero": 113,
+      "arqueroFuera": 275,
+      "contrapie": false,
+      "tiroEntre": 2,
       "rivales": 1
      }
     },
@@ -2022,6 +2038,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": true,
@@ -2030,6 +2047,9 @@
       "dejada": false,
       "angulo": 0.8,
       "arquero": 30,
+      "arqueroFuera": 261,
+      "contrapie": false,
+      "tiroEntre": 1,
       "rivales": 1
      }
     },
@@ -2059,6 +2079,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": true,
@@ -2067,6 +2088,9 @@
       "dejada": false,
       "angulo": 0.11,
       "arquero": 22,
+      "arqueroFuera": 206,
+      "contrapie": false,
+      "tiroEntre": 0,
       "rivales": 2
      }
     },
@@ -2096,6 +2120,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": false,
@@ -2104,6 +2129,9 @@
       "dejada": false,
       "angulo": 0.56,
       "arquero": 213,
+      "arqueroFuera": 271,
+      "contrapie": false,
+      "tiroEntre": 0,
       "rivales": 0
      }
     },
@@ -2133,6 +2161,7 @@
       "controlesPared": 1,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": true,
@@ -2141,6 +2170,9 @@
       "dejada": false,
       "angulo": 0.05,
       "arquero": 36,
+      "arqueroFuera": 210,
+      "contrapie": false,
+      "tiroEntre": 1,
       "rivales": 0
      }
     }
@@ -2273,6 +2305,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
@@ -2282,6 +2315,9 @@
       "dejada": false,
       "angulo": 0.46,
       "arquero": 54,
+      "arqueroFuera": 110,
+      "contrapie": false,
+      "tiroEntre": 1,
       "rivales": 0
      }
     }
@@ -2382,6 +2418,7 @@
       "controlesPared": 1,
       "salidasPresion": 1,
       "filtrado": 3,
+      "filtradoHueco": 79,
       "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
@@ -2391,6 +2428,9 @@
       "dejada": false,
       "angulo": 0.59,
       "arquero": 27,
+      "arqueroFuera": 83,
+      "contrapie": false,
+      "tiroEntre": 1,
       "rivales": 1
      }
     },
@@ -2420,6 +2460,7 @@
       "controlesPared": 0,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": false,
@@ -2428,6 +2469,9 @@
       "dejada": false,
       "angulo": 0.49,
       "arquero": 67,
+      "arqueroFuera": 95,
+      "contrapie": false,
+      "tiroEntre": 2,
       "rivales": 1
      }
     },
@@ -2457,6 +2501,7 @@
       "controlesPared": 1,
       "salidasPresion": 0,
       "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": true,
@@ -2465,6 +2510,9 @@
       "dejada": false,
       "angulo": 0.82,
       "arquero": 4,
+      "arqueroFuera": 105,
+      "contrapie": false,
+      "tiroEntre": 1,
       "rivales": 1
      }
     },
@@ -3578,13 +3626,13 @@
    "ganador": {
     "r": "1579300924994756699",
     "i": 4,
-    "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), al ángulo, con el arquero lejos"
+    "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h)"
    },
    "votados": [
     {
      "r": "1579300924994756699",
      "i": 4,
-     "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), al ángulo, con el arquero lejos"
+     "por": "dejó atrás a 2 rivales, jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h)"
     },
     {
      "r": "1578922527542091786",
@@ -3620,5 +3668,94 @@
    ]
   }
  },
- "lujos_semana": {}
+ "lujos_semana": {
+  "2026-50": [
+   {
+    "r": "1579348207274696734",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "manhattancafe.",
+    "texto": "ole con la pared",
+    "desde": 4014,
+    "hasta": 4207,
+    "frame": 4117,
+    "valor": 1.0,
+    "rival": "CC",
+    "ts": 1796616347
+   },
+   {
+    "r": "1579348207274696734",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "ns",
+    "texto": "ole con la pared",
+    "desde": 20779,
+    "hasta": 21000,
+    "frame": 20910,
+    "valor": 1.0,
+    "rival": "CC",
+    "ts": 1796616347
+   },
+   {
+    "r": "1579348207274696734",
+    "tipo": "falseo",
+    "nombre": "Falseo",
+    "jugador": "arambarri",
+    "texto": "falseo (el rival mordió)",
+    "desde": 8515,
+    "hasta": 8717,
+    "frame": 8627,
+    "valor": 0.9,
+    "rival": "CC",
+    "ts": 1796616347,
+    "mordio": true
+   }
+  ],
+  "2026-49": [
+   {
+    "r": "1579300924994756699",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "arambarri",
+    "texto": "toque-toque (flam🧉 y ns y arambarri)",
+    "desde": 41149,
+    "hasta": 41625,
+    "frame": 41535,
+    "valor": 1.1,
+    "rival": "Porongoles FC B",
+    "ts": 1796603400,
+    "con": [
+     "flam🧉",
+     "ns",
+     "arambarri"
+    ]
+   },
+   {
+    "r": "1578897183443263550",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "5 q",
+    "texto": "ole con la pared",
+    "desde": 2119,
+    "hasta": 2324,
+    "frame": 2234,
+    "valor": 1.0,
+    "rival": "OLI",
+    "ts": 1796508813
+   },
+   {
+    "r": "1578580295819468881",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "殿Renato🖤",
+    "texto": "ole con la pared",
+    "desde": 12939,
+    "hasta": 13148,
+    "frame": 13058,
+    "valor": 1.0,
+    "rival": "Belgrano",
+    "ts": 1796430600
+   }
+  ]
+ }
 }
