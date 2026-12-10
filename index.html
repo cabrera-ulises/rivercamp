@@ -332,11 +332,12 @@ button.ver-partido:hover{border-color:var(--rojo)}
 .sombra-bloque{width:150px;height:22px;border-radius:50%;background:radial-gradient(#0006,transparent 70%);margin-top:24px;animation:sombra 3.2s ease-in-out infinite}
 .suelo{position:absolute;left:4%;right:4%;bottom:0}
 .isla{display:block;width:100%;height:auto}
-.gallina{position:absolute;width:84px;height:84px;right:10%;bottom:calc(100% - 2px);transform-origin:50% 100%;animation:picotear 2.6s steps(1) infinite}
+.gallina{position:absolute;width:84px;height:84px;right:10%;bottom:calc(100% - 2px);transition:transform .16s linear}
+.gallina .picando,.gallina .patas2,.gallina.pica .parada,.gallina.paso .patas1{display:none}
+.gallina.pica .picando,.gallina.paso .patas2{display:inline}
 @keyframes girar{to{transform:rotateX(-24deg) rotateY(322deg)}}
 @keyframes flotar{50%{translate:0 -10px}}
 @keyframes sombra{50%{transform:scale(.88);opacity:.75}}
-@keyframes picotear{0%,70%{transform:none}75%,85%{transform:translateY(3px) rotate(6deg)}}
 @media (max-width:760px){.mc{grid-template-columns:1fr}.mc-escena{min-height:280px;order:-1;padding-bottom:110px}.bloque{--l:96px}.gallina{width:60px;height:60px}}
 
 /* ---------- movimiento: una entrada de portada y las cosas que aparecen al bajar ---------- */
@@ -396,18 +397,29 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 </header>
 
 <nav aria-label="Secciones">
-  <a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#historia">Historia</a><a href="#plantel">Plantel</a>
-  <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#minecraft">Minecraft</a><a href="#sumate">Sumate</a><a href="#guia">Cómo sacar la SS</a><a href="#glosario">Glosario</a><a href="editor.html">Editor de recs</a>
+  <a href="#sumate">Sumate</a><a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#historia">Historia</a><a href="#plantel">Plantel</a>
+  <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#guia">Cómo sacar la SS</a><a href="#minecraft">Minecraft</a><a href="#glosario">Glosario</a><a href="editor.html">Editor de recs</a>
 </nav>
 
 <main>
-<section class="franja" id="resultados"><div class="ancho">
+<section class="franja" id="sumate"><div class="ancho">
+  <h2>Sumate a River Camp #5</h2>
+  <ol class="pasos">
+    <li><b>Entrá al Discord</b>Ahí se organiza todo: partidos, firmas y avisos.</li>
+    <li><b>Presentate</b>Contá en qué posición jugás y desde cuándo jugás Haxball.</li>
+    <li><b>Hacé la prueba</b>El staff te avisa cuándo y cómo te van a ver jugar.</li>
+    <li><b>Firmá en las ligas</b>Con la SS de tu nick y avatar quedás habilitado para los oficiales.</li>
+  </ol>
+  <p id="invitacion-sumate"><a class="boton" href="#guia">Ver cómo sacar la SS</a></p>
+</div></section>
+
+<section class="franja suave" id="resultados"><div class="ancho">
   <h2>Resultados</h2>
   <ul class="partidos" id="partidos"></ul>
   <button class="mas" id="ver-mas" hidden>Ver más resultados</button>
 </div></section>
 
-<section class="franja suave" id="goleadores"><div class="ancho">
+<section class="franja" id="goleadores"><div class="ancho">
   <div class="que-partidos" id="que-partidos" role="group" aria-label="Qué partidos cuentan" hidden>
     <button type="button" data-tipo="ofi" aria-pressed="false">Oficiales</button>
     <button type="button" data-tipo="amistoso" aria-pressed="false">Amistosos</button>
@@ -429,9 +441,9 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
   <p class="vacio" style="margin-top:22px;font-size:15px" id="que-cuenta">Las asistencias y las notas salen de las recs.</p>
 </div></section>
 
-<section class="franja" id="plantel"><div class="ancho"><h2>Plantel</h2><div id="lista-plantel"></div></div></section>
+<section class="franja suave" id="plantel"><div class="ancho"><h2>Plantel</h2><div id="lista-plantel"></div></div></section>
 
-<section class="franja suave" id="tacticas"><div class="ancho">
+<section class="franja" id="tacticas"><div class="ancho">
   <h2>Tácticas</h2>
   <div class="tactica">
     <div class="controles-tactica">
@@ -465,7 +477,17 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
   </div>
 </div></section>
 
-<section class="franja" id="ligas"><div class="ancho"><h2>Ligas donde jugamos</h2><ul class="ligas" id="lista-ligas"></ul></div></section>
+<section class="franja suave" id="ligas"><div class="ancho"><h2>Ligas donde jugamos</h2><ul class="ligas" id="lista-ligas"></ul></div></section>
+
+<section class="franja" id="guia"><div class="ancho">
+  <h2>Cómo sacar la SS</h2>
+  <p style="max-width:62ch;margin:0 0 20px">Para firmar en una liga te piden una captura donde se vea tu nick y tu avatar dentro de Haxball. Tocá cada imagen para verla en grande.</p>
+  <div class="capturas">
+    <figure><button class="zoom" data-grupo="ss"><img src="img/ss_pc_haxball.jpg" alt="Cómo sacar la SS en haxball.com desde la PC" loading="lazy"></button><figcaption>PC, en haxball.com</figcaption></figure>
+    <figure><button class="zoom" data-grupo="ss"><img src="img/ss_pc_haxofi.jpg" alt="Cómo sacar la SS en HaxOfi desde la PC" loading="lazy"></button><figcaption>PC, en HaxOfi</figcaption></figure>
+    <figure><button class="zoom" data-grupo="ss"><img src="img/ss_celu.jpg" alt="Cómo sacar la SS desde el celular" loading="lazy"></button><figcaption>Celular</figcaption></figure>
+  </div>
+</div></section>
 
 <section class="franja" id="minecraft"><div class="ancho mc">
   <div>
@@ -491,32 +513,12 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
   </div>
 </div></section>
 
-<section class="franja" id="sumate"><div class="ancho">
-  <h2>Sumate a River Camp #5</h2>
-  <ol class="pasos">
-    <li><b>Entrá al Discord</b>Ahí se organiza todo: partidos, firmas y avisos.</li>
-    <li><b>Presentate</b>Contá en qué posición jugás y desde cuándo jugás Haxball.</li>
-    <li><b>Hacé la prueba</b>El staff te avisa cuándo y cómo te van a ver jugar.</li>
-    <li><b>Firmá en las ligas</b>Con la SS de tu nick y avatar quedás habilitado para los oficiales.</li>
-  </ol>
-  <p id="invitacion-sumate"><a class="boton" href="#guia">Ver cómo sacar la SS</a></p>
-</div></section>
-
-<section class="franja suave" id="guia"><div class="ancho">
-  <h2>Cómo sacar la SS</h2>
-  <p style="max-width:62ch;margin:0 0 20px">Para firmar en una liga te piden una captura donde se vea tu nick y tu avatar dentro de Haxball. Tocá cada imagen para verla en grande.</p>
-  <div class="capturas">
-    <figure><button class="zoom" data-grupo="ss"><img src="img/ss_pc_haxball.jpg" alt="Cómo sacar la SS en haxball.com desde la PC" loading="lazy"></button><figcaption>PC, en haxball.com</figcaption></figure>
-    <figure><button class="zoom" data-grupo="ss"><img src="img/ss_pc_haxofi.jpg" alt="Cómo sacar la SS en HaxOfi desde la PC" loading="lazy"></button><figcaption>PC, en HaxOfi</figcaption></figure>
-    <figure><button class="zoom" data-grupo="ss"><img src="img/ss_celu.jpg" alt="Cómo sacar la SS desde el celular" loading="lazy"></button><figcaption>Celular</figcaption></figure>
-  </div>
-</div></section>
-
 <section class="franja" id="glosario"><div class="ancho">
   <h2>Glosario</h2>
   <p style="max-width:62ch;margin:0 0 18px">Las palabras que vas a leer todo el tiempo en el Discord y en las ligas.</p>
   <dl class="glosario" id="lista-glosario"></dl>
 </div></section>
+
 </main>
 
 <footer id="pie">Los datos los carga River Bot desde el Discord del club.</footer>
@@ -1079,11 +1081,21 @@ function pixeles(svg, filas, colores) {
   svg.innerHTML = filas.flatMap((fila, y) => [...fila].map((c, x) => colores[c]
     ? `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${colores[c]}"/>` : "")).join("");
 }
-pixeles($("gallina"), [
-  "......rr........", ".....rrrr.......", ".....wwww.......", "....wwwkwyy.....", "....wwwwwyy.....",
-  "....wwwwr.......", "w...wwwww.......", "ww.wwwwwwww.....", "wwwwwwwwwwww....", "wwwrrwwwwwwww...",
-  ".wwwrrrwwwwww...", ".wwwwwrrrwwww...", "..wwwwwwrrrwg...", "...wwwwwwwwg....", ".....y...y......", "....yy..yy......"],
-  {w: "#ffffff", g: "#cfcfcf", r: "#d1121c", y: "#f2b134", k: "#111111"});
+// la gallina: el cuerpo parado, el cuerpo picando y dos juegos de patas para caminar (todo en la misma grilla)
+(() => {
+  const C = {w: "#ffffff", g: "#cfcfcf", r: "#d1121c", y: "#f2b134", k: "#111111"};
+  const capa = (clase, filas, desde = 0) => `<g class="${clase}">${filas.flatMap((fila, y) => [...fila].map((c, x) => C[c]
+    ? `<rect x="${x}" y="${y + desde}" width="1.02" height="1.02" fill="${C[c]}"/>` : "")).join("")}</g>`;
+  $("gallina").innerHTML =
+    capa("parada", ["......rr........", ".....rrrr.......", ".....wwww.......", "....wwwkwyy.....", "....wwwwwyy.....",
+      "....wwwwr.......", "w...wwwww.......", "ww.wwwwwwww.....", "wwwwwwwwwwww....", "wwwrrwwwwwwww...",
+      ".wwwrrrwwwwww...", ".wwwwwrrrwwww...", "..wwwwwwrrrwg...", "...wwwwwwwwg...."]) +
+    capa("picando", ["................", "................", "................", "................", "................",
+      "w...............", "ww..............", "www.wwwwww......", ".wwwwwwwwwww....", ".wwwrrwwwwwww.rr.",
+      "..wwwrrrwwwwwwww", "...wwwwwrrrwwkww", "....wwwwwwwrwwyy", "......wwwg...wyy"]) +
+    capa("patas1", [".....y...y......", "....yy..yy......"], 14) +
+    capa("patas2", ["......y.y.......", ".....yy.yy......"], 14);
+})();
 pixeles($("isla"), [
   "ppPpPPppPpPPppPpPPpPpPPp", "PpppPpPPppPpppPpPPppPpPP", "ttTtttTtTttTtttTttTtTttt",
   ".tTttTttttTtTtttTttTttt.", "..ttTttTtTttttTtTttTtt..", "....ttTttttTttTtttTt...."],
@@ -1109,6 +1121,41 @@ function minecraft(mc, discord, invitacion) {
   const link = discord && discord.id && mc.canal ? `https://discord.com/channels/${discord.id}/${mc.canal}` : invitacion;
   if (link) $("mc-discord").href = link; else $("mc-discord").removeAttribute("target");
 }
+
+/* la gallina pasea por la isla: camina, se da vuelta, pica el pasto y descansa */
+function gallinaViva() {
+  const g = $("gallina");
+  if (!g || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let x = 0, mira = -1;  // mira: 1 a la derecha (como está dibujada), -1 a la izquierda
+  const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+  const poner = () => { g.style.transform = `translateX(${x}px) scaleX(${mira})`; };
+  const limite = () => -Math.max(40, g.parentElement.clientWidth * 0.62);
+  (async () => {
+    poner();
+    for (;;) {
+      if (document.hidden) { await esperar(1000); continue; }
+      const accion = Math.random();
+      if (accion < 0.5) {  // caminar unos pasos
+        if (Math.random() < 0.35) mira = -mira;
+        for (let i = 0, n = 6 + Math.floor(Math.random() * 10); i < n; i++) {
+          if ((mira < 0 && x <= limite()) || (mira > 0 && x >= 0)) mira = -mira;
+          x = Math.max(limite(), Math.min(0, x + mira * 4));
+          g.classList.toggle("paso");
+          poner();
+          await esperar(170);
+        }
+        g.classList.remove("paso");
+      } else if (accion < 0.85) {  // picar el pasto dos o tres veces
+        for (let i = 0, n = 2 + Math.floor(Math.random() * 2); i < n; i++) {
+          g.classList.add("pica"); await esperar(220);
+          g.classList.remove("pica"); await esperar(260);
+        }
+      }
+      await esperar(500 + Math.random() * 1400);  // y descansa
+    }
+  })();
+}
+gallinaViva();
 
 /* ---------- movimiento: aparece al bajar, números que cuentan y el menú que sigue la sección ---------- */
 const sinMovimiento = matchMedia("(prefers-reduced-motion: reduce)").matches;
