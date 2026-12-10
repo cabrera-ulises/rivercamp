@@ -319,13 +319,13 @@ button.ver-partido:hover{border-color:var(--rojo)}
 #minecraft .boton:active,.mc-ip button:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #0c1d0a}
 .mc-escena{position:relative;display:grid;place-items:center;align-content:start;min-height:360px;perspective:900px;padding:10px 0 150px}
 .bloque{--l:140px;width:var(--l);height:var(--l);position:relative;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(-38deg);animation:girar 14s linear infinite, flotar 3.2s ease-in-out infinite}
-.bloque i{position:absolute;inset:0;border:2px solid #000;background:#141414 center/100% 100% no-repeat;image-rendering:pixelated}
+.bloque i{position:absolute;inset:0;border:2px solid #000;background:#000 center/100% 100% no-repeat;image-rendering:pixelated}
 .bloque .c1{transform:translateZ(calc(var(--l)/2))}
 .bloque .c2{transform:rotateY(90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
 .bloque .c3{transform:rotateY(180deg) translateZ(calc(var(--l)/2));filter:brightness(.8)}
 .bloque .c4{transform:rotateY(-90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
 .bloque .c5{transform:rotateX(90deg) translateZ(calc(var(--l)/2))}
-.bloque .c6{transform:rotateX(-90deg) translateZ(calc(var(--l)/2));background:#0a0a0a}
+.bloque .c6{transform:rotateX(-90deg) translateZ(calc(var(--l)/2));background:#000}
 .mc-aviso{font-size:13px;color:#a9c69d;margin:18px 0 0;max-width:60ch}
 .mc-aviso b{color:#e3f1db;font-weight:600}
 .sombra-bloque{width:150px;height:22px;border-radius:50%;background:radial-gradient(#0006,transparent 70%);margin-top:24px;animation:sombra 3.2s ease-in-out infinite}
@@ -1103,10 +1103,16 @@ function pixeles(svg, filas, colores) {
     `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'>` +
     filas.flatMap((f, y) => [...f].map((c, x) => colores[c] ? `<rect x='${x}' y='${y}' width='1' height='1' fill='${colores[c]}'/>` : "")).join("") +
     `</svg>`)}")`;
-  const C = {n: "#141414", m: "#1f1f1f", w: "#ffffff", r: "#d1121c", R: "#a50d16", k: "#141414", y: "#f2b134"};
+  const C = {n: "#000", w: "#ffffff", r: "#d70f17", k: "#000", y: "#f2b134"};
   const cara = svg(["nnnrrnnn", "nnrrrrnn", "nwwwwwwn", "wwkwwkww", "wwwwwwww", "wwwyywww", "nwwwrwwn", "nnwwwwnn"], C);
-  const banda = svg(["rrnmnnmn", "Rrrnnmnn", "nRrrnnnm", "mnRrrnmn", "nnnRrrnn", "nmnnRrrn", "nnmnnRrr", "mnnnmnRr"], C);
-  const arriba = svg(["nmnnnmnn", "nnnmnnnm", "mnnnnmnn", "nnmnnnnn", "nnnnmnnm", "mnnnnnmn", "nnmnmnnn", "nnnnnnmn"], C);
+  // los costados y arriba van con la misma grilla y colores que la cara (si alguien sube una): negro puro, el rojo
+  // de la banda y píxeles de 82 px en una imagen de 1024 (12,5 por lado); la banda sube de abajo a la izquierda
+  const grilla = (fn) => `url("data:image/svg+xml,${encodeURIComponent(
+    `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12.5 12.5' shape-rendering='crispEdges'><rect width='12.5' height='12.5' fill='#000'/>` +
+    Array.from({length: 13}, (_, y) => Array.from({length: 13}, (_, x) => fn(x, y)
+      ? `<rect x='${x}' y='${y}' width='1.02' height='1.02' fill='#d70f17'/>` : "").join("")).join("") + `</svg>`)}")`;
+  const banda = grilla((x, y) => Math.abs(x + y - 11.5) <= 1.5);
+  const arriba = grilla(() => false);
   const caras = document.querySelectorAll(".bloque i");
   [cara, banda, cara, banda, arriba].forEach((img, i) => { if (caras[i]) caras[i].style.backgroundImage = img; });
   // una textura propia: si en img/ hay un bloque-cara.png (cuadrado, por ejemplo 16x16 o 512x512), va en el frente y
