@@ -319,16 +319,14 @@ button.ver-partido:hover{border-color:var(--rojo)}
 #minecraft .boton:active,.mc-ip button:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #0c1d0a}
 .mc-escena{position:relative;display:grid;place-items:center;align-content:start;min-height:360px;perspective:900px;padding:10px 0 150px}
 .bloque{--l:140px;width:var(--l);height:var(--l);position:relative;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(-38deg);animation:girar 14s linear infinite, flotar 3.2s ease-in-out infinite}
-.bloque i{position:absolute;inset:0;border:2px solid #0002;
-  background:
-    linear-gradient(135deg,transparent 0 38%,#d1121c 38% 62%,transparent 62%) 0 0/100% 100%,
-    repeating-conic-gradient(#fff 0 25%,#f7f7f7 0 50%) 0 0/12.5% 12.5%}
+.bloque i{position:absolute;inset:0;border:2px solid #000;background:#141414 center/100% 100% no-repeat;image-rendering:pixelated}
 .bloque .c1{transform:translateZ(calc(var(--l)/2))}
 .bloque .c2{transform:rotateY(90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
 .bloque .c3{transform:rotateY(180deg) translateZ(calc(var(--l)/2));filter:brightness(.8)}
 .bloque .c4{transform:rotateY(-90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
-.bloque .c5{transform:rotateX(90deg) translateZ(calc(var(--l)/2));background:repeating-conic-gradient(#fff 0 25%,#f7f7f7 0 50%) 0 0/12.5% 12.5%}
-.bloque .c6{transform:rotateX(-90deg) translateZ(calc(var(--l)/2));background:#bdbdbd}
+.bloque .c5{transform:rotateX(90deg) translateZ(calc(var(--l)/2))}
+.bloque .c6{transform:rotateX(-90deg) translateZ(calc(var(--l)/2));background:#0a0a0a}
+.mc-aviso{font-size:13px;color:#8fae83;margin:18px 0 0}
 .sombra-bloque{width:150px;height:22px;border-radius:50%;background:radial-gradient(#0006,transparent 70%);margin-top:24px;animation:sombra 3.2s ease-in-out infinite}
 .suelo{position:absolute;left:4%;right:4%;bottom:0}
 .isla{display:block;width:100%;height:auto}
@@ -502,6 +500,7 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
     <div class="mc-ip" id="mc-ip"><span class="vacio">La IP aparece acá apenas el server esté listo.</span></div>
     <p class="vacio" id="mc-nota" hidden></p>
     <p><a class="boton" id="mc-discord" href="#sumate" target="_blank" rel="noopener">Ir a #minecraft en Discord</a></p>
+    <p class="mc-aviso">Server de la comunidad de River Camp #5. No es oficial de Minecraft ni está afiliado a Mojang ni a Microsoft.</p>
   </div>
   <div class="mc-escena" aria-hidden="true">
     <div class="bloque"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i></div>
@@ -1095,6 +1094,19 @@ function pixeles(svg, filas, colores) {
       "..wwwrrrwwwwwwww", "...wwwwwrrrwwkww", "....wwwwwwwrwwyy", "......wwwg...wyy"]) +
     capa("patas1", [".....y...y......", "....yy..yy......"], 14) +
     capa("patas2", ["......y.y.......", ".....yy.yy......"], 14);
+})();
+// el bloque del club: negro, con la cara de la gallina en blanco y la banda roja (dibujo propio, en píxeles)
+(() => {
+  const svg = (filas, colores) => `url("data:image/svg+xml,${encodeURIComponent(
+    `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'>` +
+    filas.flatMap((f, y) => [...f].map((c, x) => colores[c] ? `<rect x='${x}' y='${y}' width='1' height='1' fill='${colores[c]}'/>` : "")).join("") +
+    `</svg>`)}")`;
+  const C = {n: "#141414", m: "#1f1f1f", w: "#ffffff", r: "#d1121c", R: "#a50d16", k: "#141414", y: "#f2b134"};
+  const cara = svg(["nnnrrnnn", "nnrrrrnn", "nwwwwwwn", "wwkwwkww", "wwwwwwww", "wwwyywww", "nwwwrwwn", "nnwwwwnn"], C);
+  const banda = svg(["rrnmnnmn", "Rrrnnmnn", "nRrrnnnm", "mnRrrnmn", "nnnRrrnn", "nmnnRrrn", "nnmnnRrr", "mnnnmnRr"], C);
+  const arriba = svg(["nmnnnmnn", "nnnmnnnm", "mnnnnmnn", "nnmnnnnn", "nnnnmnnm", "mnnnnnmn", "nnmnmnnn", "nnnnnnmn"], C);
+  const caras = document.querySelectorAll(".bloque i");
+  [cara, banda, cara, banda, arriba].forEach((img, i) => { if (caras[i]) caras[i].style.backgroundImage = img; });
 })();
 pixeles($("isla"), [
   "ppPpPPppPpPPppPpPPpPpPPp", "PpppPpPPppPpppPpPPppPpPP", "ttTtttTtTttTtttTttTtTttt",
