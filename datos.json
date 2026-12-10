@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796883195,
+ "actualizado": 1796883255,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -2272,9 +2272,9 @@
   "edicion": "Java",
   "version": null,
   "ip": null,
-  "estado": null,
+  "estado": "pronto",
   "nota": null,
-  "canal": null
+  "canal": "1580467413248508025"
  },
  "gol_fecha": {
   "autor": "arambarri",
