@@ -151,7 +151,7 @@ nav a:hover{background:var(--fondo2)}
 .linea-pos h3{font-size:22px;font-weight:700;color:var(--gris);margin-bottom:10px}
 .jugadores{display:flex;flex-wrap:wrap;gap:10px}
 .jugador{display:flex;align-items:center;gap:10px;background:var(--papel);border:1px solid var(--linea);border-radius:999px;padding:5px 14px 5px 5px}
-.jugador img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:var(--fondo2)}
+.jugador img{flex:none;width:38px;height:38px;border-radius:50%;object-fit:cover;background:var(--fondo2)}
 .jugador b{font-weight:600;color:var(--tinta)}
 .cargo{font-size:12px;font-weight:700;color:#fff;background:var(--rojo);border-radius:999px;padding:1px 8px;margin-left:2px}
 
@@ -226,8 +226,8 @@ dialog p{color:#fff;text-align:center;margin:10px 0 0;font-weight:600}
 .msj.bot{background:var(--fondo2);color:var(--texto);border-bottom-left-radius:4px;align-self:flex-start}
 .msj.yo{background:var(--rojo);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
 .msj.pensando{color:var(--gris);font-style:italic}
-.rapidas{display:flex;gap:6px;padding:0 14px 10px;overflow-x:auto;scrollbar-width:none}
-.rapidas button{flex:none}
+.rapidas{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+.rapidas button{flex:0 1 auto}
 .rapidas button{border:1.5px solid var(--linea);background:var(--papel);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;cursor:pointer}
 .rapidas button:hover{border-color:var(--rojo);color:var(--rojo)}
 .chat form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--linea)}
@@ -281,7 +281,7 @@ button.ver-partido:hover{border-color:var(--rojo)}
 .ficha .acciones a.sec{background:none;color:var(--tinta);border:1.5px solid var(--linea)}
 .ficha{background:var(--papel);color:var(--texto);border-radius:18px;padding:22px 22px 18px;border-top:6px solid var(--rojo)}
 .ficha .cabeza{display:flex;align-items:center;gap:14px}
-.ficha .cabeza img{width:72px;height:72px;border-radius:50%;margin:0;max-height:none}
+.ficha .cabeza img{flex:none;width:72px;height:72px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0;max-height:none}
 .ficha h3{font-size:34px;font-weight:800;font-style:italic}
 .ficha p{color:var(--gris);text-align:left;font-weight:400;margin:4px 0 0}
 .ficha .numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0 10px;text-align:center}
@@ -594,12 +594,13 @@ visor.addEventListener("keydown", (e) => {
 /* ---------- tácticas: la cancha dibujada; los jugadores se deslizan de una posición a otra ---------- */
 // posiciones en la cancha (0 a 1 de izquierda a derecha y de arriba a abajo); siempre los mismos 7 jugadores,
 // así cada uno se mueve a su lugar nuevo. En x5 los dos que sobran se esconden en el medio.
+// En x5, al recuperar la pelota: un def pasa a cierre, el otro def sube a ala y esa ala sube a pívot (y al revés al perderla).
 const TACTICAS = {
   x5: {
     sin: { texto: "Sin pelota: el arquero, dos defensores atrás y las dos alas cerca de la mitad de cancha.",
       pelota: [.56, .52], j: [["ARQ", .06, .5], ["DEF", .25, .29], ["DEF", .25, .71], ["ALA", .48, .29], ["ALA", .48, .71], null, null] },
     con: { texto: "Con pelota: el arquero se adelanta, el cierre arma el juego, las alas abren la cancha y el pívot espera arriba.",
-      pelota: [.5, .55], j: [["ARQ", .32, .5], ["CIERRE", .48, .5], ["PÍVOT", .85, .5], ["ALA", .66, .13], ["ALA", .66, .88], null, null] },
+      pelota: [.5, .55], j: [["ARQ", .32, .5], ["CIERRE", .48, .5], ["ALA", .66, .88], ["ALA", .66, .13], ["PÍVOT", .85, .5], null, null] },
   },
   x7: {
     sin: { texto: "Sin pelota: dos defensores, el ancla en el medio, los dos extremos y el 9 arriba.",
