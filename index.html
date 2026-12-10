@@ -287,6 +287,13 @@ button.ver-partido:hover{border-color:var(--rojo)}
 .ficha .numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0 10px;text-align:center}
 .ficha .numeros b{display:block;font:800 32px/1 "Barlow Condensed",sans-serif;color:var(--tinta)}
 .ficha .numeros span{font-size:13px;color:var(--gris)}
+.ficha .lujos{margin-top:14px}
+.ficha .lujos h4{font:700 15px Barlow,sans-serif;margin:0 0 6px;color:var(--gris)}
+.ficha .lujos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.ficha .lujos li{border:1px solid var(--linea);border-radius:999px;padding:4px 10px;font-size:14px;color:var(--tinta)}
+.ficha .lujos li b{font-weight:800}
+.lujos-club{margin-top:34px}
+.lujos-club h2{margin-bottom:6px}
 .ficha .acciones{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;align-items:center}
 .ficha .acciones button{border:1.5px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:999px;min-height:44px;padding:0 18px;font:600 16px Barlow,sans-serif;cursor:pointer}
 .ficha .acciones button:hover{border-color:var(--rojo)}
@@ -489,12 +496,18 @@ dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;over
   <div id="bloque-notas" hidden><h2>Mejor nota promedio</h2>
     <p class="vacio" style="margin:-8px 0 12px" id="notas-lead">Jugadores con al menos 3 partidos con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
+  <div class="lujos-club" id="lujos-club" hidden><h2>Los lujos del club</h2>
+    <p class="vacio" style="margin:0">Lo que mide River Bot en las recs. Elegí qué ver.</p>
+    <div class="semanas" id="tipos-lujo" role="group" aria-label="Qué lujo"></div>
+    <ol class="ranking" id="lista-lujos" style="max-width:560px"></ol></div>
   <div class="gol-fecha" id="gol-fecha" hidden></div>
   <div class="archivo-goles" id="archivo-goles" hidden><h2>Goles de River</h2>
     <p class="vacio" style="margin:0">Cada gol que metió River, semana por semana, sacado de las recs. Tocá uno para verlo.</p>
     <div class="semanas" id="semanas" role="group" aria-label="Semana"></div>
     <div id="bloque-fecha"><h3>Gol de la fecha</h3><p class="aclara" id="aclara-fecha"></p>
       <ul class="lista-goles-semana" id="goles-fecha-semana"></ul></div>
+    <div id="bloque-lujos" hidden><h3>Lujo de la fecha</h3><p class="aclara">Lo más elegante de River en la semana, aunque no haya terminado en gol. Lo elige River Bot con lo que mide en las recs.</p>
+      <ul class="lista-goles-semana" id="lujos-semana"></ul></div>
     <h3 id="titulo-resto">Todos los goles de la semana</h3>
     <ul class="lista-goles-semana" id="lista-goles-semana"></ul></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
@@ -898,9 +911,51 @@ function plantel(lista) {
     ${grupos[p].map((j) => `<button type="button" class="jugador" data-jugador="${esc(slug(j.nombre))}" aria-haspopup="dialog"><img src="${esc(j.avatar)}" alt="" loading="lazy">
       <b>${esc(j.nombre)}</b>${j.cargo ? `<span class="cargo">${esc(j.cargo)}</span>` : ""}</button>`).join("")}</div></div>`).join("");
   plantelActual = lista;
+  lujosDelClub(lista);
   document.querySelectorAll("[data-jugador]").forEach((b) => b.addEventListener("click", () => abrirFicha(b.dataset.jugador)));
   const enlace = location.hash.match(/^#jugador\/(.+)$/);
   if (enlace) abrirFicha(decodeURIComponent(enlace[1]));
+}
+
+/* ---------- los lujos que mide River Bot en las recs ---------- */
+const LUJOS = [["olesPared", "oles con la pared", "Oles"], ["falseos", "falseos", "Falseos"], ["rf", "RF", "RF"],
+  ["pasesFiltrados", "pases filtrados", "Pases filtrados"], ["centrosPared", "centros con la pared", "Centros con la pared"],
+  ["toqueToque", "toque-toques", "Toque-toque"], ["desmarques", "desmarques", "Desmarques"],
+  ["cuerpeosGanados", "cuerpo a cuerpo ganados", "Cuerpo a cuerpo"], ["aguantadas", "pelotas aguantadas", "Aguantadas"],
+  ["salidasPresion", "salidas con 2 encima", "Salidas con 2 encima"], ["pasesAtras", "pases atrás a tiempo", "Pases atrás a tiempo"],
+  ["dejadas", "dejadas", "Dejadas"]];
+const DEFENSA = [["intercepciones", "intercepciones", "Intercepciones"], ["duelosGanados", "duelos ganados", "Duelos ganados"],
+  ["tirosCortados", "tiros cortados", "Tiros cortados"], ["despejes", "despejes", "Despejes"]];
+function lujosDeLaFicha(st) {
+  const l = st && st.lujos;
+  if (!l) return "";
+  const chips = (lista) => lista.filter(([k]) => l[k]).map(([k, nombre]) =>
+    `<li><b>${l[k]}</b> ${esc(nombre)}${k === "intercepciones" && l.intercepcionesPeligrosas ? ` (${l.intercepcionesPeligrosas} peligrosas)` : ""}</li>`).join("");
+  const a = chips(LUJOS), d = chips(DEFENSA);
+  const en = `en ${st.pj_lujos} ${st.pj_lujos === 1 ? "partido" : "partidos"} con rec`;
+  return (a ? `<div class="lujos"><h4>Lujos ${en}</h4><ul>${a}</ul></div>` : "") + (d ? `<div class="lujos"><h4>En defensa</h4><ul>${d}</ul></div>` : "");
+}
+function lujosDelClub(lista) {
+  const con = (lista || []).filter((j) => j.stats && j.stats.lujos);
+  if (!con.length) return;
+  const tipos = [...LUJOS, ...DEFENSA].filter(([k]) => con.some((j) => j.stats.lujos[k]));
+  let elegido;
+  try { elegido = localStorage.getItem("riverLujo"); } catch (e) { elegido = null; }
+  if (!tipos.some(([k]) => k === elegido)) elegido = tipos[0][0];
+  const mostrar = (k) => {
+    document.querySelectorAll("#tipos-lujo button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.k === k)));
+    const [, nombre] = tipos.find(([x]) => x === k);
+    const top = con.filter((j) => j.stats.lujos[k]).map((j) => ({nombre: j.nombre, n: j.stats.lujos[k], pj: j.stats.pj_lujos}))
+      .sort((a, b) => b.n - a.n).slice(0, 8);
+    ranking("lista-lujos", top, "n", nombre, (x) => `${x.pj} PJ`);
+  };
+  $("tipos-lujo").innerHTML = tipos.map(([k, , corto]) => `<button type="button" data-k="${k}" aria-pressed="false">${esc(corto)}</button>`).join("");
+  $("tipos-lujo").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+    try { localStorage.setItem("riverLujo", b.dataset.k); } catch (e) { /* sin almacenamiento */ }
+    mostrar(b.dataset.k);
+  }));
+  $("lujos-club").hidden = false;
+  mostrar(elegido);
 }
 
 /* ---------- ficha de cada jugador (link para compartir: #jugador/nombre) ---------- */
@@ -919,6 +974,7 @@ function abrirFicha(clave) {
       <div><b>${st.asist}</b><span>asistencias</span></div><div><b>${st.mvp}</b><span>MVP</span></div></div>
       ${(st.racha || []).length ? `<div class="racha" aria-label="Sus últimos partidos, del más viejo al más nuevo: ${st.racha.map((x) => nombreRacha[x]).join(", ")}"><span>Sus últimos partidos</span>${st.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>` : ""}`
       : `<p style="margin-top:16px">Todavía no tiene partidos con rec, o juega en Haxball con otro nick que el del Discord.</p>`}
+    ${lujosDeLaFicha(st)}
     <div class="acciones"><button type="button" id="compartir-ficha">Compartir</button><button type="button" id="cerrar-ficha">Cerrar</button></div>`;
   $("cerrar-ficha").onclick = () => $("ficha").close();
   $("compartir-ficha").onclick = async () => {
@@ -1152,6 +1208,15 @@ function marcarGolesDeLaFecha(lista, porSemana, extra) {
   return lista;
 }
 
+// qué fue el lujo, en criollo
+const textoLujo = (m) => ({
+  toqueToque: () => `toques de primera entre ${(m.con || []).join(", ")}`,
+  filtrado: () => `pase entre ${m.rivales || 2} rivales${m.a ? ` a ${m.a}` : ""}`,
+  falseo: () => m.mordio ? "el rival mordió el amague" : "amagó y siguió con la pelota",
+  rf: () => m.kmh ? `salió a ${m.kmh} km/h` : "dos toques seguidos",
+  centro: () => m.a ? `le llegó a ${m.a}` : "",
+  ole: () => "la tiró contra la pared y el rival quedó pasado",
+}[m.tipo] || (() => m.texto || ""))();
 const lunesDeSemana = (semana) => { // «2026-49» -> el lunes de esa semana ISO (fecha de Argentina)
   const [a, s] = semana.split("-").map(Number);
   const d = new Date(Date.UTC(a, 0, 4));
@@ -1195,8 +1260,8 @@ function abrirGol(lista, k) {
 async function mostrarGol() {
   clearTimeout(verGol.repetir);
   const c = verGol.lista[verGol.k];
-  $("vg-titulo").textContent = `${c.ganador ? "🏆 " : ""}${textoGol(c)}`;
-  $("vg-sub").textContent = [detalleGol(c), c.nota || ""].filter(Boolean).join(" · ");
+  $("vg-titulo").textContent = c.titulo || `${c.ganador ? "🏆 " : ""}${textoGol(c)}`;
+  $("vg-sub").textContent = c.sub != null ? c.sub : [detalleGol(c), c.nota || ""].filter(Boolean).join(" · ");
   $("vg-cargando").hidden = false;
   $("vg-cargando").textContent = "Cargando la rec…";
   $("vg-pausa").textContent = "❚❚";
@@ -1281,7 +1346,18 @@ function archivoDeGoles(lista) {
     $("titulo-resto").textContent = fecha.length ? "El resto de los goles de la semana" : "Todos los goles de la semana";
     $("titulo-resto").hidden = !resto.length;
     $("lista-goles-semana").innerHTML = resto.map(tarjeta).join("");
-    $("archivo-goles").querySelectorAll(".gol-tarjeta").forEach((b) => b.addEventListener("click", () => abrirGol(goles, b.dataset.k)));
+    const lujos = (window.lujosSemana || {})[semana] || [];
+    $("bloque-lujos").hidden = !lujos.length;
+    $("lujos-semana").innerHTML = lujos.map((m, n) => `<li><button type="button" class="gol-tarjeta${n === 0 ? " ganador" : ""}" data-lujo="${n}">
+      <span class="play" aria-hidden="true">▶</span>
+      <em class="sello">${n === 0 ? "✨ " : ""}${esc(m.nombre)}</em>
+      <b>${esc(m.jugador || "?")}</b>
+      <span>vs ${esc(m.rival || "rival sin nombre")}${m.ts ? ` · ${esc(corta(m.ts))}` : ""}</span>
+      <span class="por">${esc(textoLujo(m))}</span></button></li>`).join("");
+    const clipsLujos = lujos.map((m, n) => ({k: `lujo:${n}`, rec: m.rec, d: m.desde, h: m.hasta, g: m.frame,
+      titulo: `${n === 0 ? "✨ " : ""}${m.nombre} de ${m.jugador || "?"}`, sub: [m.rival ? `vs ${m.rival}` : "", m.ts ? corta(m.ts) : "", textoLujo(m)].filter(Boolean).join(" · ")}));
+    $("lujos-semana").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => abrirGol(clipsLujos, `lujo:${b.dataset.lujo}`)));
+    document.querySelectorAll("#goles-fecha-semana .gol-tarjeta, #lista-goles-semana .gol-tarjeta").forEach((b) => b.addEventListener("click", () => abrirGol(goles, b.dataset.k)));
   };
   $("semanas").innerHTML = semanas.map((s) => `<button type="button" data-s="${esc(s)}" aria-pressed="false">${esc(nombreSemana(s))}</button>`).join("");
   $("semanas").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => mostrar(b.dataset.s)));
@@ -1290,6 +1366,9 @@ function archivoDeGoles(lista) {
 }
 
 async function goles(d) {
+  const recDe = Object.fromEntries((d.resultados || []).map((r) => [String(r.id), r.rec_pagina]));
+  window.lujosSemana = Object.fromEntries(Object.entries(d.lujos_semana || {}).map(([sem, lista]) =>
+    [sem, lista.filter((m) => recDe[String(m.r)]).map((m) => ({...m, rec: recDe[String(m.r)]}))]));
   let extra = {};
   try { const r = await fetch("clips/goles_extra.json", {cache: "no-cache"}); if (r.ok) extra = await r.json(); } catch (e) { /* sin correcciones */ }
   const lista = marcarGolesDeLaFecha(listaDeGoles(d, extra), d.goles_semana, extra);
