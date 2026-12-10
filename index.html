@@ -403,6 +403,8 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 .semanas{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
 .semanas button{border:1.5px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:999px;min-height:38px;padding:0 14px;font:600 15px Barlow,sans-serif;cursor:pointer}
 .semanas button[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.archivo-goles h3{font:700 20px Barlow,sans-serif;margin:18px 0 4px}
+.archivo-goles .aclara{margin:0 0 10px;color:var(--gris);font-size:15px}
 .lista-goles-semana{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .gol-tarjeta{width:100%;height:100%;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;padding:12px 14px;border-radius:14px;
   border:1px solid var(--linea);background:var(--papel);color:var(--texto);cursor:pointer;font:inherit}
@@ -486,9 +488,12 @@ dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;over
     <p class="vacio" style="margin:-8px 0 12px" id="notas-lead">Jugadores con al menos 3 partidos con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
   <div class="gol-fecha" id="gol-fecha" hidden></div>
-  <div class="archivo-goles" id="archivo-goles" hidden><h2>Goles de la fecha</h2>
-    <p class="vacio" style="margin:0">Todos los goles de River de cada semana, sacados de las recs. Tocá uno para verlo.</p>
+  <div class="archivo-goles" id="archivo-goles" hidden><h2>Goles de River</h2>
+    <p class="vacio" style="margin:0">Cada gol que metió River, semana por semana, sacado de las recs. Tocá uno para verlo.</p>
     <div class="semanas" id="semanas" role="group" aria-label="Semana"></div>
+    <div id="bloque-fecha"><h3>Gol de la fecha</h3><p class="aclara" id="aclara-fecha"></p>
+      <ul class="lista-goles-semana" id="goles-fecha-semana"></ul></div>
+    <h3 id="titulo-resto">Todos los goles de la semana</h3>
     <ul class="lista-goles-semana" id="lista-goles-semana"></ul></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
@@ -1132,6 +1137,11 @@ function marcarGolesDeLaFecha(lista, porSemana, extra) {
     const g = porClave.get(clave(info.ganador));
     if (g) { g.ganador = true; g.nominado = true; }
   }
+  // nominados puestos a mano (semanas que el bot todavía no votó)
+  for (const [semana, e] of Object.entries(extra || {})) {
+    if (semana.startsWith("_")) continue;
+    for (const n of e.nominados || []) { const c = porClave.get(clave(n)); if (c) c.nominado = true; }
+  }
   return lista;
 }
 
@@ -1245,12 +1255,21 @@ function archivoDeGoles(lista) {
   const mostrar = (semana) => {
     document.querySelectorAll("#semanas button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === semana));
     const goles = lista.filter((c) => c.semana === semana).sort(orden);
-    $("lista-goles-semana").innerHTML = goles.map((c) => `<li><button type="button" class="gol-tarjeta${c.ganador ? " ganador" : ""}" data-k="${esc(c.k)}">
+    const fecha = goles.filter((c) => c.nominado), resto = goles.filter((c) => !c.nominado);
+    const tarjeta = (c) => `<li><button type="button" class="gol-tarjeta${c.ganador ? " ganador" : ""}" data-k="${esc(c.k)}">
       <span class="play" aria-hidden="true">▶</span>
-      ${c.ganador ? `<em class="sello">🏆 Gol de la fecha</em>` : c.nominado ? `<em class="sello">Nominado</em>` : ""}
+      ${c.ganador ? `<em class="sello">🏆 Ganador</em>` : c.nominado ? `<em class="sello">Nominado</em>` : ""}
       <b>${esc(c.contra ? `En contra de ${c.autor}` : c.autor)}</b>
-      <span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span></button></li>`).join("");
-    $("lista-goles-semana").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => abrirGol(goles, b.dataset.k)));
+      <span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span></button></li>`;
+    const hayGanador = fecha.some((c) => c.ganador);
+    $("bloque-fecha").hidden = !fecha.length;
+    $("aclara-fecha").textContent = hayGanador ? "El ganador de la votación de esa semana y los otros nominados."
+      : "Los nominados de esta semana. Todavía no se votó.";
+    $("goles-fecha-semana").innerHTML = fecha.map(tarjeta).join("");
+    $("titulo-resto").textContent = fecha.length ? "El resto de los goles de la semana" : "Todos los goles de la semana";
+    $("titulo-resto").hidden = !resto.length;
+    $("lista-goles-semana").innerHTML = resto.map(tarjeta).join("");
+    $("archivo-goles").querySelectorAll(".gol-tarjeta").forEach((b) => b.addEventListener("click", () => abrirGol(goles, b.dataset.k)));
   };
   $("semanas").innerHTML = semanas.map((s) => `<button type="button" data-s="${esc(s)}" aria-pressed="false">${esc(nombreSemana(s))}</button>`).join("");
   $("semanas").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => mostrar(b.dataset.s)));

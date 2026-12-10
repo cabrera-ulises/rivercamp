@@ -355,5 +355,21 @@
    }
   ]
  },
- "_recs_que_es": "Clips de recs viejas (analizadas sin la jugada marcada). Si el bot ya manda clips para ese partido, se usan los del bot."
+ "_recs_que_es": "Clips de recs viejas (analizadas sin la jugada marcada). Si el bot ya manda clips para ese partido, se usan los del bot.",
+ "2026-50": {
+  "nominados": [
+   {
+    "r": "1580395481727762506",
+    "i": 0
+   },
+   {
+    "r": "1580395481727762506",
+    "i": 4
+   },
+   {
+    "r": "1580090244357824603",
+    "i": 1
+   }
+  ]
+ }
 }
