@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796887165,
+ "actualizado": 1796895589,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -849,6 +849,42 @@
     }
    ],
    "rec_pagina": "recs/1580395481727762506.hbr2",
+   "clips": [
+    {
+     "i": 0,
+     "autor": "𝘚𝘚𝘍",
+     "asist": "hola soy tomi g",
+     "min": 13.6,
+     "d": 1,
+     "h": 386,
+     "g": 236,
+     "kmh": 98,
+     "contra": false
+    },
+    {
+     "i": 1,
+     "autor": "hola soy tomi g",
+     "asist": "arambarri",
+     "min": 47.2,
+     "d": 2143,
+     "h": 2852,
+     "g": 2702,
+     "kmh": 93,
+     "contra": false
+    },
+    {
+     "i": 4,
+     "autor": "gabi",
+     "asist": "arambarri",
+     "min": 612.7,
+     "d": 41959,
+     "h": 42469,
+     "g": 42319,
+     "kmh": 73,
+     "contra": false
+    }
+   ],
+   "semana": "2026-50",
    "ts": 1796862600,
    "tipo": "ofi",
    "liga": "LST",
@@ -892,6 +928,8 @@
     }
    ],
    "rec_pagina": "recs/1580320374753857628.hbr2",
+   "clips": [],
+   "semana": "2026-50",
    "ts": 1796842200,
    "tipo": "amistoso",
    "liga": null,
@@ -932,6 +970,8 @@
     }
    ],
    "rec_pagina": "recs/1580319684274946219.hbr2",
+   "clips": [],
+   "semana": "2026-50",
    "ts": 1796841000,
    "tipo": "amistoso",
    "liga": null,
@@ -1042,6 +1082,8 @@
     }
    ],
    "rec_pagina": "recs/1580090244357824603.hbr2",
+   "clips": [],
+   "semana": "2026-50",
    "ts": 1796781600,
    "tipo": "amistoso",
    "liga": null,
@@ -1102,6 +1144,8 @@
     }
    ],
    "rec_pagina": "recs/1580089894988947466.hbr2",
+   "clips": [],
+   "semana": "2026-50",
    "ts": 1796778000,
    "tipo": "ofi",
    "liga": "LIHAX",
@@ -1130,6 +1174,8 @@
     }
    ],
    "rec_pagina": "recs/1579348207274696734.hbr2",
+   "clips": [],
+   "semana": "2026-50",
    "ts": 1796616347,
    "tipo": "amistoso",
    "liga": null,
@@ -1181,6 +1227,8 @@
     }
    ],
    "rec_pagina": "recs/1579300924994756699.hbr2",
+   "clips": [],
+   "semana": "2026-49",
    "ts": 1796603400,
    "tipo": "ofi",
    "liga": "LFH",
@@ -1280,6 +1328,8 @@
     }
    ],
    "rec_pagina": "recs/1578922527542091786.hbr2",
+   "clips": [],
+   "semana": "2026-49",
    "ts": 1796514852,
    "tipo": "amistoso",
    "liga": null,
@@ -1325,6 +1375,8 @@
     }
    ],
    "rec_pagina": "recs/1578897183443263550.hbr2",
+   "clips": [],
+   "semana": "2026-49",
    "ts": 1796508813,
    "tipo": "amistoso",
    "liga": null,
@@ -1378,6 +1430,8 @@
     }
    ],
    "rec_pagina": "recs/1578580295819468881.hbr2",
+   "clips": [],
+   "semana": "2026-49",
    "ts": 1796430600,
    "tipo": "ofi",
    "liga": "LIHAX",
@@ -1446,6 +1500,8 @@
     }
    ],
    "rec_pagina": "recs/1578215520929456168.hbr2",
+   "clips": [],
+   "semana": "2026-49",
    "ts": 1796344200,
    "tipo": "ofi",
    "liga": "LFH",
@@ -2282,6 +2338,32 @@
   "rival": "Porongoles FC B",
   "ts": 1796603400,
   "kmh": 94,
-  "dist": 29
+  "dist": 29,
+  "semana": "2026-49",
+  "r": "1579300924994756699",
+  "i": 4
+ },
+ "goles_semana": {
+  "2026-49": {
+   "ganador": {
+    "r": "1579300924994756699",
+    "i": 4
+   },
+   "votados": [
+    {
+     "r": "1579300924994756699",
+     "i": 4
+    },
+    {
+     "r": "1578922527542091786",
+     "i": 0
+    },
+    {
+     "r": "1579300924994756699",
+     "i": 3
+    }
+   ],
+   "propuestos": 13
+  }
  }
 }
