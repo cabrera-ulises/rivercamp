@@ -1110,7 +1110,9 @@ function listaDeGoles(d, extra) {
   const lista = [];
   for (const r of d.resultados || []) {
     if (!r.rec_pagina) continue;
-    for (const c of r.clips || []) lista.push({...c, rec: r.rec_pagina, rival: r.rival, ts: r.ts, semana: r.semana, r: r.id, k: `${r.id}:${c.i}`});
+    // recs analizadas antes de que el analizador marcara la jugada: los clips salen de clips/goles_extra.json
+    const clips = r.clips && r.clips.length ? r.clips : ((extra || {})._recs || {})[r.id] || [];
+    for (const c of clips) lista.push({...c, rec: r.rec_pagina, rival: r.rival, ts: r.ts, semana: r.semana, r: r.id, k: `${r.id}:${c.i}`});
   }
   for (const [semana, e] of Object.entries(extra || {})) {
     if (semana.startsWith("_")) continue;

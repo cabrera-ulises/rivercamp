@@ -23,5 +23,337 @@
     "autor": "kendry..."
    }
   ]
- }
+ },
+ "_recs": {
+  "1580395481727762506": [
+   {
+    "i": 0,
+    "autor": "𝘚𝘚𝘍",
+    "asist": "hola soy tomi g",
+    "min": 13.6,
+    "d": 1,
+    "h": 386,
+    "g": 236,
+    "kmh": 98,
+    "contra": false
+   },
+   {
+    "i": 1,
+    "autor": "hola soy tomi g",
+    "asist": "arambarri",
+    "min": 47.2,
+    "d": 2143,
+    "h": 2852,
+    "g": 2702,
+    "kmh": 93,
+    "contra": false
+   },
+   {
+    "i": 4,
+    "autor": "gabi",
+    "asist": "arambarri",
+    "min": 612.7,
+    "d": 41959,
+    "h": 42469,
+    "g": 42319,
+    "kmh": 73,
+    "contra": false
+   }
+  ],
+  "1580320374753857628": [
+   {
+    "i": 1,
+    "autor": "kendry...",
+    "asist": "Mateee_",
+    "min": 353.8,
+    "d": 20495,
+    "h": 21005,
+    "g": 20855,
+    "kmh": 100,
+    "contra": false
+   }
+  ],
+  "1580319684274946219": [
+   {
+    "i": 0,
+    "autor": "presidentesmuertos",
+    "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "min": 431,
+    "d": 17787,
+    "h": 18297,
+    "g": 18147,
+    "kmh": 72,
+    "contra": false
+   },
+   {
+    "i": 2,
+    "autor": "magolindo",
+    "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "min": 1171.2,
+    "d": 68227,
+    "h": 68737,
+    "g": 68587,
+    "kmh": 56,
+    "contra": false
+   }
+  ],
+  "1580090244357824603": [
+   {
+    "i": 1,
+    "autor": "magolindo",
+    "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "d": 7193,
+    "h": 7745,
+    "g": 7595,
+    "kmh": 60,
+    "contra": false
+   },
+   {
+    "i": 4,
+    "autor": "magolindo",
+    "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "d": 21474,
+    "h": 21984,
+    "g": 21834,
+    "kmh": 70,
+    "contra": false
+   },
+   {
+    "i": 9,
+    "autor": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "asist": "magolindo",
+    "d": 40481,
+    "h": 40992,
+    "g": 40842,
+    "kmh": 82,
+    "contra": false
+   },
+   {
+    "i": 10,
+    "autor": "magolindo",
+    "asist": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "d": 42364,
+    "h": 42874,
+    "g": 42724,
+    "kmh": 83,
+    "contra": false
+   },
+   {
+    "i": 11,
+    "autor": "kendry...",
+    "asist": "magolindo",
+    "d": 49736,
+    "h": 51045,
+    "g": 50895,
+    "kmh": 82,
+    "contra": false
+   },
+   {
+    "i": 12,
+    "autor": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+    "d": 52309,
+    "h": 52819,
+    "g": 52669,
+    "kmh": 87,
+    "contra": false
+   }
+  ],
+  "1580089894988947466": [
+   {
+    "i": 0,
+    "autor": "Riquelme (Malo)",
+    "asist": "kendry...",
+    "min": 326.2,
+    "d": 19887,
+    "h": 20397,
+    "g": 20247,
+    "kmh": 74,
+    "contra": false
+   },
+   {
+    "i": 1,
+    "autor": "gabi",
+    "asist": "arambarri",
+    "min": 502.2,
+    "d": 31819,
+    "h": 32329,
+    "g": 32179,
+    "kmh": 95,
+    "contra": false
+   }
+  ],
+  "1579300924994756699": [
+   {
+    "i": 0,
+    "autor": "chicho",
+    "min": 157.2,
+    "d": 9332,
+    "h": 9842,
+    "g": 9692,
+    "contra": true
+   },
+   {
+    "i": 1,
+    "autor": "drhipotenuzza!",
+    "min": 458.8,
+    "d": 29553,
+    "h": 30063,
+    "g": 29913,
+    "contra": true
+   },
+   {
+    "i": 2,
+    "autor": "presidentesmuertos",
+    "asist": "arambarri",
+    "min": 552.6,
+    "d": 35543,
+    "h": 36053,
+    "g": 35903,
+    "kmh": 37,
+    "contra": false
+   },
+   {
+    "i": 3,
+    "autor": "presidentesmuertos",
+    "asist": "ns",
+    "min": 650.1,
+    "d": 41717,
+    "h": 42227,
+    "g": 42077,
+    "kmh": 69,
+    "contra": false
+   },
+   {
+    "i": 4,
+    "autor": "arambarri",
+    "asist": "presidentesmuertos",
+    "min": 784,
+    "d": 50179,
+    "h": 51063,
+    "g": 50913,
+    "kmh": 94,
+    "contra": false
+   }
+  ],
+  "1578922527542091786": [
+   {
+    "i": 0,
+    "autor": "kendry...",
+    "asist": "gabi",
+    "d": 16919,
+    "h": 17429,
+    "g": 17279,
+    "kmh": 66,
+    "contra": false
+   },
+   {
+    "i": 3,
+    "autor": "gabi",
+    "asist": "Olveiraa 1993",
+    "d": 43197,
+    "h": 43875,
+    "g": 43725,
+    "kmh": 89,
+    "contra": false
+   },
+   {
+    "i": 4,
+    "autor": "gabi",
+    "asist": "FacuCARP",
+    "d": 47083,
+    "h": 47850,
+    "g": 47700,
+    "kmh": 5,
+    "contra": false
+   },
+   {
+    "i": 6,
+    "autor": "gabi",
+    "asist": "arambarri",
+    "d": 54062,
+    "h": 54626,
+    "g": 54476,
+    "kmh": 86,
+    "contra": false
+   },
+   {
+    "i": 7,
+    "autor": "gabi",
+    "asist": "arambarri",
+    "d": 61473,
+    "h": 62231,
+    "g": 62081,
+    "kmh": 104,
+    "contra": false
+   }
+  ],
+  "1578580295819468881": [
+   {
+    "i": 1,
+    "autor": "flam🧉",
+    "asist": "殿Renato🖤",
+    "min": 1058.9,
+    "d": 69358,
+    "h": 69868,
+    "g": 69718,
+    "kmh": 69,
+    "contra": false
+   },
+   {
+    "i": 4,
+    "autor": "𝒮𝒶𝓁𝓋𝒶.",
+    "asist": "arambarri",
+    "min": 1198.6,
+    "d": 80039,
+    "g": 80399,
+    "kmh": 72,
+    "contra": false
+   }
+  ],
+  "1578215520929456168": [
+   {
+    "i": 2,
+    "autor": "flam🧉",
+    "asist": "arambarri",
+    "min": 359.2,
+    "d": 24879,
+    "h": 25389,
+    "g": 25239,
+    "kmh": 68,
+    "contra": false
+   },
+   {
+    "i": 4,
+    "autor": "#CAT Presidentesmuertos",
+    "asist": "Santiago Montiel(Eze_)",
+    "min": 474.8,
+    "d": 37128,
+    "h": 37638,
+    "g": 37488,
+    "kmh": 75,
+    "contra": false
+   },
+   {
+    "i": 5,
+    "autor": "殿Renato🖤",
+    "asist": "Santiago Montiel(Eze_)",
+    "min": 645.2,
+    "d": 47762,
+    "h": 48272,
+    "g": 48122,
+    "kmh": 61,
+    "contra": false
+   },
+   {
+    "i": 6,
+    "autor": "zr",
+    "min": 767.4,
+    "d": 55704,
+    "h": 56214,
+    "g": 56064,
+    "contra": true
+   }
+  ]
+ },
+ "_recs_que_es": "Clips de recs viejas (analizadas sin la jugada marcada). Si el bot ya manda clips para ese partido, se usan los del bot."
 }
