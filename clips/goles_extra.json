@@ -23,9 +23,15 @@
      "superados": 0,
      "primera": false,
      "control": 9,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.94,
+     "arquero": 30,
      "rivales": 0
     },
-    "por": "casi sin chance (6% de xG), fuerte (89 km/h)"
+    "por": "casi sin chance (6% de xG), fuerte (89 km/h), al ángulo"
    }
   ],
   "reemplaza": [
@@ -55,9 +61,15 @@
      "superados": 0,
      "primera": true,
      "control": 4,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.92,
+     "arquero": 152,
      "rivales": 0
     },
-    "por": "casi sin chance (3% de xG), un misil (98 km/h), de lejos (18 m)"
+    "por": "casi sin chance (3% de xG), un misil (98 km/h), al ángulo, con el arquero lejos"
    },
    {
     "i": 1,
@@ -77,9 +89,15 @@
      "superados": 2,
      "primera": false,
      "control": 12,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 1,
+     "afk": 0,
+     "angulo": 0.79,
+     "arquero": 103,
      "rivales": 0
     },
-    "por": "casi sin chance (8% de xG), un misil (93 km/h), dejó atrás a 2 rivales"
+    "por": "casi sin chance (8% de xG), un misil (93 km/h), ole con la pared"
    },
    {
     "i": 4,
@@ -99,9 +117,15 @@
      "superados": 0,
      "primera": false,
      "control": 5,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.87,
+     "arquero": 53,
      "rivales": 1
     },
-    "por": "casi sin chance (5% de xG), fuerte (73 km/h)"
+    "por": "casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
    }
   ],
   "1580320374753857628": [
@@ -123,6 +147,12 @@
      "superados": 1,
      "primera": false,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.69,
+     "arquero": 24,
      "rivales": 0
     },
     "por": "un misil (100 km/h), dejó atrás a 1 rival"
@@ -147,9 +177,15 @@
      "superados": 0,
      "primera": false,
      "control": 28,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.91,
+     "arquero": 65,
      "rivales": 2
     },
-    "por": "difícil (16% de xG), fuerte (72 km/h), entre 2 rivales"
+    "por": "difícil (16% de xG), fuerte (72 km/h), al ángulo, con el arquero lejos"
    },
    {
     "i": 2,
@@ -169,6 +205,12 @@
      "superados": 0,
      "primera": false,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.41,
+     "arquero": 67,
      "rivales": 1
     },
     "por": ""
@@ -192,6 +234,12 @@
      "superados": 3,
      "primera": false,
      "control": null,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.67,
+     "arquero": 25,
      "rivales": 1
     },
     "por": "dejó atrás a 3 rivales, jugada de 5 pases, tiraron una pared"
@@ -213,6 +261,12 @@
      "superados": 0,
      "primera": false,
      "control": 3,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.33,
+     "arquero": 43,
      "rivales": 0
     },
     "por": "fuerte (70 km/h)"
@@ -234,6 +288,12 @@
      "superados": 1,
      "primera": false,
      "control": 20,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.02,
+     "arquero": 205,
      "rivales": 0
     },
     "por": "casi sin chance (3% de xG), fuerte (82 km/h), dejó atrás a 1 rival"
@@ -255,6 +315,12 @@
      "superados": 0,
      "primera": false,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.73,
+     "arquero": 286,
      "rivales": 0
     },
     "por": "casi sin chance (2% de xG), fuerte (83 km/h), de lejos (21 m)"
@@ -276,6 +342,12 @@
      "superados": 2,
      "primera": true,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.58,
+     "arquero": 25,
      "rivales": 1
     },
     "por": "casi sin chance (6% de xG), fuerte (82 km/h), jugada de 6 pases"
@@ -296,9 +368,15 @@
      "superados": 0,
      "primera": false,
      "control": 379,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 2,
+     "angulo": 0.21,
+     "arquero": 305,
      "rivales": 0
     },
-    "por": "difícil (11% de xG), fuerte (87 km/h)"
+    "por": "difícil (11% de xG), fuerte (87 km/h) (con 2 rivales AFK)"
    }
   ],
   "1580089894988947466": [
@@ -320,6 +398,12 @@
      "superados": 0,
      "primera": false,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.16,
+     "arquero": 32,
      "rivales": 0
     },
     "por": "casi sin chance (9% de xG), fuerte (74 km/h)"
@@ -342,6 +426,12 @@
      "superados": 1,
      "primera": true,
      "control": 6,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.12,
+     "arquero": 4,
      "rivales": 1
     },
     "por": "casi sin chance (4% de xG), un misil (95 km/h), dejó atrás a 1 rival"
@@ -384,9 +474,15 @@
      "superados": 2,
      "primera": false,
      "control": 1,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.92,
+     "arquero": 6,
      "rivales": 1
     },
-    "por": "dejó atrás a 2 rivales"
+    "por": "dejó atrás a 2 rivales, al ángulo"
    },
    {
     "i": 3,
@@ -406,9 +502,15 @@
      "superados": 0,
      "primera": true,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.91,
+     "arquero": 29,
      "rivales": 1
     },
-    "por": "difícil (18% de xG), fuerte (69 km/h), de primera"
+    "por": "difícil (18% de xG), fuerte (69 km/h), al ángulo"
    },
    {
     "i": 4,
@@ -428,9 +530,15 @@
      "superados": 2,
      "primera": true,
      "control": 3,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.92,
+     "arquero": 37,
      "rivales": 1
     },
-    "por": "casi sin chance (1% de xG), un misil (94 km/h), jugada de 4 pases"
+    "por": "casi sin chance (1% de xG), un misil (94 km/h), dejó atrás a 2 rivales"
    }
   ],
   "1578922527542091786": [
@@ -451,9 +559,15 @@
      "superados": 0,
      "primera": true,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 1,
+     "afk": 0,
+     "angulo": 0.27,
+     "arquero": 113,
      "rivales": 1
     },
-    "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
+    "por": "casi sin chance (2% de xG), fuerte (66 km/h), ole con la pared"
    },
    {
     "i": 3,
@@ -472,9 +586,15 @@
      "superados": 1,
      "primera": false,
      "control": 234,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 1,
+     "angulo": 0.8,
+     "arquero": 30,
      "rivales": 1
     },
-    "por": "casi sin chance (2% de xG), fuerte (89 km/h), de lejos (21 m)"
+    "por": "casi sin chance (2% de xG), fuerte (89 km/h), de lejos (21 m) (con 1 rival AFK)"
    },
    {
     "i": 4,
@@ -493,9 +613,15 @@
      "superados": 1,
      "primera": false,
      "control": 134,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 1,
+     "angulo": 0.11,
+     "arquero": 22,
      "rivales": 2
     },
-    "por": "casi sin chance (0% de xG), de lejos (49 m), dejó atrás a 1 rival"
+    "por": "casi sin chance (0% de xG), de lejos (49 m), dejó atrás a 1 rival (con 1 rival AFK)"
    },
    {
     "i": 6,
@@ -514,6 +640,12 @@
      "superados": 1,
      "primera": false,
      "control": 36,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.56,
+     "arquero": 213,
      "rivales": 0
     },
     "por": "casi sin chance (2% de xG), fuerte (86 km/h), de lejos (20 m)"
@@ -535,6 +667,12 @@
      "superados": 0,
      "primera": true,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.05,
+     "arquero": 36,
      "rivales": 0
     },
     "por": "casi sin chance (7% de xG), un misil (104 km/h), de primera"
@@ -559,9 +697,15 @@
      "superados": 0,
      "primera": false,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 1,
+     "angulo": 0.46,
+     "arquero": 54,
      "rivales": 0
     },
-    "por": "fuerte (69 km/h)"
+    "por": "fuerte (69 km/h) (con 1 rival AFK)"
    },
    {
     "i": 4,
@@ -580,6 +724,12 @@
      "superados": 1,
      "primera": true,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.65,
+     "arquero": 9,
      "rivales": 1
     },
     "por": "difícil (13% de xG), fuerte (72 km/h), dejó atrás a 1 rival"
@@ -604,6 +754,12 @@
      "superados": 0,
      "primera": true,
      "control": 0,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.59,
+     "arquero": 27,
      "rivales": 1
     },
     "por": "fuerte (68 km/h), de primera"
@@ -626,6 +782,12 @@
      "superados": 0,
      "primera": false,
      "control": 38,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.49,
+     "arquero": 67,
      "rivales": 1
     },
     "por": "difícil (14% de xG), fuerte (75 km/h)"
@@ -648,6 +810,12 @@
      "superados": 0,
      "primera": false,
      "control": 17,
+     "rf": false,
+     "rfPase": false,
+     "olePared": 0,
+     "afk": 0,
+     "angulo": 0.82,
+     "arquero": 4,
      "rivales": 1
     },
     "por": "difícil (10% de xG)"
@@ -669,12 +837,12 @@
    {
     "r": "1580395481727762506",
     "i": 0,
-    "por": "casi sin chance (3% de xG), un misil (98 km/h), de lejos (18 m)"
+    "por": "casi sin chance (3% de xG), un misil (98 km/h), al ángulo, con el arquero lejos"
    },
    {
     "r": "1580395481727762506",
     "i": 4,
-    "por": "casi sin chance (5% de xG), fuerte (73 km/h)"
+    "por": "casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
    },
    {
     "r": "1580090244357824603",
