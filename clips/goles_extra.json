@@ -357,19 +357,23 @@
  },
  "_recs_que_es": "Clips de recs viejas (analizadas sin la jugada marcada). Si el bot ya manda clips para ese partido, se usan los del bot.",
  "2026-50": {
-  "nominados": [
+  "candidatos": [
    {
     "r": "1580395481727762506",
-    "i": 0
+    "i": 0,
+    "por": "casi sin chance (3% de xG), un misil (98 km/h)"
    },
    {
     "r": "1580395481727762506",
-    "i": 4
+    "i": 4,
+    "por": "casi sin chance (5% de xG), fuerte (73 km/h)"
    },
    {
     "r": "1580090244357824603",
-    "i": 1
+    "i": 1,
+    "por": "difícil (35% de xG), fuerte (60 km/h)"
    }
-  ]
+  ],
+  "_nota": "Candidatos por ahora que eligió el staff (la semana sigue). Pisan a los que calcula el bot."
  }
 }

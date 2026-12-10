@@ -403,6 +403,8 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 .semanas{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
 .semanas button{border:1.5px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:999px;min-height:38px;padding:0 14px;font:600 15px Barlow,sans-serif;cursor:pointer}
 .semanas button[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.gol-tarjeta span.por{grid-column:2;display:block;margin-top:4px;font-size:14px;color:var(--tinta)}
+.gol-tarjeta .sello.candidato{background:#fff3c4;color:#3a2a00}
 .archivo-goles h3{font:700 20px Barlow,sans-serif;margin:18px 0 4px}
 .archivo-goles .aclara{margin:0 0 10px;color:var(--gris);font-size:15px}
 .lista-goles-semana{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
@@ -1130,17 +1132,22 @@ function listaDeGoles(d, extra) {
 function marcarGolesDeLaFecha(lista, porSemana, extra) {
   const clave = (x) => (x ? `${x.r}:${x.i}` : "");
   const porClave = new Map(lista.map((c) => [c.k, c]));
+  const poner = (x, que) => { const c = porClave.get(clave(x)); if (c) { c[que] = true; if (x.por) c.por = x.por; } return c; };
+  window.semanasGol = {};
   for (const [semana, info] of Object.entries(porSemana || {})) {
     const fuera = (extra?.[semana]?.reemplaza || []);
     const quitar = (c) => c && fuera.some((q) => q.r === c.r && q.autor === c.autor);
-    for (const v of info.votados || []) { const c = porClave.get(clave(v)); if (c && !quitar(c)) c.nominado = true; }
-    const g = porClave.get(clave(info.ganador));
-    if (g) { g.ganador = true; g.nominado = true; }
+    for (const v of info.votados || []) { const c = porClave.get(clave(v)); if (c && !quitar(c)) poner(v, "nominado"); }
+    if (info.ganador) { const g = poner(info.ganador, "ganador"); if (g) g.nominado = true; }
+    // la semana que todavía no se votó: los candidatos de ahora según el bot (si el staff no puso los suyos)
+    if (!(extra?.[semana]?.candidatos || []).length) for (const x of info.candidatos || []) poner(x, "candidato");
+    semanasGol[semana] = {abierta: !!info.abierta};
   }
-  // nominados puestos a mano (semanas que el bot todavía no votó)
+  // lo puesto a mano: nominados de semanas que el bot no tenía, y candidatos «por ahora» del staff
   for (const [semana, e] of Object.entries(extra || {})) {
     if (semana.startsWith("_")) continue;
-    for (const n of e.nominados || []) { const c = porClave.get(clave(n)); if (c) c.nominado = true; }
+    for (const n of e.nominados || []) poner(n, "nominado");
+    for (const n of e.candidatos || []) poner(n, "candidato");
   }
   return lista;
 }
@@ -1251,20 +1258,25 @@ const Portada = (() => {
 function archivoDeGoles(lista) {
   const semanas = [...new Set(lista.map((c) => c.semana).filter(Boolean))].sort().reverse();
   if (!semanas.length) return;
-  const orden = (a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || ((a.ts || 0) - (b.ts || 0)) || ((a.min || 0) - (b.min || 0));
+  const orden = (a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || (!!b.candidato - !!a.candidato) || ((a.ts || 0) - (b.ts || 0)) || ((a.min || 0) - (b.min || 0));
   const mostrar = (semana) => {
     document.querySelectorAll("#semanas button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === semana));
     const goles = lista.filter((c) => c.semana === semana).sort(orden);
-    const fecha = goles.filter((c) => c.nominado), resto = goles.filter((c) => !c.nominado);
+    const fecha = goles.filter((c) => c.nominado || c.candidato), resto = goles.filter((c) => !c.nominado && !c.candidato);
     const tarjeta = (c) => `<li><button type="button" class="gol-tarjeta${c.ganador ? " ganador" : ""}" data-k="${esc(c.k)}">
       <span class="play" aria-hidden="true">▶</span>
-      ${c.ganador ? `<em class="sello">🏆 Ganador</em>` : c.nominado ? `<em class="sello">Nominado</em>` : ""}
+      ${c.ganador ? `<em class="sello">🏆 Ganador</em>` : c.nominado ? `<em class="sello">Nominado</em>` : c.candidato ? `<em class="sello candidato">Candidato por ahora</em>` : ""}
       <b>${esc(c.contra ? `En contra de ${c.autor}` : c.autor)}</b>
-      <span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span></button></li>`;
-    const hayGanador = fecha.some((c) => c.ganador);
+      <span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span>
+      ${c.por && (c.nominado || c.candidato) ? `<span class="por">Por qué: ${esc(c.por)}</span>` : ""}</button></li>`;
+    const hayGanador = fecha.some((c) => c.ganador), soloCandidatos = fecha.length && fecha.every((c) => c.candidato && !c.nominado);
+    const domingo = new Date(lunesDeSemana(semana)); domingo.setUTCDate(domingo.getUTCDate() + 6);
+    const enJuego = (window.semanasGol?.[semana]?.abierta) || Date.now() < domingo.getTime() + 27 * 3600e3; // hasta el domingo 23:59 ART
     $("bloque-fecha").hidden = !fecha.length;
     $("aclara-fecha").textContent = hayGanador ? "El ganador de la votación de esa semana y los otros nominados."
-      : "Los nominados de esta semana. Todavía no se votó.";
+      : soloCandidatos && enJuego ? `La semana sigue hasta el domingo ${ddmm(domingo)}: estos son los candidatos por ahora y pueden cambiar. Los nominados se eligen cuando cierra.`
+      : soloCandidatos ? "Los candidatos de esa semana. Todavía no se eligieron los nominados."
+      : "Los nominados de esa semana. Todavía no se votó.";
     $("goles-fecha-semana").innerHTML = fecha.map(tarjeta).join("");
     $("titulo-resto").textContent = fecha.length ? "El resto de los goles de la semana" : "Todos los goles de la semana";
     $("titulo-resto").hidden = !resto.length;
@@ -1291,7 +1303,7 @@ async function goles(d) {
     $("ver-gol-fecha").addEventListener("click", () => abrirGol(lista.filter((c) => c.semana === suyo.semana).sort((a, b) => !!b.ganador - !!a.ganador), suyo.k));
   }
   // la portada: primero los goles de la fecha y los nominados, después los más recientes
-  const fondo = [...lista].sort((a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || ((b.ts || 0) - (a.ts || 0))).slice(0, 12);
+  const fondo = [...lista].sort((a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || (!!b.candidato - !!a.candidato) || ((b.ts || 0) - (a.ts || 0))).slice(0, 12);
   Portada.empezar(fondo);
 }
 
