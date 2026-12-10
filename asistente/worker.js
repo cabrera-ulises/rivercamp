@@ -4,11 +4,11 @@
 //
 // Configuración en Cloudflare (Settings > Variables and Secrets):
 //   GROQ_KEY  (Secret)  la clave de Groq, una distinta de la de River Bot
-//   ORIGEN    (opcional) desde dónde se acepta el chat; por defecto https://cabrera-ulises.github.io
+//   ORIGEN    (opcional) otros orígenes desde donde se acepta el chat, separados por coma; siempre se aceptan los de ORIGENES
 //   DATOS     (opcional) la dirección del datos.json; por defecto el de la página
 //   MODELO    (opcional) el modelo de Groq; por defecto openai/gpt-oss-120b
 
-const ORIGEN = "https://cabrera-ulises.github.io";
+const ORIGENES = ["https://rivercamp.pages.dev", "https://cabrera-ulises.github.io"];
 const DATOS = "https://cabrera-ulises.github.io/rivercamp/datos.json";
 const MODELO = "openai/gpt-oss-120b";
 const LIMITE_POR_HORA = 20; // mensajes por persona por hora
@@ -68,9 +68,10 @@ function responder(cuerpo, estado, origen) {
 
 export default {
   async fetch(req, env) {
-    const permitido = env.ORIGEN || ORIGEN;
     const origen = req.headers.get("Origin") || "";
-    if (origen !== permitido) return new Response("No autorizado", { status: 403 });
+    const validos = [...ORIGENES, ...String(env.ORIGEN || "").split(",").map((o) => o.trim()).filter(Boolean)];
+    if (!validos.includes(origen)) return new Response("No autorizado", { status: 403 });
+    const permitido = origen;
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(permitido) });
     if (req.method !== "POST") return responder({ error: "Usá POST" }, 405, permitido);
     if (!env.GROQ_KEY) return responder({ error: "El asistente no está configurado." }, 500, permitido);
