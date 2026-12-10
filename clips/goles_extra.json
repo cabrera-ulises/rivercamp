@@ -31,6 +31,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.94,
      "arquero": 30,
      "rivales": 0
@@ -73,6 +74,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.92,
      "arquero": 152,
      "rivales": 0
@@ -105,6 +107,7 @@
      "controlesPared": 2,
      "salidasPresion": 0,
      "filtrado": 2,
+     "desmarque": false,
      "angulo": 0.79,
      "arquero": 103,
      "rivales": 0
@@ -137,6 +140,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.87,
      "arquero": 53,
      "rivales": 1
@@ -172,6 +176,7 @@
      "salidasPresion": 0,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.69,
      "arquero": 24,
      "rivales": 0
@@ -206,6 +211,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.91,
      "arquero": 65,
      "rivales": 2
@@ -238,6 +244,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.41,
      "arquero": 67,
      "rivales": 1
@@ -271,6 +278,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 2,
+     "desmarque": false,
      "angulo": 0.67,
      "arquero": 25,
      "rivales": 1
@@ -303,6 +311,7 @@
      "salidasPresion": 0,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.33,
      "arquero": 43,
      "rivales": 0
@@ -335,6 +344,7 @@
      "salidasPresion": 0,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.02,
      "arquero": 205,
      "rivales": 0
@@ -367,6 +377,7 @@
      "salidasPresion": 0,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.73,
      "arquero": 286,
      "rivales": 0
@@ -399,6 +410,7 @@
      "salidasPresion": 1,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.58,
      "arquero": 25,
      "rivales": 1
@@ -430,6 +442,7 @@
      "salidasPresion": 0,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.21,
      "arquero": 305,
      "rivales": 0
@@ -464,6 +477,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.16,
      "arquero": 32,
      "rivales": 0
@@ -497,6 +511,7 @@
      "salidasPresion": 1,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.12,
      "arquero": 4,
      "rivales": 1
@@ -549,6 +564,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.92,
      "arquero": 6,
      "rivales": 1
@@ -581,6 +597,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.91,
      "arquero": 29,
      "rivales": 1
@@ -614,6 +631,7 @@
      "salidasPresion": 0,
      "filtrado": 2,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.92,
      "arquero": 37,
      "rivales": 1
@@ -647,6 +665,7 @@
      "controlesPared": 1,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.27,
      "arquero": 113,
      "rivales": 1
@@ -678,6 +697,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.8,
      "arquero": 30,
      "rivales": 1
@@ -709,6 +729,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.11,
      "arquero": 22,
      "rivales": 2
@@ -740,6 +761,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.56,
      "arquero": 213,
      "rivales": 0
@@ -771,6 +793,7 @@
      "controlesPared": 1,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.05,
      "arquero": 36,
      "rivales": 0
@@ -806,6 +829,7 @@
      "salidasPresion": 0,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.46,
      "arquero": 54,
      "rivales": 0
@@ -838,6 +862,7 @@
      "salidasPresion": 1,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.65,
      "arquero": 9,
      "rivales": 1
@@ -873,6 +898,7 @@
      "salidasPresion": 1,
      "filtrado": 0,
      "centroPared": false,
+     "desmarque": false,
      "angulo": 0.59,
      "arquero": 27,
      "rivales": 1
@@ -905,6 +931,7 @@
      "controlesPared": 0,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.49,
      "arquero": 67,
      "rivales": 1
@@ -937,6 +964,7 @@
      "controlesPared": 1,
      "salidasPresion": 0,
      "filtrado": 0,
+     "desmarque": false,
      "angulo": 0.82,
      "arquero": 4,
      "rivales": 1
