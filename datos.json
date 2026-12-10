@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796935761,
+ "actualizado": 1796940441,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -718,7 +718,29 @@
    }
   }
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1796952600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Columbus Crew",
+   "modo": "x5",
+   "historial": {
+    "pj": 1,
+    "pg": 0,
+    "pe": 0,
+    "pp": 1,
+    "ultimo": "0-1"
+   }
+  },
+  {
+   "ts": 1796952600,
+   "tipo": "ofi",
+   "liga": "LIHAX",
+   "rival": "Racing Club",
+   "modo": "x7"
+  }
+ ],
  "noticias": [
   {
    "id": "1580333004675481642",
