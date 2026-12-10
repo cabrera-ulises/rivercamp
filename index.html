@@ -22,7 +22,7 @@
 "description":"El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* River: camiseta blanca cruzada por la banda roja. La banda es el único gesto fuerte; todo lo demás, sobrio. */
 :root{color-scheme:light dark;
@@ -290,6 +290,93 @@ button.ver-partido:hover{border-color:var(--rojo)}
 .ficha .acciones{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;align-items:center}
 .ficha .acciones button{border:1.5px solid var(--linea);background:var(--papel);color:var(--tinta);border-radius:999px;min-height:44px;padding:0 18px;font:600 16px Barlow,sans-serif;cursor:pointer}
 .ficha .acciones button:hover{border-color:var(--rojo)}
+
+/* ---------- Minecraft: verde, pixelado, con la camiseta hecha bloque y la gallina del club ---------- */
+#minecraft{--pasto:#5fae3e;--pasto2:#3f7f2a;--monte:#1c3a18;--monte2:#24481f;color:#e3f1db;position:relative;overflow:hidden;
+  background:
+    repeating-conic-gradient(#ffffff06 0 25%,transparent 0 50%) 0 0/32px 32px,
+    linear-gradient(160deg,var(--monte2),var(--monte) 70%)}
+#minecraft::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;
+  background:repeating-linear-gradient(90deg,var(--pasto) 0 24px,var(--pasto2) 24px 36px,#6cc049 36px 48px)}
+#minecraft h2{font-family:Silkscreen,"Barlow Condensed",monospace;font-weight:700;color:#fff;letter-spacing:1px;
+  text-shadow:4px 4px 0 #0f230c;font-size:clamp(38px,5.4vw,60px)}
+.mc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.mc-cartel{font:700 14px Silkscreen,monospace;color:#9fe07f;letter-spacing:1px;margin:0 0 10px;text-transform:uppercase}
+.mc p.lead{max-width:52ch;margin:0 0 22px;color:#c3dcb8}
+.mc-datos{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
+.mc-datos div{min-width:120px;padding:10px 14px;background:#0f230c99;border:2px solid #2f5f27;box-shadow:4px 4px 0 #0c1d0a}
+.mc-datos dt{font:400 12px Silkscreen,monospace;color:#9fe07f;letter-spacing:.5px}
+.mc-datos dd{margin:2px 0 0;font:800 24px/1.1 "Barlow Condensed",sans-serif;color:#fff}
+.mc-datos .pronto{color:#ffd166}.mc-datos .abierto{color:#8ef07a}.mc-datos .cerrado{color:#ff8a8a}
+.mc-ip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.mc-ip .vacio{color:#a9c69d}
+.mc-ip code{font:600 19px ui-monospace,Consolas,monospace;background:#0b1a09;border:2px solid #3f7f2a;padding:8px 14px;color:#b9f59a}
+.mc-ip button{min-height:44px;padding:0 16px;border:2px solid #0c1d0a;background:#e3f1db;color:#14290f;font-weight:700;cursor:pointer;box-shadow:4px 4px 0 #0c1d0a}
+.mc-ip button:hover{background:#fff}
+#mc-nota{color:#c3dcb8}
+#minecraft .boton{border-radius:0;background:var(--pasto);color:#0d200a;border:2px solid #0c1d0a;box-shadow:5px 5px 0 #0c1d0a;font-weight:800}
+#minecraft .boton:hover{background:#74c94f}
+#minecraft .boton:active,.mc-ip button:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #0c1d0a}
+.mc-escena{position:relative;display:grid;place-items:center;align-content:start;min-height:360px;perspective:900px;padding:10px 0 150px}
+.bloque{--l:140px;width:var(--l);height:var(--l);position:relative;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(-38deg);animation:girar 14s linear infinite, flotar 3.2s ease-in-out infinite}
+.bloque i{position:absolute;inset:0;border:2px solid #0002;
+  background:
+    linear-gradient(135deg,transparent 0 38%,#d1121c 38% 62%,transparent 62%) 0 0/100% 100%,
+    repeating-conic-gradient(#fff 0 25%,#f7f7f7 0 50%) 0 0/12.5% 12.5%}
+.bloque .c1{transform:translateZ(calc(var(--l)/2))}
+.bloque .c2{transform:rotateY(90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
+.bloque .c3{transform:rotateY(180deg) translateZ(calc(var(--l)/2));filter:brightness(.8)}
+.bloque .c4{transform:rotateY(-90deg) translateZ(calc(var(--l)/2));filter:brightness(.88)}
+.bloque .c5{transform:rotateX(90deg) translateZ(calc(var(--l)/2));background:repeating-conic-gradient(#fff 0 25%,#f7f7f7 0 50%) 0 0/12.5% 12.5%}
+.bloque .c6{transform:rotateX(-90deg) translateZ(calc(var(--l)/2));background:#bdbdbd}
+.sombra-bloque{width:150px;height:22px;border-radius:50%;background:radial-gradient(#0006,transparent 70%);margin-top:24px;animation:sombra 3.2s ease-in-out infinite}
+.suelo{position:absolute;left:4%;right:4%;bottom:0}
+.isla{display:block;width:100%;height:auto}
+.gallina{position:absolute;width:84px;height:84px;right:10%;bottom:calc(100% - 2px);transform-origin:50% 100%;animation:picotear 2.6s steps(1) infinite}
+@keyframes girar{to{transform:rotateX(-24deg) rotateY(322deg)}}
+@keyframes flotar{50%{translate:0 -10px}}
+@keyframes sombra{50%{transform:scale(.88);opacity:.75}}
+@keyframes picotear{0%,70%{transform:none}75%,85%{transform:translateY(3px) rotate(6deg)}}
+@media (max-width:760px){.mc{grid-template-columns:1fr}.mc-escena{min-height:280px;order:-1;padding-bottom:110px}.bloque{--l:96px}.gallina{width:60px;height:60px}}
+
+/* ---------- movimiento: una entrada de portada y las cosas que aparecen al bajar ---------- */
+@media (prefers-reduced-motion:no-preference){
+  .portada::before{animation:banda 1s cubic-bezier(.2,.8,.2,1) both}
+  .portada .marca-club,.portada .club>p,.portada .en-discord,.portada .campania,.portada .racha,.portada .afiche{animation:subir .7s cubic-bezier(.2,.8,.2,1) both}
+  .portada .marca-club{animation-delay:.15s}.portada .club>p{animation-delay:.25s}.portada .en-discord{animation-delay:.3s}
+  .portada .campania{animation-delay:.35s}.portada .racha{animation-delay:.45s}.portada .afiche{animation-delay:.35s}
+  .revela{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(min(var(--i,0),8) * 45ms)}
+  .revela.visto{opacity:1;transform:none}
+  .ranking.visto .barra{animation:crece .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:.15s}
+  .racha i{animation:ficha .4s cubic-bezier(.3,1.4,.5,1) both}
+  .racha i:nth-of-type(2){animation-delay:.55s}.racha i:nth-of-type(3){animation-delay:.62s}.racha i:nth-of-type(4){animation-delay:.69s}
+  .racha i:nth-of-type(5){animation-delay:.76s}.racha i:nth-of-type(1){animation-delay:.48s}
+}
+@keyframes banda{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes subir{from{opacity:0;transform:translateY(18px)}}
+@keyframes crece{from{transform:scaleX(0)}}
+@keyframes ficha{from{opacity:0;transform:scale(.4)}}
+.barra{transform-origin:left center}
+/* lo que se puede tocar responde */
+.partido{transition:background .2s}
+.partido:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--rojo) 7%,transparent),transparent 70%)}
+.placa img{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.placa:hover img{transform:scale(1.06)}
+.jugadores .jugador{transition:transform .2s,border-color .2s,box-shadow .2s}
+.jugadores .jugador:hover{transform:translateY(-2px);border-color:var(--rojo);box-shadow:0 8px 18px -12px #0008}
+.record{transition:transform .2s,box-shadow .2s}
+.record:hover{transform:translateY(-3px);box-shadow:0 14px 26px -18px #000a}
+.boton{transition:background .2s,transform .12s}
+.boton:active,.mas:active,.que-partidos button:active{transform:scale(.97)}
+/* el menú marca dónde estás y una línea roja muestra cuánto bajaste */
+nav a{position:relative;transition:color .2s,background .2s}
+nav a[aria-current="true"]{color:var(--rojo)}
+nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:3px;border-radius:2px;background:var(--rojo)}
+@supports (animation-timeline:scroll()){
+  nav::before{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--rojo);transform-origin:left;
+    animation:progreso linear both;animation-timeline:scroll(root)}
+  @keyframes progreso{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
 </style>
 </head>
 <body>
@@ -310,7 +397,7 @@ button.ver-partido:hover{border-color:var(--rojo)}
 
 <nav aria-label="Secciones">
   <a href="#resultados">Resultados</a><a href="#goleadores">Estadísticas</a><a href="#historia">Historia</a><a href="#plantel">Plantel</a>
-  <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#sumate">Sumate</a><a href="#guia">Cómo sacar la SS</a><a href="#glosario">Glosario</a><a href="editor.html">Editor de recs</a>
+  <a href="#tacticas">Tácticas</a><a href="#ligas">Ligas</a><a href="#minecraft">Minecraft</a><a href="#sumate">Sumate</a><a href="#guia">Cómo sacar la SS</a><a href="#glosario">Glosario</a><a href="editor.html">Editor de recs</a>
 </nav>
 
 <main>
@@ -379,6 +466,30 @@ button.ver-partido:hover{border-color:var(--rojo)}
 </div></section>
 
 <section class="franja" id="ligas"><div class="ancho"><h2>Ligas donde jugamos</h2><ul class="ligas" id="lista-ligas"></ul></div></section>
+
+<section class="franja" id="minecraft"><div class="ancho mc">
+  <div>
+    <p class="mc-cartel">River Camp #5 presenta</p>
+    <h2>Minecraft</h2>
+    <p class="lead">El club también se junta fuera de la cancha. Estamos armando un server de Minecraft para los de River Camp: se organiza en el canal #minecraft del Discord.</p>
+    <dl class="mc-datos">
+      <div><dt>Edición</dt><dd id="mc-edicion">Java</dd></div>
+      <div><dt>Versión</dt><dd id="mc-version">A confirmar</dd></div>
+      <div><dt>Estado</dt><dd id="mc-estado" class="pronto">Próximamente</dd></div>
+    </dl>
+    <div class="mc-ip" id="mc-ip"><span class="vacio">La IP aparece acá apenas el server esté listo.</span></div>
+    <p class="vacio" id="mc-nota" hidden></p>
+    <p><a class="boton" id="mc-discord" href="#sumate" target="_blank" rel="noopener">Ir a #minecraft en Discord</a></p>
+  </div>
+  <div class="mc-escena" aria-hidden="true">
+    <div class="bloque"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i></div>
+    <div class="sombra-bloque"></div>
+    <div class="suelo">
+      <svg class="gallina" id="gallina" viewBox="0 0 16 16" shape-rendering="crispEdges"></svg>
+      <svg class="isla" id="isla" viewBox="0 0 24 6" shape-rendering="crispEdges"></svg>
+    </div>
+  </div>
+</div></section>
 
 <section class="franja" id="sumate"><div class="ancho">
   <h2>Sumate a River Camp #5</h2>
@@ -954,10 +1065,100 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
     <span>${esc((l.modos || []).join(" y ") || l.abreviacion || "")}</span>
     ${l.link ? `<br><a href="${esc(l.link)}" target="_blank" rel="noopener">Entrar al Discord de la liga</a>` : ""}</li>`).join("")
     || `<li><p class="vacio">Todavía no hay ligas cargadas.</p></li>`;
+  minecraft(d.minecraft, d.discord, d.invitacion);
+  contar();
   if (d.actualizado) $("pie").textContent = `River Bot actualizó estos datos el ${dia(d.actualizado)}, a las ${hora(d.actualizado)}.`;
 }).catch(() => {
   $("afiche").innerHTML = `<small>Próximo partido</small><h2>Sin datos</h2><p class="cuando">No se pudieron cargar los datos del club. Recargá la página en un rato.</p>`;
 });
+
+
+/* ---------- Minecraft ---------- */
+// la gallina del club en píxeles (blanca con la banda roja) y la isla de pasto donde está parada
+function pixeles(svg, filas, colores) {
+  svg.innerHTML = filas.flatMap((fila, y) => [...fila].map((c, x) => colores[c]
+    ? `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${colores[c]}"/>` : "")).join("");
+}
+pixeles($("gallina"), [
+  "......rr........", ".....rrrr.......", ".....wwww.......", "....wwwkwyy.....", "....wwwwwyy.....",
+  "....wwwwr.......", "w...wwwww.......", "ww.wwwwwwww.....", "wwwwwwwwwwww....", "wwwrrwwwwwwww...",
+  ".wwwrrrwwwwww...", ".wwwwwrrrwwww...", "..wwwwwwrrrwg...", "...wwwwwwwwg....", ".....y...y......", "....yy..yy......"],
+  {w: "#ffffff", g: "#cfcfcf", r: "#d1121c", y: "#f2b134", k: "#111111"});
+pixeles($("isla"), [
+  "ppPpPPppPpPPppPpPPpPpPPp", "PpppPpPPppPpppPpPPppPpPP", "ttTtttTtTttTtttTttTtTttt",
+  ".tTttTttttTtTtttTttTttt.", "..ttTttTtTttttTtTttTtt..", "....ttTttttTttTtttTt...."],
+  {p: "#5fae3e", P: "#4e9632", t: "#7a5232", T: "#664428"});
+function minecraft(mc, discord, invitacion) {
+  mc = mc || {};
+  const estados = {pronto: ["Próximamente", "pronto"], abierto: ["Abierto", "abierto"], cerrado: ["Cerrado", "cerrado"]};
+  const [txt, cls] = estados[mc.estado] || estados.pronto;
+  $("mc-edicion").textContent = mc.edicion || "Java";
+  $("mc-version").textContent = mc.version || "A confirmar";
+  $("mc-estado").textContent = txt;
+  $("mc-estado").className = cls;
+  if (mc.ip) {
+    $("mc-ip").innerHTML = `<code id="mc-ip-texto">${esc(mc.ip)}</code><button type="button" id="mc-copiar">Copiar IP</button>`;
+    $("mc-copiar").addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(mc.ip); $("mc-copiar").textContent = "¡Copiada!"; }
+      catch (e) { $("mc-copiar").textContent = "Copiala a mano"; }
+      setTimeout(() => { $("mc-copiar").textContent = "Copiar IP"; }, 2000);
+    });
+  }
+  $("mc-nota").hidden = !mc.nota;
+  $("mc-nota").textContent = mc.nota || "";
+  const link = discord && discord.id && mc.canal ? `https://discord.com/channels/${discord.id}/${mc.canal}` : invitacion;
+  if (link) $("mc-discord").href = link; else $("mc-discord").removeAttribute("target");
+}
+
+/* ---------- movimiento: aparece al bajar, números que cuentan y el menú que sigue la sección ---------- */
+const sinMovimiento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const vigia = "IntersectionObserver" in window && !sinMovimiento ? new IntersectionObserver((entradas) => {
+  for (const e of entradas) if (e.isIntersecting) { e.target.classList.add("visto"); vigia.unobserve(e.target); }
+}, {rootMargin: "0px 0px -8% 0px"}) : null;
+function revelar(raiz = document) {
+  const grupos = ["main h2", ".partido", ".ranking", ".record", ".jugadores .jugador", ".ligas li", ".pasos li",
+    ".glosario > div", ".mc-datos div", ".gol-fecha", "#guia figure"];
+  for (const sel of grupos) {
+    raiz.querySelectorAll(sel).forEach((el, i) => {
+      if (el.classList.contains("revela")) return;
+      if (!vigia) { el.classList.add("visto"); return; }
+      el.classList.add("revela");
+      el.style.setProperty("--i", i % 12);
+      vigia.observe(el);
+    });
+  }
+}
+// lo que se vuelve a dibujar (otro filtro, "ver más") aparece de una
+new MutationObserver(() => requestAnimationFrame(() => revelar())).observe(document.querySelector("main"), {childList: true, subtree: true});
+
+function contar() {
+  if (sinMovimiento) return;
+  document.querySelectorAll("#campania b").forEach((b) => {
+    const m = b.textContent.match(/^(\d+)(?:-(\d+))?$/);
+    if (!m) return;
+    const a = +m[1], c = m[2] != null ? +m[2] : null, t0 = performance.now(), dur = 900;
+    const paso = (t) => {
+      const k = Math.min(1, (t - t0) / dur), f = 1 - Math.pow(1 - k, 3);
+      b.textContent = c == null ? Math.round(a * f) : `${Math.round(a * f)}-${Math.round(c * f)}`;
+      if (k < 1) requestAnimationFrame(paso);
+    };
+    requestAnimationFrame(paso);
+  });
+}
+
+if ("IntersectionObserver" in window) {
+  const links = [...document.querySelectorAll('nav a[href^="#"]')];
+  const menu = new IntersectionObserver((entradas) => {
+    for (const e of entradas) {
+      if (!e.isIntersecting) continue;
+      links.forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === `#${e.target.id}` ? "true" : "false"));
+      const activo = links.find((a) => a.getAttribute("href") === `#${e.target.id}`);
+      if (activo) activo.parentElement.scrollTo({left: activo.offsetLeft - 40, behavior: sinMovimiento ? "auto" : "smooth"});
+    }
+  }, {rootMargin: "-45% 0px -50% 0px"});
+  links.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean).forEach((s) => menu.observe(s));
+}
+revelar();
 
 /* que se pueda instalar en el celu (y abra aunque no haya señal, con los últimos datos) */
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
