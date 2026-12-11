@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796953341,
+ "actualizado": 1796954361,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 44,
+  "miembros": 43,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -3770,21 +3770,6 @@
     },
     "pj_lujos": 5
    }
-  },
-  {
-   "nombre": "tobías.ramirez",
-   "avatar": "https://cdn.discordapp.com/avatars/1561070720543359049/03c73b7ab677a6d17a1adff628496c88.png?size=128",
-   "posiciones": [
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": null
   },
   {
    "nombre": "tomi g",
