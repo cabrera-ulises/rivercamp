@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797030595,
+ "actualizado": 1797030954,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 43,
+  "miembros": 40,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -3701,17 +3701,18 @@
      "despejes": 45,
      "duelosGanados": 8,
      "aguantadas": 6,
-     "rf": 6,
+     "rf": 8,
      "tirosCortados": 6,
-     "esquineos": 26,
+     "esquineos": 21,
      "pasesAtras": 1,
      "desmarques": 2,
      "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
      "cuerpeosGanados": 3,
-     "centrosPared": 3,
-     "tuyaMia": 1
+     "tuyaMia": 7,
+     "amaguesPase": 1,
+     "centrosPared": 3
     },
     "pj_lujos": 17
    }
@@ -3741,6 +3742,7 @@
     ],
     "ultimo": 1796514852,
     "lujos": {
+     "rf": 1,
      "pasesFiltrados": 2,
      "pasesAtras": 1,
      "intercepciones": 15,
@@ -3808,9 +3810,10 @@
      "despejes": 19,
      "aguantadas": 1,
      "pasesFiltrados": 4,
-     "rf": 2,
+     "rf": 3,
      "esquineos": 1,
-     "duelosGanados": 1
+     "duelosGanados": 1,
+     "amaguesPase": 3
     },
     "pj_lujos": 7
    }
@@ -3966,10 +3969,12 @@
      "despejes": 8,
      "duelosGanados": 3,
      "pasesFiltrados": 2,
-     "rf": 2,
+     "rf": 4,
      "esquineos": 1,
      "desmarques": 1,
      "aguantadas": 3,
+     "tuyaMia": 2,
+     "amaguesPase": 1,
      "cuerpeosGanados": 1
     },
     "pj_lujos": 7
@@ -4069,10 +4074,11 @@
     ],
     "ultimo": 1796514852,
     "lujos": {
+     "rf": 1,
      "intercepciones": 3,
      "despejes": 5,
      "aguantadas": 1,
-     "esquineos": 2
+     "esquineos": 1
     },
     "pj_lujos": 1
    }
@@ -4112,7 +4118,7 @@
      "duelosGanados": 4,
      "dejadas": 2,
      "aguantadas": 4,
-     "rf": 2,
+     "rf": 4,
      "pasesAtras": 3
     },
     "pj_lujos": 11
@@ -4126,7 +4132,7 @@
    ],
    "cargo": null,
    "debutante": false,
-   "reserva": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -4219,15 +4225,16 @@
      "intercepcionesPeligrosas": 2,
      "despejes": 10,
      "toqueToque": 3,
-     "esquineos": 5,
+     "esquineos": 3,
      "tirosCortados": 3,
      "pasesFiltrados": 4,
+     "tuyaMia": 2,
      "olesPared": 1,
      "pasesAtras": 1,
      "dejadas": 2,
      "aguantadas": 2,
      "falseos": 1,
-     "rf": 1,
+     "rf": 2,
      "desmarques": 1,
      "duelosGanados": 1
     },
@@ -4254,7 +4261,7 @@
     ],
     "ultimo": 1796514852,
     "lujos": {
-     "rf": 1,
+     "rf": 4,
      "pasesFiltrados": 1,
      "cuerpeosGanados": 2,
      "intercepciones": 10,
@@ -4262,7 +4269,8 @@
      "tirosCortados": 2,
      "despejes": 5,
      "duelosGanados": 1,
-     "esquineos": 2
+     "esquineos": 1,
+     "tuyaMia": 1
     },
     "pj_lujos": 1
    }
@@ -4308,6 +4316,7 @@
      "desmarques": 3,
      "dejadas": 2,
      "salidasPresion": 1,
+     "rf": 2,
      "centrosPared": 1,
      "tirosCortados": 1
     },
@@ -4457,11 +4466,11 @@
     ],
     "ultimo": 1796841000,
     "lujos": {
-     "rf": 4,
+     "rf": 5,
      "intercepciones": 17,
      "duelosGanados": 3,
      "dejadas": 3,
-     "esquineos": 3
+     "esquineos": 1
     },
     "pj_lujos": 2
    }
@@ -4515,39 +4524,6 @@
    "posiciones": [
     "MCO"
    ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "gaara",
-   "avatar": "https://cdn.discordapp.com/avatars/1355949017095213216/78dbd05a765adb1219cfbadc9cf8abd5.png?size=128",
-   "posiciones": [
-    "DFC",
-    "MCO",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "Nachoxd67pro",
-   "avatar": "https://cdn.discordapp.com/avatars/1534999325019471915/373869742572842ce69f528ca047c1e6.png?size=128",
-   "posiciones": [
-    "GK"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "overthinking",
-   "avatar": "https://cdn.discordapp.com/avatars/1418781277556838411/43650599660076abb9634c1b5dea0894.png?size=128",
-   "posiciones": [],
    "cargo": null,
    "debutante": true,
    "reserva": false,
@@ -4751,11 +4727,11 @@
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "ns",
-    "texto": "ns: esquineo y la despejó → control con la pared → ole con la pared → aguantó la pelota con un rival encima y se la dio a Riquelme (Malo)",
-    "desde": 15112,
+    "texto": "ns: control con la pared → ole con la pared → aguantó la pelota con un rival encima y se la dio a Riquelme (Malo)",
+    "desde": 15225,
     "hasta": 15455,
     "frame": 15365,
-    "valor": 1.5,
+    "valor": 1.25,
     "rival": "EDLP",
     "ts": 1796778000
    },
@@ -4794,6 +4770,32 @@
   "2026-49": [
    {
     "r": "1579300924994756699",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "ns",
+    "texto": "ns: intercepción (cortó a Guernsey) → pared con arambarri · arambarri: pared con ns · ns: toque-toque (ns y arambarri) · romualdo: pared con arambarri → despeje",
+    "desde": 47053,
+    "hasta": 48407,
+    "frame": 48317,
+    "valor": 1.75,
+    "rival": "Porongoles FC B",
+    "ts": 1796603400
+   },
+   {
+    "r": "1578922527542091786",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "Jude",
+    "texto": "Jude: esquineo y la despejó → control con la pared (x2) → pase con la pared a Olveiraa 1993 → aguantó la pelota con un rival encima y se la dio a Olveiraa 1993 · Olveiraa 1993: despeje → pase con la pared a gabi · gabi: pase con la pared a Olveiraa 1993 · Olveiraa 1993: RF",
+    "desde": 21948,
+    "hasta": 22601,
+    "frame": 22511,
+    "valor": 1.35,
+    "rival": "???",
+    "ts": 1796514852
+   },
+   {
+    "r": "1579300924994756699",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "arambarri",
@@ -4809,37 +4811,6 @@
      "ns",
      "arambarri"
     ]
-   },
-   {
-    "r": "1579300924994756699",
-    "tipo": "toqueToque",
-    "nombre": "Toque-toque",
-    "jugador": "ns",
-    "texto": "toque-toque (ns y arambarri)",
-    "desde": 47053,
-    "hasta": 47387,
-    "frame": 47297,
-    "valor": 1.0,
-    "rival": "Porongoles FC B",
-    "ts": 1796603400,
-    "con": [
-     "ns",
-     "arambarri"
-    ]
-   },
-   {
-    "r": "1578897183443263550",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "kendry...",
-    "texto": "RF",
-    "desde": 1238,
-    "hasta": 1424,
-    "frame": 1334,
-    "valor": 0.95,
-    "rival": "OLI",
-    "ts": 1796508813,
-    "kmh": 100
    }
   ]
  }
