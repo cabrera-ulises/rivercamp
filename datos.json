@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796954841,
+ "actualizado": 1796956462,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3276,6 +3276,40 @@
    }
   },
   {
+   "nombre": "bufa",
+   "avatar": "https://cdn.discordapp.com/avatars/1341630076592197672/ac7bdd928f691a7f0d18e84697d9b1e1.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796781600,
+    "lujos": {
+     "pasesFiltrados": 3,
+     "desmarques": 1,
+     "cuerpeosGanados": 1,
+     "intercepciones": 9,
+     "intercepcionesPeligrosas": 6,
+     "tirosCortados": 1,
+     "despejes": 2,
+     "duelosGanados": 2
+    },
+    "pj_lujos": 1
+   }
+  },
+  {
    "nombre": "Cefee (5´)",
    "avatar": "https://cdn.discordapp.com/avatars/1027410167521869875/ebd3460f04e6b84123a8c6418d679e10.png?size=128",
    "posiciones": [
@@ -3306,20 +3340,6 @@
     "LAT",
     "MC",
     "EXT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "Eze_ʀᴠ",
-   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
-   "posiciones": [
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
    ],
    "cargo": null,
    "debutante": false,
@@ -3363,7 +3383,7 @@
    ],
    "cargo": null,
    "debutante": false,
-   "reserva": false,
+   "reserva": true,
    "stats": null
   },
   {
@@ -3410,19 +3430,6 @@
     },
     "pj_lujos": 6
    }
-  },
-  {
-   "nombre": "gattusini",
-   "avatar": "https://cdn.discordapp.com/avatars/1256795896876896319/f8d078922cf629876e88c5c0837e1bbd.png?size=128",
-   "posiciones": [
-    "DFC",
-    "MC",
-    "MCO"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": null
   },
   {
    "nombre": "H. Acuña",
@@ -3562,6 +3569,32 @@
    }
   },
   {
+   "nombre": "Laavys",
+   "avatar": "https://cdn.discordapp.com/avatars/1129495720588750879/6837d478017b510a713814f0bc9fd35b.png?size=128",
+   "posiciones": [
+    "EXT"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": true,
+   "stats": null
+  },
+  {
+   "nombre": "mago Love Sosa",
+   "avatar": "https://cdn.discordapp.com/avatars/1500615018528636979/788783e30daff1bc657c183f3eaafd08.png?size=128",
+   "posiciones": [
+    "GK",
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": null
+  },
+  {
    "nombre": "mate",
    "avatar": "https://cdn.discordapp.com/avatars/977654503065153596/f244f8f72924c4c687022333744ca324.png?size=128",
    "posiciones": [
@@ -3571,7 +3604,7 @@
    ],
    "cargo": null,
    "debutante": false,
-   "reserva": true,
+   "reserva": false,
    "stats": {
     "pj": 1,
     "goles": 0,
@@ -3591,6 +3624,15 @@
     },
     "pj_lujos": 1
    }
+  },
+  {
+   "nombre": "night",
+   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": null
   },
   {
    "nombre": "NS",
@@ -3725,6 +3767,42 @@
    }
   },
   {
+   "nombre": "pry",
+   "avatar": "https://cdn.discordapp.com/embed/avatars/1.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": {
+    "pj": 2,
+    "goles": 0,
+    "asist": 0,
+    "mvp": 0,
+    "racha": [
+     "G",
+     "G"
+    ],
+    "ultimo": 1796945400,
+    "lujos": {
+     "falseos": 3,
+     "salidasPresion": 1,
+     "desmarques": 4,
+     "cuerpeosGanados": 1,
+     "intercepciones": 27,
+     "intercepcionesPeligrosas": 12,
+     "tirosCortados": 1,
+     "despejes": 3,
+     "rf": 2,
+     "pasesFiltrados": 1,
+     "centrosPared": 1,
+     "pasesAtras": 4,
+     "duelosGanados": 1,
+     "aguantadas": 1
+    },
+    "pj_lujos": 2
+   }
+  },
+  {
    "nombre": "riquelme (malo)",
    "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
    "posiciones": [
@@ -3816,6 +3894,49 @@
    "stats": null
   },
   {
+   "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
+   "avatar": "https://cdn.discordapp.com/avatars/938087933523677266/5f52573ffad2f23d34735da43634d08b.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": {
+    "pj": 2,
+    "goles": 2,
+    "asist": 5,
+    "mvp": 2,
+    "racha": [
+     "P",
+     "G"
+    ],
+    "ultimo": 1796841000,
+    "lujos": {
+     "falseos": 2,
+     "salidasPresion": 3,
+     "rf": 13,
+     "pasesFiltrados": 7,
+     "centrosPared": 4,
+     "pasesAtras": 3,
+     "desmarques": 4,
+     "cuerpeosGanados": 3,
+     "intercepciones": 42,
+     "despejes": 2,
+     "duelosGanados": 2,
+     "dejadas": 3,
+     "aguantadas": 3,
+     "intercepcionesPeligrosas": 1
+    },
+    "pj_lujos": 2
+   }
+  },
+  {
    "nombre": "𝘚𝘚𝘍",
    "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/e4cf04454e3a2706848aa8b6863f74f4.png?size=128",
    "posiciones": [
@@ -3874,81 +3995,12 @@
    "stats": null
   },
   {
-   "nombre": "bufa",
-   "avatar": "https://cdn.discordapp.com/avatars/1341630076592197672/ac7bdd928f691a7f0d18e84697d9b1e1.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796781600,
-    "lujos": {
-     "pasesFiltrados": 3,
-     "desmarques": 1,
-     "cuerpeosGanados": 1,
-     "intercepciones": 9,
-     "intercepcionesPeligrosas": 6,
-     "tirosCortados": 1,
-     "despejes": 2,
-     "duelosGanados": 2
-    },
-    "pj_lujos": 1
-   }
-  },
-  {
-   "nombre": "Charles Leclerc",
-   "avatar": "https://cdn.discordapp.com/avatars/1473890077209006222/45649f82b74707d2e45ff1d2a07e8c34.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
    "nombre": "gaara",
    "avatar": "https://cdn.discordapp.com/avatars/1355949017095213216/78dbd05a765adb1219cfbadc9cf8abd5.png?size=128",
    "posiciones": [
     "DFC",
     "MCO",
     "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "Laavys",
-   "avatar": "https://cdn.discordapp.com/avatars/1129495720588750879/6837d478017b510a713814f0bc9fd35b.png?size=128",
-   "posiciones": [
-    "EXT"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "mago Love Sosa",
-   "avatar": "https://cdn.discordapp.com/avatars/1500615018528636979/788783e30daff1bc657c183f3eaafd08.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO"
    ],
    "cargo": null,
    "debutante": true,
@@ -3967,15 +4019,6 @@
    "stats": null
   },
   {
-   "nombre": "night",
-   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
    "nombre": "overthinking",
    "avatar": "https://cdn.discordapp.com/avatars/1418781277556838411/43650599660076abb9634c1b5dea0894.png?size=128",
    "posiciones": [],
@@ -3985,42 +4028,6 @@
    "stats": null
   },
   {
-   "nombre": "pry",
-   "avatar": "https://cdn.discordapp.com/embed/avatars/1.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": {
-    "pj": 2,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "G",
-     "G"
-    ],
-    "ultimo": 1796945400,
-    "lujos": {
-     "falseos": 3,
-     "salidasPresion": 1,
-     "desmarques": 4,
-     "cuerpeosGanados": 1,
-     "intercepciones": 27,
-     "intercepcionesPeligrosas": 12,
-     "tirosCortados": 1,
-     "despejes": 3,
-     "rf": 2,
-     "pasesFiltrados": 1,
-     "centrosPared": 1,
-     "pasesAtras": 4,
-     "duelosGanados": 1,
-     "aguantadas": 1
-    },
-    "pj_lujos": 2
-   }
-  },
-  {
    "nombre": "sl394",
    "avatar": "https://cdn.discordapp.com/avatars/1071294426527318126/9c404b74b254a5582971dc4a60a9b42d.png?size=128",
    "posiciones": [],
@@ -4028,49 +4035,6 @@
    "debutante": true,
    "reserva": false,
    "stats": null
-  },
-  {
-   "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
-   "avatar": "https://cdn.discordapp.com/avatars/938087933523677266/5f52573ffad2f23d34735da43634d08b.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": {
-    "pj": 2,
-    "goles": 2,
-    "asist": 5,
-    "mvp": 2,
-    "racha": [
-     "P",
-     "G"
-    ],
-    "ultimo": 1796841000,
-    "lujos": {
-     "falseos": 2,
-     "salidasPresion": 3,
-     "rf": 13,
-     "pasesFiltrados": 7,
-     "centrosPared": 4,
-     "pasesAtras": 3,
-     "desmarques": 4,
-     "cuerpeosGanados": 3,
-     "intercepciones": 42,
-     "despejes": 2,
-     "duelosGanados": 2,
-     "dejadas": 3,
-     "aguantadas": 3,
-     "intercepcionesPeligrosas": 1
-    },
-    "pj_lujos": 2
-   }
   }
  ],
  "ligas": [
