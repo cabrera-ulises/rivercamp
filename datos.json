@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796959578,
+ "actualizado": 1796959637,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -984,7 +984,7 @@
    "placa": "placas/1580782920581521541.png"
   },
   {
-   "id": "1580785376866476054",
+   "id": "1580787997388054560",
    "goles_detalle": [
     {
      "t": 23.9,
@@ -1022,7 +1022,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580785376866476054.hbr2",
+   "rec_pagina": "recs/1580787997388054560.hbr2",
    "clips": [
     {
      "i": 1,
@@ -1124,7 +1124,7 @@
    "figura": "𝗕𝗼𝘂𝗻𝗼𝘂 (7.3)",
    "posesion": 38,
    "rec": "https://replay.thehax.pl/f3512c29-9e44-4852-9f81-0f07b2c4fa20",
-   "placa": "placas/1580785376866476054.png"
+   "placa": "placas/1580787997388054560.png"
   },
   {
    "id": "1580743792506441911",
@@ -4340,7 +4340,7 @@
      "por": "le pegó a contrapié, casi sin chance (5% de xG), al ángulo, con el arquero lejos, fuerte (73 km/h)"
     },
     {
-     "r": "1580785376866476054",
+     "r": "1580787997388054560",
      "i": 2,
      "por": "arrancó con una recuperación, jugada de 5 pases, casi sin chance (3% de xG), fuerte (88 km/h)"
     }
@@ -4350,7 +4350,7 @@
  "lujos_semana": {
   "2026-50": [
    {
-    "r": "1580785376866476054",
+    "r": "1580787997388054560",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "Riquelme (Malo)",
