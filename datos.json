@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796972957,
+ "actualizado": 1796973317,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -102,17 +102,17 @@
   },
   {
    "nombre": "arambarri",
-   "nota": 6.7,
+   "nota": 6.9,
    "pj": 6
   },
   {
    "nombre": "romualdo",
-   "nota": 6.5,
+   "nota": 6.4,
    "pj": 4
   },
   {
    "nombre": "gabi",
-   "nota": 6.5,
+   "nota": 6.4,
    "pj": 3
   },
   {
@@ -122,7 +122,7 @@
   },
   {
    "nombre": "flam🧉",
-   "nota": 6.0,
+   "nota": 5.9,
    "pj": 4
   }
  ],
@@ -242,17 +242,17 @@
     },
     {
      "nombre": "arambarri",
-     "nota": 6.7,
+     "nota": 6.9,
      "pj": 6
     },
     {
      "nombre": "romualdo",
-     "nota": 6.5,
+     "nota": 6.4,
      "pj": 4
     },
     {
      "nombre": "gabi",
-     "nota": 6.5,
+     "nota": 6.4,
      "pj": 3
     },
     {
@@ -262,7 +262,7 @@
     },
     {
      "nombre": "flam🧉",
-     "nota": 6.0,
+     "nota": 5.9,
      "pj": 4
     }
    ],
@@ -451,23 +451,23 @@
    ],
    "promedios": [
     {
-     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
-     "nota": 6.9,
-     "pj": 4
-    },
-    {
      "nombre": "Mateee_",
      "nota": 6.8,
      "pj": 4
     },
     {
+     "nombre": "gabi",
+     "nota": 6.6,
+     "pj": 4
+    },
+    {
      "nombre": "magolindo",
-     "nota": 6.8,
+     "nota": 6.6,
      "pj": 3
     },
     {
-     "nombre": "gabi",
-     "nota": 6.7,
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "nota": 6.5,
      "pj": 4
     },
     {
@@ -482,7 +482,7 @@
     },
     {
      "nombre": "arambarri",
-     "nota": 6.2,
+     "nota": 6.3,
      "pj": 11
     },
     {
@@ -491,14 +491,14 @@
      "pj": 9
     },
     {
-     "nombre": "presidentesmuertos",
-     "nota": 6.2,
-     "pj": 6
-    },
-    {
      "nombre": "magofeo",
      "nota": 6.2,
      "pj": 3
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "nota": 6.1,
+     "pj": 6
     }
    ],
    "mvps": [
@@ -674,39 +674,29 @@
    ],
    "promedios": [
     {
-     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
-     "nota": 7.0,
-     "pj": 7
-    },
-    {
      "nombre": "Mateee_",
      "nota": 6.8,
      "pj": 4
     },
     {
-     "nombre": "magolindo",
-     "nota": 6.8,
-     "pj": 3
-    },
-    {
-     "nombre": "gabi",
-     "nota": 6.6,
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "nota": 6.7,
      "pj": 7
     },
     {
-     "nombre": "Riquelme (Malo)",
-     "nota": 6.5,
-     "pj": 6
+     "nombre": "magolindo",
+     "nota": 6.6,
+     "pj": 3
     },
     {
      "nombre": "arambarri",
-     "nota": 6.4,
+     "nota": 6.5,
      "pj": 17
     },
     {
-     "nombre": "presidentesmuertos",
-     "nota": 6.4,
-     "pj": 8
+     "nombre": "gabi",
+     "nota": 6.5,
+     "pj": 7
     },
     {
      "nombre": "romualdo",
@@ -714,7 +704,7 @@
      "pj": 6
     },
     {
-     "nombre": "flam🧉",
+     "nombre": "Riquelme (Malo)",
      "nota": 6.4,
      "pj": 6
     },
@@ -722,6 +712,16 @@
      "nombre": "5 q",
      "nota": 6.4,
      "pj": 4
+    },
+    {
+     "nombre": "kendry...",
+     "nota": 6.3,
+     "pj": 11
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "nota": 6.3,
+     "pj": 8
     }
    ],
    "mvps": [
@@ -1641,21 +1641,21 @@
      "estilo": {
       "pases": 5,
       "paredes": 2,
-      "superados": 1,
+      "superados": 0,
       "primera": false,
       "control": 8,
       "rf": false,
-      "rfPase": true,
+      "rfPase": false,
       "olePared": 0,
       "afk": 0,
       "amagues": 0,
       "controlesPared": 1,
       "salidasPresion": 0,
-      "filtrado": 2,
-      "filtradoHueco": 72,
+      "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
-      "recuperacion": true,
+      "recuperacion": false,
       "toqueToque": false,
       "aguantada": false,
       "dejada": false,
@@ -1682,7 +1682,7 @@
      "estilo": {
       "pases": 2,
       "paredes": 1,
-      "superados": 1,
+      "superados": 0,
       "primera": true,
       "control": 0,
       "rf": false,
@@ -1692,8 +1692,8 @@
       "amagues": 0,
       "controlesPared": 0,
       "salidasPresion": 0,
-      "filtrado": 2,
-      "filtradoHueco": 103,
+      "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": false,
@@ -1976,7 +1976,7 @@
      "estilo": {
       "pases": 3,
       "paredes": 0,
-      "superados": 2,
+      "superados": 0,
       "primera": false,
       "control": 12,
       "rf": false,
@@ -2029,7 +2029,6 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": false,
@@ -2105,7 +2104,7 @@
      "estilo": {
       "pases": 1,
       "paredes": 0,
-      "superados": 1,
+      "superados": 0,
       "primera": false,
       "control": 0,
       "rf": false,
@@ -2117,7 +2116,6 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": true,
@@ -2204,7 +2202,7 @@
       "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
-      "recuperacion": true,
+      "recuperacion": false,
       "toqueToque": false,
       "aguantada": false,
       "dejada": false,
@@ -2243,10 +2241,9 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
-      "recuperacion": true,
+      "recuperacion": false,
       "toqueToque": false,
       "aguantada": false,
       "dejada": false,
@@ -2386,7 +2383,7 @@
      "estilo": {
       "pases": 5,
       "paredes": 1,
-      "superados": 3,
+      "superados": 0,
       "primera": false,
       "control": null,
       "rf": false,
@@ -2396,10 +2393,10 @@
       "amagues": 0,
       "controlesPared": 0,
       "salidasPresion": 0,
-      "filtrado": 2,
-      "filtradoHueco": 159,
+      "filtrado": 0,
+      "filtradoHueco": null,
       "desmarque": false,
-      "cuerpeo": true,
+      "cuerpeo": false,
       "recuperacion": true,
       "toqueToque": false,
       "aguantada": false,
@@ -2439,10 +2436,9 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
-      "recuperacion": true,
+      "recuperacion": false,
       "toqueToque": false,
       "aguantada": false,
       "dejada": false,
@@ -2469,7 +2465,7 @@
      "estilo": {
       "pases": 1,
       "paredes": 0,
-      "superados": 1,
+      "superados": 0,
       "primera": false,
       "control": 20,
       "rf": false,
@@ -2481,7 +2477,6 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": false,
@@ -2523,10 +2518,9 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
-      "recuperacion": true,
+      "recuperacion": false,
       "toqueToque": false,
       "aguantada": false,
       "dejada": false,
@@ -2553,7 +2547,7 @@
      "estilo": {
       "pases": 6,
       "paredes": 0,
-      "superados": 2,
+      "superados": 0,
       "primera": true,
       "control": 0,
       "rf": false,
@@ -2562,10 +2556,9 @@
       "afk": 0,
       "amagues": 0,
       "controlesPared": 1,
-      "salidasPresion": 1,
-      "filtrado": 0,
+      "salidasPresion": 0,
+      "filtrado": 1,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": false,
@@ -2606,7 +2599,6 @@
       "salidasPresion": 0,
       "filtrado": 0,
       "filtradoHueco": null,
-      "centroPared": false,
       "desmarque": false,
       "cuerpeo": false,
       "recuperacion": true,
@@ -2740,7 +2732,7 @@
      "estilo": {
       "pases": 1,
       "paredes": 0,
-      "superados": 1,
+      "superados": 0,
       "primera": true,
       "control": 6,
       "rf": false,
@@ -2749,9 +2741,9 @@
       "afk": 0,
       "amagues": 0,
       "controlesPared": 0,
-      "salidasPresion": 1,
-      "filtrado": 2,
-      "filtradoHueco": 43,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
       "centroPared": false,
       "desmarque": false,
       "cuerpeo": true,
@@ -3708,23 +3700,23 @@
     ],
     "ultimo": 1797043800,
     "lujos": {
-     "falseos": 24,
-     "olesPared": 3,
-     "salidasPresion": 23,
-     "rf": 16,
-     "pasesFiltrados": 78,
-     "pasesAtras": 9,
-     "desmarques": 8,
-     "intercepciones": 240,
-     "intercepcionesPeligrosas": 99,
-     "despejes": 74,
-     "duelosGanados": 22,
-     "aguantadas": 12,
-     "cuerpeosGanados": 8,
+     "falseos": 20,
+     "olesPared": 1,
+     "salidasPresion": 13,
+     "rf": 12,
+     "pasesFiltrados": 56,
+     "pasesAtras": 6,
+     "desmarques": 6,
+     "intercepciones": 184,
+     "intercepcionesPeligrosas": 62,
+     "despejes": 57,
+     "duelosGanados": 15,
+     "aguantadas": 7,
+     "cuerpeosGanados": 6,
      "tirosCortados": 6,
      "toqueToque": 4,
      "dejadas": 4,
-     "centrosPared": 7
+     "centrosPared": 3
     },
     "pj_lujos": 17
    }
@@ -3815,13 +3807,13 @@
     "ultimo": 1796952600,
     "lujos": {
      "pasesFiltrados": 8,
-     "intercepciones": 42,
-     "intercepcionesPeligrosas": 38,
-     "tirosCortados": 21,
-     "despejes": 27,
+     "intercepciones": 29,
+     "intercepcionesPeligrosas": 18,
+     "tirosCortados": 8,
+     "despejes": 22,
      "dejadas": 2,
      "aguantadas": 1,
-     "rf": 5,
+     "rf": 1,
      "duelosGanados": 1
     },
     "pj_lujos": 7
@@ -3849,14 +3841,10 @@
     ],
     "ultimo": 1796781600,
     "lujos": {
-     "pasesFiltrados": 3,
-     "desmarques": 1,
-     "cuerpeosGanados": 1,
-     "intercepciones": 9,
-     "intercepcionesPeligrosas": 6,
-     "tirosCortados": 1,
-     "despejes": 2,
-     "duelosGanados": 2
+     "pasesFiltrados": 4,
+     "intercepciones": 4,
+     "intercepcionesPeligrosas": 2,
+     "tirosCortados": 1
     },
     "pj_lujos": 1
    }
@@ -3976,20 +3964,16 @@
     ],
     "ultimo": 1796952600,
     "lujos": {
-     "pasesFiltrados": 12,
-     "desmarques": 7,
-     "cuerpeosGanados": 5,
-     "intercepciones": 58,
-     "intercepcionesPeligrosas": 13,
-     "despejes": 13,
-     "salidasPresion": 2,
-     "rf": 8,
-     "centrosPared": 4,
-     "olesPared": 1,
-     "pasesAtras": 3,
-     "duelosGanados": 6,
-     "falseos": 1,
-     "aguantadas": 5,
+     "pasesFiltrados": 7,
+     "desmarques": 3,
+     "cuerpeosGanados": 3,
+     "intercepciones": 40,
+     "intercepcionesPeligrosas": 6,
+     "despejes": 9,
+     "duelosGanados": 2,
+     "aguantadas": 3,
+     "rf": 1,
+     "pasesAtras": 1,
      "tirosCortados": 1,
      "dejadas": 1
     },
@@ -4029,14 +4013,14 @@
     ],
     "ultimo": 1796946600,
     "lujos": {
-     "salidasPresion": 3,
-     "pasesFiltrados": 6,
+     "salidasPresion": 2,
+     "pasesFiltrados": 7,
      "pasesAtras": 1,
      "intercepciones": 21,
      "intercepcionesPeligrosas": 11,
      "tirosCortados": 2,
      "despejes": 13,
-     "duelosGanados": 2,
+     "duelosGanados": 1,
      "toqueToque": 1
     },
     "pj_lujos": 2
@@ -4123,21 +4107,20 @@
     ],
     "ultimo": 1797043800,
     "lujos": {
-     "falseos": 3,
-     "salidasPresion": 15,
-     "pasesFiltrados": 29,
-     "pasesAtras": 7,
-     "cuerpeosGanados": 5,
-     "intercepciones": 131,
-     "intercepcionesPeligrosas": 47,
-     "despejes": 31,
-     "duelosGanados": 20,
-     "rf": 6,
-     "desmarques": 12,
+     "falseos": 2,
+     "salidasPresion": 4,
+     "pasesFiltrados": 13,
+     "pasesAtras": 5,
+     "cuerpeosGanados": 4,
+     "intercepciones": 83,
+     "intercepcionesPeligrosas": 27,
+     "despejes": 23,
+     "duelosGanados": 11,
+     "rf": 3,
+     "desmarques": 4,
      "tirosCortados": 3,
      "dejadas": 2,
-     "aguantadas": 9,
-     "centrosPared": 2
+     "aguantadas": 5
     },
     "pj_lujos": 11
    }
@@ -4192,14 +4175,14 @@
     ],
     "ultimo": 1797043800,
     "lujos": {
-     "salidasPresion": 5,
+     "salidasPresion": 4,
      "rf": 10,
-     "pasesFiltrados": 10,
-     "centrosPared": 8,
+     "pasesFiltrados": 8,
+     "centrosPared": 7,
      "pasesAtras": 5,
      "desmarques": 4,
      "cuerpeosGanados": 3,
-     "intercepciones": 52,
+     "intercepciones": 45,
      "duelosGanados": 6,
      "aguantadas": 3,
      "dejadas": 1,
@@ -4241,21 +4224,19 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "salidasPresion": 2,
-     "pasesFiltrados": 17,
-     "intercepciones": 46,
-     "intercepcionesPeligrosas": 29,
-     "despejes": 14,
-     "duelosGanados": 4,
+     "intercepciones": 22,
+     "intercepcionesPeligrosas": 2,
+     "despejes": 10,
      "dejadas": 3,
      "toqueToque": 3,
-     "pasesAtras": 5,
-     "cuerpeosGanados": 1,
-     "tirosCortados": 4,
-     "desmarques": 5,
-     "rf": 2,
+     "pasesAtras": 3,
+     "tirosCortados": 3,
+     "pasesFiltrados": 7,
+     "desmarques": 2,
      "aguantadas": 2,
-     "falseos": 2
+     "falseos": 2,
+     "rf": 1,
+     "duelosGanados": 1
     },
     "pj_lujos": 6
    }
@@ -4326,21 +4307,19 @@
     ],
     "ultimo": 1796946600,
     "lujos": {
-     "salidasPresion": 7,
-     "pasesFiltrados": 22,
-     "desmarques": 14,
+     "salidasPresion": 3,
+     "pasesFiltrados": 16,
+     "desmarques": 6,
      "cuerpeosGanados": 2,
-     "intercepciones": 58,
-     "intercepcionesPeligrosas": 11,
-     "despejes": 4,
-     "duelosGanados": 6,
-     "falseos": 1,
-     "centrosPared": 5,
-     "tirosCortados": 3,
-     "rf": 1,
+     "intercepciones": 49,
+     "intercepcionesPeligrosas": 7,
+     "despejes": 3,
+     "duelosGanados": 4,
      "dejadas": 2,
+     "centrosPared": 1,
      "pasesAtras": 1,
-     "olesPared": 1
+     "olesPared": 1,
+     "tirosCortados": 1
     },
     "pj_lujos": 9
    }
@@ -4363,19 +4342,13 @@
     ],
     "ultimo": 1796945400,
     "lujos": {
-     "falseos": 3,
+     "falseos": 1,
      "salidasPresion": 1,
-     "desmarques": 4,
-     "cuerpeosGanados": 1,
-     "intercepciones": 27,
-     "intercepcionesPeligrosas": 12,
+     "intercepciones": 6,
+     "intercepcionesPeligrosas": 2,
      "tirosCortados": 1,
-     "despejes": 3,
-     "rf": 2,
-     "pasesFiltrados": 1,
-     "centrosPared": 1,
-     "pasesAtras": 4,
-     "duelosGanados": 1,
+     "pasesFiltrados": 3,
+     "desmarques": 1,
      "aguantadas": 1
     },
     "pj_lujos": 2
@@ -4409,18 +4382,18 @@
     "ultimo": 1797040800,
     "lujos": {
      "salidasPresion": 2,
-     "rf": 2,
-     "pasesFiltrados": 15,
-     "desmarques": 10,
-     "intercepciones": 44,
-     "intercepcionesPeligrosas": 8,
+     "rf": 1,
+     "pasesFiltrados": 13,
+     "desmarques": 6,
+     "intercepciones": 27,
+     "intercepcionesPeligrosas": 6,
      "despejes": 12,
-     "duelosGanados": 5,
+     "duelosGanados": 2,
      "dejadas": 2,
      "aguantadas": 2,
      "falseos": 3,
-     "centrosPared": 3,
-     "pasesAtras": 7,
+     "centrosPared": 1,
+     "pasesAtras": 4,
      "toqueToque": 1,
      "cuerpeosGanados": 1,
      "tirosCortados": 1
@@ -4448,13 +4421,11 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "pasesFiltrados": 2,
-     "pasesAtras": 1,
-     "intercepciones": 9,
-     "intercepcionesPeligrosas": 4,
+     "pasesFiltrados": 1,
+     "intercepciones": 3,
+     "intercepcionesPeligrosas": 1,
      "despejes": 2,
-     "toqueToque": 1,
-     "aguantadas": 1
+     "toqueToque": 1
     },
     "pj_lujos": 1
    }
@@ -4497,20 +4468,12 @@
     ],
     "ultimo": 1796841000,
     "lujos": {
-     "falseos": 2,
-     "salidasPresion": 3,
-     "rf": 13,
-     "pasesFiltrados": 7,
-     "centrosPared": 4,
-     "pasesAtras": 3,
-     "desmarques": 4,
-     "cuerpeosGanados": 3,
-     "intercepciones": 42,
-     "despejes": 2,
-     "duelosGanados": 2,
-     "dejadas": 3,
-     "aguantadas": 3,
-     "intercepcionesPeligrosas": 1
+     "falseos": 1,
+     "rf": 2,
+     "pasesAtras": 1,
+     "intercepciones": 17,
+     "duelosGanados": 3,
+     "dejadas": 3
     },
     "pj_lujos": 2
    }
@@ -4541,22 +4504,19 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "rf": 6,
-     "pasesFiltrados": 16,
-     "centrosPared": 1,
-     "desmarques": 6,
-     "cuerpeosGanados": 3,
-     "intercepciones": 29,
-     "intercepcionesPeligrosas": 13,
-     "despejes": 21,
-     "duelosGanados": 6,
+     "rf": 3,
+     "intercepciones": 14,
+     "intercepcionesPeligrosas": 2,
+     "despejes": 11,
      "dejadas": 2,
      "toqueToque": 1,
-     "aguantadas": 2,
-     "salidasPresion": 1,
-     "pasesAtras": 4,
+     "aguantadas": 1,
+     "pasesFiltrados": 3,
+     "desmarques": 2,
      "tirosCortados": 3,
-     "falseos": 1
+     "duelosGanados": 1,
+     "falseos": 1,
+     "pasesAtras": 1
     },
     "pj_lujos": 3
    }
@@ -4779,9 +4739,9 @@
    "abierta": true,
    "candidatos": [
     {
-     "r": "1580090244357824603",
-     "i": 1,
-     "por": "dejó atrás a 3 rivales, tiraron una pared"
+     "r": "1580788154003095552",
+     "i": 2,
+     "por": "arrancó con una recuperación, jugada de 5 pases, casi sin chance (3% de xG), fuerte (88 km/h)"
     },
     {
      "r": "1580395481727762506",
@@ -4789,9 +4749,9 @@
      "por": "le pegó a contrapié, casi sin chance (5% de xG), al ángulo, con el arquero lejos, fuerte (73 km/h)"
     },
     {
-     "r": "1580788154003095552",
-     "i": 2,
-     "por": "arrancó con una recuperación, jugada de 5 pases, casi sin chance (3% de xG), fuerte (88 km/h)"
+     "r": "1580090244357824603",
+     "i": 1,
+     "por": "arrancó con una recuperación, tiraron una pared"
     }
    ]
   }
@@ -4835,17 +4795,21 @@
     ]
    },
    {
-    "r": "1580788110151913572",
-    "tipo": "ole",
-    "nombre": "Ole con la pared",
-    "jugador": "gabi",
-    "texto": "ole con la pared",
-    "desde": 13223,
-    "hasta": 13469,
-    "frame": 13379,
+    "r": "1580395481727762506",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "𝘚𝘚𝘍",
+    "texto": "toque-toque (𝘚𝘚𝘍 y ns)",
+    "desde": 60162,
+    "hasta": 60472,
+    "frame": 60382,
     "valor": 1.0,
-    "rival": "???",
-    "ts": 1796943600
+    "rival": "Stade Brestois 29",
+    "ts": 1796862600,
+    "con": [
+     "𝘚𝘚𝘍",
+     "ns"
+    ]
    }
   ],
   "2026-49": [
