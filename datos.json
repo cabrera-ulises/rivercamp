@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796949921,
+ "actualizado": 1796952981,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 44,
+  "miembros": 43,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -3282,19 +3282,6 @@
     "MC",
     "MCO",
     "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
-  },
-  {
-   "nombre": "Charles Leclerc",
-   "avatar": "https://cdn.discordapp.com/avatars/1473890077209006222/45649f82b74707d2e45ff1d2a07e8c34.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT"
    ],
    "cargo": null,
    "debutante": false,
