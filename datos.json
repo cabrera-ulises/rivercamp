@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797011659,
+ "actualizado": 1797011959,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -106,14 +106,14 @@
    "pj": 6
   },
   {
+   "nombre": "gabi",
+   "nota": 6.5,
+   "pj": 3
+  },
+  {
    "nombre": "romualdo",
    "nota": 6.4,
    "pj": 4
-  },
-  {
-   "nombre": "gabi",
-   "nota": 6.4,
-   "pj": 3
   },
   {
    "nombre": "ns",
@@ -246,14 +246,14 @@
      "pj": 6
     },
     {
+     "nombre": "gabi",
+     "nota": 6.5,
+     "pj": 3
+    },
+    {
      "nombre": "romualdo",
      "nota": 6.4,
      "pj": 4
-    },
-    {
-     "nombre": "gabi",
-     "nota": 6.4,
-     "pj": 3
     },
     {
      "nombre": "ns",
@@ -1541,7 +1541,7 @@
       "amagues": 0,
       "controlesPared": 0,
       "salidasPresion": 0,
-      "filtrado": 1,
+      "filtrado": 0,
       "filtradoHueco": null,
       "desmarque": false,
       "cuerpeo": false,
@@ -3694,22 +3694,22 @@
     ],
     "ultimo": 1797043800,
     "lujos": {
-     "pasesFiltrados": 27,
+     "pasesFiltrados": 25,
      "intercepciones": 146,
      "intercepcionesPeligrosas": 30,
      "despejes": 45,
      "duelosGanados": 8,
      "aguantadas": 6,
-     "falseos": 13,
+     "falseos": 9,
+     "rf": 4,
      "tirosCortados": 6,
-     "pasesAtras": 2,
-     "desmarques": 3,
+     "esquineos": 27,
+     "pasesAtras": 1,
+     "desmarques": 2,
      "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
      "cuerpeosGanados": 3,
-     "esquineos": 15,
-     "rf": 2,
      "centrosPared": 3
     },
     "pj_lujos": 17
@@ -3801,14 +3801,14 @@
     ],
     "ultimo": 1796952600,
     "lujos": {
-     "pasesFiltrados": 6,
      "intercepciones": 23,
      "intercepcionesPeligrosas": 12,
      "tirosCortados": 5,
      "despejes": 19,
-     "dejadas": 1,
      "aguantadas": 1,
+     "pasesFiltrados": 4,
      "rf": 2,
+     "esquineos": 1,
      "duelosGanados": 1
     },
     "pj_lujos": 7
@@ -3965,12 +3965,12 @@
      "tirosCortados": 2,
      "despejes": 8,
      "duelosGanados": 3,
-     "pasesFiltrados": 4,
+     "pasesFiltrados": 2,
+     "rf": 2,
+     "esquineos": 2,
      "desmarques": 1,
      "aguantadas": 3,
-     "rf": 1,
-     "cuerpeosGanados": 1,
-     "esquineos": 1
+     "cuerpeosGanados": 1
     },
     "pj_lujos": 7
    }
@@ -4008,12 +4008,14 @@
     ],
     "ultimo": 1796946600,
     "lujos": {
-     "pasesFiltrados": 3,
+     "falseos": 1,
+     "pasesFiltrados": 2,
      "intercepciones": 9,
      "intercepcionesPeligrosas": 2,
      "tirosCortados": 2,
      "despejes": 8,
-     "toqueToque": 1
+     "toqueToque": 1,
+     "esquineos": 1
     },
     "pj_lujos": 2
    }
@@ -4099,7 +4101,7 @@
     "ultimo": 1797043800,
     "lujos": {
      "falseos": 1,
-     "pasesFiltrados": 7,
+     "pasesFiltrados": 6,
      "cuerpeosGanados": 2,
      "intercepciones": 64,
      "intercepcionesPeligrosas": 10,
@@ -4108,10 +4110,10 @@
      "despejes": 19,
      "duelosGanados": 4,
      "dejadas": 2,
+     "esquineos": 8,
      "aguantadas": 4,
      "rf": 2,
-     "pasesAtras": 3,
-     "esquineos": 3
+     "pasesAtras": 3
     },
     "pj_lujos": 11
    }
@@ -4172,9 +4174,9 @@
      "duelosGanados": 2,
      "aguantadas": 2,
      "rf": 1,
+     "esquineos": 1,
      "centrosPared": 1,
-     "tirosCortados": 1,
-     "pasesAtras": 1
+     "tirosCortados": 1
     },
     "pj_lujos": 4
    }
@@ -4215,13 +4217,13 @@
      "intercepciones": 22,
      "intercepcionesPeligrosas": 2,
      "despejes": 10,
-     "dejadas": 3,
      "toqueToque": 3,
-     "pasesAtras": 2,
+     "esquineos": 5,
      "tirosCortados": 3,
      "pasesFiltrados": 4,
-     "esquineos": 4,
      "olesPared": 1,
+     "pasesAtras": 1,
+     "dejadas": 2,
      "aguantadas": 2,
      "falseos": 1,
      "rf": 1,
@@ -4296,9 +4298,10 @@
     ],
     "ultimo": 1796946600,
     "lujos": {
-     "pasesFiltrados": 13,
+     "pasesFiltrados": 8,
      "intercepciones": 44,
      "intercepcionesPeligrosas": 6,
+     "esquineos": 3,
      "despejes": 1,
      "duelosGanados": 2,
      "desmarques": 3,
@@ -4328,11 +4331,11 @@
     ],
     "ultimo": 1796945400,
     "lujos": {
-     "falseos": 1,
      "salidasPresion": 1,
      "intercepciones": 6,
      "intercepcionesPeligrosas": 2,
      "tirosCortados": 1,
+     "rf": 1,
      "pasesFiltrados": 3,
      "desmarques": 1,
      "aguantadas": 1
@@ -4373,9 +4376,10 @@
      "despejes": 8,
      "dejadas": 2,
      "aguantadas": 2,
-     "pasesFiltrados": 4,
+     "pasesFiltrados": 3,
      "toqueToque": 1,
      "falseos": 2,
+     "esquineos": 1,
      "rf": 1,
      "cuerpeosGanados": 1,
      "intercepcionesPeligrosas": 2,
@@ -4408,7 +4412,8 @@
      "intercepciones": 3,
      "intercepcionesPeligrosas": 1,
      "despejes": 2,
-     "toqueToque": 1
+     "toqueToque": 1,
+     "esquineos": 1
     },
     "pj_lujos": 1
    }
@@ -4451,9 +4456,7 @@
     ],
     "ultimo": 1796841000,
     "lujos": {
-     "falseos": 1,
-     "rf": 2,
-     "pasesAtras": 1,
+     "rf": 4,
      "intercepciones": 17,
      "duelosGanados": 3,
      "dejadas": 3,
@@ -4488,18 +4491,18 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "rf": 4,
+     "rf": 5,
      "intercepciones": 14,
      "intercepcionesPeligrosas": 2,
      "despejes": 11,
      "dejadas": 2,
      "toqueToque": 1,
      "aguantadas": 1,
+     "esquineos": 3,
      "pasesFiltrados": 2,
      "desmarques": 2,
      "tirosCortados": 3,
      "duelosGanados": 1,
-     "esquineos": 2,
      "pasesAtras": 1
     },
     "pj_lujos": 3
@@ -4775,21 +4778,16 @@
    },
    {
     "r": "1580395481727762506",
-    "tipo": "toqueToque",
-    "nombre": "Toque-toque",
-    "jugador": "arambarri",
-    "texto": "toque-toque (flam🧉 y hola soy tomi g y arambarri)",
-    "desde": 17487,
-    "hasta": 17852,
-    "frame": 17762,
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "𝘚𝘚𝘍",
+    "texto": "𝘚𝘚𝘍: pase con la pared a flam🧉 (x2) → aguantó la pelota con un rival encima y se la dio a arambarri → RF",
+    "desde": 11860,
+    "hasta": 12497,
+    "frame": 12407,
     "valor": 1.1,
     "rival": "Stade Brestois 29",
-    "ts": 1796862600,
-    "con": [
-     "flam🧉",
-     "hola soy tomi g",
-     "arambarri"
-    ]
+    "ts": 1796862600
    }
   ],
   "2026-49": [
