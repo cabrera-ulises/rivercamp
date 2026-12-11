@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796969057,
+ "actualizado": 1796972657,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3712,16 +3712,16 @@
      "olesPared": 5,
      "salidasPresion": 35,
      "rf": 27,
-     "pasesFiltrados": 114,
+     "pasesFiltrados": 113,
      "pasesAtras": 14,
      "desmarques": 18,
-     "intercepciones": 286,
-     "intercepcionesPeligrosas": 130,
-     "despejes": 83,
+     "intercepciones": 278,
+     "intercepcionesPeligrosas": 121,
+     "despejes": 82,
      "duelosGanados": 32,
      "aguantadas": 14,
      "cuerpeosGanados": 12,
-     "tirosCortados": 8,
+     "tirosCortados": 7,
      "toqueToque": 4,
      "dejadas": 4,
      "centrosPared": 17
@@ -3982,20 +3982,20 @@
     ],
     "ultimo": 1796952600,
     "lujos": {
-     "pasesFiltrados": 13,
+     "pasesFiltrados": 12,
      "desmarques": 9,
      "cuerpeosGanados": 8,
-     "intercepciones": 74,
-     "intercepcionesPeligrosas": 17,
+     "intercepciones": 69,
+     "intercepcionesPeligrosas": 15,
      "despejes": 14,
-     "salidasPresion": 3,
+     "salidasPresion": 2,
      "rf": 10,
      "centrosPared": 4,
      "olesPared": 1,
-     "pasesAtras": 5,
-     "duelosGanados": 12,
+     "pasesAtras": 4,
+     "duelosGanados": 10,
      "falseos": 1,
-     "aguantadas": 6,
+     "aguantadas": 5,
      "tirosCortados": 1,
      "dejadas": 1
     },
@@ -4134,20 +4134,20 @@
     "ultimo": 1797043800,
     "lujos": {
      "falseos": 3,
-     "salidasPresion": 16,
+     "salidasPresion": 15,
      "pasesFiltrados": 31,
      "pasesAtras": 7,
-     "cuerpeosGanados": 8,
-     "intercepciones": 145,
-     "intercepcionesPeligrosas": 59,
-     "despejes": 34,
-     "duelosGanados": 26,
+     "cuerpeosGanados": 7,
+     "intercepciones": 138,
+     "intercepcionesPeligrosas": 53,
+     "despejes": 31,
+     "duelosGanados": 24,
      "rf": 7,
      "desmarques": 15,
      "tirosCortados": 3,
      "dejadas": 2,
      "aguantadas": 9,
-     "centrosPared": 3
+     "centrosPared": 2
     },
     "pj_lujos": 11
    }
@@ -4556,12 +4556,12 @@
     "ultimo": 1796862600,
     "lujos": {
      "rf": 6,
-     "pasesFiltrados": 17,
+     "pasesFiltrados": 16,
      "centrosPared": 1,
-     "desmarques": 5,
+     "desmarques": 6,
      "cuerpeosGanados": 3,
      "intercepciones": 29,
-     "intercepcionesPeligrosas": 14,
+     "intercepcionesPeligrosas": 13,
      "despejes": 21,
      "duelosGanados": 6,
      "dejadas": 2,
@@ -4570,8 +4570,7 @@
      "salidasPresion": 1,
      "pasesAtras": 4,
      "tirosCortados": 3,
-     "falseos": 1,
-     "olesPared": 1
+     "falseos": 1
     },
     "pj_lujos": 3
    }
@@ -4883,19 +4882,6 @@
     ]
    },
    {
-    "r": "1578897183443263550",
-    "tipo": "ole",
-    "nombre": "Ole con la pared",
-    "jugador": "𝘚𝘚𝘍",
-    "texto": "ole con la pared",
-    "desde": 3489,
-    "hasta": 3728,
-    "frame": 3638,
-    "valor": 1.0,
-    "rival": "OLI",
-    "ts": 1796508813
-   },
-   {
     "r": "1578580295819468881",
     "tipo": "ole",
     "nombre": "Ole con la pared",
@@ -4907,6 +4893,19 @@
     "valor": 1.0,
     "rival": "Belgrano",
     "ts": 1796430600
+   },
+   {
+    "r": "1578215520929456168",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "#CAT Presidentesmuertos",
+    "texto": "ole con la pared",
+    "desde": 43040,
+    "hasta": 43353,
+    "frame": 43263,
+    "valor": 1.0,
+    "rival": "Potrero reserva",
+    "ts": 1796344200
    }
   ]
  }
