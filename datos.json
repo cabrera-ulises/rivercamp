@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797030236,
+ "actualizado": 1797030595,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3701,16 +3701,17 @@
      "despejes": 45,
      "duelosGanados": 8,
      "aguantadas": 6,
-     "rf": 4,
+     "rf": 6,
      "tirosCortados": 6,
-     "esquineos": 27,
+     "esquineos": 26,
      "pasesAtras": 1,
      "desmarques": 2,
      "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
      "cuerpeosGanados": 3,
-     "centrosPared": 3
+     "centrosPared": 3,
+     "tuyaMia": 1
     },
     "pj_lujos": 17
    }
@@ -3917,8 +3918,7 @@
      "intercepciones": 7,
      "intercepcionesPeligrosas": 3,
      "tirosCortados": 2,
-     "despejes": 3,
-     "esquineos": 1
+     "despejes": 3
     },
     "pj_lujos": 1
    }
@@ -3967,7 +3967,7 @@
      "duelosGanados": 3,
      "pasesFiltrados": 2,
      "rf": 2,
-     "esquineos": 2,
+     "esquineos": 1,
      "desmarques": 1,
      "aguantadas": 3,
      "cuerpeosGanados": 1
@@ -4104,7 +4104,7 @@
      "cuerpeosGanados": 2,
      "intercepciones": 64,
      "intercepcionesPeligrosas": 10,
-     "esquineos": 9,
+     "esquineos": 7,
      "pasesFiltrados": 5,
      "desmarques": 3,
      "tirosCortados": 3,
