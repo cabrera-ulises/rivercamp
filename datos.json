@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796952981,
+ "actualizado": 1796953341,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 43,
+  "miembros": 44,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -3921,6 +3921,15 @@
     },
     "pj_lujos": 1
    }
+  },
+  {
+   "nombre": "Charles Leclerc",
+   "avatar": "https://cdn.discordapp.com/avatars/1473890077209006222/45649f82b74707d2e45ff1d2a07e8c34.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
   },
   {
    "nombre": "gaara",
