@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796957421,
+ "actualizado": 1796958021,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -770,13 +770,6 @@
   }
  },
  "proximos": [
-  {
-   "ts": 1796950800,
-   "tipo": "ofi",
-   "liga": "LIHAX",
-   "rival": "Racing Club",
-   "modo": "x7"
-  },
   {
    "ts": 1796952600,
    "tipo": "ofi",
