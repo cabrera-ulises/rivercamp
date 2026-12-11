@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797031171,
+ "actualizado": 1797032250,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3695,23 +3695,23 @@
     "ultimo": 1797043800,
     "lujos": {
      "falseos": 10,
+     "rf": 13,
      "pasesFiltrados": 25,
      "intercepciones": 146,
      "intercepcionesPeligrosas": 30,
      "despejes": 45,
      "duelosGanados": 8,
      "aguantadas": 6,
-     "rf": 9,
+     "tuyaMia": 10,
+     "amaguesPase": 2,
      "tirosCortados": 6,
-     "esquineos": 19,
+     "esquineos": 16,
      "pasesAtras": 1,
      "desmarques": 2,
      "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
      "cuerpeosGanados": 3,
-     "tuyaMia": 8,
-     "amaguesPase": 1,
      "centrosPared": 3
     },
     "pj_lujos": 17
@@ -3804,13 +3804,13 @@
     ],
     "ultimo": 1796952600,
     "lujos": {
+     "rf": 5,
      "intercepciones": 23,
      "intercepcionesPeligrosas": 12,
      "tirosCortados": 5,
      "despejes": 19,
      "aguantadas": 1,
      "pasesFiltrados": 4,
-     "rf": 4,
      "duelosGanados": 1,
      "amaguesPase": 3
     },
@@ -3976,7 +3976,7 @@
      "tirosCortados": 2,
      "despejes": 8,
      "toqueToque": 1,
-     "esquineos": 1
+     "tuyaMia": 2
     },
     "pj_lujos": 2
    }
@@ -4034,18 +4034,17 @@
     ],
     "ultimo": 1797043800,
     "lujos": {
-     "falseos": 1,
+     "rf": 7,
      "cuerpeosGanados": 2,
      "intercepciones": 64,
      "intercepcionesPeligrosas": 10,
-     "esquineos": 7,
+     "esquineos": 4,
      "pasesFiltrados": 5,
      "desmarques": 3,
      "tirosCortados": 3,
      "despejes": 19,
      "duelosGanados": 4,
      "dejadas": 2,
-     "rf": 6,
      "aguantadas": 4,
      "pasesAtras": 3
     },
@@ -4103,13 +4102,13 @@
     "ultimo": 1797043800,
     "lujos": {
      "olesPared": 1,
+     "rf": 3,
      "desmarques": 2,
      "cuerpeosGanados": 2,
      "intercepciones": 25,
      "duelosGanados": 2,
      "aguantadas": 2,
      "esquineos": 3,
-     "rf": 1,
      "centrosPared": 1,
      "tirosCortados": 1,
      "tuyaMia": 1
@@ -4239,7 +4238,6 @@
      "pasesFiltrados": 8,
      "intercepciones": 44,
      "intercepcionesPeligrosas": 6,
-     "esquineos": 1,
      "despejes": 1,
      "duelosGanados": 2,
      "rf": 3,
@@ -4310,15 +4308,16 @@
     "ultimo": 1797040800,
     "lujos": {
      "salidasPresion": 1,
+     "rf": 2,
      "intercepciones": 16,
      "despejes": 8,
      "dejadas": 2,
      "aguantadas": 2,
-     "esquineos": 2,
      "pasesFiltrados": 3,
      "toqueToque": 1,
+     "tuyaMia": 1,
+     "esquineos": 1,
      "falseos": 1,
-     "rf": 1,
      "desmarques": 1,
      "cuerpeosGanados": 1,
      "intercepcionesPeligrosas": 2,
@@ -4634,6 +4633,19 @@
     "ts": 1796862600
    },
    {
+    "r": "1580788154003095552",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "Riquelme (Malo)",
+    "texto": "h. acuña: pared con arambarri · Riquelme (Malo): pared con arambarri → toque-toque (arambarri y h. acuña y Riquelme (Malo))",
+    "desde": 1757,
+    "hasta": 2185,
+    "frame": 2095,
+    "valor": 1.5,
+    "rival": "???",
+    "ts": 1796946600
+   },
+   {
     "r": "1580319684274946219",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -4645,19 +4657,6 @@
     "valor": 1.35,
     "rival": "Independiente",
     "ts": 1796841000
-   },
-   {
-    "r": "1580089894988947466",
-    "tipo": "combo",
-    "nombre": "Jugada con varios lujos",
-    "jugador": "ns",
-    "texto": "ns: control con la pared → ole con la pared → aguantó la pelota con un rival encima y se la dio a Riquelme (Malo)",
-    "desde": 15225,
-    "hasta": 15455,
-    "frame": 15365,
-    "valor": 1.25,
-    "rival": "EDLP",
-    "ts": 1796778000
    }
   ],
   "2026-49": [
