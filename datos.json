@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797030954,
+ "actualizado": 1797031171,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 40,
+  "miembros": 34,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -3701,16 +3701,16 @@
      "despejes": 45,
      "duelosGanados": 8,
      "aguantadas": 6,
-     "rf": 8,
+     "rf": 9,
      "tirosCortados": 6,
-     "esquineos": 21,
+     "esquineos": 19,
      "pasesAtras": 1,
      "desmarques": 2,
      "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
      "cuerpeosGanados": 3,
-     "tuyaMia": 7,
+     "tuyaMia": 8,
      "amaguesPase": 1,
      "centrosPared": 3
     },
@@ -3810,8 +3810,7 @@
      "despejes": 19,
      "aguantadas": 1,
      "pasesFiltrados": 4,
-     "rf": 3,
-     "esquineos": 1,
+     "rf": 4,
      "duelosGanados": 1,
      "amaguesPase": 3
     },
@@ -3849,30 +3848,6 @@
    }
   },
   {
-   "nombre": "Cefee (5´)",
-   "avatar": "https://cdn.discordapp.com/avatars/1027410167521869875/ebd3460f04e6b84123a8c6418d679e10.png?size=128",
-   "posiciones": [
-    "MC",
-    "MCO",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
-  },
-  {
-   "nombre": "Drezzo",
-   "avatar": "https://cdn.discordapp.com/avatars/670347870989189143/6356f8c748efd61d1fa386a903b9c877.png?size=128",
-   "posiciones": [
-    "DFC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
-  },
-  {
    "nombre": "el 5 que le gusta crear juego",
    "avatar": "https://cdn.discordapp.com/avatars/737892971067998218/7bbda6b80af20eb0e8d523aea09c678a.png?size=128",
    "posiciones": [
@@ -3900,31 +3875,13 @@
    "stats": null
   },
   {
-   "nombre": "F.Ortega💤💤💤",
-   "avatar": "https://cdn.discordapp.com/avatars/1489098353500491846/658e792bc30ace77f0001d8e6af5b77d.png?size=128",
-   "posiciones": [
-    "DFC"
-   ],
+   "nombre": "Fabianni..",
+   "avatar": "https://cdn.discordapp.com/avatars/1165683590537937040/27fa6c2819196751ab1ad6e8f15ee942.png?size=128",
+   "posiciones": [],
    "cargo": null,
    "debutante": false,
    "reserva": true,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796430600,
-    "lujos": {
-     "intercepciones": 7,
-     "intercepcionesPeligrosas": 3,
-     "tirosCortados": 2,
-     "despejes": 3
-    },
-    "pj_lujos": 1
-   }
+   "stats": null
   },
   {
    "nombre": "fasodeporro",
@@ -3969,8 +3926,7 @@
      "despejes": 8,
      "duelosGanados": 3,
      "pasesFiltrados": 2,
-     "rf": 4,
-     "esquineos": 1,
+     "rf": 5,
      "desmarques": 1,
      "aguantadas": 3,
      "tuyaMia": 2,
@@ -4024,34 +3980,6 @@
     },
     "pj_lujos": 2
    }
-  },
-  {
-   "nombre": "hidrogeno",
-   "avatar": "https://cdn.discordapp.com/avatars/1514701147582238922/baa8187f57979991d38812e415d41191.png?size=128",
-   "posiciones": [
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
-  },
-  {
-   "nombre": "J'apan (miren mi perfil únanse)",
-   "avatar": "https://cdn.discordapp.com/avatars/1466976476737048736/b29d7ab2175105db37798a33cb5fce99.png?size=128",
-   "posiciones": [
-    "GK",
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
   },
   {
    "nombre": "Jude",
@@ -4117,8 +4045,8 @@
      "despejes": 19,
      "duelosGanados": 4,
      "dejadas": 2,
+     "rf": 6,
      "aguantadas": 4,
-     "rf": 4,
      "pasesAtras": 3
     },
     "pj_lujos": 11
@@ -4183,7 +4111,8 @@
      "esquineos": 3,
      "rf": 1,
      "centrosPared": 1,
-     "tirosCortados": 1
+     "tirosCortados": 1,
+     "tuyaMia": 1
     },
     "pj_lujos": 4
    }
@@ -4221,6 +4150,7 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
+     "rf": 3,
      "intercepciones": 22,
      "intercepcionesPeligrosas": 2,
      "despejes": 10,
@@ -4234,7 +4164,6 @@
      "dejadas": 2,
      "aguantadas": 2,
      "falseos": 1,
-     "rf": 2,
      "desmarques": 1,
      "duelosGanados": 1
     },
@@ -4310,13 +4239,13 @@
      "pasesFiltrados": 8,
      "intercepciones": 44,
      "intercepcionesPeligrosas": 6,
-     "esquineos": 3,
+     "esquineos": 1,
      "despejes": 1,
      "duelosGanados": 2,
+     "rf": 3,
      "desmarques": 3,
      "dejadas": 2,
      "salidasPresion": 1,
-     "rf": 2,
      "centrosPared": 1,
      "tirosCortados": 1
     },
@@ -4388,7 +4317,7 @@
      "esquineos": 2,
      "pasesFiltrados": 3,
      "toqueToque": 1,
-     "falseos": 2,
+     "falseos": 1,
      "rf": 1,
      "desmarques": 1,
      "cuerpeosGanados": 1,
@@ -4423,23 +4352,11 @@
      "intercepcionesPeligrosas": 1,
      "despejes": 2,
      "toqueToque": 1,
-     "esquineos": 1
+     "esquineos": 1,
+     "tuyaMia": 1
     },
     "pj_lujos": 1
    }
-  },
-  {
-   "nombre": "tucu",
-   "avatar": "https://cdn.discordapp.com/avatars/1540143694697598976/b09d6348ae53f11e2643d734bd981287.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
   },
   {
    "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
@@ -4466,7 +4383,7 @@
     ],
     "ultimo": 1796841000,
     "lujos": {
-     "rf": 5,
+     "rf": 6,
      "intercepciones": 17,
      "duelosGanados": 3,
      "dejadas": 3,
@@ -4501,42 +4418,23 @@
     ],
     "ultimo": 1796862600,
     "lujos": {
-     "rf": 5,
+     "rf": 6,
      "intercepciones": 14,
      "intercepcionesPeligrosas": 2,
      "despejes": 11,
      "dejadas": 2,
      "toqueToque": 1,
      "aguantadas": 1,
-     "esquineos": 3,
+     "tuyaMia": 3,
      "pasesFiltrados": 2,
      "desmarques": 2,
      "tirosCortados": 3,
      "duelosGanados": 1,
+     "esquineos": 2,
      "pasesAtras": 1
     },
     "pj_lujos": 3
    }
-  },
-  {
-   "nombre": "agus",
-   "avatar": "https://cdn.discordapp.com/avatars/796600543711199273/8a0d7119034901f49ed6456e129d5315.png?size=128",
-   "posiciones": [
-    "MCO"
-   ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "sl394",
-   "avatar": "https://cdn.discordapp.com/avatars/1071294426527318126/9c404b74b254a5582971dc4a60a9b42d.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
   }
  ],
  "ligas": [
@@ -4723,6 +4621,32 @@
  "lujos_semana": {
   "2026-50": [
    {
+    "r": "1580395481727762506",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "𝘚𝘚𝘍",
+    "texto": "arambarri: intercepción (cortó a NO1R) · 𝘚𝘚𝘍: RF con arambarri → pared con flam🧉 → pase con la pared a flam🧉 (x2) → aguantó la pelota con un rival encima y se la dio a arambarri · arambarri: pase con la pared a 𝘚𝘚𝘍 · 𝘚𝘚𝘍: RF",
+    "desde": 11790,
+    "hasta": 12497,
+    "frame": 12407,
+    "valor": 1.6,
+    "rival": "Stade Brestois 29",
+    "ts": 1796862600
+   },
+   {
+    "r": "1580319684274946219",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "presidentesmuertos",
+    "texto": "presidentesmuertos: RF → se la dejó a magolindo · magolindo: RF",
+    "desde": 44116,
+    "hasta": 44408,
+    "frame": 44318,
+    "valor": 1.35,
+    "rival": "Independiente",
+    "ts": 1796841000
+   },
+   {
     "r": "1580089894988947466",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -4734,37 +4658,6 @@
     "valor": 1.25,
     "rival": "EDLP",
     "ts": 1796778000
-   },
-   {
-    "r": "1580788154003095552",
-    "tipo": "toqueToque",
-    "nombre": "Toque-toque",
-    "jugador": "Riquelme (Malo)",
-    "texto": "toque-toque (arambarri y h. acuña y Riquelme (Malo))",
-    "desde": 1818,
-    "hasta": 2185,
-    "frame": 2095,
-    "valor": 1.1,
-    "rival": "???",
-    "ts": 1796946600,
-    "con": [
-     "arambarri",
-     "h. acuña",
-     "Riquelme (Malo)"
-    ]
-   },
-   {
-    "r": "1580395481727762506",
-    "tipo": "combo",
-    "nombre": "Jugada con varios lujos",
-    "jugador": "𝘚𝘚𝘍",
-    "texto": "𝘚𝘚𝘍: pase con la pared a flam🧉 (x2) → aguantó la pelota con un rival encima y se la dio a arambarri → RF",
-    "desde": 11860,
-    "hasta": 12497,
-    "frame": 12407,
-    "valor": 1.1,
-    "rival": "Stade Brestois 29",
-    "ts": 1796862600
    }
   ],
   "2026-49": [
