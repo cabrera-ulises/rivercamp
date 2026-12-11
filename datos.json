@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796949141,
+ "actualizado": 1796949261,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -322,12 +322,12 @@
   },
   "amistoso": {
    "record": {
-    "pj": 8,
+    "pj": 9,
     "pg": 3,
     "pe": 0,
-    "pp": 5,
-    "gf": 20,
-    "gc": 23
+    "pp": 6,
+    "gf": 22,
+    "gc": 26
    },
    "goleadores": [
     {
@@ -347,11 +347,15 @@
      "goles": 3
     },
     {
+     "nombre": "presidentesmuertos",
+     "goles": 2
+    },
+    {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "goles": 2
     },
     {
-     "nombre": "presidentesmuertos",
+     "nombre": "arambarri",
      "goles": 1
     }
    ],
@@ -365,6 +369,10 @@
      "asist": 3
     },
     {
+     "nombre": "presidentesmuertos",
+     "asist": 2
+    },
+    {
      "nombre": "kendry...",
      "asist": 2
     },
@@ -373,7 +381,7 @@
      "asist": 2
     },
     {
-     "nombre": "presidentesmuertos",
+     "nombre": "Riquelme (Malo)",
      "asist": 1
     },
     {
@@ -395,14 +403,14 @@
    ],
    "promedios": [
     {
-     "nombre": "gabi",
-     "nota": 6.8,
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "nota": 6.9,
      "pj": 4
     },
     {
-     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "nombre": "gabi",
      "nota": 6.8,
-     "pj": 3
+     "pj": 4
     },
     {
      "nombre": "magolindo",
@@ -411,8 +419,8 @@
     },
     {
      "nombre": "Riquelme (Malo)",
-     "nota": 6.7,
-     "pj": 3
+     "nota": 6.6,
+     "pj": 4
     },
     {
      "nombre": "kendry...",
@@ -420,14 +428,14 @@
      "pj": 8
     },
     {
-     "nombre": "arambarri",
-     "nota": 6.1,
-     "pj": 7
+     "nombre": "presidentesmuertos",
+     "nota": 6.2,
+     "pj": 6
     },
     {
-     "nombre": "presidentesmuertos",
-     "nota": 6.0,
-     "pj": 5
+     "nombre": "arambarri",
+     "nota": 6.1,
+     "pj": 8
     },
     {
      "nombre": "ns",
@@ -437,15 +445,15 @@
    ],
    "mvps": [
     {
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "veces": 2
+    },
+    {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 2
     },
     {
      "nombre": "flam🧉",
-     "veces": 1
-    },
-    {
-     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
      "veces": 1
     },
     {
@@ -467,9 +475,9 @@
    ],
    "historia": {
     "desde": 1796508813,
-    "pj": 8,
+    "pj": 9,
     "ofis": 0,
-    "amistosos": 8,
+    "amistosos": 9,
     "mayor_goleada": {
      "ts": 1796945400,
      "rival": "???",
@@ -499,7 +507,7 @@
      "cantidad": 2
     },
     "mas_partidos": {
-     "nombre": "kendry...",
+     "nombre": "arambarri",
      "cantidad": 8
     },
     "por_liga": []
@@ -507,12 +515,12 @@
   },
   "todos": {
    "record": {
-    "pj": 13,
+    "pj": 14,
     "pg": 5,
     "pe": 1,
-    "pp": 7,
-    "gf": 36,
-    "gc": 35
+    "pp": 8,
+    "gf": 38,
+    "gc": 38
    },
    "goleadores": [
     {
@@ -524,6 +532,10 @@
      "goles": 5
     },
     {
+     "nombre": "presidentesmuertos",
+     "goles": 4
+    },
+    {
      "nombre": "magolindo",
      "goles": 4
     },
@@ -532,8 +544,8 @@
      "goles": 3
     },
     {
-     "nombre": "presidentesmuertos",
-     "goles": 3
+     "nombre": "arambarri",
+     "goles": 2
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -550,10 +562,6 @@
     {
      "nombre": "Riquelme (Malo)",
      "goles": 1
-    },
-    {
-     "nombre": "arambarri",
-     "goles": 1
     }
    ],
    "asistidores": [
@@ -566,12 +574,12 @@
      "asist": 5
     },
     {
-     "nombre": "kendry...",
+     "nombre": "presidentesmuertos",
      "asist": 3
     },
     {
-     "nombre": "presidentesmuertos",
-     "asist": 2
+     "nombre": "kendry...",
+     "asist": 3
     },
     {
      "nombre": "magolindo",
@@ -580,6 +588,10 @@
     {
      "nombre": "Santiago Montiel(Eze_)",
      "asist": 2
+    },
+    {
+     "nombre": "Riquelme (Malo)",
+     "asist": 1
     },
     {
      "nombre": "hola soy tomi g",
@@ -592,13 +604,14 @@
     {
      "nombre": "ns",
      "asist": 1
-    },
-    {
-     "nombre": "gabi",
-     "asist": 1
     }
    ],
    "promedios": [
+    {
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "nota": 6.8,
+     "pj": 6
+    },
     {
      "nombre": "magolindo",
      "nota": 6.8,
@@ -610,14 +623,9 @@
      "pj": 6
     },
     {
-     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
-     "nota": 6.7,
-     "pj": 5
-    },
-    {
      "nombre": "Riquelme (Malo)",
-     "nota": 6.7,
-     "pj": 4
+     "nota": 6.6,
+     "pj": 5
     },
     {
      "nombre": "flam🧉",
@@ -631,13 +639,13 @@
     },
     {
      "nombre": "arambarri",
-     "nota": 6.3,
-     "pj": 12
+     "nota": 6.4,
+     "pj": 13
     },
     {
      "nombre": "presidentesmuertos",
-     "nota": 6.3,
-     "pj": 7
+     "nota": 6.4,
+     "pj": 8
     },
     {
      "nombre": "kendry...",
@@ -656,15 +664,15 @@
      "veces": 3
     },
     {
+     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+     "veces": 2
+    },
+    {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 2
     },
     {
      "nombre": "flam🧉",
-     "veces": 1
-    },
-    {
-     "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
      "veces": 1
     },
     {
@@ -694,9 +702,9 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 13,
+    "pj": 14,
     "ofis": 5,
-    "amistosos": 8,
+    "amistosos": 9,
     "mayor_goleada": {
      "ts": 1796603400,
      "rival": "Porongoles FC B",
@@ -727,7 +735,7 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 12
+     "cantidad": 13
     },
     "por_liga": [
      {
@@ -874,6 +882,149 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580744377880551535",
+   "goles_detalle": [
+    {
+     "t": 23.9,
+     "river": false,
+     "autor": "cono",
+     "asist": "Ллерай",
+     "contra": false
+    },
+    {
+     "t": 201.1,
+     "river": true,
+     "autor": "arambarri",
+     "asist": "presidentesmuertos",
+     "contra": false
+    },
+    {
+     "t": 337.8,
+     "river": true,
+     "autor": "presidentesmuertos",
+     "asist": "Riquelme (Malo)",
+     "contra": false
+    },
+    {
+     "t": 378,
+     "river": false,
+     "autor": "cristobal (cris)",
+     "asist": "Ллерай",
+     "contra": false
+    },
+    {
+     "t": 755.6,
+     "river": false,
+     "autor": "Ллерай",
+     "asist": "lakka",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580744377880551535.hbr2",
+   "clips": [
+    {
+     "i": 1,
+     "autor": "arambarri",
+     "asist": "presidentesmuertos",
+     "min": 201.1,
+     "d": 11943,
+     "h": 12453,
+     "g": 12303,
+     "kmh": 92,
+     "contra": false,
+     "xg": 0.05,
+     "dist": 15,
+     "estilo": {
+      "pases": 0,
+      "paredes": 0,
+      "superados": 0,
+      "primera": false,
+      "control": 55,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 0,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "centroPared": false,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": false,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.78,
+      "arquero": 56,
+      "arqueroFuera": 228,
+      "contrapie": false,
+      "tiroEntre": 1,
+      "rivales": 0
+     }
+    },
+    {
+     "i": 2,
+     "autor": "presidentesmuertos",
+     "asist": "Riquelme (Malo)",
+     "min": 337.8,
+     "d": 20263,
+     "h": 21357,
+     "g": 21207,
+     "kmh": 88,
+     "contra": false,
+     "xg": 0.03,
+     "dist": 17,
+     "estilo": {
+      "pases": 5,
+      "paredes": 0,
+      "superados": 0,
+      "primera": false,
+      "control": 37,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 0,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "centroPared": false,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": true,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.8,
+      "arquero": 62,
+      "arqueroFuera": 151,
+      "contrapie": false,
+      "tiroEntre": 0,
+      "rivales": 0
+     }
+    }
+   ],
+   "semana": "2026-50",
+   "ts": 1796946600,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": "x5",
+   "rival": "???",
+   "gf": 2,
+   "gc": 3,
+   "goleadores": [
+    "arambarri",
+    "presidentesmuertos"
+   ],
+   "figura": "𝗕𝗼𝘂𝗻𝗼𝘂 (7.3)",
+   "posesion": 38,
+   "rec": "https://replay.thehax.pl/f3512c29-9e44-4852-9f81-0f07b2c4fa20",
+   "placa": "placas/1580744377880551535.png"
+  },
   {
    "id": "1580743792506441911",
    "goles_detalle": [
@@ -2966,11 +3117,11 @@
   }
  ],
  "racha": [
-  "G",
   "P",
   "E",
   "G",
-  "G"
+  "G",
+  "P"
  ],
  "plantel": [
   {
@@ -2988,38 +3139,38 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 12,
-    "goles": 1,
+    "pj": 13,
+    "goles": 2,
     "asist": 9,
     "mvp": 3,
     "racha": [
-     "G",
      "P",
      "E",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796945400,
+    "ultimo": 1796946600,
     "lujos": {
+     "salidasPresion": 28,
+     "rf": 17,
+     "pasesFiltrados": 92,
+     "pasesAtras": 11,
+     "desmarques": 17,
+     "intercepciones": 224,
+     "intercepcionesPeligrosas": 100,
+     "despejes": 65,
+     "toqueToque": 4,
+     "aguantadas": 13,
      "falseos": 24,
-     "salidasPresion": 26,
-     "rf": 16,
-     "pasesFiltrados": 83,
-     "desmarques": 16,
-     "intercepciones": 208,
-     "intercepcionesPeligrosas": 93,
-     "despejes": 63,
      "duelosGanados": 24,
      "dejadas": 4,
-     "aguantadas": 12,
-     "pasesAtras": 8,
      "cuerpeosGanados": 10,
      "olesPared": 4,
      "tirosCortados": 6,
-     "toqueToque": 3,
      "centrosPared": 17
     },
-    "pj_lujos": 12
+    "pj_lujos": 13
    }
   },
   {
@@ -3099,29 +3250,29 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 5,
+    "pj": 6,
     "goles": 0,
     "asist": 0,
-    "mvp": 1,
+    "mvp": 2,
     "racha": [
-     "P",
      "P",
      "E",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796945400,
+    "ultimo": 1796946600,
     "lujos": {
+     "intercepciones": 36,
+     "intercepcionesPeligrosas": 32,
+     "tirosCortados": 19,
+     "despejes": 21,
      "pasesFiltrados": 5,
-     "intercepciones": 31,
-     "intercepcionesPeligrosas": 29,
-     "tirosCortados": 16,
-     "despejes": 17,
      "rf": 5,
      "duelosGanados": 1,
      "dejadas": 1
     },
-    "pj_lujos": 5
+    "pj_lujos": 6
    }
   },
   {
@@ -3296,20 +3447,27 @@
    "debutante": false,
    "reserva": true,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 0,
     "asist": 0,
     "mvp": 0,
     "racha": [
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796841000,
+    "ultimo": 1796946600,
     "lujos": {
-     "salidasPresion": 1,
-     "intercepciones": 2,
-     "duelosGanados": 1
+     "salidasPresion": 3,
+     "pasesFiltrados": 6,
+     "pasesAtras": 1,
+     "intercepciones": 21,
+     "intercepcionesPeligrosas": 11,
+     "tirosCortados": 2,
+     "despejes": 13,
+     "duelosGanados": 2,
+     "toqueToque": 1
     },
-    "pj_lujos": 1
+    "pj_lujos": 2
    }
   },
   {
@@ -3546,37 +3704,37 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 8,
-    "goles": 4,
-    "asist": 2,
+    "pj": 9,
+    "goles": 5,
+    "asist": 3,
     "mvp": 1,
     "racha": [
-     "G",
      "P",
      "E",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796945400,
+    "ultimo": 1796946600,
     "lujos": {
+     "salidasPresion": 11,
+     "pasesFiltrados": 30,
+     "desmarques": 18,
+     "cuerpeosGanados": 3,
+     "intercepciones": 66,
+     "intercepcionesPeligrosas": 15,
+     "despejes": 6,
+     "duelosGanados": 9,
      "falseos": 1,
-     "salidasPresion": 9,
-     "pasesFiltrados": 25,
      "centrosPared": 6,
-     "desmarques": 16,
-     "intercepciones": 56,
-     "duelosGanados": 7,
-     "intercepcionesPeligrosas": 12,
-     "despejes": 4,
      "tirosCortados": 3,
      "rf": 5,
      "dejadas": 2,
      "pasesAtras": 2,
-     "cuerpeosGanados": 2,
      "aguantadas": 2,
      "olesPared": 1
     },
-    "pj_lujos": 8
+    "pj_lujos": 9
    }
   },
   {
@@ -3593,34 +3751,37 @@
    "debutante": false,
    "reserva": true,
    "stats": {
-    "pj": 4,
+    "pj": 5,
     "goles": 1,
-    "asist": 0,
+    "asist": 1,
     "mvp": 1,
     "racha": [
      "P",
      "P",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796945400,
+    "ultimo": 1796946600,
     "lujos": {
-     "pasesFiltrados": 6,
-     "centrosPared": 2,
-     "pasesAtras": 3,
-     "desmarques": 5,
-     "intercepciones": 32,
-     "intercepcionesPeligrosas": 6,
-     "despejes": 6,
-     "falseos": 2,
-     "duelosGanados": 3,
+     "falseos": 3,
+     "salidasPresion": 1,
+     "pasesFiltrados": 14,
+     "centrosPared": 3,
+     "pasesAtras": 7,
+     "desmarques": 8,
+     "intercepciones": 41,
+     "intercepcionesPeligrosas": 8,
+     "despejes": 10,
+     "duelosGanados": 4,
+     "toqueToque": 1,
      "dejadas": 1,
      "rf": 1,
      "cuerpeosGanados": 1,
      "aguantadas": 1,
      "tirosCortados": 3
     },
-    "pj_lujos": 4
+    "pj_lujos": 5
    }
   },
   {
@@ -3980,9 +4141,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 13,
+  "pj": 14,
   "ofis": 5,
-  "amistosos": 8,
+  "amistosos": 9,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -4013,7 +4174,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 12
+   "cantidad": 13
   },
   "por_liga": [
    {
@@ -4105,15 +4266,33 @@
      "por": "le pegó a contrapié, casi sin chance (5% de xG), al ángulo, con el arquero lejos, fuerte (73 km/h)"
     },
     {
-     "r": "1580395481727762506",
-     "i": 1,
-     "por": "dejó atrás a 2 rivales, jugada de 3 pases, casi sin chance (8% de xG), un misil (93 km/h)"
+     "r": "1580744377880551535",
+     "i": 2,
+     "por": "arrancó con una recuperación, jugada de 5 pases, casi sin chance (3% de xG), fuerte (88 km/h)"
     }
    ]
   }
  },
  "lujos_semana": {
   "2026-50": [
+   {
+    "r": "1580744377880551535",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "Riquelme (Malo)",
+    "texto": "toque-toque (arambarri y h. acuña y Riquelme (Malo))",
+    "desde": 1818,
+    "hasta": 2185,
+    "frame": 2095,
+    "valor": 1.1,
+    "rival": "???",
+    "ts": 1796946600,
+    "con": [
+     "arambarri",
+     "h. acuña",
+     "Riquelme (Malo)"
+    ]
+   },
    {
     "r": "1580395481727762506",
     "tipo": "toqueToque",
@@ -4144,23 +4323,6 @@
     "valor": 1.0,
     "rival": "???",
     "ts": 1796943600
-   },
-   {
-    "r": "1580395481727762506",
-    "tipo": "toqueToque",
-    "nombre": "Toque-toque",
-    "jugador": "𝘚𝘚𝘍",
-    "texto": "toque-toque (𝘚𝘚𝘍 y ns)",
-    "desde": 60162,
-    "hasta": 60472,
-    "frame": 60382,
-    "valor": 1.0,
-    "rival": "Stade Brestois 29",
-    "ts": 1796862600,
-    "con": [
-     "𝘚𝘚𝘍",
-     "ns"
-    ]
    }
   ],
   "2026-49": [
