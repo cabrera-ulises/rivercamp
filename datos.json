@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796959637,
+ "actualizado": 1796959697,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -898,7 +898,7 @@
  ],
  "resultados": [
   {
-   "id": "1580782920581521541",
+   "id": "1580788192657809498",
    "goles_detalle": [
     {
      "t": 376.2,
@@ -922,7 +922,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580782920581521541.hbr2",
+   "rec_pagina": "recs/1580788192657809498.hbr2",
    "clips": [
     {
      "i": 0,
@@ -981,10 +981,10 @@
    "figura": "𝗕𝗼𝘂𝗻𝗼𝘂 (8.1)",
    "posesion": 40,
    "rec": "https://replay.thehax.pl/8436a42e-2bd6-4fe0-815d-3dff986fef2d",
-   "placa": "placas/1580782920581521541.png"
+   "placa": "placas/1580788192657809498.png"
   },
   {
-   "id": "1580787997388054560",
+   "id": "1580788154003095552",
    "goles_detalle": [
     {
      "t": 23.9,
@@ -1022,7 +1022,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580787997388054560.hbr2",
+   "rec_pagina": "recs/1580788154003095552.hbr2",
    "clips": [
     {
      "i": 1,
@@ -1124,10 +1124,10 @@
    "figura": "𝗕𝗼𝘂𝗻𝗼𝘂 (7.3)",
    "posesion": 38,
    "rec": "https://replay.thehax.pl/f3512c29-9e44-4852-9f81-0f07b2c4fa20",
-   "placa": "placas/1580787997388054560.png"
+   "placa": "placas/1580788154003095552.png"
   },
   {
-   "id": "1580743792506441911",
+   "id": "1580788129453838458",
    "goles_detalle": [
     {
      "t": 53.5,
@@ -1169,7 +1169,7 @@
      "contra": true
     }
    ],
-   "rec_pagina": "recs/1580743792506441911.hbr2",
+   "rec_pagina": "recs/1580788129453838458.hbr2",
    "clips": [
     {
      "i": 2,
@@ -1321,10 +1321,10 @@
    "figura": "flam🧉 (8.1)",
    "posesion": 46,
    "rec": "https://replay.thehax.pl/6d52ea91-b1f8-4bf8-9733-93b1595fca10",
-   "placa": "placas/1580743792506441911.png"
+   "placa": "placas/1580788129453838458.png"
   },
   {
-   "id": "1580786786144231444",
+   "id": "1580788110151913572",
    "goles_detalle": [
     {
      "t": 228.4,
@@ -1347,7 +1347,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580786786144231444.hbr2",
+   "rec_pagina": "recs/1580788110151913572.hbr2",
    "clips": [
     {
      "i": 0,
@@ -1415,7 +1415,7 @@
    "figura": "𝗕𝗼𝘂𝗻𝗼𝘂 (7.6)",
    "posesion": 50,
    "rec": "https://replay.thehax.pl/ae362016-a75b-45bc-b397-d615258b89dc",
-   "placa": "placas/1580786786144231444.png"
+   "placa": "placas/1580788110151913572.png"
   },
   {
    "id": "1580395481727762506",
@@ -4340,7 +4340,7 @@
      "por": "le pegó a contrapié, casi sin chance (5% de xG), al ángulo, con el arquero lejos, fuerte (73 km/h)"
     },
     {
-     "r": "1580787997388054560",
+     "r": "1580788154003095552",
      "i": 2,
      "por": "arrancó con una recuperación, jugada de 5 pases, casi sin chance (3% de xG), fuerte (88 km/h)"
     }
@@ -4350,7 +4350,7 @@
  "lujos_semana": {
   "2026-50": [
    {
-    "r": "1580787997388054560",
+    "r": "1580788154003095552",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "Riquelme (Malo)",
@@ -4386,7 +4386,7 @@
     ]
    },
    {
-    "r": "1580786786144231444",
+    "r": "1580788110151913572",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "gabi",
