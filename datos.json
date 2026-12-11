@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796956462,
+ "actualizado": 1796956761,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3347,6 +3347,20 @@
    "stats": null
   },
   {
+   "nombre": "Eze_ʀᴠ",
+   "avatar": "https://cdn.discordapp.com/avatars/1525965908671987792/6a336f80df68ae5bd60795a037e94a9f.png?size=128",
+   "posiciones": [
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": true,
+   "stats": null
+  },
+  {
    "nombre": "F.Ortega💤💤💤",
    "avatar": "https://cdn.discordapp.com/avatars/1489098353500491846/658e792bc30ace77f0001d8e6af5b77d.png?size=128",
    "posiciones": [
@@ -3430,6 +3444,19 @@
     },
     "pj_lujos": 6
    }
+  },
+  {
+   "nombre": "gattusini",
+   "avatar": "https://cdn.discordapp.com/avatars/1256795896876896319/f8d078922cf629876e88c5c0837e1bbd.png?size=128",
+   "posiciones": [
+    "DFC",
+    "MC",
+    "MCO"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": true,
+   "stats": null
   },
   {
    "nombre": "H. Acuña",
