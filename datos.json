@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1796959997,
+ "actualizado": 1796960057,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -358,12 +358,12 @@
   },
   "amistoso": {
    "record": {
-    "pj": 11,
-    "pg": 4,
+    "pj": 12,
+    "pg": 5,
     "pe": 1,
     "pp": 6,
-    "gf": 26,
-    "gc": 28
+    "gf": 30,
+    "gc": 30
    },
    "goleadores": [
     {
@@ -373,6 +373,10 @@
     {
      "nombre": "magolindo",
      "goles": 4
+    },
+    {
+     "nombre": "Mateee_",
+     "goles": 3
     },
     {
      "nombre": "flam🧉",
@@ -395,10 +399,6 @@
      "goles": 1
     },
     {
-     "nombre": "Mateee_",
-     "goles": 1
-    },
-    {
      "nombre": "Riquelme (malo)",
      "goles": 1
     },
@@ -410,7 +410,7 @@
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 5
+     "asist": 6
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -433,6 +433,10 @@
      "asist": 2
     },
     {
+     "nombre": "romualdo",
+     "asist": 1
+    },
+    {
      "nombre": "magofeo",
      "asist": 1
     },
@@ -443,16 +447,17 @@
     {
      "nombre": "gabi",
      "asist": 1
-    },
-    {
-     "nombre": "Olveiraa 1993",
-     "asist": 1
     }
    ],
    "promedios": [
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
      "nota": 6.9,
+     "pj": 4
+    },
+    {
+     "nombre": "Mateee_",
+     "nota": 6.8,
      "pj": 4
     },
     {
@@ -471,24 +476,19 @@
      "pj": 5
     },
     {
-     "nombre": "Mateee_",
-     "nota": 6.6,
-     "pj": 3
-    },
-    {
      "nombre": "5 q",
      "nota": 6.4,
-     "pj": 3
+     "pj": 4
     },
     {
      "nombre": "arambarri",
      "nota": 6.2,
-     "pj": 10
+     "pj": 11
     },
     {
      "nombre": "kendry...",
      "nota": 6.2,
-     "pj": 8
+     "pj": 9
     },
     {
      "nombre": "presidentesmuertos",
@@ -496,8 +496,8 @@
      "pj": 6
     },
     {
-     "nombre": "ns",
-     "nota": 5.9,
+     "nombre": "magofeo",
+     "nota": 6.2,
      "pj": 3
     }
    ],
@@ -513,6 +513,10 @@
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 2
+    },
+    {
+     "nombre": "Mateee_",
+     "veces": 1
     },
     {
      "nombre": "5 q",
@@ -537,9 +541,9 @@
    ],
    "historia": {
     "desde": 1796508813,
-    "pj": 11,
+    "pj": 12,
     "ofis": 0,
-    "amistosos": 11,
+    "amistosos": 12,
     "mayor_goleada": {
      "ts": 1796945400,
      "rival": "???",
@@ -554,7 +558,7 @@
      "gf": 6,
      "gc": 7
     },
-    "invicto_mas_largo": 2,
+    "invicto_mas_largo": 3,
     "ganando_mas_largo": 2,
     "goleador": {
      "nombre": "gabi",
@@ -562,7 +566,7 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 5
+     "cantidad": 6
     },
     "mvp": {
      "nombre": "arambarri",
@@ -570,19 +574,19 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 10
+     "cantidad": 11
     },
     "por_liga": []
    }
   },
   "todos": {
    "record": {
-    "pj": 17,
-    "pg": 6,
+    "pj": 18,
+    "pg": 7,
     "pe": 2,
     "pp": 9,
-    "gf": 43,
-    "gc": 42
+    "gf": 47,
+    "gc": 44
    },
    "goleadores": [
     {
@@ -606,6 +610,10 @@
      "goles": 4
     },
     {
+     "nombre": "Mateee_",
+     "goles": 3
+    },
+    {
      "nombre": "Riquelme (malo)",
      "goles": 2
     },
@@ -620,16 +628,12 @@
     {
      "nombre": "5 q",
      "goles": 1
-    },
-    {
-     "nombre": "Mateee_",
-     "goles": 1
     }
    ],
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 11
+     "asist": 12
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -660,11 +664,11 @@
      "asist": 2
     },
     {
-     "nombre": "magofeo",
+     "nombre": "romualdo",
      "asist": 1
     },
     {
-     "nombre": "Riquelme (Malo)",
+     "nombre": "magofeo",
      "asist": 1
     }
    ],
@@ -673,6 +677,11 @@
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
      "nota": 7.0,
      "pj": 7
+    },
+    {
+     "nombre": "Mateee_",
+     "nota": 6.8,
+     "pj": 4
     },
     {
      "nombre": "magolindo",
@@ -690,24 +699,14 @@
      "pj": 6
     },
     {
-     "nombre": "Mateee_",
-     "nota": 6.6,
-     "pj": 3
+     "nombre": "romualdo",
+     "nota": 6.5,
+     "pj": 6
     },
     {
      "nombre": "flam🧉",
      "nota": 6.5,
      "pj": 6
-    },
-    {
-     "nombre": "romualdo",
-     "nota": 6.5,
-     "pj": 5
-    },
-    {
-     "nombre": "arambarri",
-     "nota": 6.4,
-     "pj": 16
     },
     {
      "nombre": "presidentesmuertos",
@@ -717,7 +716,12 @@
     {
      "nombre": "5 q",
      "nota": 6.4,
-     "pj": 3
+     "pj": 4
+    },
+    {
+     "nombre": "arambarri",
+     "nota": 6.3,
+     "pj": 17
     }
    ],
    "mvps": [
@@ -732,6 +736,10 @@
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 2
+    },
+    {
+     "nombre": "Mateee_",
+     "veces": 1
     },
     {
      "nombre": "5 q",
@@ -756,17 +764,13 @@
     {
      "nombre": "gabi",
      "veces": 1
-    },
-    {
-     "nombre": "romualdo",
-     "veces": 1
     }
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 17,
+    "pj": 18,
     "ofis": 6,
-    "amistosos": 11,
+    "amistosos": 12,
     "mayor_goleada": {
      "ts": 1796603400,
      "rival": "Porongoles FC B",
@@ -789,7 +793,7 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 11
+     "cantidad": 12
     },
     "mvp": {
      "nombre": "arambarri",
@@ -797,7 +801,7 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 16
+     "cantidad": 17
     },
     "por_liga": [
      {
@@ -923,6 +927,173 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1580789660530118736",
+   "goles_detalle": [
+    {
+     "t": 60.5,
+     "river": true,
+     "autor": "TheK1ng",
+     "contra": true
+    },
+    {
+     "t": 122.2,
+     "river": true,
+     "autor": "aguss",
+     "contra": true
+    },
+    {
+     "t": 248.6,
+     "river": false,
+     "autor": "arambarri",
+     "contra": true
+    },
+    {
+     "t": 526.8,
+     "river": false,
+     "autor": "gabi",
+     "asist": "aguss",
+     "contra": false
+    },
+    {
+     "t": 595.5,
+     "river": true,
+     "autor": "Mateee_",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 766.7,
+     "river": true,
+     "autor": "Mateee_",
+     "asist": "romualdo",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1580789660530118736.hbr2",
+   "clips": [
+    {
+     "i": 0,
+     "autor": "TheK1ng",
+     "min": 60.5,
+     "d": 3454,
+     "h": 3964,
+     "g": 3814,
+     "contra": true
+    },
+    {
+     "i": 1,
+     "autor": "aguss",
+     "min": 122.2,
+     "d": 7496,
+     "h": 8006,
+     "g": 7856,
+     "contra": true
+    },
+    {
+     "i": 4,
+     "autor": "Mateee_",
+     "asist": "arambarri",
+     "min": 595.5,
+     "d": 37571,
+     "h": 38085,
+     "g": 37935,
+     "kmh": 72,
+     "contra": false,
+     "xg": 0.045,
+     "dist": 12,
+     "estilo": {
+      "pases": 1,
+      "paredes": 0,
+      "superados": 1,
+      "primera": true,
+      "control": 0,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 1,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "centroPared": false,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": false,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.03,
+      "arquero": 110,
+      "arqueroFuera": 175,
+      "contrapie": false,
+      "tiroEntre": 0,
+      "rivales": 0
+     }
+    },
+    {
+     "i": 5,
+     "autor": "Mateee_",
+     "asist": "romualdo",
+     "min": 766.7,
+     "d": 48403,
+     "h": 48913,
+     "g": 48763,
+     "kmh": 86,
+     "contra": false,
+     "xg": 0.021,
+     "dist": 22,
+     "estilo": {
+      "pases": 0,
+      "paredes": 0,
+      "superados": 0,
+      "primera": false,
+      "control": 146,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 1,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "centroPared": false,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": true,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.1,
+      "arquero": 110,
+      "arqueroFuera": 435,
+      "contrapie": false,
+      "tiroEntre": 0,
+      "rivales": 0
+     }
+    }
+   ],
+   "semana": "2026-50",
+   "ts": 1797043800,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": "x5",
+   "rival": "LPGA",
+   "gf": 4,
+   "gc": 2,
+   "goleadores": [
+    "TheK1ng (en contra)",
+    "aguss (en contra)",
+    "Mateee_",
+    "Mateee_"
+   ],
+   "figura": "Mateee_ (7.4)",
+   "posesion": 53,
+   "rec": "https://replay.thehax.pl/79d599c9-5b46-40ab-9148-acf261b5477d",
+   "placa": "placas/1580789660530118736.png"
+  },
   {
    "id": "1580789462043070536",
    "goles_detalle": [
@@ -3502,10 +3673,10 @@
   }
  ],
  "racha": [
-  "G",
   "P",
   "P",
   "E",
+  "G",
   "G"
  ],
  "plantel": [
@@ -3524,38 +3695,38 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 16,
+    "pj": 17,
     "goles": 2,
-    "asist": 11,
+    "asist": 12,
     "mvp": 4,
     "racha": [
-     "G",
      "P",
      "P",
      "E",
+     "G",
      "G"
     ],
-    "ultimo": 1797043500,
+    "ultimo": 1797043800,
     "lujos": {
-     "falseos": 30,
-     "salidasPresion": 32,
-     "rf": 25,
-     "pasesFiltrados": 110,
-     "pasesAtras": 13,
+     "falseos": 33,
+     "olesPared": 5,
+     "salidasPresion": 35,
+     "rf": 27,
+     "pasesFiltrados": 114,
+     "pasesAtras": 14,
+     "desmarques": 18,
+     "intercepciones": 286,
+     "intercepcionesPeligrosas": 130,
+     "despejes": 83,
+     "duelosGanados": 32,
+     "aguantadas": 14,
      "cuerpeosGanados": 12,
-     "intercepciones": 269,
-     "intercepcionesPeligrosas": 124,
      "tirosCortados": 8,
-     "despejes": 80,
-     "duelosGanados": 30,
-     "desmarques": 17,
      "toqueToque": 4,
-     "aguantadas": 13,
      "dejadas": 4,
-     "olesPared": 4,
      "centrosPared": 17
     },
-    "pj_lujos": 16
+    "pj_lujos": 17
    }
   },
   {
@@ -3949,36 +4120,36 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 10,
+    "pj": 11,
     "goles": 4,
     "asist": 3,
     "mvp": 1,
     "racha": [
-     "G",
      "P",
      "G",
      "G",
-     "P"
+     "P",
+     "G"
     ],
-    "ultimo": 1796952600,
+    "ultimo": 1797043800,
     "lujos": {
-     "salidasPresion": 13,
+     "falseos": 3,
+     "salidasPresion": 16,
+     "pasesFiltrados": 31,
+     "pasesAtras": 7,
+     "cuerpeosGanados": 8,
+     "intercepciones": 145,
+     "intercepcionesPeligrosas": 59,
+     "despejes": 34,
+     "duelosGanados": 26,
      "rf": 7,
-     "pasesFiltrados": 27,
      "desmarques": 15,
-     "cuerpeosGanados": 6,
-     "intercepciones": 129,
-     "intercepcionesPeligrosas": 53,
      "tirosCortados": 3,
-     "despejes": 32,
-     "duelosGanados": 23,
      "dejadas": 2,
      "aguantadas": 9,
-     "falseos": 2,
-     "centrosPared": 3,
-     "pasesAtras": 5
+     "centrosPared": 3
     },
-    "pj_lujos": 10
+    "pj_lujos": 11
    }
   },
   {
@@ -4019,31 +4190,32 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 3,
-    "goles": 1,
+    "pj": 4,
+    "goles": 3,
     "asist": 2,
-    "mvp": 0,
+    "mvp": 1,
     "racha": [
      "P",
      "E",
+     "G",
      "G"
     ],
-    "ultimo": 1797043500,
+    "ultimo": 1797043800,
     "lujos": {
-     "salidasPresion": 2,
-     "rf": 5,
-     "pasesFiltrados": 7,
-     "centrosPared": 4,
-     "pasesAtras": 3,
-     "desmarques": 2,
-     "cuerpeosGanados": 1,
-     "intercepciones": 34,
-     "duelosGanados": 2,
+     "salidasPresion": 5,
+     "rf": 10,
+     "pasesFiltrados": 10,
+     "centrosPared": 8,
+     "pasesAtras": 5,
+     "desmarques": 4,
+     "cuerpeosGanados": 3,
+     "intercepciones": 52,
+     "duelosGanados": 6,
+     "aguantadas": 3,
      "dejadas": 1,
-     "intercepcionesPeligrosas": 1,
-     "aguantadas": 2
+     "intercepcionesPeligrosas": 1
     },
-    "pj_lujos": 3
+    "pj_lujos": 4
    }
   },
   {
@@ -4507,9 +4679,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 17,
+  "pj": 18,
   "ofis": 6,
-  "amistosos": 11,
+  "amistosos": 12,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -4532,7 +4704,7 @@
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 11
+   "cantidad": 12
   },
   "mvp": {
    "nombre": "arambarri",
@@ -4540,7 +4712,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 16
+   "cantidad": 17
   },
   "por_liga": [
    {
