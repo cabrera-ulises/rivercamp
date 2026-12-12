@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797041430,
+ "actualizado": 1797042090,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -4078,6 +4078,7 @@
      "intercepciones": 64,
      "intercepcionesPeligrosas": 10,
      "esquineos": 4,
+     "olesPared": 1,
      "pasesFiltrados": 5,
      "desmarques": 3,
      "tirosCortados": 3,
