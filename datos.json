@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797105250,
+ "actualizado": 1797107950,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -851,7 +851,22 @@
    }
   }
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1797125400,
+   "tipo": "ofi",
+   "liga": "LFH",
+   "rival": "Chacarita Reserva",
+   "modo": "x5"
+  },
+  {
+   "ts": 1797129000,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Pajaritos Haxball Club",
+   "modo": "x5"
+  }
+ ],
  "noticias": [
   {
    "id": "1581112002502336543",
