@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797040411,
+ "actualizado": 1797041430,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3712,6 +3712,7 @@
      "salidasPresion": 4,
      "dejadas": 3,
      "cuerpeosGanados": 3,
+     "olesPared": 2,
      "centrosPared": 3
     },
     "pj_lujos": 17
@@ -4688,21 +4689,16 @@
    },
    {
     "r": "1579300924994756699",
-    "tipo": "toqueToque",
-    "nombre": "Toque-toque",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
     "jugador": "arambarri",
-    "texto": "toque-toque (flam🧉 y ns y arambarri)",
-    "desde": 41149,
-    "hasta": 41625,
-    "frame": 41535,
-    "valor": 1.1,
+    "texto": "arambarri: control con la pared → ole con la pared → aguantó la pelota con un rival encima y se la dio a flam🧉",
+    "desde": 4821,
+    "hasta": 5069,
+    "frame": 4979,
+    "valor": 1.25,
     "rival": "Porongoles FC B",
-    "ts": 1796603400,
-    "con": [
-     "flam🧉",
-     "ns",
-     "arambarri"
-    ]
+    "ts": 1796603400
    }
   ]
  }
