@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797053986,
+ "actualizado": 1797054347,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -4149,6 +4149,7 @@
      "rf": 5,
      "intercepciones": 25,
      "duelosGanados": 2,
+     "olesPared": 2,
      "desmarques": 1,
      "aguantadas": 3,
      "tuyaMia": 2,
@@ -4380,10 +4381,10 @@
      "despejes": 11,
      "esquineos": 4,
      "tuyaMia": 3,
+     "olesPared": 2,
      "rf": 3,
      "toqueToque": 3,
      "tirosCortados": 3,
-     "olesPared": 1,
      "pasesAtras": 1,
      "dejadas": 2,
      "aguantadas": 2,
