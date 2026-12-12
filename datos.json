@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797036510,
+ "actualizado": 1797036570,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -846,6 +846,22 @@
  ],
  "noticias": [
   {
+   "id": "1581110553534013493",
+   "texto": "lst y ahpl de reserva, lihax y lfh de jugs de river",
+   "ts": 1797036531,
+   "autor": "arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110553534013493"
+  },
+  {
+   "id": "1581110490762055813",
+   "texto": "quizas dejamos",
+   "ts": 1797036516,
+   "autor": "arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110490762055813"
+  },
+  {
    "id": "1581110425578373193",
    "texto": "@Reserva SE VA A BUSCAR UNA LIGA PARA USTEDES",
    "ts": 1797036501,
@@ -908,22 +924,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615176209207367"
-  },
-  {
-   "id": "1579614037250019378",
-   "texto": "# GOL ARAM",
-   "ts": 1796679734,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579614037250019378"
-  },
-  {
-   "id": "1579612400934453278",
-   "texto": "# GOL PRESI",
-   "ts": 1796679344,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579612400934453278"
   }
  ],
  "resultados": [
