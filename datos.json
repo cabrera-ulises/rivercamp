@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797036871,
+ "actualizado": 1797036930,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -846,6 +846,22 @@
  ],
  "noticias": [
   {
+   "id": "1581112002502336543",
+   "texto": "hijos deputa",
+   "ts": 1797036877,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581112002502336543"
+  },
+  {
+   "id": "1581111990397702215",
+   "texto": "así me pagan",
+   "ts": 1797036874,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581111990397702215"
+  },
+  {
    "id": "1581111948802662481",
    "texto": "saquenme de reserva putasperras",
    "ts": 1797036864,
@@ -908,22 +924,6 @@
    "autor": "River Bot",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1580333004675481642"
-  },
-  {
-   "id": "1579671960403845131",
-   "texto": "# __HAXMEBOL LIBERTADORES__\n### LISTA DE CONVOCADOS:\n- 🇦🇷 1. @FacuCARP :emoji_3: \n- 🇦🇷 2. @arambarri :emoji_3:\n- 🇦🇷 3. @Pereyra\n- 🇦🇷 4. @𝘚𝘚𝘍 \n- 🇦🇷 5. \n- 🇦🇷 6. @presidentesmuertos \n- 🇦🇷 7. @NS\n- 🇦🇷 8. @fasodeporro\n- 🇦🇷 9. \n- 🇦🇷 10. @gabi  \n- 🇦🇷 11. @hidrogeno\n- 🇦🇷 12. @tomi g \n- 🇦🇷 13. @gattusini \n- 🇦🇷 14. @olveira. \n- 🇦🇷 15. @@toobiirr´.\n- 🇦🇷 16. @kendry \n- 🇦🇷 17. @tucu \n- 🇦🇷 18. @riquelme (malo)\n\n**⚠️ LOS CONVOCADOS DEBERÁN UNIRSE AL SERVIDOR Y FIRMAR EN EL FORO ⚠️**",
-   "ts": 1796693544,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579671960403845131"
-  },
-  {
-   "id": "1579615986099822623",
-   "texto": "@Jugador de River Plate @Reserva",
-   "ts": 1796680198,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615986099822623"
   }
  ],
  "resultados": [
@@ -3782,6 +3782,44 @@
    "stats": null
   },
   {
+   "nombre": "presidentesmuertos",
+   "avatar": "https://cdn.discordapp.com/avatars/1085398427849981975/487c42324be98210d17527c0079fbc33.png?size=128",
+   "posiciones": [
+    "DC"
+   ],
+   "cargo": "Sub-Capitan",
+   "debutante": false,
+   "reserva": false,
+   "stats": {
+    "pj": 9,
+    "goles": 5,
+    "asist": 3,
+    "mvp": 1,
+    "racha": [
+     "P",
+     "E",
+     "G",
+     "G",
+     "P"
+    ],
+    "ultimo": 1796946600,
+    "lujos": {
+     "pasesFiltrados": 8,
+     "intercepciones": 44,
+     "intercepcionesPeligrosas": 6,
+     "despejes": 1,
+     "duelosGanados": 2,
+     "rf": 3,
+     "desmarques": 3,
+     "dejadas": 2,
+     "salidasPresion": 1,
+     "centrosPared": 1,
+     "tirosCortados": 1
+    },
+    "pj_lujos": 9
+   }
+  },
+  {
    "nombre": "Bounou",
    "avatar": "https://cdn.discordapp.com/avatars/1477532341214773370/ad38a14b1da8ca63de9f6613dd55a7d9.png?size=128",
    "posiciones": [
@@ -4211,44 +4249,6 @@
    "debutante": false,
    "reserva": true,
    "stats": null
-  },
-  {
-   "nombre": "presidentesmuertos",
-   "avatar": "https://cdn.discordapp.com/avatars/1085398427849981975/487c42324be98210d17527c0079fbc33.png?size=128",
-   "posiciones": [
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": {
-    "pj": 9,
-    "goles": 5,
-    "asist": 3,
-    "mvp": 1,
-    "racha": [
-     "P",
-     "E",
-     "G",
-     "G",
-     "P"
-    ],
-    "ultimo": 1796946600,
-    "lujos": {
-     "pasesFiltrados": 8,
-     "intercepciones": 44,
-     "intercepcionesPeligrosas": 6,
-     "despejes": 1,
-     "duelosGanados": 2,
-     "rf": 3,
-     "desmarques": 3,
-     "dejadas": 2,
-     "salidasPresion": 1,
-     "centrosPared": 1,
-     "tirosCortados": 1
-    },
-    "pj_lujos": 9
-   }
   },
   {
    "nombre": "pry",
