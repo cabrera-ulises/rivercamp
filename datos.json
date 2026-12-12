@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797054670,
+ "actualizado": 1797058029,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -4839,17 +4839,17 @@
     "ts": 1796946600
    },
    {
-    "r": "1580319684274946219",
+    "r": "1580089894988947466",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
-    "jugador": "presidentesmuertos",
-    "texto": "presidentesmuertos: RF → se la dejó a magolindo · magolindo: RF",
-    "desde": 44116,
-    "hasta": 44408,
-    "frame": 44318,
-    "valor": 1.35,
-    "rival": "Independiente",
-    "ts": 1796841000
+    "jugador": "ns",
+    "texto": "ns: control con la pared → ole con la pared → aguantó la pelota con un rival encima y se la dio a Riquelme (Malo)",
+    "desde": 15225,
+    "hasta": 15455,
+    "frame": 15365,
+    "valor": 1.25,
+    "rival": "EDLP",
+    "ts": 1796778000
    }
   ],
   "2026-49": [
