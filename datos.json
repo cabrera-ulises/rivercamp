@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797036570,
+ "actualizado": 1797036871,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -837,7 +837,7 @@
  },
  "proximos": [
   {
-   "ts": 1797037200,
+   "ts": 1797039000,
    "tipo": "ofi",
    "liga": "LST",
    "rival": "La Crema",
@@ -845,6 +845,14 @@
   }
  ],
  "noticias": [
+  {
+   "id": "1581111948802662481",
+   "texto": "saquenme de reserva putasperras",
+   "ts": 1797036864,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581111948802662481"
+  },
   {
    "id": "1581110553534013493",
    "texto": "lst y ahpl de reserva, lihax y lfh de jugs de river",
@@ -916,14 +924,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615986099822623"
-  },
-  {
-   "id": "1579615176209207367",
-   "texto": "## Aviso: El gol de kendry en la encuesta figura como «kendry... vs ??? · 66 km/h».",
-   "ts": 1796680005,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579615176209207367"
   }
  ],
  "resultados": [
