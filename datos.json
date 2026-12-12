@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797039030,
+ "actualizado": 1797039750,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3730,7 +3730,7 @@
    ],
    "cargo": "Sub-Capitan",
    "debutante": false,
-   "reserva": true,
+   "reserva": false,
    "stats": {
     "pj": 2,
     "goles": 0,
