@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797032250,
+ "actualizado": 1797036510,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -846,6 +846,22 @@
  ],
  "noticias": [
   {
+   "id": "1581110425578373193",
+   "texto": "@Reserva SE VA A BUSCAR UNA LIGA PARA USTEDES",
+   "ts": 1797036501,
+   "autor": "arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110425578373193"
+  },
+  {
+   "id": "1581110414085726320",
+   "texto": "@Jugador de River Plate TODO AQUEL QUE TENGA ESTE ROL VA A PODER JUGAR EN LAS LIGAS ACTUALES DEL CLUB APARTIR DE MAÑANA",
+   "ts": 1797036498,
+   "autor": "arambarri",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110414085726320"
+  },
+  {
    "id": "1580767783535247474",
    "texto": "Van a tener q firmar",
    "ts": 1796954808,
@@ -908,22 +924,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579612400934453278"
-  },
-  {
-   "id": "1579612129995259916",
-   "texto": "# GOL KENDRY",
-   "ts": 1796679279,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579612129995259916"
-  },
-  {
-   "id": "1579607531880321124",
-   "texto": "# 🗳️ Gol de la fecha\nVotá abajo el gol más lindo de River de la semana. Las fotos van en el mismo orden que la encuesta.\n\n`1.` ⚽ **arambarri** (asistencia de presidentesmuertos) vs Porongoles FC B · 94 km/h, de 29 m, 1% de chance\n`2.` ⚽ **kendry...** (asistencia de presidentesmuertos) vs Belgrano (amistoso) · 89 km/h, de 13 m, 44% de chance\n`3.` ⚽ **presidentesmuertos** (asistencia de ns) vs Porongoles FC B · 69 km/h, de 7 m, 18% de chance",
-   "ts": 1796678183,
-   "autor": "River Bot",
-   "imagen": true,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1579607531880321124"
   }
  ],
  "resultados": [
