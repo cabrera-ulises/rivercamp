@@ -412,6 +412,10 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 .semanas button[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
 .gol-tarjeta span.por{grid-column:2;display:block;margin-top:4px;font-size:14px;color:var(--tinta)}
 .gol-tarjeta .sello.candidato{background:#fff3c4;color:#3a2a00}
+.gol-tarjeta .sello.puesto{font-variant-numeric:tabular-nums}
+.ver-todos{margin:12px 0 4px;padding:9px 16px;border-radius:999px;border:1px solid var(--borde,#3a3a3a);background:var(--fondo2);color:var(--tinta);font:inherit;font-weight:700;cursor:pointer}
+.ver-todos:hover{border-color:var(--rojo)}
+.ver-todos:focus-visible{outline:2px solid var(--rojo);outline-offset:2px}
 .archivo-goles h3{font:700 20px Barlow,sans-serif;margin:18px 0 4px}
 .archivo-goles .aclara{margin:0 0 10px;color:var(--gris);font-size:15px}
 .lista-goles-semana{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
@@ -507,9 +511,12 @@ dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;over
     <div id="bloque-fecha"><h3>Gol de la fecha</h3><p class="aclara" id="aclara-fecha"></p>
       <ul class="lista-goles-semana" id="goles-fecha-semana"></ul></div>
     <div id="bloque-lujos" hidden><h3>Lujo de la fecha</h3><p class="aclara">Lo más elegante de River en la semana, aunque no haya terminado en gol. Lo elige River Bot con lo que mide en las recs.</p>
-      <ul class="lista-goles-semana" id="lujos-semana"></ul></div>
+      <ul class="lista-goles-semana" id="lujos-semana"></ul>
+      <button type="button" class="ver-todos" id="ver-lujos" aria-expanded="false" aria-controls="lujos-resto" hidden></button>
+      <ol class="lista-goles-semana" id="lujos-resto" hidden></ol></div>
     <h3 id="titulo-resto">Todos los goles de la semana</h3>
-    <ul class="lista-goles-semana" id="lista-goles-semana"></ul></div>
+    <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button>
+    <ol class="lista-goles-semana" id="lista-goles-semana"></ol></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
     <table class="tabla-ligas" id="tabla-ligas" hidden><caption class="vacio" style="text-align:left;caption-side:top;margin-bottom:4px">Oficiales por liga</caption>
@@ -1200,6 +1207,7 @@ function marcarGolesDeLaFecha(lista, porSemana, extra) {
     if (info.ganador) { const g = poner(info.ganador, "ganador"); if (g) g.nominado = true; }
     // la semana que todavía no se votó: los candidatos de ahora según el bot (si el staff no puso los suyos)
     if (!(extra?.[semana]?.candidatos || []).length) for (const x of info.candidatos || []) poner(x, "candidato");
+    (info.ranking || []).forEach((x, n) => { const c = porClave.get(clave(x)); if (c) { c.pos = n + 1; c.pts = x.p; if (x.por && !c.por) c.por = x.por; } });
     semanasGol[semana] = {abierta: !!info.abierta};
   }
   // lo puesto a mano: nominados de semanas que el bot no tenía, y candidatos «por ahora» del staff
@@ -1330,13 +1338,16 @@ function archivoDeGoles(lista) {
   const mostrar = (semana) => {
     document.querySelectorAll("#semanas button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === semana));
     const goles = lista.filter((c) => c.semana === semana).sort(orden);
-    const fecha = goles.filter((c) => c.nominado || c.candidato), resto = goles.filter((c) => !c.nominado && !c.candidato);
+    const fecha = goles.filter((c) => c.nominado || c.candidato);
+    // el resto: en el orden del bot (4°, 5°...); los que no tienen puntaje (recs viejas) van al final por hora
+    const resto = goles.filter((c) => !c.nominado && !c.candidato).sort((a, b) => (a.pos || 1e9) - (b.pos || 1e9) || orden(a, b));
+    const puesto = (c) => c.pos ? `<em class="sello puesto">${c.pos}° según el bot${c.pts != null ? ` · ${c.pts} pts` : ""}</em>` : "";
     const tarjeta = (c) => `<li><button type="button" class="gol-tarjeta${c.ganador ? " ganador" : ""}" data-k="${esc(c.k)}">
       <span class="play" aria-hidden="true">▶</span>
-      ${c.ganador ? `<em class="sello">🏆 Ganador</em>` : c.nominado ? `<em class="sello">Nominado</em>` : c.candidato ? `<em class="sello candidato">Candidato por ahora</em>` : ""}
+      ${c.ganador ? `<em class="sello">🏆 Ganador</em>` : c.nominado ? `<em class="sello">Nominado</em>` : c.candidato ? `<em class="sello candidato">Candidato por ahora</em>` : puesto(c)}
       <b>${esc(c.contra ? `En contra de ${c.autor}` : c.autor)}</b>
       <span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span>
-      ${c.por && (c.nominado || c.candidato) ? `<span class="por">Por qué: ${esc(c.por)}</span>` : ""}</button></li>`;
+      ${c.por && (c.nominado || c.candidato || c.pos) ? `<span class="por">Por qué: ${esc(c.por)}</span>` : ""}</button></li>`;
     const hayGanador = fecha.some((c) => c.ganador), soloCandidatos = fecha.length && fecha.every((c) => c.candidato && !c.nominado);
     const domingo = new Date(lunesDeSemana(semana)); domingo.setUTCDate(domingo.getUTCDate() + 6);
     const enJuego = (window.semanasGol?.[semana]?.abierta) || Date.now() < domingo.getTime() + 27 * 3600e3; // hasta el domingo 23:59 ART
@@ -1346,20 +1357,34 @@ function archivoDeGoles(lista) {
       : soloCandidatos ? "Los candidatos de esa semana. Todavía no se eligieron los nominados."
       : "Los nominados de esa semana. Todavía no se votó.";
     $("goles-fecha-semana").innerHTML = fecha.map(tarjeta).join("");
+    // con los de la fecha arriba, el resto queda escondido detrás de «Ver todos»
+    const desplegable = (boton, lista, cuantos, que, abierto) => {
+      boton.hidden = !cuantos;
+      const pintar = (si) => { lista.hidden = !si; boton.setAttribute("aria-expanded", si);
+        boton.textContent = si ? `Ocultar ${que}` : `Ver todos (${cuantos} más, en el orden del bot)`; };
+      pintar(abierto);
+      boton.onclick = () => pintar(lista.hidden);
+    };
     $("titulo-resto").textContent = fecha.length ? "El resto de los goles de la semana" : "Todos los goles de la semana";
     $("titulo-resto").hidden = !resto.length;
     $("lista-goles-semana").innerHTML = resto.map(tarjeta).join("");
+    desplegable($("ver-goles"), $("lista-goles-semana"), fecha.length ? resto.length : 0, "el resto", !fecha.length);
     const lujos = (window.lujosSemana || {})[semana] || [];
-    $("bloque-lujos").hidden = !lujos.length;
-    $("lujos-semana").innerHTML = lujos.map((m, n) => `<li><button type="button" class="gol-tarjeta${n === 0 ? " ganador" : ""}" data-lujo="${n}">
+    const lujosTop = lujos.filter((m) => !m.resto), lujosResto = lujos.filter((m) => m.resto);
+    $("bloque-lujos").hidden = !lujosTop.length;
+    const tarjetaLujo = (m, n) => `<li><button type="button" class="gol-tarjeta${n === 0 ? " ganador" : ""}" data-lujo="${n}">
       <span class="play" aria-hidden="true">▶</span>
-      <em class="sello">${n === 0 ? "✨ " : ""}${esc(m.nombre)}</em>
+      <em class="sello${m.resto ? " puesto" : ""}">${m.resto ? `${n + 1}° · ${Math.round((m.valor || 0) * 100) / 10} pts · ` : n === 0 ? "✨ " : ""}${esc(m.nombre)}</em>
       <b>${esc(m.jugador || "?")}</b>
       <span>vs ${esc(m.rival || "rival sin nombre")}${m.ts ? ` · ${esc(corta(m.ts))}` : ""}</span>
-      <span class="por">${esc(textoLujo(m))}</span></button></li>`).join("");
-    const clipsLujos = lujos.map((m, n) => ({k: `lujo:${n}`, rec: m.rec, d: m.desde, h: m.hasta, g: m.frame,
+      <span class="por">${esc(textoLujo(m))}</span></button></li>`;
+    $("lujos-semana").innerHTML = lujosTop.map(tarjetaLujo).join("");
+    $("lujos-resto").innerHTML = lujosResto.map((m, n) => tarjetaLujo(m, lujosTop.length + n)).join("");
+    $("lujos-resto").setAttribute("start", lujosTop.length + 1);
+    desplegable($("ver-lujos"), $("lujos-resto"), lujosResto.length, "el resto", false);
+    const clipsLujos = [...lujosTop, ...lujosResto].map((m, n) => ({k: `lujo:${n}`, rec: m.rec, d: m.desde, h: m.hasta, g: m.frame,
       titulo: `${n === 0 ? "✨ " : ""}${m.nombre} de ${m.jugador || "?"}`, sub: [m.rival ? `vs ${m.rival}` : "", m.ts ? corta(m.ts) : "", textoLujo(m)].filter(Boolean).join(" · ")}));
-    $("lujos-semana").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => abrirGol(clipsLujos, `lujo:${b.dataset.lujo}`)));
+    document.querySelectorAll("#lujos-semana button, #lujos-resto button").forEach((b) => b.addEventListener("click", () => abrirGol(clipsLujos, `lujo:${b.dataset.lujo}`)));
     document.querySelectorAll("#goles-fecha-semana .gol-tarjeta, #lista-goles-semana .gol-tarjeta").forEach((b) => b.addEventListener("click", () => abrirGol(goles, b.dataset.k)));
   };
   $("semanas").innerHTML = semanas.map((s) => `<button type="button" data-s="${esc(s)}" aria-pressed="false">${esc(nombreSemana(s))}</button>`).join("");
