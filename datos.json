@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797054347,
+ "actualizado": 1797054670,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -3896,8 +3896,8 @@
      "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
+     "olesPared": 4,
      "cuerpeosGanados": 3,
-     "olesPared": 3,
      "centrosPared": 3
     },
     "pj_lujos": 17
@@ -4260,6 +4260,7 @@
     ],
     "ultimo": 1797043800,
     "lujos": {
+     "olesPared": 1,
      "rf": 7,
      "cuerpeosGanados": 2,
      "intercepciones": 57,
@@ -4460,6 +4461,7 @@
      "intercepciones": 6,
      "intercepcionesPeligrosas": 2,
      "tirosCortados": 1,
+     "olesPared": 1,
      "rf": 1,
      "pasesFiltrados": 3,
      "desmarques": 1,
