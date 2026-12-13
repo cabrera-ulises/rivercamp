@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797135152,
+ "actualizado": 1797144411,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -400,17 +400,21 @@
   },
   "amistoso": {
    "record": {
-    "pj": 13,
+    "pj": 14,
     "pg": 6,
     "pe": 1,
-    "pp": 6,
-    "gf": 33,
-    "gc": 32
+    "pp": 7,
+    "gf": 35,
+    "gc": 35
    },
    "goleadores": [
     {
      "nombre": "gabi",
      "goles": 5
+    },
+    {
+     "nombre": "kendry...",
+     "goles": 4
     },
     {
      "nombre": "magolindo",
@@ -429,12 +433,12 @@
      "goles": 3
     },
     {
-     "nombre": "kendry...",
-     "goles": 3
-    },
-    {
      "nombre": "presidentesmuertos",
      "goles": 2
+    },
+    {
+     "nombre": "pry 3223",
+     "goles": 1
     },
     {
      "nombre": "Matee_",
@@ -443,20 +447,20 @@
     {
      "nombre": "5 q",
      "goles": 1
-    },
-    {
-     "nombre": "Riquelme (malo)",
-     "goles": 1
     }
    ],
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 6
+     "asist": 7
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "asist": 5
+    },
+    {
+     "nombre": "kendry...",
+     "asist": 3
     },
     {
      "nombre": "Mateee_",
@@ -464,10 +468,6 @@
     },
     {
      "nombre": "presidentesmuertos",
-     "asist": 2
-    },
-    {
-     "nombre": "kendry...",
      "asist": 2
     },
     {
@@ -518,19 +518,19 @@
      "pj": 4
     },
     {
-     "nombre": "5 q",
-     "nota": 6.3,
-     "pj": 4
-    },
-    {
      "nombre": "arambarri",
-     "nota": 6.2,
-     "pj": 12
+     "nota": 6.3,
+     "pj": 13
     },
     {
      "nombre": "kendry...",
-     "nota": 6.2,
-     "pj": 9
+     "nota": 6.3,
+     "pj": 10
+    },
+    {
+     "nombre": "5 q",
+     "nota": 6.3,
+     "pj": 4
     },
     {
      "nombre": "Riquelme (Malo)",
@@ -547,6 +547,10 @@
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 3
+    },
+    {
+     "nombre": "kendry...",
+     "veces": 2
     },
     {
      "nombre": "arambarri",
@@ -569,10 +573,6 @@
      "veces": 1
     },
     {
-     "nombre": "kendry...",
-     "veces": 1
-    },
-    {
      "nombre": "Riquelme (malo)",
      "veces": 1
     },
@@ -583,9 +583,9 @@
    ],
    "historia": {
     "desde": 1796508813,
-    "pj": 13,
+    "pj": 14,
     "ofis": 0,
-    "amistosos": 13,
+    "amistosos": 14,
     "mayor_goleada": {
      "ts": 1796945400,
      "rival": "???",
@@ -608,7 +608,7 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 6
+     "cantidad": 7
     },
     "mvp": {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -616,19 +616,19 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 12
+     "cantidad": 13
     },
     "por_liga": []
    }
   },
   "todos": {
    "record": {
-    "pj": 22,
+    "pj": 23,
     "pg": 12,
     "pe": 2,
-    "pp": 8,
-    "gf": 57,
-    "gc": 46
+    "pp": 9,
+    "gf": 59,
+    "gc": 49
    },
    "goleadores": [
     {
@@ -638,6 +638,10 @@
     {
      "nombre": "flam🧉",
      "goles": 6
+    },
+    {
+     "nombre": "kendry...",
+     "goles": 4
     },
     {
      "nombre": "presidentesmuertos",
@@ -660,10 +664,6 @@
      "goles": 3
     },
     {
-     "nombre": "kendry...",
-     "goles": 3
-    },
-    {
      "nombre": "Riquelme (malo)",
      "goles": 2
     },
@@ -675,18 +675,18 @@
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 14
+     "asist": 15
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "asist": 5
     },
     {
-     "nombre": "presidentesmuertos",
-     "asist": 3
+     "nombre": "kendry...",
+     "asist": 4
     },
     {
-     "nombre": "kendry...",
+     "nombre": "presidentesmuertos",
      "asist": 3
     },
     {
@@ -733,7 +733,7 @@
     {
      "nombre": "arambarri",
      "nota": 6.5,
-     "pj": 20
+     "pj": 21
     },
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
@@ -751,6 +751,11 @@
      "pj": 3
     },
     {
+     "nombre": "kendry...",
+     "nota": 6.4,
+     "pj": 12
+    },
+    {
      "nombre": "romualdo",
      "nota": 6.4,
      "pj": 7
@@ -759,11 +764,6 @@
      "nombre": "presidentesmuertos",
      "nota": 6.3,
      "pj": 9
-    },
-    {
-     "nombre": "flam🧉",
-     "nota": 6.3,
-     "pj": 7
     }
    ],
    "mvps": [
@@ -774,6 +774,10 @@
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 3
+    },
+    {
+     "nombre": "kendry...",
+     "veces": 2
     },
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
@@ -802,17 +806,13 @@
     {
      "nombre": "flam🧉",
      "veces": 1
-    },
-    {
-     "nombre": "kendry...",
-     "veces": 1
     }
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 22,
+    "pj": 23,
     "ofis": 9,
-    "amistosos": 13,
+    "amistosos": 14,
     "mayor_goleada": {
      "ts": 1796603400,
      "rival": "Porongoles FC B",
@@ -835,7 +835,7 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 14
+     "cantidad": 15
     },
     "mvp": {
      "nombre": "arambarri",
@@ -843,7 +843,7 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 20
+     "cantidad": 21
     },
     "por_liga": [
      {
@@ -961,6 +961,146 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1581562957119230023",
+   "goles_detalle": [
+    {
+     "t": 292.4,
+     "river": true,
+     "autor": "kendry...",
+     "asist": "arambarri",
+     "contra": false
+    },
+    {
+     "t": 306.1,
+     "river": false,
+     "autor": "ns",
+     "contra": true
+    },
+    {
+     "t": 365.4,
+     "river": true,
+     "autor": "pry 3223",
+     "asist": "kendry...",
+     "contra": false
+    },
+    {
+     "t": 751.9,
+     "river": false,
+     "autor": "@eduque",
+     "asist": "Kvz_.",
+     "contra": false
+    },
+    {
+     "t": 1293.7,
+     "river": false,
+     "autor": "Kvz_.",
+     "asist": "cold",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1581562957119230023.hbr2",
+   "clips": [
+    {
+     "i": 0,
+     "autor": "kendry...",
+     "asist": "arambarri",
+     "min": 292.4,
+     "d": 11476,
+     "h": 11986,
+     "g": 11836,
+     "kmh": 71,
+     "contra": false,
+     "xg": 0.122,
+     "dist": 9,
+     "estilo": {
+      "pases": 1,
+      "paredes": 0,
+      "superados": 0,
+      "primera": false,
+      "control": 20,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 0,
+      "amagues": 0,
+      "controlesPared": 1,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": true,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.06,
+      "arquero": 7,
+      "arqueroFuera": 68,
+      "contrapie": false,
+      "tiroEntre": 2,
+      "rivales": 2
+     }
+    },
+    {
+     "i": 2,
+     "autor": "pry 3223",
+     "asist": "kendry...",
+     "min": 365.4,
+     "d": 16528,
+     "h": 17038,
+     "g": 16888,
+     "kmh": 63,
+     "contra": false,
+     "xg": 0.117,
+     "dist": 9,
+     "estilo": {
+      "pases": 1,
+      "paredes": 0,
+      "superados": 0,
+      "primera": true,
+      "control": 0,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 0,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": false,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.33,
+      "arquero": -1,
+      "arqueroFuera": 50,
+      "contrapie": false,
+      "tiroEntre": 1,
+      "rivales": 1
+     }
+    }
+   ],
+   "semana": "2026-50",
+   "ts": 1797140700,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": "x5",
+   "rival": "???",
+   "gf": 2,
+   "gc": 3,
+   "goleadores": [
+    "kendry...",
+    "pry 3223"
+   ],
+   "figura": "kendry... (7.5)",
+   "posesion": 50,
+   "rec": "https://replay.thehax.pl/a0fbb230-7219-4c22-a041-0a158d723aa6",
+   "placa": "placas/1581562957119230023.png"
+  },
   {
    "id": "1581524055692156968",
    "goles_detalle": [
@@ -4173,7 +4313,7 @@
   "G",
   "G",
   "G",
-  "G"
+  "P"
  ],
  "plantel": [
   {
@@ -4191,41 +4331,41 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 20,
+    "pj": 21,
     "goles": 3,
-    "asist": 14,
+    "asist": 15,
     "mvp": 5,
     "racha": [
      "G",
      "G",
      "G",
      "G",
-     "G"
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797140700,
     "lujos": {
+     "olesPared": 6,
+     "rf": 18,
+     "pasesFiltrados": 27,
+     "intercepciones": 163,
+     "intercepcionesPeligrosas": 30,
+     "despejes": 48,
+     "duelosGanados": 15,
+     "toqueToque": 5,
+     "aguantadas": 13,
+     "esquineos": 20,
+     "tuyaMia": 13,
      "falseos": 10,
-     "rf": 16,
      "desmarques": 5,
-     "intercepciones": 152,
-     "intercepcionesPeligrosas": 29,
-     "despejes": 46,
-     "esquineos": 18,
      "tirosCortados": 6,
-     "duelosGanados": 11,
-     "pasesFiltrados": 26,
-     "aguantadas": 9,
-     "tuyaMia": 12,
      "amaguesPase": 2,
      "pasesAtras": 1,
-     "toqueToque": 4,
      "salidasPresion": 4,
      "dejadas": 3,
-     "olesPared": 4,
      "cuerpeosGanados": 3,
      "centrosPared": 3
     },
-    "pj_lujos": 20
+    "pj_lujos": 21
    }
   },
   {
@@ -4380,7 +4520,7 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 4,
+    "pj": 5,
     "goles": 1,
     "asist": 0,
     "mvp": 0,
@@ -4388,18 +4528,20 @@
      "P",
      "G",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797140700,
     "lujos": {
-     "intercepciones": 13,
-     "intercepcionesPeligrosas": 4,
-     "tirosCortados": 4,
-     "despejes": 5,
+     "intercepciones": 22,
+     "intercepcionesPeligrosas": 6,
+     "tirosCortados": 5,
+     "despejes": 8,
+     "dejadas": 1,
      "duelosGanados": 1,
      "pasesFiltrados": 3
     },
-    "pj_lujos": 4
+    "pj_lujos": 5
    }
   },
   {
@@ -4578,35 +4720,35 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 11,
-    "goles": 3,
-    "asist": 3,
-    "mvp": 1,
+    "pj": 12,
+    "goles": 4,
+    "asist": 4,
+    "mvp": 2,
     "racha": [
-     "P",
      "G",
      "G",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797140700,
     "lujos": {
+     "rf": 9,
+     "pasesFiltrados": 7,
+     "desmarques": 3,
+     "intercepciones": 81,
+     "intercepcionesPeligrosas": 14,
+     "despejes": 24,
+     "duelosGanados": 5,
+     "esquineos": 9,
      "olesPared": 2,
-     "rf": 8,
-     "pasesFiltrados": 5,
      "pasesAtras": 4,
      "cuerpeosGanados": 3,
-     "intercepciones": 64,
-     "intercepcionesPeligrosas": 8,
-     "despejes": 19,
-     "duelosGanados": 4,
-     "esquineos": 4,
      "tirosCortados": 2,
-     "desmarques": 2,
      "aguantadas": 4,
      "dejadas": 1
     },
-    "pj_lujos": 11
+    "pj_lujos": 12
    }
   },
   {
@@ -4619,21 +4761,22 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 1,
+    "pj": 2,
     "goles": 0,
     "asist": 0,
     "mvp": 0,
     "racha": [
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797128100,
+    "ultimo": 1797140700,
     "lujos": {
      "intercepciones": 3,
      "intercepcionesPeligrosas": 1,
      "despejes": 1,
      "tuyaMia": 3
     },
-    "pj_lujos": 1
+    "pj_lujos": 2
    }
   },
   {
@@ -4711,37 +4854,37 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 10,
+    "pj": 11,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
     "racha": [
-     "E",
      "G",
      "G",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797140700,
     "lujos": {
+     "pasesFiltrados": 8,
+     "intercepciones": 47,
+     "intercepcionesPeligrosas": 12,
+     "tirosCortados": 4,
+     "despejes": 16,
      "rf": 4,
-     "pasesFiltrados": 7,
-     "intercepciones": 40,
-     "intercepcionesPeligrosas": 8,
      "esquineos": 5,
      "duelosGanados": 2,
-     "despejes": 11,
      "tuyaMia": 3,
      "olesPared": 2,
      "toqueToque": 3,
-     "tirosCortados": 3,
      "pasesAtras": 1,
      "dejadas": 2,
      "aguantadas": 2,
      "falseos": 1,
      "desmarques": 1
     },
-    "pj_lujos": 10
+    "pj_lujos": 11
    }
   },
   {
@@ -4795,27 +4938,33 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 2,
-    "goles": 0,
+    "pj": 3,
+    "goles": 1,
     "asist": 0,
     "mvp": 0,
     "racha": [
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1796945400,
+    "ultimo": 1797140700,
     "lujos": {
+     "falseos": 1,
+     "rf": 10,
+     "pasesFiltrados": 4,
+     "intercepciones": 16,
+     "despejes": 3,
+     "duelosGanados": 1,
+     "toqueToque": 1,
+     "aguantadas": 3,
+     "esquineos": 3,
      "salidasPresion": 1,
-     "intercepciones": 6,
      "intercepcionesPeligrosas": 2,
      "tirosCortados": 1,
      "olesPared": 1,
-     "rf": 1,
-     "pasesFiltrados": 3,
-     "desmarques": 1,
-     "aguantadas": 1
+     "desmarques": 1
     },
-    "pj_lujos": 2
+    "pj_lujos": 3
    }
   },
   {
@@ -5051,9 +5200,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 22,
+  "pj": 23,
   "ofis": 9,
-  "amistosos": 13,
+  "amistosos": 14,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -5076,7 +5225,7 @@
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 14
+   "cantidad": 15
   },
   "mvp": {
    "nombre": "arambarri",
@@ -5084,7 +5233,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 20
+   "cantidad": 21
   },
   "por_liga": [
    {
@@ -5353,6 +5502,12 @@
      "por": "le pegó a contrapié, arrancó con una recuperación (atajable)"
     },
     {
+     "r": "1581562957119230023",
+     "i": 0,
+     "p": 3.0,
+     "por": "arrancó con una recuperación, entre 2 rivales, fuerte (71 km/h) (atajable)"
+    },
+    {
      "r": "1581523905619951666",
      "i": 1,
      "p": 2.8,
@@ -5381,6 +5536,12 @@
      "i": 0,
      "p": 1.0,
      "por": "fuerte (86 km/h), de lejos (28 m) (regalado: arco libre)"
+    },
+    {
+     "r": "1581562957119230023",
+     "i": 2,
+     "p": 0.8,
+     "por": "(atajable)"
     },
     {
      "r": "1581523635271892992",
@@ -5492,6 +5653,33 @@
     "ts": 1796946600
    },
    {
+    "r": "1581562957119230023",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "arambarri",
+    "texto": "arambarri: esquineo y salió jugando con un pase → ole con la pared → aguantó la pelota con un rival encima y se la dio a pry 3223",
+    "desde": 66962,
+    "hasta": 67274,
+    "frame": 67184,
+    "valor": 1.5,
+    "rival": "???",
+    "ts": 1797140700
+   },
+   {
+    "r": "1581562957119230023",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "pry 3223",
+    "texto": "pry 3223: esquineo y salió jugando con un pase → control con la pared → RF → aguantó la pelota con un rival encima y se la dio a arambarri · kendry...: intercepción (cortó a Kvz_.)",
+    "desde": 15449,
+    "hasta": 15952,
+    "frame": 15862,
+    "valor": 1.35,
+    "rival": "???",
+    "ts": 1797140700,
+    "resto": true
+   },
+   {
     "r": "1581524030501032132",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -5502,7 +5690,8 @@
     "frame": 39478,
     "valor": 1.35,
     "rival": "PH",
-    "ts": 1797128100
+    "ts": 1797128100,
+    "resto": true
    },
    {
     "r": "1581523655622664231",
@@ -5697,6 +5886,20 @@
     "resto": true
    },
    {
+    "r": "1581562957119230023",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "pry 3223",
+    "texto": "pry 3223: intercepción (cortó a zr) → esquineo y salió jugando con un pase → RF → control con la pared → pase con la pared a kendry...",
+    "desde": 31845,
+    "hasta": 32365,
+    "frame": 32275,
+    "valor": 1.1,
+    "rival": "???",
+    "ts": 1797140700,
+    "resto": true
+   },
+   {
     "r": "1581523818172645416",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -5726,6 +5929,20 @@
     "resto": true
    },
    {
+    "r": "1581562957119230023",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "arambarri",
+    "texto": "ole con la pared",
+    "desde": 4684,
+    "hasta": 4925,
+    "frame": 4835,
+    "valor": 1.0,
+    "rival": "???",
+    "ts": 1797140700,
+    "resto": true
+   },
+   {
     "r": "1581523722622345306",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -5737,6 +5954,20 @@
     "valor": 1.0,
     "rival": "Stade Brestois 29",
     "ts": 1796862600,
+    "resto": true
+   },
+   {
+    "r": "1581562957119230023",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "arambarri",
+    "texto": "bufa: intercepción (cortó a Kvz_.) · arambarri: control con la pared (x2) → pared con pry 3223 → aguantó la pelota con un rival encima y se la dio a pry 3223 → esquineo y salió jugando con un pase → control con la pared → ganó un duelo por la pelota",
+    "desde": 10632,
+    "hasta": 11743,
+    "frame": 11653,
+    "valor": 1.0,
+    "rival": "???",
+    "ts": 1797140700,
     "resto": true
    },
    {
@@ -5894,6 +6125,24 @@
     "resto": true
    },
    {
+    "r": "1581562957119230023",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "pry 3223",
+    "texto": "toque-toque (pry 3223 y arambarri)",
+    "desde": 48518,
+    "hasta": 48867,
+    "frame": 48777,
+    "valor": 1.0,
+    "rival": "???",
+    "ts": 1797140700,
+    "con": [
+     "pry 3223",
+     "arambarri"
+    ],
+    "resto": true
+   },
+   {
     "r": "1581523722622345306",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
@@ -5926,6 +6175,20 @@
     "resto": true
    },
    {
+    "r": "1581562957119230023",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "arambarri",
+    "texto": "ole con la pared",
+    "desde": 66995,
+    "hasta": 67210,
+    "frame": 67120,
+    "valor": 1.0,
+    "rival": "???",
+    "ts": 1797140700,
+    "resto": true
+   },
+   {
     "r": "1581523594834608311",
     "tipo": "rf",
     "nombre": "RF",
@@ -5938,111 +6201,6 @@
     "rival": "CC",
     "ts": 1796616347,
     "kmh": 110,
-    "resto": true
-   },
-   {
-    "r": "1581523655622664231",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
-    "texto": "RF",
-    "desde": 12435,
-    "hasta": 12623,
-    "frame": 12533,
-    "valor": 0.95,
-    "rival": "Independiente",
-    "ts": 1796841000,
-    "kmh": 100,
-    "resto": true
-   },
-   {
-    "r": "1581523980710314076",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "magofeo",
-    "texto": "RF con arambarri",
-    "desde": 19361,
-    "hasta": 19601,
-    "frame": 19511,
-    "valor": 0.95,
-    "rival": "LPGA",
-    "ts": 1797043800,
-    "kmh": 113,
-    "resto": true
-   },
-   {
-    "r": "1581523613297803395",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "kendry...",
-    "texto": "RF",
-    "desde": 30694,
-    "hasta": 30881,
-    "frame": 30791,
-    "valor": 0.95,
-    "rival": "EDLP",
-    "ts": 1796778000,
-    "kmh": 100,
-    "resto": true
-   },
-   {
-    "r": "1581524055692156968",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "tomi g",
-    "texto": "RF",
-    "desde": 34981,
-    "hasta": 35169,
-    "frame": 35079,
-    "valor": 0.95,
-    "rival": "Pajaritos Haxball Club",
-    "ts": 1797129000,
-    "kmh": 100,
-    "resto": true
-   },
-   {
-    "r": "1581523878499590174",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "arambarri",
-    "texto": "RF",
-    "desde": 34990,
-    "hasta": 35181,
-    "frame": 35091,
-    "valor": 0.95,
-    "rival": "La Crema",
-    "ts": 1797039000,
-    "kmh": 104,
-    "resto": true
-   },
-   {
-    "r": "1581524030501032132",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "tomi g",
-    "texto": "RF",
-    "desde": 35378,
-    "hasta": 35565,
-    "frame": 35475,
-    "valor": 0.95,
-    "rival": "PH",
-    "ts": 1797128100,
-    "kmh": 100,
-    "resto": true
-   },
-   {
-    "r": "1581523818172645416",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "arambarri",
-    "texto": "RF",
-    "desde": 51947,
-    "hasta": 52142,
-    "frame": 52052,
-    "valor": 0.95,
-    "rival": "???",
-    "ts": 1796946600,
-    "kmh": 103,
     "resto": true
    }
   ],
