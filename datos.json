@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797144651,
+ "actualizado": 1797199491,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5016,15 +5016,6 @@
    "stats": null
   },
   {
-   "nombre": "Fabianni..",
-   "avatar": "https://cdn.discordapp.com/avatars/1165683590537937040/27fa6c2819196751ab1ad6e8f15ee942.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
-  },
-  {
    "nombre": "fasodeporro",
    "avatar": "https://cdn.discordapp.com/avatars/651957180710518795/918273c501aaabb9107c835884de959a.png?size=128",
    "posiciones": [
@@ -5278,15 +5269,6 @@
     },
     "pj_lujos": 6
    }
-  },
-  {
-   "nombre": "night",
-   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": null
   },
   {
    "nombre": "NS",
@@ -5593,6 +5575,24 @@
   {
    "nombre": "BZ",
    "avatar": "https://cdn.discordapp.com/avatars/1022647449665413132/bf16e898541e3daf368fdf18090627ed.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "Fabianni..",
+   "avatar": "https://cdn.discordapp.com/avatars/1165683590537937040/27fa6c2819196751ab1ad6e8f15ee942.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "night",
+   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
    "posiciones": [],
    "cargo": null,
    "debutante": true,
