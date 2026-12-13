@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797134992,
+ "actualizado": 1797135051,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -2086,7 +2086,7 @@
    "placa": "placas/1581521335824154624.png"
   },
   {
-   "id": "1581521303234674741",
+   "id": "1581523768873066538",
    "goles_detalle": [
     {
      "t": 53.5,
@@ -2128,7 +2128,7 @@
      "contra": true
     }
    ],
-   "rec_pagina": "recs/1581521303234674741.hbr2",
+   "rec_pagina": "recs/1581523768873066538.hbr2",
    "clips": [
     {
      "i": 2,
@@ -2280,10 +2280,10 @@
    "figura": "flam🧉 (8.1)",
    "posesion": 46,
    "rec": "https://replay.thehax.pl/6d52ea91-b1f8-4bf8-9733-93b1595fca10",
-   "placa": "placas/1581521303234674741.png"
+   "placa": "placas/1581523768873066538.png"
   },
   {
-   "id": "1581521270380437544",
+   "id": "1581523747993686086",
    "goles_detalle": [
     {
      "t": 228.4,
@@ -2306,7 +2306,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1581521270380437544.hbr2",
+   "rec_pagina": "recs/1581523747993686086.hbr2",
    "clips": [
     {
      "i": 0,
@@ -2374,10 +2374,10 @@
    "figura": "𝗕𝗼𝘂𝗻𝗼𝘂 (7.6)",
    "posesion": 50,
    "rec": "https://replay.thehax.pl/ae362016-a75b-45bc-b397-d615258b89dc",
-   "placa": "placas/1581521270380437544.png"
+   "placa": "placas/1581523747993686086.png"
   },
   {
-   "id": "1581521233403576480",
+   "id": "1581523722622345306",
    "goles_detalle": [
     {
      "t": 13.6,
@@ -2422,7 +2422,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1581521233403576480.hbr2",
+   "rec_pagina": "recs/1581523722622345306.hbr2",
    "clips": [
     {
      "i": 0,
@@ -2564,10 +2564,10 @@
    "figura": "arambarri (7.2)",
    "posesion": 47,
    "rec": "https://replay.thehax.pl/85f7a1e6-e163-4b1d-8045-5d0cafc16048",
-   "placa": "placas/1581521233403576480.png"
+   "placa": "placas/1581523722622345306.png"
   },
   {
-   "id": "1581521188193308764",
+   "id": "1581523697246928980",
    "goles_detalle": [
     {
      "t": 114.3,
@@ -2591,7 +2591,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1581521188193308764.hbr2",
+   "rec_pagina": "recs/1581523697246928980.hbr2",
    "clips": [
     {
      "i": 1,
@@ -2649,10 +2649,10 @@
    "figura": "kendry... (6.4)",
    "posesion": 38,
    "rec": "https://replay.thehax.pl/eca0ed2d-c62f-48b9-9d3b-f2b0a6f2c542",
-   "placa": "placas/1581521188193308764.png"
+   "placa": "placas/1581523697246928980.png"
   },
   {
-   "id": "1581521148066136134",
+   "id": "1581523655622664231",
    "goles_detalle": [
     {
      "t": 431,
@@ -2675,7 +2675,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1581521148066136134.hbr2",
+   "rec_pagina": "recs/1581523655622664231.hbr2",
    "clips": [
     {
      "i": 0,
@@ -2775,10 +2775,10 @@
    "figura": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (6.9)",
    "posesion": 44,
    "rec": null,
-   "placa": "placas/1581521148066136134.png"
+   "placa": "placas/1581523655622664231.png"
   },
   {
-   "id": "1580090244357824603",
+   "id": "1581523635271892992",
    "goles_detalle": [
     {
      "t": 77.1,
@@ -2870,7 +2870,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580090244357824603.hbr2",
+   "rec_pagina": "recs/1581523635271892992.hbr2",
    "clips": [
     {
      "i": 1,
@@ -3137,10 +3137,10 @@
    "figura": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (8.6)",
    "posesion": 44,
    "rec": "https://replay.thehax.pl/447c8bd4-fb2f-4844-9b9f-42d840c43f2f",
-   "placa": "placas/1580090244357824603.png"
+   "placa": "placas/1581523635271892992.png"
   },
   {
-   "id": "1580089894988947466",
+   "id": "1581523613297803395",
    "goles_detalle": [
     {
      "t": 326.2,
@@ -3178,7 +3178,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580089894988947466.hbr2",
+   "rec_pagina": "recs/1581523613297803395.hbr2",
    "clips": [
     {
      "i": 0,
@@ -3279,10 +3279,10 @@
    "figura": "arambarri (6.7)",
    "posesion": 52,
    "rec": "https://replay.thehax.pl/6ddb497d-9ac3-42ea-8b92-f2c4f8ceb5da",
-   "placa": "placas/1580089894988947466.png"
+   "placa": "placas/1581523613297803395.png"
   },
   {
-   "id": "1579348207274696734",
+   "id": "1581523594834608311",
    "goles_detalle": [
     {
      "t": 442.1,
@@ -3292,7 +3292,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1579348207274696734.hbr2",
+   "rec_pagina": "recs/1581523594834608311.hbr2",
    "clips": [],
    "semana": "2026-50",
    "ts": 1796616347,
@@ -3306,10 +3306,10 @@
    "figura": "Riquelme (malo) (8.1)",
    "posesion": 43,
    "rec": "https://replay.thehax.pl/1767fdc4-b293-429e-b057-7c1619e26a60",
-   "placa": "placas/1579348207274696734.png"
+   "placa": "placas/1581523594834608311.png"
   },
   {
-   "id": "1579300924994756699",
+   "id": "1581523549749776395",
    "goles_detalle": [
     {
      "t": 157.2,
@@ -3345,7 +3345,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1579300924994756699.hbr2",
+   "rec_pagina": "recs/1581523549749776395.hbr2",
    "clips": [
     {
      "i": 0,
@@ -3510,7 +3510,7 @@
    "figura": "presidentesmuertos (8.1)",
    "posesion": 61,
    "rec": "https://replay.thehax.pl/1e6ba870-f7e1-4da4-9b6f-3fd12a8e531f",
-   "placa": "placas/1579300924994756699.png"
+   "placa": "placas/1581523549749776395.png"
   },
   {
    "id": "1581523507639099413",
@@ -5133,21 +5133,21 @@
   "kmh": 94,
   "dist": 29,
   "semana": "2026-49",
-  "r": "1579300924994756699",
+  "r": "1581523549749776395",
   "i": 4
  },
  "goles_semana": {
   "2026-49": {
    "ganador": {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "i": 4,
-    "por": "jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h), de lejos (29 m)"
+    "por": "jugada de 4 pases, controles con la pared, casi sin chance (1% de xG), un misil (94 km/h)"
    },
    "votados": [
     {
-     "r": "1579300924994756699",
+     "r": "1581523549749776395",
      "i": 4,
-     "por": "jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h), de lejos (29 m)"
+     "por": "jugada de 4 pases, controles con la pared, casi sin chance (1% de xG), un misil (94 km/h)"
     },
     {
      "r": "1581523507639099413",
@@ -5155,78 +5155,78 @@
      "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
     },
     {
-     "r": "1579300924994756699",
+     "r": "1581523549749776395",
      "i": 3,
-     "por": "arrancó con una recuperación, pase filtrado entre 4 rivales, difícil (18% de xG), fuerte (69 km/h)"
+     "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), fuerte (69 km/h)"
     }
    ],
    "propuestos": 13,
    "ranking": [
     {
-     "r": "1579300924994756699",
+     "r": "1581523549749776395",
      "i": 4,
      "p": 10.0,
-     "por": "jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h), de lejos (29 m)"
+     "por": "jugada de 4 pases, controles con la pared, casi sin chance (1% de xG), un misil (94 km/h)"
     },
     {
-     "r": "1579300924994756699",
+     "r": "1581523549749776395",
      "i": 3,
-     "p": 9.6,
-     "por": "arrancó con una recuperación, pase filtrado entre 4 rivales, difícil (18% de xG), fuerte (69 km/h)"
+     "p": 9.1,
+     "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), fuerte (69 km/h)"
     },
     {
      "r": "1581523507639099413",
      "i": 7,
-     "p": 9.1,
-     "por": "arrancó con una recuperación, casi sin chance (7% de xG), un misil (104 km/h)"
+     "p": 8.7,
+     "por": "arrancó con una recuperación, casi sin chance (7% de xG), un misil (104 km/h), jugada larga"
     },
     {
      "r": "1581523507639099413",
      "i": 3,
-     "p": 9.0,
+     "p": 8.1,
      "por": "arrancó con una recuperación, casi sin chance (2% de xG), fuerte (89 km/h), de lejos (21 m) (con 1 rival AFK)"
     },
     {
      "r": "1581523507639099413",
      "i": 6,
-     "p": 8.3,
+     "p": 7.9,
      "por": "casi sin chance (2% de xG), fuerte (86 km/h), de lejos (20 m)"
     },
     {
      "r": "1581523507639099413",
-     "i": 4,
-     "p": 7.7,
-     "por": "arrancó con una recuperación, entre 2 rivales, casi sin chance (0% de xG), de lejos (49 m) (con 1 rival AFK)"
-    },
-    {
-     "r": "1581523507639099413",
      "i": 0,
-     "p": 7.4,
+     "p": 7.6,
      "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
     },
     {
      "r": "1581523400784879649",
      "i": 5,
-     "p": 7.4,
+     "p": 7.0,
      "por": "difícil (10% de xG)"
+    },
+    {
+     "r": "1581523507639099413",
+     "i": 4,
+     "p": 6.9,
+     "por": "arrancó con una recuperación, entre 2 rivales, casi sin chance (0% de xG), de lejos (49 m) (con 1 rival AFK)"
     },
     {
      "r": "1581523400784879649",
      "i": 4,
-     "p": 7.2,
+     "p": 6.8,
      "por": "difícil (14% de xG), fuerte (75 km/h)"
-    },
-    {
-     "r": "1579300924994756699",
-     "i": 2,
-     "p": 6.2,
-     "por": "le pegó a contrapié, arrancó con una recuperación, al ángulo"
     },
     {
      "r": "1581523400784879649",
      "i": 2,
-     "p": 5.3,
+     "p": 5.5,
      "por": "fuerte (68 km/h)"
+    },
+    {
+     "r": "1581523549749776395",
+     "i": 2,
+     "p": 5.4,
+     "por": "le pegó a contrapié, arrancó con una recuperación, al ángulo"
     },
     {
      "r": "1581523439280324649",
@@ -5245,176 +5245,176 @@
      "por": "jugada de 5 pases, arrancó con una recuperación, casi sin chance (3% de xG), fuerte (88 km/h)"
     },
     {
-     "r": "1581521233403576480",
+     "r": "1581523722622345306",
      "i": 4,
-     "p": 8.7,
+     "p": 9.1,
      "por": "le pegó a contrapié, casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
     },
     {
-     "r": "1581521233403576480",
+     "r": "1581523722622345306",
      "i": 1,
-     "p": 8.4,
-     "por": "jugada de 3 pases, pase filtrado entre 2 rivales, casi sin chance (8% de xG), un misil (93 km/h)"
+     "p": 9.0,
+     "por": "pase filtrado entre 2 rivales, jugada de 3 pases, casi sin chance (8% de xG), un misil (93 km/h)"
     },
     {
-     "r": "1581521233403576480",
+     "r": "1581523722622345306",
      "i": 0,
-     "p": 7.8,
+     "p": 8.6,
      "por": "casi sin chance (3% de xG), un misil (98 km/h), al ángulo, con el arquero lejos, de lejos (18 m)"
     },
     {
-     "r": "1580090244357824603",
-     "i": 1,
-     "p": 7.7,
-     "por": "jugada de 5 pases, arrancó con una recuperación"
+     "r": "1581523635271892992",
+     "i": 11,
+     "p": 8.1,
+     "por": "jugada de 6 pases, casi sin chance (6% de xG), fuerte (82 km/h), jugada larga"
     },
     {
      "r": "1581521581103120454",
      "i": 1,
-     "p": 7.4,
-     "por": "dejó atrás a 1 rival, casi sin chance (4% de xG), fuerte (89 km/h)"
-    },
-    {
-     "r": "1580090244357824603",
-     "i": 11,
-     "p": 7.2,
-     "por": "jugada de 6 pases, casi sin chance (6% de xG), fuerte (82 km/h)"
+     "p": 7.9,
+     "por": "dejó atrás a 1 rival, casi sin chance (4% de xG), fuerte (89 km/h), jugada larga"
     },
     {
      "r": "1581521359983485019",
      "i": 1,
-     "p": 7.1,
+     "p": 7.5,
      "por": "casi sin chance (6% de xG), fuerte (84 km/h)"
-    },
-    {
-     "r": "1581521270380437544",
-     "i": 0,
-     "p": 7.1,
-     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (85 km/h)"
     },
     {
      "r": "1581521335824154624",
      "i": 1,
-     "p": 7.0,
+     "p": 7.3,
      "por": "casi sin chance (5% de xG), un misil (92 km/h)"
     },
     {
-     "r": "1581521148066136134",
+     "r": "1581523655622664231",
      "i": 0,
-     "p": 6.8,
+     "p": 7.1,
      "por": "entre 2 rivales, difícil (16% de xG), al ángulo, con el arquero lejos, fuerte (72 km/h)"
     },
     {
-     "r": "1580089894988947466",
-     "i": 0,
-     "p": 6.7,
-     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (74 km/h)"
+     "r": "1581523635271892992",
+     "i": 1,
+     "p": 7.1,
+     "por": "jugada de 5 pases, arrancó con una recuperación"
     },
     {
-     "r": "1580090244357824603",
+     "r": "1581523747993686086",
+     "i": 0,
+     "p": 7.0,
+     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (85 km/h)"
+    },
+    {
+     "r": "1581523635271892992",
      "i": 9,
-     "p": 6.6,
+     "p": 6.9,
      "por": "casi sin chance (3% de xG), fuerte (82 km/h)"
+    },
+    {
+     "r": "1581523613297803395",
+     "i": 0,
+     "p": 6.6,
+     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (74 km/h)"
     },
     {
      "r": "1581521408515776522",
      "i": 0,
-     "p": 6.1,
-     "por": "centro con la pared, casi sin chance (8% de xG), fuerte (89 km/h) (con 1 rival AFK)"
+     "p": 6.5,
+     "por": "centro con la pared, casi sin chance (8% de xG), fuerte (89 km/h), jugada larga (con 1 rival AFK)"
     },
     {
      "r": "1581521497841729679",
      "i": 4,
-     "p": 5.4,
+     "p": 6.1,
      "por": "casi sin chance (4% de xG), fuerte (72 km/h) (con 1 rival AFK)"
     },
     {
      "r": "1581521468632596530",
      "i": 0,
-     "p": 3.5,
-     "por": "pase filtrado entre 2 rivales, un misil (93 km/h), de lejos (19 m) (atajable)"
+     "p": 4.3,
+     "por": "pase filtrado entre 2 rivales, un misil (93 km/h), de lejos (19 m), jugada larga (atajable)"
+    },
+    {
+     "r": "1581521382767071235",
+     "i": 0,
+     "p": 3.2,
+     "por": "jugada de 7 pases, dejó atrás a 1 rival, un misil (95 km/h), de lejos (37 m) (regalado: arco libre)"
+    },
+    {
+     "r": "1581523613297803395",
+     "i": 1,
+     "p": 3.2,
+     "por": "ganaron un cuerpo a cuerpo en la jugada, un misil (95 km/h) (atajable)"
     },
     {
      "r": "1581521382767071235",
      "i": 2,
-     "p": 3.3,
+     "p": 3.2,
      "por": "le pegó a contrapié, arrancó con una recuperación (atajable)"
-    },
-    {
-     "r": "1581521303234674741",
-     "i": 2,
-     "p": 2.9,
-     "por": "jugada de 5 pases, 2 paredes, un misil (91 km/h) (atajable)"
     },
     {
      "r": "1581521408515776522",
      "i": 1,
-     "p": 2.6,
+     "p": 2.8,
      "por": "entre 2 rivales, fuerte (69 km/h)"
     },
     {
-     "r": "1581521382767071235",
-     "i": 0,
-     "p": 2.6,
-     "por": "jugada de 7 pases, dejó atrás a 1 rival, un misil (95 km/h), de lejos (37 m) (regalado: arco libre)"
-    },
-    {
-     "r": "1580089894988947466",
-     "i": 1,
-     "p": 2.5,
-     "por": "ganaron un cuerpo a cuerpo en la jugada, un misil (95 km/h) (atajable)"
-    },
-    {
-     "r": "1581521188193308764",
-     "i": 1,
-     "p": 1.4,
-     "por": "arrancó con una recuperación, un misil (100 km/h) (regalado: de cerca y sin nadie que tape)"
+     "r": "1581523768873066538",
+     "i": 2,
+     "p": 2.7,
+     "por": "jugada de 5 pases, 2 paredes, un misil (91 km/h), jugada larga (atajable)"
     },
     {
      "r": "1581521359983485019",
      "i": 2,
-     "p": 1.2,
+     "p": 1.7,
      "por": "le pegó a contrapié, jugada de 3 pases (regalado: de cerca y sin nadie que tape)"
+    },
+    {
+     "r": "1581523697246928980",
+     "i": 1,
+     "p": 1.2,
+     "por": "arrancó con una recuperación, un misil (100 km/h) (regalado: de cerca y sin nadie que tape)"
     },
     {
      "r": "1581521551583477840",
      "i": 0,
-     "p": 0.8,
+     "p": 1.0,
      "por": "fuerte (86 km/h), de lejos (28 m) (regalado: arco libre)"
+    },
+    {
+     "r": "1581523635271892992",
+     "i": 10,
+     "p": 0.7,
+     "por": "fuerte (83 km/h), de lejos (21 m) (regalado: arco libre)"
     },
     {
      "r": "1581521468632596530",
      "i": 1,
-     "p": 0.7,
+     "p": 0.5,
      "por": "arrancó con una recuperación, fuerte (87 km/h), de lejos (19 m) (regalado: arco libre) (con 1 rival AFK)"
     },
     {
-     "r": "1580090244357824603",
-     "i": 10,
-     "p": 0.6,
-     "por": "fuerte (83 km/h), de lejos (21 m) (regalado: arco libre)"
-    },
-    {
-     "r": "1581521581103120454",
-     "i": 2,
-     "p": 0.2,
-     "por": "arrancó con una recuperación, un misil (91 km/h) (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
-    },
-    {
-     "r": "1581521303234674741",
+     "r": "1581523768873066538",
      "i": 4,
-     "p": 0.0,
+     "p": 0.1,
      "por": "fuerte (76 km/h) (regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1581521551583477840",
-     "i": 1,
+     "r": "1581523635271892992",
+     "i": 4,
      "p": 0.0,
      "por": "fuerte (70 km/h) (regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1580090244357824603",
-     "i": 4,
+     "r": "1581521581103120454",
+     "i": 2,
+     "p": 0.0,
+     "por": "arrancó con una recuperación, un misil (91 km/h), jugada larga (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
+    },
+    {
+     "r": "1581521551583477840",
+     "i": 1,
      "p": 0.0,
      "por": "fuerte (70 km/h) (regalado: de cerca y sin nadie que tape)"
     },
@@ -5425,19 +5425,19 @@
      "por": "fuerte (86 km/h), de lejos (22 m) (regalado: arco libre) (con 1 rival AFK)"
     },
     {
-     "r": "1581521148066136134",
+     "r": "1581523655622664231",
      "i": 2,
      "p": 0.0,
      "por": "(regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1580090244357824603",
+     "r": "1581523635271892992",
      "i": 12,
      "p": 0.0,
      "por": "arrancó con una recuperación, fuerte (87 km/h) (regalado: arco libre) (con 2 rivales AFK)"
     },
     {
-     "r": "1581521303234674741",
+     "r": "1581523768873066538",
      "i": 3,
      "p": 0.0,
      "por": "tiraron una pared, fuerte (70 km/h) (regalado: de cerca y sin nadie que tape) (con 2 rivales AFK)"
@@ -5451,14 +5451,14 @@
      "por": "jugada de 5 pases, arrancó con una recuperación, casi sin chance (3% de xG), fuerte (88 km/h)"
     },
     {
-     "r": "1581521233403576480",
+     "r": "1581523722622345306",
      "i": 4,
      "por": "le pegó a contrapié, casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
     },
     {
-     "r": "1581521233403576480",
+     "r": "1581523722622345306",
      "i": 1,
-     "por": "jugada de 3 pases, pase filtrado entre 2 rivales, casi sin chance (8% de xG), un misil (93 km/h)"
+     "por": "pase filtrado entre 2 rivales, jugada de 3 pases, casi sin chance (8% de xG), un misil (93 km/h)"
     }
    ]
   }
@@ -5466,7 +5466,7 @@
  "lujos_semana": {
   "2026-50": [
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "𝘚𝘚𝘍",
@@ -5505,7 +5505,7 @@
     "ts": 1797128100
    },
    {
-    "r": "1581521148066136134",
+    "r": "1581523655622664231",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "presidentesmuertos",
@@ -5519,7 +5519,7 @@
     "resto": true
    },
    {
-    "r": "1580089894988947466",
+    "r": "1581523613297803395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "ns",
@@ -5533,7 +5533,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "arambarri",
@@ -5547,7 +5547,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "ns",
@@ -5561,7 +5561,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "𝘚𝘚𝘍",
@@ -5575,7 +5575,7 @@
     "resto": true
    },
    {
-    "r": "1580089894988947466",
+    "r": "1581523613297803395",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "gabi",
@@ -5589,7 +5589,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "ns",
@@ -5636,7 +5636,7 @@
     "resto": true
    },
    {
-    "r": "1581521188193308764",
+    "r": "1581523697246928980",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "magolindo",
@@ -5650,7 +5650,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "arambarri",
@@ -5669,7 +5669,7 @@
     "resto": true
    },
    {
-    "r": "1581521148066136134",
+    "r": "1581523655622664231",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "S. DRIUSSI",
@@ -5711,7 +5711,7 @@
     "resto": true
    },
    {
-    "r": "1581521148066136134",
+    "r": "1581523655622664231",
     "tipo": "falseo",
     "nombre": "Falseo",
     "jugador": "ns",
@@ -5726,7 +5726,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "hola soy tomi g",
@@ -5754,7 +5754,7 @@
     "resto": true
    },
    {
-    "r": "1580089894988947466",
+    "r": "1581523613297803395",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "ns",
@@ -5810,7 +5810,7 @@
     "resto": true
    },
    {
-    "r": "1580089894988947466",
+    "r": "1581523613297803395",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "gabi",
@@ -5824,7 +5824,7 @@
     "resto": true
    },
    {
-    "r": "1581521270380437544",
+    "r": "1581523747993686086",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "pry 3223",
@@ -5866,7 +5866,7 @@
     "resto": true
    },
    {
-    "r": "1580090244357824603",
+    "r": "1581523635271892992",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "magolindo",
@@ -5880,7 +5880,7 @@
     "resto": true
    },
    {
-    "r": "1581521270380437544",
+    "r": "1581523747993686086",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "arambarri",
@@ -5894,7 +5894,7 @@
     "resto": true
    },
    {
-    "r": "1581521233403576480",
+    "r": "1581523722622345306",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "𝘚𝘚𝘍",
@@ -5912,7 +5912,7 @@
     "resto": true
    },
    {
-    "r": "1580089894988947466",
+    "r": "1581523613297803395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "𝘚𝘚𝘍",
@@ -5926,7 +5926,7 @@
     "resto": true
    },
    {
-    "r": "1579348207274696734",
+    "r": "1581523594834608311",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "kendry...",
@@ -5941,7 +5941,7 @@
     "resto": true
    },
    {
-    "r": "1581521148066136134",
+    "r": "1581523655622664231",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -5971,7 +5971,7 @@
     "resto": true
    },
    {
-    "r": "1580089894988947466",
+    "r": "1581523613297803395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "kendry...",
@@ -6048,7 +6048,7 @@
   ],
   "2026-49": [
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "ns",
@@ -6074,7 +6074,7 @@
     "ts": 1796514852
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "arambarri",
@@ -6087,7 +6087,7 @@
     "ts": 1796603400
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "arambarri",
@@ -6106,7 +6106,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "arambarri",
@@ -6120,7 +6120,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "arambarri",
@@ -6134,7 +6134,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "arambarri",
@@ -6162,7 +6162,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "toqueToque",
     "nombre": "Toque-toque",
     "jugador": "ns",
@@ -6210,7 +6210,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "falseo",
     "nombre": "Falseo",
     "jugador": "arambarri",
@@ -6225,7 +6225,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "falseo",
     "nombre": "Falseo",
     "jugador": "arambarri",
@@ -6240,7 +6240,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "falseo",
     "nombre": "Falseo",
     "jugador": "arambarri",
@@ -6300,7 +6300,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "arambarri",
@@ -6330,7 +6330,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "arambarri",
@@ -6344,7 +6344,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "presidentesmuertos",
@@ -6374,7 +6374,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "ns",
@@ -6419,7 +6419,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "presidentesmuertos",
@@ -6479,7 +6479,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "arambarri",
@@ -6509,7 +6509,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "ns",
@@ -6584,7 +6584,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "filtrado",
     "nombre": "Pase filtrado",
     "jugador": "presidentesmuertos",
@@ -6614,7 +6614,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "filtrado",
     "nombre": "Pase filtrado",
     "jugador": "ns",
@@ -6630,7 +6630,7 @@
     "resto": true
    },
    {
-    "r": "1579300924994756699",
+    "r": "1581523549749776395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "presidentesmuertos",
