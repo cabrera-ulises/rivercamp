@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797134189,
+ "actualizado": 1797134369,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -1529,7 +1529,7 @@
     }
    ],
    "semana": "2026-50",
-   "ts": 1797043500,
+   "ts": 1797042900,
    "tipo": "amistoso",
    "liga": null,
    "modo": "x5",
@@ -5693,7 +5693,7 @@
     "frame": 31822,
     "valor": 1.1,
     "rival": "LPGA",
-    "ts": 1797043500,
+    "ts": 1797042900,
     "resto": true
    },
    {
