@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797130930,
+ "actualizado": 1797131230,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 34,
+  "miembros": 35,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -4832,6 +4832,15 @@
     },
     "pj_lujos": 4
    }
+  },
+  {
+   "nombre": "BZ",
+   "avatar": "https://cdn.discordapp.com/avatars/1022647449665413132/bf16e898541e3daf368fdf18090627ed.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
   }
  ],
  "ligas": [
