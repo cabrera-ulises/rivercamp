@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797134490,
+ "actualizado": 1797134549,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -962,7 +962,7 @@
  ],
  "resultados": [
   {
-   "id": "1581506444631744523",
+   "id": "1581521581103120454",
    "goles_detalle": [
     {
      "t": 524,
@@ -986,7 +986,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1581506444631744523.hbr2",
+   "rec_pagina": "recs/1581521581103120454.hbr2",
    "clips": [
     {
      "i": 1,
@@ -1088,10 +1088,10 @@
    "figura": "arambarri (7.2)",
    "posesion": 42,
    "rec": "https://replay.thehax.pl/5d4f64fe-8de3-46ba-9431-5ce8644ceec2",
-   "placa": "placas/1581506444631744523.png"
+   "placa": "placas/1581521581103120454.png"
   },
   {
-   "id": "1581516671221497976",
+   "id": "1581521551583477840",
    "goles_detalle": [
     {
      "t": 118.6,
@@ -1121,7 +1121,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1581516671221497976.hbr2",
+   "rec_pagina": "recs/1581521551583477840.hbr2",
    "clips": [
     {
      "i": 0,
@@ -1220,10 +1220,10 @@
    "figura": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (7.0)",
    "posesion": 54,
    "rec": "https://replay.thehax.pl/068cd204-c643-4cd9-9c61-aa7ef49116be",
-   "placa": "placas/1581516671221497976.png"
+   "placa": "placas/1581521551583477840.png"
   },
   {
-   "id": "1581491421226205214",
+   "id": "1581521522378543184",
    "goles_detalle": [
     {
      "t": 832.2,
@@ -1232,7 +1232,7 @@
      "contra": true
     }
    ],
-   "rec_pagina": "recs/1581491421226205214.hbr2",
+   "rec_pagina": "recs/1581521522378543184.hbr2",
    "clips": [
     {
      "i": 0,
@@ -1258,10 +1258,10 @@
    "figura": "presidentesmuertosRIVER (6.8)",
    "posesion": 37,
    "rec": "https://replay.thehax.pl/4b8a679b-75b4-4d5f-b7db-12ba2ccf69f9",
-   "placa": "placas/1581491421226205214.png"
+   "placa": "placas/1581521522378543184.png"
   },
   {
-   "id": "1580789660530118736",
+   "id": "1581521497841729679",
    "goles_detalle": [
     {
      "t": 60.5,
@@ -1303,7 +1303,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580789660530118736.hbr2",
+   "rec_pagina": "recs/1581521497841729679.hbr2",
    "clips": [
     {
      "i": 0,
@@ -1423,10 +1423,10 @@
    "figura": "Mateee_ (7.4)",
    "posesion": 53,
    "rec": "https://replay.thehax.pl/79d599c9-5b46-40ab-9148-acf261b5477d",
-   "placa": "placas/1580789660530118736.png"
+   "placa": "placas/1581521497841729679.png"
   },
   {
-   "id": "1580789462043070536",
+   "id": "1581521468632596530",
    "goles_detalle": [
     {
      "t": 555.6,
@@ -1443,7 +1443,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580789462043070536.hbr2",
+   "rec_pagina": "recs/1581521468632596530.hbr2",
    "clips": [
     {
      "i": 0,
@@ -1543,7 +1543,7 @@
    "figura": "arambarri (7.2)",
    "posesion": 55,
    "rec": "https://replay.thehax.pl/b6995e98-296e-4e37-8cd7-0338b3e48897",
-   "placa": "placas/1580789462043070536.png"
+   "placa": "placas/1581521468632596530.png"
   },
   {
    "id": "1581521408515776522",
@@ -5269,7 +5269,7 @@
      "por": "jugada de 5 pases, arrancó con una recuperación"
     },
     {
-     "r": "1581506444631744523",
+     "r": "1581521581103120454",
      "i": 1,
      "p": 7.4,
      "por": "dejó atrás a 1 rival, casi sin chance (4% de xG), fuerte (89 km/h)"
@@ -5323,13 +5323,13 @@
      "por": "centro con la pared, casi sin chance (8% de xG), fuerte (89 km/h) (con 1 rival AFK)"
     },
     {
-     "r": "1580789660530118736",
+     "r": "1581521497841729679",
      "i": 4,
      "p": 5.4,
      "por": "casi sin chance (4% de xG), fuerte (72 km/h) (con 1 rival AFK)"
     },
     {
-     "r": "1580789462043070536",
+     "r": "1581521468632596530",
      "i": 0,
      "p": 3.5,
      "por": "pase filtrado entre 2 rivales, un misil (93 km/h), de lejos (19 m) (atajable)"
@@ -5377,13 +5377,13 @@
      "por": "le pegó a contrapié, jugada de 3 pases (regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1581516671221497976",
+     "r": "1581521551583477840",
      "i": 0,
      "p": 0.8,
      "por": "fuerte (86 km/h), de lejos (28 m) (regalado: arco libre)"
     },
     {
-     "r": "1580789462043070536",
+     "r": "1581521468632596530",
      "i": 1,
      "p": 0.7,
      "por": "arrancó con una recuperación, fuerte (87 km/h), de lejos (19 m) (regalado: arco libre) (con 1 rival AFK)"
@@ -5395,7 +5395,7 @@
      "por": "fuerte (83 km/h), de lejos (21 m) (regalado: arco libre)"
     },
     {
-     "r": "1581506444631744523",
+     "r": "1581521581103120454",
      "i": 2,
      "p": 0.2,
      "por": "arrancó con una recuperación, un misil (91 km/h) (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
@@ -5407,7 +5407,7 @@
      "por": "fuerte (76 km/h) (regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1581516671221497976",
+     "r": "1581521551583477840",
      "i": 1,
      "p": 0.0,
      "por": "fuerte (70 km/h) (regalado: de cerca y sin nadie que tape)"
@@ -5419,7 +5419,7 @@
      "por": "fuerte (70 km/h) (regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1580789660530118736",
+     "r": "1581521497841729679",
      "i": 5,
      "p": 0.0,
      "por": "fuerte (86 km/h), de lejos (22 m) (regalado: arco libre) (con 1 rival AFK)"
@@ -5492,7 +5492,7 @@
     "ts": 1796946600
    },
    {
-    "r": "1581516671221497976",
+    "r": "1581521551583477840",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "tomi g",
@@ -5683,7 +5683,7 @@
     "resto": true
    },
    {
-    "r": "1580789462043070536",
+    "r": "1581521468632596530",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "magofeo",
@@ -5768,7 +5768,7 @@
     "resto": true
    },
    {
-    "r": "1581506444631744523",
+    "r": "1581521581103120454",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "kendry...",
@@ -5782,7 +5782,7 @@
     "resto": true
    },
    {
-    "r": "1580789660530118736",
+    "r": "1581521497841729679",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "Mateee_",
@@ -5838,7 +5838,7 @@
     "resto": true
    },
    {
-    "r": "1580789660530118736",
+    "r": "1581521497841729679",
     "tipo": "ole",
     "nombre": "Ole con la pared",
     "jugador": "kendry...",
@@ -5852,7 +5852,7 @@
     "resto": true
    },
    {
-    "r": "1581491421226205214",
+    "r": "1581521522378543184",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "tomi g",
@@ -5956,7 +5956,7 @@
     "resto": true
    },
    {
-    "r": "1580789660530118736",
+    "r": "1581521497841729679",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "magofeo",
@@ -5986,7 +5986,7 @@
     "resto": true
    },
    {
-    "r": "1581506444631744523",
+    "r": "1581521581103120454",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "tomi g",
@@ -6016,7 +6016,7 @@
     "resto": true
    },
    {
-    "r": "1581516671221497976",
+    "r": "1581521551583477840",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "tomi g",
