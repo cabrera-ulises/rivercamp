@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797134369,
+ "actualizado": 1797134430,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -2652,7 +2652,7 @@
    "placa": "placas/1580320374753857628.png"
   },
   {
-   "id": "1580319684274946219",
+   "id": "1581521148066136134",
    "goles_detalle": [
     {
      "t": 431,
@@ -2675,7 +2675,7 @@
      "contra": false
     }
    ],
-   "rec_pagina": "recs/1580319684274946219.hbr2",
+   "rec_pagina": "recs/1581521148066136134.hbr2",
    "clips": [
     {
      "i": 0,
@@ -2775,7 +2775,7 @@
    "figura": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (6.9)",
    "posesion": 44,
    "rec": null,
-   "placa": "placas/1580319684274946219.png"
+   "placa": "placas/1581521148066136134.png"
   },
   {
    "id": "1580090244357824603",
@@ -5293,7 +5293,7 @@
      "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (74 km/h)"
     },
     {
-     "r": "1580319684274946219",
+     "r": "1581521148066136134",
      "i": 0,
      "p": 6.9,
      "por": "entre 2 rivales, difícil (16% de xG), al ángulo, con el arquero lejos, fuerte (72 km/h)"
@@ -5307,7 +5307,7 @@
     {
      "r": "1580090244357824603",
      "i": 11,
-     "p": 6.6,
+     "p": 6.5,
      "por": "jugada de 6 pases, casi sin chance (6% de xG), fuerte (82 km/h)"
     },
     {
@@ -5343,20 +5343,20 @@
     {
      "r": "1580788986186834080",
      "i": 1,
-     "p": 2.6,
+     "p": 2.5,
      "por": "entre 2 rivales, fuerte (69 km/h)"
-    },
-    {
-     "r": "1580089894988947466",
-     "i": 1,
-     "p": 2.4,
-     "por": "ganaron un cuerpo a cuerpo en la jugada, un misil (95 km/h) (atajable)"
     },
     {
      "r": "1580788129453838458",
      "i": 2,
      "p": 2.3,
      "por": "2 paredes, jugada de 5 pases, un misil (91 km/h) (atajable)"
+    },
+    {
+     "r": "1580089894988947466",
+     "i": 1,
+     "p": 2.3,
+     "por": "ganaron un cuerpo a cuerpo en la jugada, un misil (95 km/h) (atajable)"
     },
     {
      "r": "1581137934285938720",
@@ -5419,7 +5419,7 @@
      "por": "fuerte (86 km/h), de lejos (22 m) (regalado: arco libre) (con 1 rival AFK)"
     },
     {
-     "r": "1580319684274946219",
+     "r": "1581521148066136134",
      "i": 2,
      "p": 0.0,
      "por": "(regalado: de cerca y sin nadie que tape)"
@@ -5505,7 +5505,7 @@
     "ts": 1797128100
    },
    {
-    "r": "1580319684274946219",
+    "r": "1581521148066136134",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "presidentesmuertos",
@@ -5669,7 +5669,7 @@
     "resto": true
    },
    {
-    "r": "1580319684274946219",
+    "r": "1581521148066136134",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
     "jugador": "S. DRIUSSI",
@@ -5711,7 +5711,7 @@
     "resto": true
    },
    {
-    "r": "1580319684274946219",
+    "r": "1581521148066136134",
     "tipo": "falseo",
     "nombre": "Falseo",
     "jugador": "ns",
@@ -5941,7 +5941,7 @@
     "resto": true
    },
    {
-    "r": "1580319684274946219",
+    "r": "1581521148066136134",
     "tipo": "rf",
     "nombre": "RF",
     "jugador": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
