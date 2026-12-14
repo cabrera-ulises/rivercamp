@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797203572,
+ "actualizado": 1797207291,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -877,7 +877,43 @@
    }
   }
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1797292800,
+   "tipo": "ofi",
+   "liga": "AHPL",
+   "rival": "Belgrano",
+   "modo": "x7",
+   "historial": {
+    "pj": 1,
+    "pg": 0,
+    "pe": 0,
+    "pp": 1,
+    "ultimo": "2-3"
+   }
+  },
+  {
+   "ts": 1797298200,
+   "tipo": "ofi",
+   "liga": "LIHAX",
+   "rival": "Independiente",
+   "modo": "x7",
+   "historial": {
+    "pj": 2,
+    "pg": 1,
+    "pe": 0,
+    "pp": 1,
+    "ultimo": "1-2"
+   }
+  },
+  {
+   "ts": 1797384600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Levite Hc",
+   "modo": "x5"
+  }
+ ],
  "noticias": [
   {
    "id": "1581425534368350220",
