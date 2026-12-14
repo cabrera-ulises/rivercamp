@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797215511,
+ "actualizado": 1797217371,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -6145,7 +6145,7 @@
      "por": "(atajable) (con 1 rival AFK)"
     }
    ],
-   "abierta": true,
+   "abierta": false,
    "candidatos": [
     {
      "r": "1581523818172645416",
