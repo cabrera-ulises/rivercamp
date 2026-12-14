@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797217371,
+ "actualizado": 1797253312,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -930,6 +930,14 @@
  ],
  "noticias": [
   {
+   "id": "1582019546167119968",
+   "texto": "# 📅 Semana de River · 14/12 al 20/12\n## Esta semana\n🏆 Ofi AHPL vs Belgrano · <t:1797292800:F>\n🏆 Ofi LIHAX vs Independiente · <t:1797298200:F>\n🏆 Ofi LST vs Levite Hc · <t:1797384600:F>\n🏆 Ofi LST vs Potrero Street · <t:1797557400:F>\n🏆 Ofi LST vs Club Atletico Botella · <t:1797730200:F>\n\n## La semana pasada\n❌ 2-3 vs EDLP (LIHAX)\n❌ 6-7 vs ???\n✅ 2-1 vs Independiente\n❌ 1-2 vs Independiente\n🤝 3-3 vs Stade Brestois 29 (LST)\n✅ 2-1 vs ???\n✅ 4-2 vs ???\n❌ 2-3 vs ???\n✅ 2-1 vs Columbus Crew (LST)\n✅ 3-0 vs La ",
+   "ts": 1797253252,
+   "autor": "River Bot",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1582019546167119968"
+  },
+  {
    "id": "1581425534368350220",
    "texto": "# 📢 FICHAJES RIVER PLATE: A FIRMAR\nLos jugadores taggeados tienen que **firmar en el foro de cada liga indicada**. Si no firmás, no quedás habilitado. 🔴⚪\n\n### LIHAX\nhttps://discord.com/channels/1487977686528692266/1577097146178609173\n- @Bounou\n- @bufa\n- @Laavys\n- @pry\n- @mago Love Sosa\n\n### HAXMEBOL\nhttps://discord.com/channels/1578816251663220758/1579544961076961320\n- @Bounou\n- @bufa\n- @𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)\n- @Laavys\n- @pry\n- @mago Love Sosa\n- @H. Acuña\n\n### LFH\nhttps://discord.com/channels/157",
    "ts": 1797111628,
@@ -1000,14 +1008,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1580767783535247474"
-  },
-  {
-   "id": "1580767757165797411",
-   "texto": "# Mañana tendran las plantillas de cada liga actualizada, divido el team en reserva y jugs (ya no rol debutantes)",
-   "ts": 1796954802,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1580767757165797411"
   }
  ],
  "resultados": [
@@ -5885,6 +5885,9 @@
    ]
   },
   "2026-50": {
+   "ganador": null,
+   "votados": [],
+   "propuestos": 25,
    "ranking": [
     {
      "r": "1581523818172645416",
@@ -6143,24 +6146,6 @@
      "i": 5,
      "p": 0.0,
      "por": "(atajable) (con 1 rival AFK)"
-    }
-   ],
-   "abierta": false,
-   "candidatos": [
-    {
-     "r": "1581523818172645416",
-     "i": 2,
-     "por": "jugada de 5 pases, arrancó con una recuperación, casi sin chance (3% de xG), fuerte (88 km/h)"
-    },
-    {
-     "r": "1581523722622345306",
-     "i": 4,
-     "por": "le pegó a contrapié, casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
-    },
-    {
-     "r": "1581523722622345306",
-     "i": 1,
-     "por": "pase filtrado entre 2 rivales, jugada de 3 pases, casi sin chance (8% de xG), un misil (93 km/h)"
     }
    ]
   }
