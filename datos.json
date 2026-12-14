@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797292191,
+ "actualizado": 1797292252,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -930,6 +930,14 @@
  ],
  "noticias": [
   {
+   "id": "1582182979927539752",
+   "texto": "🎬 `3.` magolindo vs ???",
+   "ts": 1797292217,
+   "autor": "River Bot",
+   "imagen": true,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1582182979927539752"
+  },
+  {
    "id": "1582182836646182994",
    "texto": "🎬 `3.` magolindo vs ???",
    "ts": 1797292183,
@@ -1000,14 +1008,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110425578373193"
-  },
-  {
-   "id": "1581110414085726320",
-   "texto": "@Jugador de River Plate TODO AQUEL QUE TENGA ESTE ROL VA A PODER JUGAR EN LAS LIGAS ACTUALES DEL CLUB APARTIR DE MAÑANA",
-   "ts": 1797036498,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110414085726320"
   }
  ],
  "resultados": [
