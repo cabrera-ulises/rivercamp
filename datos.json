@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797207291,
+ "actualizado": 1797207651,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -911,6 +911,20 @@
    "tipo": "ofi",
    "liga": "LST",
    "rival": "Levite Hc",
+   "modo": "x5"
+  },
+  {
+   "ts": 1797557400,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Potrero Street",
+   "modo": "x5"
+  },
+  {
+   "ts": 1797730200,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Club Atletico Botella",
    "modo": "x5"
   }
  ],
