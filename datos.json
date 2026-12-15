@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797305451,
+ "actualizado": 1797346131,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5351,7 +5351,7 @@
    }
   },
   {
-   "nombre": "olveira.",
+   "nombre": "olveira.t&k",
    "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/7283216f76b7e2025200bc858c797d1f.png?size=128",
    "posiciones": [
     "MCO",
@@ -5360,29 +5360,7 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": {
-    "pj": 1,
-    "goles": 0,
-    "asist": 1,
-    "mvp": 0,
-    "racha": [
-     "P"
-    ],
-    "ultimo": 1796514852,
-    "lujos": {
-     "rf": 4,
-     "pasesFiltrados": 1,
-     "cuerpeosGanados": 2,
-     "intercepciones": 10,
-     "intercepcionesPeligrosas": 2,
-     "tirosCortados": 2,
-     "despejes": 5,
-     "duelosGanados": 1,
-     "esquineos": 1,
-     "tuyaMia": 1
-    },
-    "pj_lujos": 1
-   }
+   "stats": null
   },
   {
    "nombre": "P R I N C E",
