@@ -451,6 +451,8 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 .vg-controles button:hover{background:#ffffff33}
 .vg-controles button:disabled{opacity:.35;cursor:default}
 .vg-controles button:focus-visible,.vg-cabeza button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.vg-archivo{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:#d1121c;color:#fff;text-decoration:none;font-weight:700}
+.vg-archivo:hover{filter:brightness(1.1)}
 </style>
 </head>
 <body>
@@ -635,6 +637,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <button type="button" id="vg-pausa" aria-label="Pausar">❚❚</button>
     <button type="button" id="vg-repetir">↺ Repetir</button>
     <button type="button" id="vg-sig" aria-label="Gol siguiente">›</button>
+    <a class="vg-archivo" id="vg-archivo" hidden>Guardar clip WebM</a>
   </div>
 </dialog>
 <dialog id="ficha" aria-labelledby="ficha-nombre">
@@ -1258,7 +1261,7 @@ function abrirGol(lista, k) {
         if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); return; }
         verGol.repetir = setTimeout(() => { if (v.open && !verGol.repro.pausado) mostrarGol(); }, 1500);
       }})};
-    const ir = (paso) => { verGol.k = (verGol.k + paso + verGol.lista.length) % verGol.lista.length; mostrarGol(); };
+    const ir = (paso) => { limpiarDescargaGol(); verGol.k = (verGol.k + paso + verGol.lista.length) % verGol.lista.length; mostrarGol(); };
     $("vg-ant").addEventListener("click", () => ir(-1));
     $("vg-sig").addEventListener("click", () => ir(1));
     $("vg-repetir").addEventListener("click", () => { verGol.repro.pausado = false; mostrarGol(); });
@@ -1272,7 +1275,7 @@ function abrirGol(lista, k) {
     });
     $("vg-cerrar").addEventListener("click", () => v.close());
     v.addEventListener("click", (e) => { if (e.target === v) v.close(); });
-    v.addEventListener("close", () => { clearTimeout(verGol.repetir); if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); } verGol.repro.cerrar(); Portada.volver(); });
+    v.addEventListener("close", () => { clearTimeout(verGol.repetir); if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); } limpiarDescargaGol(); verGol.repro.cerrar(); Portada.volver(); });
     v.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") ir(-1); if (e.key === "ArrowRight") ir(1); });
   }
   verGol.lista = lista;
@@ -1292,17 +1295,29 @@ async function mostrarGol() {
   $("vg-sub").textContent = c.sub != null ? c.sub : [detalleGol(c), c.nota || ""].filter(Boolean).join(" · ");
   $("vg-cargando").hidden = false;
   $("vg-cargando").textContent = "Cargando la rec…";
+  $("vg-descargar").disabled = true;
   $("vg-pausa").textContent = "❚❚";
   verGol.repro.pausado = false;
   try {
-    if (await verGol.repro.jugar(c)) $("vg-cargando").hidden = true;
+    if (await verGol.repro.jugar(c)) { $("vg-cargando").hidden = true; $("vg-descargar").disabled = verGol.grabando; return true; }
+    return false;
   } catch (e) {
     console.error(e);
     if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); }
     $("vg-cargando").textContent = "No se pudo cargar la rec de este gol.";
+    $("vg-descargar").disabled = false;
+    return false;
   }
 }
 
+function limpiarDescargaGol() {
+  if (verGol?.archivoURL) URL.revokeObjectURL(verGol.archivoURL);
+  if (verGol) verGol.archivoURL = null;
+  const enlace = $("vg-archivo");
+  enlace.hidden = true;
+  enlace.removeAttribute("href");
+  enlace.removeAttribute("download");
+}
 async function compartirGol() {
   const c = verGol.lista[verGol.k];
   const url = new URL("https://rivercamp.pages.dev/");
@@ -1322,10 +1337,25 @@ async function grabarGol() {
     return;
   }
   clearTimeout(verGol.repetir);
+  limpiarDescargaGol();
   verGol.repro.cerrar();
   const flujo = lienzo.captureStream(30);
-  const tipo = MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm";
-  const grabador = new MediaRecorder(flujo, {mimeType: tipo});
+  const tipo = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"].find((t) => MediaRecorder.isTypeSupported(t));
+  if (!tipo) {
+    flujo.getTracks().forEach((p) => p.stop());
+    $("vg-cargando").hidden = false;
+    $("vg-cargando").textContent = "Este navegador no ofrece un formato de video compatible para descargar.";
+    return;
+  }
+  let grabador;
+  try { grabador = new MediaRecorder(flujo, {mimeType: tipo}); }
+  catch (e) {
+    flujo.getTracks().forEach((p) => p.stop());
+    $("vg-cargando").hidden = false;
+    $("vg-cargando").textContent = "No se pudo iniciar la descarga en este navegador.";
+    console.error(e);
+    return;
+  }
   const partes = [];
   verGol.grabador = grabador;
   verGol.grabando = true;
@@ -1334,18 +1364,42 @@ async function grabarGol() {
   $("vg-descargar").textContent = "...";
   grabador.ondataavailable = (e) => { if (e.data.size) partes.push(e.data); };
   grabador.onstop = () => {
-    const archivo = URL.createObjectURL(new Blob(partes, {type: tipo}));
-    const a = document.createElement("a");
-    a.href = archivo;
-    a.download = `${String(c.autor || "gol").replace(/[^\p{L}\p{N}-]+/gu, "-")}-rivercamp.webm`;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(archivo), 1000);
+    clearTimeout(verGol.timerGrabacion);
+    verGol.timerGrabacion = null;
     flujo.getTracks().forEach((p) => p.stop());
     botones.forEach((b) => { b.disabled = false; });
     $("vg-descargar").textContent = "\u2b07";
+    if ($("ver-gol").open && partes.length) {
+      verGol.archivoURL = URL.createObjectURL(new Blob(partes, {type: tipo}));
+      const enlace = $("vg-archivo");
+      enlace.href = verGol.archivoURL;
+      enlace.download = `${String(c.autor || "gol").replace(/[^\p{L}\p{N}-]+/gu, "-")}-rivercamp.webm`;
+      enlace.hidden = false;
+    }
   };
-  grabador.start();
-  mostrarGol();
+  grabador.onerror = (e) => {
+    console.error("Falló la grabación del gol:", e);
+    if (grabador.state !== "inactive") grabador.stop();
+  };
+  try {
+    grabador.start(250);
+    mostrarGol().then((cargado) => {
+      if (!cargado || !verGol.grabando) return;
+      // Respaldo por si el lector no dispara el fin de clip en algún navegador.
+      const duracion = Number.isFinite(c.h - c.d) && c.h > c.d ? (c.h - c.d) / 60 * 1000 : 12000;
+      verGol.timerGrabacion = setTimeout(() => {
+        if (grabador.state === "recording") { verGol.grabando = false; grabador.stop(); }
+      }, duracion + 1500);
+    });
+  } catch (e) {
+    verGol.grabando = false;
+    botones.forEach((b) => { b.disabled = false; });
+    $("vg-descargar").textContent = "\u2b07";
+    flujo.getTracks().forEach((p) => p.stop());
+    $("vg-cargando").hidden = false;
+    $("vg-cargando").textContent = "No se pudo iniciar la descarga en este navegador.";
+    console.error(e);
+  }
 }
 
 
