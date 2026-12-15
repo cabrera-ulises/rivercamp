@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797294411,
+ "actualizado": 1797300231,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -879,20 +879,6 @@
  },
  "proximos": [
   {
-   "ts": 1797292800,
-   "tipo": "ofi",
-   "liga": "AHPL",
-   "rival": "Belgrano",
-   "modo": "x7",
-   "historial": {
-    "pj": 1,
-    "pg": 0,
-    "pe": 0,
-    "pp": 1,
-    "ultimo": "2-3"
-   }
-  },
-  {
    "ts": 1797298200,
    "tipo": "ofi",
    "liga": "LIHAX",
@@ -925,6 +911,13 @@
    "tipo": "ofi",
    "liga": "LST",
    "rival": "Club Atletico Botella",
+   "modo": "x5"
+  },
+  {
+   "ts": 1797989400,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Invictus King",
    "modo": "x5"
   }
  ],
