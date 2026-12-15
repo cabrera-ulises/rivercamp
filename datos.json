@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797300231,
+ "actualizado": 1797305451,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -879,20 +879,6 @@
  },
  "proximos": [
   {
-   "ts": 1797298200,
-   "tipo": "ofi",
-   "liga": "LIHAX",
-   "rival": "Independiente",
-   "modo": "x7",
-   "historial": {
-    "pj": 2,
-    "pg": 1,
-    "pe": 0,
-    "pp": 1,
-    "ultimo": "1-2"
-   }
-  },
-  {
    "ts": 1797384600,
    "tipo": "ofi",
    "liga": "LST",
@@ -918,6 +904,13 @@
    "tipo": "ofi",
    "liga": "LST",
    "rival": "Invictus King",
+   "modo": "x5"
+  },
+  {
+   "ts": 1798248600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "rival": "Palmeiras",
    "modo": "x5"
   }
  ],
