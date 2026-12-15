@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797346131,
+ "actualizado": 1797361072,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5151,6 +5151,21 @@
    }
   },
   {
+   "nombre": "Joaco",
+   "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
+   "posiciones": [
+    "LAT",
+    "MC",
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": true,
+   "stats": null
+  },
+  {
    "nombre": "Jude",
    "avatar": "https://cdn.discordapp.com/avatars/1322603715185610763/994ad8c22778992bf49a1130764362d1.png?size=128",
    "posiciones": [
@@ -5406,52 +5421,6 @@
      "desmarques": 1
     },
     "pj_lujos": 3
-   }
-  },
-  {
-   "nombre": "riquelme (malo)",
-   "avatar": "https://cdn.discordapp.com/avatars/1192562386352222418/06c2bc64f3920c87772ac15d24deb9f8.png?size=128",
-   "posiciones": [
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": true,
-   "stats": {
-    "pj": 8,
-    "goles": 2,
-    "asist": 1,
-    "mvp": 1,
-    "racha": [
-     "G",
-     "P",
-     "E",
-     "G",
-     "G"
-    ],
-    "ultimo": 1797128100,
-    "lujos": {
-     "rf": 4,
-     "desmarques": 2,
-     "tirosCortados": 2,
-     "despejes": 13,
-     "esquineos": 2,
-     "intercepciones": 17,
-     "salidasPresion": 1,
-     "dejadas": 2,
-     "aguantadas": 2,
-     "pasesFiltrados": 3,
-     "toqueToque": 1,
-     "tuyaMia": 1,
-     "falseos": 1,
-     "cuerpeosGanados": 1,
-     "intercepcionesPeligrosas": 2
-    },
-    "pj_lujos": 8
    }
   },
   {
