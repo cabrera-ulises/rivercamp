@@ -8,9 +8,15 @@
 <meta name="theme-color" content="#d1121c">
 <meta property="og:title" content="River Camp #5">
 <meta property="og:description" content="El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
+<meta property="og:url" content="https://rivercamp.pages.dev/">
 <meta property="og:image" content="https://rivercamp.pages.dev/img/rivercamp-social.png">
+<meta property="og:image:alt" content="River Camp #5, el club de River Plate en Haxball">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="River Camp #5">
+<meta name="twitter:description" content="El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
+<meta name="twitter:image" content="https://rivercamp.pages.dev/img/rivercamp-social.png">
+<meta name="twitter:image:alt" content="River Camp #5, el club de River Plate en Haxball">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="img/rivercamp-marca-192.png">
@@ -429,11 +435,14 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 .gol-tarjeta.ganador{border-color:var(--rojo);box-shadow:inset 4px 0 0 var(--rojo)}
 .gol-tarjeta.ganador .sello{background:var(--rojo);color:#fff}
 dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;overflow:hidden}
+dialog.ver-gol.compartido{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;display:flex;flex-direction:column}
+dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 .vg-cabeza{display:flex;align-items:center;gap:12px;padding:12px 14px 10px 18px;color:#fff}
 .vg-cabeza div{display:grid;min-width:0}
 .vg-cabeza b{font-size:20px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .vg-cabeza span{color:#cfcfcf;font-size:14px}
 .vg-cabeza button{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:22px;cursor:pointer}
+.vg-cabeza button+button{margin-left:0}
 .vg-cancha{position:relative;aspect-ratio:16/9;background:#0d130d}
 .vg-cancha canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .vg-cancha p{position:absolute;inset:auto 0 50%;margin:0;color:#fff;text-align:center;font-weight:600}
@@ -619,7 +628,7 @@ dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;over
   <div class="ficha" id="partido-cuerpo"></div>
 </dialog>
 <dialog id="ver-gol" class="ver-gol" aria-labelledby="vg-titulo">
-  <div class="vg-cabeza"><div><b id="vg-titulo"></b><span id="vg-sub"></span></div><button type="button" id="vg-cerrar" aria-label="Cerrar">×</button></div>
+  <div class="vg-cabeza"><div><b id="vg-titulo"></b><span id="vg-sub"></span></div><button type="button" id="vg-descargar" aria-label="Descargar clip del gol">&#11015;</button><button type="button" id="vg-compartir" aria-label="Compartir gol con un link">&#8599;</button><button type="button" id="vg-cerrar" aria-label="Cerrar">×</button></div>
   <div class="vg-cancha"><canvas id="lienzo-gol"></canvas><p id="vg-cargando">Cargando la rec…</p></div>
   <div class="vg-controles">
     <button type="button" id="vg-ant" aria-label="Gol anterior">‹</button>
@@ -1244,12 +1253,17 @@ let verGol = null;
 function abrirGol(lista, k) {
   const v = $("ver-gol");
   if (!verGol) {
-    verGol = {lista: [], k: 0, repro: new Goles.Repro($("lienzo-gol"), {ancho: 1150, zoomMin: 0.35, calidad: 2,
-      alTerminar: () => { verGol.repetir = setTimeout(() => { if (v.open && !verGol.repro.pausado) mostrarGol(); }, 1500); }})};
+    verGol = {lista: [], k: 0, grabando: false, repro: new Goles.Repro($("lienzo-gol"), {ancho: 1150, zoomMin: 0.35, calidad: 2,
+      alTerminar: () => {
+        if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); return; }
+        verGol.repetir = setTimeout(() => { if (v.open && !verGol.repro.pausado) mostrarGol(); }, 1500);
+      }})};
     const ir = (paso) => { verGol.k = (verGol.k + paso + verGol.lista.length) % verGol.lista.length; mostrarGol(); };
     $("vg-ant").addEventListener("click", () => ir(-1));
     $("vg-sig").addEventListener("click", () => ir(1));
     $("vg-repetir").addEventListener("click", () => { verGol.repro.pausado = false; mostrarGol(); });
+    $("vg-descargar").addEventListener("click", grabarGol);
+    $("vg-compartir").addEventListener("click", compartirGol);
     $("vg-pausa").addEventListener("click", () => {
       const r = verGol.repro;
       if (r.pausado) r.seguir(); else r.pausar();
@@ -1258,11 +1272,14 @@ function abrirGol(lista, k) {
     });
     $("vg-cerrar").addEventListener("click", () => v.close());
     v.addEventListener("click", (e) => { if (e.target === v) v.close(); });
-    v.addEventListener("close", () => { clearTimeout(verGol.repetir); verGol.repro.cerrar(); Portada.volver(); });
+    v.addEventListener("close", () => { clearTimeout(verGol.repetir); if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); } verGol.repro.cerrar(); Portada.volver(); });
     v.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") ir(-1); if (e.key === "ArrowRight") ir(1); });
   }
   verGol.lista = lista;
   verGol.k = Math.max(0, lista.findIndex((c) => c.k === k));
+  const esGol = !String(lista[verGol.k].k).startsWith("lujo:");
+  $("vg-descargar").hidden = $("vg-compartir").hidden = !esGol;
+  v.classList.toggle("compartido", new URLSearchParams(location.search).has("pantalla"));
   $("vg-ant").disabled = $("vg-sig").disabled = lista.length < 2;
   Portada.pausar(); // no dos goles a la vez
   if (!v.open) v.showModal();
@@ -1281,9 +1298,56 @@ async function mostrarGol() {
     if (await verGol.repro.jugar(c)) $("vg-cargando").hidden = true;
   } catch (e) {
     console.error(e);
+    if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); }
     $("vg-cargando").textContent = "No se pudo cargar la rec de este gol.";
   }
 }
+
+async function compartirGol() {
+  const c = verGol.lista[verGol.k];
+  const url = new URL("https://rivercamp.pages.dev/");
+  url.searchParams.set("gol", c.k);
+  url.searchParams.set("pantalla", "1");
+  url.searchParams.set("v", "2");
+  try {
+    if (navigator.share) await navigator.share({title: `${textoGol(c)} \u00b7 River Camp #5`, url: url.href});
+    else { await navigator.clipboard.writeText(url.href); $("vg-compartir").textContent = "\u2713"; }
+  } catch (e) { if (e.name !== "AbortError") console.warn("No se pudo compartir el gol:", e); }
+}
+async function grabarGol() {
+  const lienzo = $("lienzo-gol"), c = verGol.lista[verGol.k];
+  if (!lienzo.captureStream || !window.MediaRecorder) {
+    $("vg-cargando").hidden = false;
+    $("vg-cargando").textContent = "Este navegador no permite descargar el clip animado.";
+    return;
+  }
+  clearTimeout(verGol.repetir);
+  verGol.repro.cerrar();
+  const flujo = lienzo.captureStream(30);
+  const tipo = MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm";
+  const grabador = new MediaRecorder(flujo, {mimeType: tipo});
+  const partes = [];
+  verGol.grabador = grabador;
+  verGol.grabando = true;
+  const botones = ["vg-ant", "vg-sig", "vg-pausa", "vg-repetir", "vg-descargar", "vg-compartir"].map($);
+  botones.forEach((b) => { b.disabled = true; });
+  $("vg-descargar").textContent = "...";
+  grabador.ondataavailable = (e) => { if (e.data.size) partes.push(e.data); };
+  grabador.onstop = () => {
+    const archivo = URL.createObjectURL(new Blob(partes, {type: tipo}));
+    const a = document.createElement("a");
+    a.href = archivo;
+    a.download = `${String(c.autor || "gol").replace(/[^\p{L}\p{N}-]+/gu, "-")}-rivercamp.webm`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(archivo), 1000);
+    flujo.getTracks().forEach((p) => p.stop());
+    botones.forEach((b) => { b.disabled = false; });
+    $("vg-descargar").textContent = "\u2b07";
+  };
+  grabador.start();
+  mostrarGol();
+}
+
 
 // ----- el fondo de la portada: goles de River uno atrás del otro -----
 const Portada = (() => {
@@ -1409,6 +1473,8 @@ async function goles(d) {
     $("gol-fecha").insertAdjacentHTML("beforeend", `<button type="button" class="ver" id="ver-gol-fecha">▶ Ver el gol</button>`);
     $("ver-gol-fecha").addEventListener("click", () => abrirGol(lista.filter((c) => c.semana === suyo.semana).sort((a, b) => !!b.ganador - !!a.ganador), suyo.k));
   }
+  const compartido = new URLSearchParams(location.search).get("gol");
+  if (compartido && lista.some((c) => c.k === compartido)) requestAnimationFrame(() => abrirGol(lista, compartido));
   // la portada: primero los goles de la fecha y los nominados, después los más recientes
   const fondo = [...lista].sort((a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || (!!b.candidato - !!a.candidato) || ((b.ts || 0) - (a.ts || 0))).slice(0, 12);
   Portada.empezar(fondo);
