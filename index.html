@@ -18,6 +18,7 @@
 <meta name="twitter:image" content="https://rivercamp.pages.dev/img/rivercamp-social.png">
 <meta name="twitter:image:alt" content="River Camp #5, el club de River Plate en Haxball">
 <meta property="og:type" content="website">
+<meta property="og:video" content=""><meta property="og:video:url" content=""><meta property="og:video:secure_url" content=""><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="640"><meta property="og:video:height" content="360">
 <link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="img/rivercamp-marca-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -448,6 +449,8 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 .vg-cabeza button:disabled{opacity:.4;cursor:default}
 .vg-cancha{position:relative;aspect-ratio:16/9;background:#0d130d}
 .vg-cancha canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vg-cancha video{position:absolute;inset:0;width:100%;height:100%;display:block;background:#0d130d;object-fit:contain}
+.vg-cancha video[hidden]{display:none}
 .vg-cancha p{position:absolute;inset:auto 0 50%;margin:0;color:#fff;text-align:center;font-weight:600}
 .vg-controles{display:flex;justify-content:center;gap:8px;padding:10px}
 .vg-controles button{min-width:44px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:var(--fondo2);color:var(--tinta);font:600 16px Barlow,sans-serif;cursor:pointer}
@@ -1225,7 +1228,7 @@ function listaDeGoles(d, extra) {
 function marcarGolesDeLaFecha(lista, porSemana, extra) {
   const clave = (x) => (x ? `${x.r}:${x.i}` : "");
   const porClave = new Map(lista.map((c) => [c.k, c]));
-  const poner = (x, que) => { const c = porClave.get(clave(x)); if (c) { c[que] = true; if (x.por) c.por = x.por; } return c; };
+  const poner = (x, que) => { const c = porClave.get(clave(x)); if (c) { c[que] = true; if (x.por) c.por = x.por; if (x.video) c.video = x.video; } return c; };
   window.semanasGol = {};
   for (const [semana, info] of Object.entries(porSemana || {})) {
     const fuera = (extra?.[semana]?.reemplaza || []);
@@ -1271,7 +1274,10 @@ let verGol = null;
 function abrirGol(lista, k) {
   const v = $("ver-gol");
   if (!verGol) {
-    verGol = {lista: [], k: 0, grabando: false, repro: new Goles.Repro($("lienzo-gol"), {ancho: 1150, zoomMin: 0.35, calidad: 2,
+    const video = document.createElement("video");
+    video.id = "video-gol"; video.controls = true; video.playsInline = true; video.muted = true; video.hidden = true;
+    $("lienzo-gol").after(video);
+    verGol = {lista: [], k: 0, grabando: false, video, repro: new Goles.Repro($("lienzo-gol"), {ancho: 1150, zoomMin: 0.35, calidad: 2,
       alTerminar: () => {
         if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); return; }
         verGol.repetir = setTimeout(() => { if (v.open && !verGol.repro.pausado) mostrarGol(); }, 1500);
@@ -1279,8 +1285,10 @@ function abrirGol(lista, k) {
     const ir = (paso) => { limpiarDescargaGol(); verGol.k = (verGol.k + paso + verGol.lista.length) % verGol.lista.length; mostrarGol(); };
     $("vg-ant").addEventListener("click", () => ir(-1));
     $("vg-sig").addEventListener("click", () => ir(1));
-    $("vg-repetir").addEventListener("click", () => { verGol.repro.pausado = false; mostrarGol(); });
+    $("vg-repetir").addEventListener("click", () => { if (verGol.lista[verGol.k]?.video) { verGol.video.currentTime = 0; verGol.video.play().catch(() => {}); } else { verGol.repro.pausado = false; mostrarGol(); } });
     $("vg-descargar").addEventListener("click", () => {
+      const c = verGol.lista[verGol.k];
+      if (c?.video) { const a = document.createElement("a"); a.href = c.video; a.download = `gol-rivercamp.mp4`; a.click(); return; }
       if (verGol.archivoURL) { descargarArchivoGol(); return; }
       const menu = $("vg-menu-descarga");
       menu.hidden = !menu.hidden;
@@ -1289,6 +1297,12 @@ function abrirGol(lista, k) {
     $("vg-guardar").addEventListener("click", () => { if (verGol.archivoURL) descargarArchivoGol(); else grabarGol(); });
     $("vg-compartir").addEventListener("click", copiarLinkGol);
     $("vg-pausa").addEventListener("click", () => {
+      if (verGol.lista[verGol.k]?.video) {
+        if (verGol.video.paused) verGol.video.play().catch(() => {}); else verGol.video.pause();
+        $("vg-pausa").textContent = verGol.video.paused ? "▶" : "❚❚";
+        $("vg-pausa").setAttribute("aria-label", verGol.video.paused ? "Seguir" : "Pausar");
+        return;
+      }
       const r = verGol.repro;
       if (r.pausado) r.seguir(); else r.pausar();
       $("vg-pausa").textContent = r.pausado ? "▶" : "❚❚";
@@ -1296,7 +1310,7 @@ function abrirGol(lista, k) {
     });
     $("vg-cerrar").addEventListener("click", () => v.close());
     v.addEventListener("click", (e) => { if (e.target === v) v.close(); });
-    v.addEventListener("close", () => { clearTimeout(verGol.repetir); if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); } limpiarDescargaGol(); verGol.repro.cerrar(); Portada.volver(); });
+    v.addEventListener("close", () => { clearTimeout(verGol.repetir); if (verGol.grabando) { verGol.grabando = false; verGol.grabador?.stop(); } limpiarDescargaGol(); verGol.video.pause(); verGol.video.removeAttribute("src"); verGol.video.hidden = true; verGol.video.load(); $("lienzo-gol").hidden = false; verGol.repro.cerrar(); Portada.volver(); });
     v.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") ir(-1); if (e.key === "ArrowRight") ir(1); });
   }
   verGol.lista = lista;
@@ -1309,7 +1323,7 @@ function abrirGol(lista, k) {
   $("vg-estado").textContent = "";
   $("vg-descargar").setAttribute("aria-label", "Opciones de descarga");
   $("vg-descargar").title = "Opciones de descarga";
-  $("vg-descargar").disabled = !$("vg-formato").value;
+  $("vg-descargar").disabled = !$("vg-formato").value && !verGol.lista[verGol.k]?.video;
   $("vg-compartir").hidden = false;
   v.classList.toggle("compartido", new URLSearchParams(location.search).has("pantalla"));
   $("vg-ant").disabled = $("vg-sig").disabled = lista.length < 2;
@@ -1328,6 +1342,20 @@ async function mostrarGol() {
   $("vg-pausa").textContent = "❚❚";
   verGol.repro.pausado = false;
   try {
+    if (c.video) {
+      verGol.repro.cerrar();
+      $("lienzo-gol").hidden = true;
+      verGol.video.hidden = false;
+      verGol.video.src = c.video;
+      verGol.video.load();
+      await new Promise((resolve, reject) => { verGol.video.onloadeddata = resolve; verGol.video.onerror = reject; });
+      $("vg-cargando").hidden = true;
+      $("vg-descargar").disabled = verGol.grabando;
+      verGol.video.play().catch(() => {});
+      return true;
+    }
+    verGol.video.pause(); verGol.video.removeAttribute("src"); verGol.video.hidden = true; verGol.video.load();
+    $("lienzo-gol").hidden = false;
     if (await verGol.repro.jugar(c)) { $("vg-cargando").hidden = true; $("vg-descargar").disabled = verGol.grabando || !$("vg-formato").value; return true; }
     return false;
   } catch (e) {

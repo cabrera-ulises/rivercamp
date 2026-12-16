@@ -5,6 +5,68 @@
 
 const ORIGEN = "https://cabrera-ulises.github.io/rivercamp";
 const PASAN = ["Accept", "If-None-Match", "If-Modified-Since", "Range"];
+const PREFIJO_VIDEOS = "gol-fecha/";
+const MAX_BYTES_VIDEOS = 8 * 1024 * 1024 * 1024;
+const MAX_BYTES_VIDEO = 64 * 1024 * 1024;
+
+function claveVideo(pathname) {
+  const m = /^\/media\/gol-fecha\/(\d{4}-\d{2})\/([a-f0-9]{24})\.mp4$/.exec(pathname);
+  return m ? `${PREFIJO_VIDEOS}${m[1]}/${m[2]}.mp4` : null;
+}
+
+async function servirVideo(request, env, key) {
+  if (!env.CLIPS) return new Response("Almacenamiento de clips no configurado", {status: 503});
+  let object;
+  try {
+    object = request.method === "HEAD" ? await env.CLIPS.head(key) : await env.CLIPS.get(key, {range: request.headers});
+  } catch (e) {
+    if (!String(e).endsWith("(10039)")) throw e;
+    const head = await env.CLIPS.head(key);
+    return new Response(null, {status: 416, headers: {"Content-Range": `bytes */${head?.size || 0}`, "Accept-Ranges": "bytes"}});
+  }
+  if (!object) return new Response("Clip no encontrado", {status: 404});
+  const headers = new Headers();
+  object.writeHttpMetadata(headers);
+  headers.set("Content-Type", "video/mp4");
+  headers.set("Cache-Control", "public, max-age=31536000, immutable");
+  headers.set("Accept-Ranges", "bytes");
+  headers.set("X-Content-Type-Options", "nosniff");
+  if (object.range && typeof object.range.offset === "number" && typeof object.range.length === "number"
+      && object.range.length < object.size) {
+    headers.set("Content-Range", `bytes ${object.range.offset}-${object.range.offset + object.range.length - 1}/${object.size}`);
+    headers.set("Content-Length", String(object.range.length));
+    return new Response(request.method === "HEAD" ? null : object.body, {status: 206, headers});
+  }
+  headers.set("Content-Length", String(object.size));
+  return new Response(request.method === "HEAD" ? null : object.body, {headers});
+}
+
+async function guardarVideo(request, env, pathname) {
+  const key = claveVideo(pathname.replace(/^\/api\/clips/, "/media"));
+  if (!key) return new Response("Identificador de clip inválido", {status: 400});
+  if (!env.CLIPS || !env.CLIP_UPLOAD_TOKEN) return new Response("Almacenamiento no configurado", {status: 503});
+  if ((request.headers.get("Authorization") || "") !== `Bearer ${env.CLIP_UPLOAD_TOKEN}`)
+    return new Response("No autorizado", {status: 401});
+  if (request.headers.get("Content-Type")?.split(";")[0].trim().toLowerCase() !== "video/mp4")
+    return new Response("Se requiere un MP4", {status: 415});
+  const size = Number(request.headers.get("Content-Length"));
+  if (!Number.isSafeInteger(size) || size < 1024 || size > MAX_BYTES_VIDEO)
+    return new Response("Tamaño inválido (máximo 64 MiB)", {status: 413});
+  let total = 0, cursor;
+  do {
+    const page = await env.CLIPS.list({prefix: PREFIJO_VIDEOS, cursor, limit: 1000});
+    for (const item of page.objects) if (item.key !== key) total += item.size;
+    cursor = page.truncated ? page.cursor : undefined;
+  } while (cursor);
+  if (total + size > MAX_BYTES_VIDEOS)
+    return new Response("Límite total de almacenamiento de clips alcanzado (8 GiB)", {status: 507});
+  const body = await request.arrayBuffer();
+  if (body.byteLength !== size || body.byteLength < 12 || String.fromCharCode(...new Uint8Array(body.slice(4, 8))) !== "ftyp")
+    return new Response("El archivo no parece un MP4 válido", {status: 400});
+  await env.CLIPS.put(key, body, {httpMetadata: {contentType: "video/mp4", cacheControl: "public, max-age=31536000, immutable"}});
+  return Response.json({url: new URL(pathname.replace(/^\/api\/clips/, "/media"), request.url).href, size: body.byteLength},
+    {headers: {"Cache-Control": "no-store"}});
+}
 
 async function buscarGol(clave) {
   if (!/^(?:[0-9]+:[0-9]+|extra:[\w-]{1,120}|lujo:\d{4}-\d{2}:\d+)$/.test(clave || "")) return null;
@@ -38,18 +100,31 @@ async function buscarGol(clave) {
     if (!partido) return null;
     const clips = partido.clips?.length ? partido.clips : extra._recs?.[id] || [];
     const gol = clips.find((c) => String(c.i) === indice);
-    return gol ? {...gol, rival: partido.rival, ts: partido.ts, semana: partido.semana} : null;
+    if (!gol) return null;
+    const nominado = Object.values(datos.goles_semana || {}).flatMap((s) => s.votados || [])
+      .find((v) => String(v.r) === id && String(v.i) === indice && v.video);
+    return {...gol, video: nominado?.video, rival: partido.rival, ts: partido.ts, semana: partido.semana};
   } catch {
     return null;
   }
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname.startsWith("/api/clips/")) {
+      if (request.method !== "PUT") return new Response("Método no permitido", {status: 405, headers: {Allow: "PUT"}});
+      return guardarVideo(request, env, url.pathname);
+    }
+    if (url.pathname.startsWith("/media/")) {
+      if (request.method !== "GET" && request.method !== "HEAD")
+        return new Response("Método no permitido", {status: 405, headers: {Allow: "GET, HEAD"}});
+      const key = claveVideo(url.pathname);
+      return key ? servirVideo(request, env, key) : new Response("Clip no encontrado", {status: 404});
+    }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Método no permitido", { status: 405, headers: { Allow: "GET, HEAD" } });
     }
-    const url = new URL(request.url);
     const cabeceras = new Headers();
     for (const h of PASAN) if (request.headers.has(h)) cabeceras.set(h, request.headers.get(h));
     const r = await fetch(ORIGEN + url.pathname + url.search, {
@@ -90,6 +165,13 @@ export default {
           .on('meta[property="og:description"]', {element: (e) => e.setAttribute("content", descripcion)})
           .on('meta[property="og:url"]', {element: (e) => e.setAttribute("content", urlGol.href)})
           .on('meta[property="og:image:alt"]', {element: (e) => e.setAttribute("content", titulo)})
+          .on('meta[property="og:type"]', {element: (e) => { if (gol.video) e.setAttribute("content", "video.other"); }})
+          .on('meta[property="og:video"]', {element: (e) => { if (gol.video) e.setAttribute("content", new URL(gol.video, request.url).href); }})
+          .on('meta[property="og:video:url"]', {element: (e) => { if (gol.video) e.setAttribute("content", new URL(gol.video, request.url).href); }})
+          .on('meta[property="og:video:secure_url"]', {element: (e) => { if (gol.video) e.setAttribute("content", new URL(gol.video, request.url).href); }})
+          .on('meta[property="og:video:type"]', {element: (e) => { if (gol.video) e.setAttribute("content", "video/mp4"); }})
+          .on('meta[property="og:video:width"]', {element: (e) => { if (gol.video) e.setAttribute("content", "640"); }})
+          .on('meta[property="og:video:height"]', {element: (e) => { if (gol.video) e.setAttribute("content", "360"); }})
           .on('meta[name="twitter:title"]', {element: (e) => e.setAttribute("content", titulo)})
           .on('meta[name="twitter:description"]', {element: (e) => e.setAttribute("content", descripcion)})
           .on('meta[name="twitter:image:alt"]', {element: (e) => e.setAttribute("content", titulo)})
