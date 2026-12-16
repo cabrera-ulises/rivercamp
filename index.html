@@ -434,29 +434,34 @@ nav a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:1
 .gol-tarjeta .sello{justify-self:start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--fondo2);color:var(--tinta)}
 .gol-tarjeta.ganador{border-color:var(--rojo);box-shadow:inset 4px 0 0 var(--rojo)}
 .gol-tarjeta.ganador .sello{background:var(--rojo);color:#fff}
-dialog.ver-gol{width:min(96vw,1000px);background:#0b0d0b;border-radius:16px;overflow:hidden}
+dialog.ver-gol{width:min(96vw,1000px);background:var(--papel);color:var(--texto);border-radius:16px;overflow:hidden}
 dialog.ver-gol.compartido{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;display:flex;flex-direction:column}
 dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
-.vg-cabeza{display:flex;align-items:center;gap:12px;padding:12px 14px 10px 18px;color:#fff}
+.vg-cabeza{display:flex;align-items:center;gap:12px;padding:12px 14px 10px 18px;color:var(--tinta)}
 .vg-cabeza div{display:grid;min-width:0}
 .vg-cabeza b{font-size:20px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.vg-cabeza span{color:#cfcfcf;font-size:14px}
-.vg-cabeza button{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:22px;cursor:pointer}
+.vg-cabeza span{color:var(--gris);font-size:14px}
+.vg-cabeza button{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:0;background:color-mix(in srgb,var(--tinta) 10%,transparent);color:var(--tinta);font-size:22px;cursor:pointer}
 .vg-cabeza button+button{margin-left:0}
-.vg-cabeza button svg{display:block;width:20px;height:20px;margin:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.vg-cabeza button:hover{background:#ffffff35}
+.vg-cabeza button svg{display:block;width:21px;height:21px;margin:auto;fill:none!important;stroke:currentColor!important;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vg-cabeza button:hover{background:color-mix(in srgb,var(--tinta) 18%,transparent)}
 .vg-cabeza button:disabled{opacity:.4;cursor:default}
 .vg-cancha{position:relative;aspect-ratio:16/9;background:#0d130d}
 .vg-cancha canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .vg-cancha p{position:absolute;inset:auto 0 50%;margin:0;color:#fff;text-align:center;font-weight:600}
 .vg-controles{display:flex;justify-content:center;gap:8px;padding:10px}
-.vg-controles button{min-width:44px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#ffffff1f;color:#fff;font:600 16px Barlow,sans-serif;cursor:pointer}
-.vg-controles button:hover{background:#ffffff33}
+.vg-controles button{min-width:44px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:var(--fondo2);color:var(--tinta);font:600 16px Barlow,sans-serif;cursor:pointer}
+.vg-controles button:hover{filter:brightness(.94)}
 .vg-controles button:disabled{opacity:.35;cursor:default}
-.vg-controles button:focus-visible,.vg-cabeza button:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.vg-opcion{display:flex;align-items:center;gap:6px;color:#ccc;font-size:13px}
-.vg-opcion select{min-height:40px;max-width:120px;padding:0 10px;border:1px solid #ffffff30;border-radius:999px;background:#222;color:#fff;font:600 14px Barlow,sans-serif}
-.vg-estado{align-self:center;min-width:0;color:#ddd;font-size:13px}
+.vg-controles button:focus-visible,.vg-cabeza button:focus-visible,.vg-menu-descarga button:focus-visible,.vg-menu-descarga select:focus-visible{outline:2px solid var(--rojo);outline-offset:2px}
+.vg-menu-descarga{display:flex;align-items:end;justify-content:flex-end;gap:10px;margin:0 14px 10px;padding:12px;border:1px solid var(--linea);border-radius:12px;background:var(--fondo2);color:var(--texto)}
+.vg-menu-descarga[hidden]{display:none}
+.vg-opcion{display:grid;gap:4px;color:var(--texto);font-size:13px}
+.vg-opcion select{min-height:40px;max-width:180px;padding:0 10px;border:1px solid var(--linea);border-radius:8px;background:var(--papel);color:var(--texto);font:600 14px Barlow,sans-serif}
+.vg-menu-descarga button{min-height:40px;padding:0 16px;border:0;border-radius:8px;background:var(--rojo);color:#fff;font:700 14px Barlow,sans-serif;cursor:pointer}
+.vg-menu-descarga button:disabled{opacity:.45;cursor:default}
+.vg-estado{align-self:center;min-width:0;color:var(--gris);font-size:13px}
+@media(max-width:620px){.vg-menu-descarga{align-items:stretch;flex-direction:column}.vg-opcion select{max-width:none;width:100%}.vg-menu-descarga button{width:100%}}
 @media(max-width:620px){.vg-controles{flex-wrap:wrap}.vg-estado{flex-basis:100%;text-align:center}}
 </style>
 </head>
@@ -635,15 +640,18 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <div class="ficha" id="partido-cuerpo"></div>
 </dialog>
 <dialog id="ver-gol" class="ver-gol" aria-labelledby="vg-titulo">
-  <div class="vg-cabeza"><div><b id="vg-titulo"></b><span id="vg-sub"></span></div><button type="button" id="vg-descargar" aria-label="Grabar clip para descargar" title="Grabar clip para descargar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg></button><button type="button" id="vg-compartir" aria-label="Copiar link del clip" title="Copiar link del clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3A5 5 0 0 0 13 2.93l-1.72 1.72M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21.07l1.72-1.72"/></svg></button><button type="button" id="vg-cerrar" aria-label="Cerrar">×</button></div>
+  <div class="vg-cabeza"><div><b id="vg-titulo"></b><span id="vg-sub"></span></div><button type="button" id="vg-descargar" aria-label="Opciones de descarga" title="Opciones de descarga" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14"/></svg></button><button type="button" id="vg-compartir" aria-label="Copiar link del clip" title="Copiar link del clip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.71"/></svg></button><button type="button" id="vg-cerrar" aria-label="Cerrar">×</button></div>
+  <div id="vg-menu-descarga" class="vg-menu-descarga" hidden>
+    <label class="vg-opcion">Formato<select id="vg-formato" aria-label="Formato de descarga"></select></label>
+    <label class="vg-opcion">Calidad<select id="vg-calidad" aria-label="Calidad de descarga"><option value="1500000">Baja</option><option value="3500000" selected>Media</option><option value="7000000">Alta</option></select></label>
+    <button type="button" id="vg-guardar">Generar clip</button>
+  </div>
   <div class="vg-cancha"><canvas id="lienzo-gol"></canvas><p id="vg-cargando">Cargando la rec…</p></div>
   <div class="vg-controles">
     <button type="button" id="vg-ant" aria-label="Gol anterior">‹</button>
     <button type="button" id="vg-pausa" aria-label="Pausar">❚❚</button>
     <button type="button" id="vg-repetir">↺ Repetir</button>
     <button type="button" id="vg-sig" aria-label="Gol siguiente">›</button>
-    <label class="vg-opcion">Calidad<select id="vg-calidad" aria-label="Calidad de descarga"><option value="1500000">Baja</option><option value="3500000" selected>Media</option><option value="7000000">Alta</option></select></label>
-    <label class="vg-opcion">Formato<select id="vg-formato" aria-label="Formato de descarga"></select></label>
     <span id="vg-estado" class="vg-estado" aria-live="polite"></span>
   </div>
 </dialog>
@@ -1273,9 +1281,12 @@ function abrirGol(lista, k) {
     $("vg-sig").addEventListener("click", () => ir(1));
     $("vg-repetir").addEventListener("click", () => { verGol.repro.pausado = false; mostrarGol(); });
     $("vg-descargar").addEventListener("click", () => {
-      if (verGol.archivoURL) descargarArchivoGol();
-      else grabarGol();
+      if (verGol.archivoURL) { descargarArchivoGol(); return; }
+      const menu = $("vg-menu-descarga");
+      menu.hidden = !menu.hidden;
+      $("vg-descargar").setAttribute("aria-expanded", String(!menu.hidden));
     });
+    $("vg-guardar").addEventListener("click", () => { if (verGol.archivoURL) descargarArchivoGol(); else grabarGol(); });
     $("vg-compartir").addEventListener("click", copiarLinkGol);
     $("vg-pausa").addEventListener("click", () => {
       const r = verGol.repro;
@@ -1292,9 +1303,12 @@ function abrirGol(lista, k) {
   verGol.k = Math.max(0, lista.findIndex((c) => c.k === k));
   prepararFormatosClip();
   limpiarDescargaGol();
+  $("vg-menu-descarga").hidden = true;
+  $("vg-descargar").setAttribute("aria-expanded", "false");
+  $("vg-guardar").textContent = "Generar clip";
   $("vg-estado").textContent = "";
-  $("vg-descargar").setAttribute("aria-label", "Grabar clip para descargar");
-  $("vg-descargar").title = "Grabar clip para descargar";
+  $("vg-descargar").setAttribute("aria-label", "Opciones de descarga");
+  $("vg-descargar").title = "Opciones de descarga";
   $("vg-descargar").disabled = !$("vg-formato").value;
   $("vg-compartir").hidden = false;
   v.classList.toggle("compartido", new URLSearchParams(location.search).has("pantalla"));
@@ -1353,6 +1367,7 @@ function prepararFormatosClip() {
     && candidatos.findIndex(([otro]) => otro.split(";")[0] === mime.split(";")[0]) === i);
   select.replaceChildren(...formatos.map(([mime, nombre]) => new Option(nombre, mime)));
   if (!formatos.length) select.add(new Option("No disponible", ""));
+  $("vg-guardar").disabled = !select.value;
 }
 async function copiarLinkGol() {
   const c = verGol.lista[verGol.k];
@@ -1414,7 +1429,7 @@ async function grabarGol() {
   const partes = [];
   verGol.grabador = grabador;
   verGol.grabando = true;
-  const controles = ["vg-ant", "vg-sig", "vg-pausa", "vg-repetir", "vg-descargar", "vg-compartir", "vg-calidad", "vg-formato"].map($);
+  const controles = ["vg-ant", "vg-sig", "vg-pausa", "vg-repetir", "vg-descargar", "vg-compartir", "vg-calidad", "vg-formato", "vg-guardar"].map($);
   controles.forEach((b) => { b.disabled = true; });
   $("vg-estado").textContent = "Preparando clip…";
   grabador.ondataavailable = (e) => { if (e.data.size) partes.push(e.data); };
@@ -1430,7 +1445,8 @@ async function grabarGol() {
       const extension = tipo.startsWith("video/mp4") ? "mp4" : "webm";
       verGol.archivoNombre = `${String(c.autor || c.jugador || "gol").replace(/[^\p{L}\p{N}-]+/gu, "-")}-rivercamp.${extension}`;
       $("vg-descargar").disabled = false;
-      $("vg-estado").textContent = "Clip listo: tocá ↓ para guardarlo.";
+      $("vg-guardar").textContent = "Guardar archivo";
+      $("vg-estado").textContent = "Clip listo para guardar.";
     } else {
       $("vg-descargar").disabled = false;
       $("vg-estado").textContent = "No se pudo generar el clip.";
@@ -1453,8 +1469,8 @@ async function grabarGol() {
   } catch (e) {
     verGol.grabando = false;
     controles.forEach((b) => { b.disabled = false; });
-    $("vg-descargar").setAttribute("aria-label", "Grabar clip para descargar");
-    $("vg-descargar").title = "Grabar clip para descargar";
+    $("vg-descargar").setAttribute("aria-label", "Opciones de descarga");
+    $("vg-descargar").title = "Opciones de descarga";
     $("vg-estado").textContent = "No se pudo iniciar la grabación.";
     flujo.getTracks().forEach((p) => p.stop());
     $("vg-cargando").hidden = false;
