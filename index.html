@@ -443,6 +443,9 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 .vg-cabeza span{color:#cfcfcf;font-size:14px}
 .vg-cabeza button{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:22px;cursor:pointer}
 .vg-cabeza button+button{margin-left:0}
+.vg-cabeza button svg{display:block;width:20px;height:20px;margin:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vg-cabeza button:hover{background:#ffffff35}
+.vg-cabeza button:disabled{opacity:.4;cursor:default}
 .vg-cancha{position:relative;aspect-ratio:16/9;background:#0d130d}
 .vg-cancha canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .vg-cancha p{position:absolute;inset:auto 0 50%;margin:0;color:#fff;text-align:center;font-weight:600}
@@ -454,7 +457,6 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 .vg-opcion{display:flex;align-items:center;gap:6px;color:#ccc;font-size:13px}
 .vg-opcion select{min-height:40px;max-width:120px;padding:0 10px;border:1px solid #ffffff30;border-radius:999px;background:#222;color:#fff;font:600 14px Barlow,sans-serif}
 .vg-estado{align-self:center;min-width:0;color:#ddd;font-size:13px}
-.vg-descarga-oculta{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:620px){.vg-controles{flex-wrap:wrap}.vg-estado{flex-basis:100%;text-align:center}}
 </style>
 </head>
@@ -643,7 +645,6 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <label class="vg-opcion">Calidad<select id="vg-calidad" aria-label="Calidad de descarga"><option value="1500000">Baja</option><option value="3500000" selected>Media</option><option value="7000000">Alta</option></select></label>
     <label class="vg-opcion">Formato<select id="vg-formato" aria-label="Formato de descarga"></select></label>
     <span id="vg-estado" class="vg-estado" aria-live="polite"></span>
-    <a class="vg-descarga-oculta" id="vg-archivo" tabindex="-1" aria-hidden="true"></a>
   </div>
 </dialog>
 <dialog id="ficha" aria-labelledby="ficha-nombre">
@@ -1272,7 +1273,7 @@ function abrirGol(lista, k) {
     $("vg-sig").addEventListener("click", () => ir(1));
     $("vg-repetir").addEventListener("click", () => { verGol.repro.pausado = false; mostrarGol(); });
     $("vg-descargar").addEventListener("click", () => {
-      if (verGol.archivoURL) { $("vg-archivo").click(); $("vg-estado").textContent = "Descarga iniciada."; }
+      if (verGol.archivoURL) descargarArchivoGol();
       else grabarGol();
     });
     $("vg-compartir").addEventListener("click", copiarLinkGol);
@@ -1326,10 +1327,18 @@ async function mostrarGol() {
 
 function limpiarDescargaGol() {
   if (verGol?.archivoURL) URL.revokeObjectURL(verGol.archivoURL);
-  if (verGol) verGol.archivoURL = null;
-  const enlace = $("vg-archivo");
-  enlace.removeAttribute("href");
-  enlace.removeAttribute("download");
+  if (verGol) { verGol.archivoURL = null; verGol.archivoNombre = null; }
+}
+function descargarArchivoGol() {
+  if (!verGol?.archivoURL || !verGol.archivoNombre) return;
+  const enlace = document.createElement("a");
+  enlace.href = verGol.archivoURL;
+  enlace.download = verGol.archivoNombre;
+  enlace.hidden = true;
+  document.body.append(enlace);
+  enlace.click();
+  enlace.remove();
+  $("vg-estado").textContent = "Descarga iniciada.";
 }
 function prepararFormatosClip() {
   const select = $("vg-formato");
@@ -1418,10 +1427,8 @@ async function grabarGol() {
     $("vg-descargar").title = "Descargar clip";
     if ($("ver-gol").open && partes.length) {
       verGol.archivoURL = URL.createObjectURL(new Blob(partes, {type: tipo}));
-      const enlace = $("vg-archivo");
-      enlace.href = verGol.archivoURL;
       const extension = tipo.startsWith("video/mp4") ? "mp4" : "webm";
-      enlace.download = `${String(c.autor || c.jugador || "gol").replace(/[^\p{L}\p{N}-]+/gu, "-")}-rivercamp.${extension}`;
+      verGol.archivoNombre = `${String(c.autor || c.jugador || "gol").replace(/[^\p{L}\p{N}-]+/gu, "-")}-rivercamp.${extension}`;
       $("vg-descargar").disabled = false;
       $("vg-estado").textContent = "Clip listo: tocá ↓ para guardarlo.";
     } else {
