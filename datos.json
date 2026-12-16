@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797389947,
+ "actualizado": 1797391928,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -878,13 +878,6 @@
   }
  },
  "proximos": [
-  {
-   "ts": 1797384600,
-   "tipo": "ofi",
-   "liga": "LST",
-   "rival": "Levite Hc",
-   "modo": "x5"
-  },
   {
    "ts": 1797557400,
    "tipo": "ofi",
