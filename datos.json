@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797378728,
+ "actualizado": 1797389947,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5064,48 +5064,6 @@
    "stats": null
   },
   {
-   "nombre": "gabi",
-   "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/2b7cd4a3808a65095675cccc8faf3fb9.png?size=128",
-   "posiciones": [
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": {
-    "pj": 6,
-    "goles": 7,
-    "asist": 1,
-    "mvp": 1,
-    "racha": [
-     "P",
-     "P",
-     "E",
-     "G",
-     "G"
-    ],
-    "ultimo": 1796945400,
-    "lujos": {
-     "pasesFiltrados": 2,
-     "despejes": 7,
-     "rf": 5,
-     "intercepciones": 25,
-     "duelosGanados": 2,
-     "olesPared": 2,
-     "desmarques": 1,
-     "aguantadas": 3,
-     "tuyaMia": 2,
-     "amaguesPase": 1,
-     "cuerpeosGanados": 1,
-     "intercepcionesPeligrosas": 1,
-     "tirosCortados": 1
-    },
-    "pj_lujos": 6
-   }
-  },
-  {
    "nombre": "gattusini",
    "avatar": "https://cdn.discordapp.com/avatars/1256795896876896319/f8d078922cf629876e88c5c0837e1bbd.png?size=128",
    "posiciones": [
@@ -5462,6 +5420,19 @@
     },
     "pj_lujos": 5
    }
+  },
+  {
+   "nombre": "VALEN",
+   "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/88a246888b9f9a15e1b08cc77fd8e5cd.png?size=128",
+   "posiciones": [
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": null
   },
   {
    "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
