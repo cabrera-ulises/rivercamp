@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797522614,
+ "actualizado": 1797522734,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -909,6 +909,14 @@
  ],
  "noticias": [
   {
+   "id": "1583149811413286914",
+   "texto": "🎬 `1.` presidentesmuertos vs ???\n▶ Mirá la jugada entera: <https://rivercamp.pages.dev/#gol/1581523818172645416:2>",
+   "ts": 1797522728,
+   "autor": "River Bot",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1583149811413286914"
+  },
+  {
    "id": "1583149302836887654",
    "texto": "# 🗳️ Gol de la fecha\nVotá abajo el gol más lindo de River de la semana. Las fotos van en el mismo orden que la encuesta.\n\n`1.` ⚽ **presidentesmuertos** (asistencia de Riquelme (Malo)) vs ??? · 88 km/h, de 17 m, 3% de chance\n`2.` ⚽ **kendry...** (asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊) vs ??? · 78 km/h, de 9 m, 13% de chance\n`3.` ⚽ **magolindo** (asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊) vs ??? · 60 km/h, de 5 m, 35% de chance",
    "ts": 1797522607,
@@ -979,14 +987,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110425578373193"
-  },
-  {
-   "id": "1581110414085726320",
-   "texto": "@Jugador de River Plate TODO AQUEL QUE TENGA ESTE ROL VA A PODER JUGAR EN LAS LIGAS ACTUALES DEL CLUB APARTIR DE MAÑANA",
-   "ts": 1797036498,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110414085726320"
   }
  ],
  "resultados": [
