@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797522734,
+ "actualizado": 1797522854,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -909,6 +909,22 @@
  ],
  "noticias": [
   {
+   "id": "1583150314557800448",
+   "texto": "🎬 `3.` magolindo vs ???",
+   "ts": 1797522848,
+   "autor": "River Bot",
+   "imagen": true,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1583150314557800448"
+  },
+  {
+   "id": "1583150142268248105",
+   "texto": "🎬 `2.` kendry... vs ???\n▶ Mirá la jugada entera: <https://rivercamp.pages.dev/#gol/1581563625343295538:0>",
+   "ts": 1797522807,
+   "autor": "River Bot",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1583150142268248105"
+  },
+  {
    "id": "1583149811413286914",
    "texto": "🎬 `1.` presidentesmuertos vs ???\n▶ Mirá la jugada entera: <https://rivercamp.pages.dev/#gol/1581523818172645416:2>",
    "ts": 1797522728,
@@ -971,22 +987,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110553534013493"
-  },
-  {
-   "id": "1581110490762055813",
-   "texto": "quizas dejamos",
-   "ts": 1797036516,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110490762055813"
-  },
-  {
-   "id": "1581110425578373193",
-   "texto": "@Reserva SE VA A BUSCAR UNA LIGA PARA USTEDES",
-   "ts": 1797036501,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581110425578373193"
   }
  ],
  "resultados": [
@@ -5686,327 +5686,349 @@
    "ganador": {
     "r": "1581523549749776395",
     "i": 4,
-    "por": "jugada de 4 pases, controles con la pared, casi sin chance (1% de xG), un misil (94 km/h)"
+    "por": "jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h), al ángulo"
    },
    "votados": [
     {
      "r": "1581523549749776395",
      "i": 4,
-     "por": "jugada de 4 pases, controles con la pared, casi sin chance (1% de xG), un misil (94 km/h)"
+     "por": "jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h), al ángulo"
     },
     {
      "r": "1581523507639099413",
      "i": 0,
-     "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
+     "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m), buena asistencia de gabi"
     },
     {
      "r": "1581523549749776395",
      "i": 3,
-     "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), fuerte (69 km/h)"
+     "por": "arrancó con una recuperación, pase filtrado entre 4 rivales, difícil (18% de xG), fuerte (69 km/h)"
     }
    ],
    "propuestos": 13,
    "ranking": [
     {
      "r": "1581523549749776395",
-     "i": 4,
-     "p": 10.0,
-     "por": "jugada de 4 pases, controles con la pared, casi sin chance (1% de xG), un misil (94 km/h)"
-    },
-    {
-     "r": "1581523549749776395",
      "i": 3,
-     "p": 9.1,
-     "por": "pase filtrado entre 4 rivales, arrancó con una recuperación, difícil (18% de xG), fuerte (69 km/h)"
+     "p": 10.0,
+     "por": "arrancó con una recuperación, pase filtrado entre 4 rivales, difícil (18% de xG), fuerte (69 km/h)"
     },
     {
      "r": "1581523507639099413",
      "i": 7,
-     "p": 8.7,
+     "p": 9.5,
      "por": "arrancó con una recuperación, casi sin chance (7% de xG), un misil (104 km/h), jugada larga"
+    },
+    {
+     "r": "1581523549749776395",
+     "i": 4,
+     "p": 9.5,
+     "por": "jugada de 4 pases, casi sin chance (1% de xG), un misil (94 km/h), al ángulo"
     },
     {
      "r": "1581523507639099413",
      "i": 3,
-     "p": 8.1,
+     "p": 9.3,
      "por": "arrancó con una recuperación, casi sin chance (2% de xG), fuerte (89 km/h), de lejos (21 m) (con 1 rival AFK)"
     },
     {
      "r": "1581523507639099413",
-     "i": 6,
-     "p": 7.9,
-     "por": "casi sin chance (2% de xG), fuerte (86 km/h), de lejos (20 m)"
-    },
-    {
-     "r": "1581523507639099413",
-     "i": 0,
-     "p": 7.6,
-     "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m)"
-    },
-    {
-     "r": "1581523400784879649",
-     "i": 5,
-     "p": 7.0,
-     "por": "difícil (10% de xG)"
-    },
-    {
-     "r": "1581523507639099413",
      "i": 4,
-     "p": 6.9,
+     "p": 8.1,
      "por": "arrancó con una recuperación, entre 2 rivales, casi sin chance (0% de xG), de lejos (49 m) (con 1 rival AFK)"
     },
     {
-     "r": "1581523400784879649",
-     "i": 4,
-     "p": 6.8,
-     "por": "difícil (14% de xG), fuerte (75 km/h)"
-    },
-    {
-     "r": "1581523400784879649",
-     "i": 2,
-     "p": 5.5,
-     "por": "fuerte (68 km/h)"
+     "r": "1581523507639099413",
+     "i": 6,
+     "p": 7.4,
+     "por": "casi sin chance (2% de xG), fuerte (86 km/h), de lejos (20 m), buena asistencia de arambarri"
     },
     {
      "r": "1581523549749776395",
      "i": 2,
-     "p": 5.4,
-     "por": "le pegó a contrapié, arrancó con una recuperación, al ángulo"
+     "p": 6.9,
+     "por": "arrancó con una recuperación, le pegó a contrapié, al ángulo, buena asistencia de arambarri"
+    },
+    {
+     "r": "1581523507639099413",
+     "i": 0,
+     "p": 6.4,
+     "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m), buena asistencia de gabi"
+    },
+    {
+     "r": "1581523400784879649",
+     "i": 4,
+     "p": 6.2,
+     "por": "difícil (14% de xG), fuerte (75 km/h), buena asistencia de Santiago Montiel(Eze_)"
+    },
+    {
+     "r": "1581523400784879649",
+     "i": 5,
+     "p": 6.2,
+     "por": "difícil (10% de xG), buena asistencia de Santiago Montiel(Eze_)"
+    },
+    {
+     "r": "1581523400784879649",
+     "i": 2,
+     "p": 4.7,
+     "por": "fuerte (68 km/h), buena asistencia de arambarri"
     },
     {
      "r": "1581523439280324649",
      "i": 1,
-     "p": 0.0,
-     "por": "arrancó con una recuperación, fuerte (69 km/h) (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
+     "p": 1.3,
+     "por": "arrancó con una recuperación, fuerte (69 km/h), buena asistencia de 殿Renato🖤 (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
     }
    ]
   },
   "2026-50": {
    "ganador": null,
-   "votados": [],
-   "propuestos": 25,
-   "ranking": [
+   "votados": [
     {
      "r": "1581523818172645416",
      "i": 2,
-     "p": 10.0,
      "por": "jugada de 5 pases, arrancó con una recuperación, casi sin chance (3% de xG), fuerte (88 km/h)"
-    },
-    {
-     "r": "1581523722622345306",
-     "i": 4,
-     "p": 9.1,
-     "por": "le pegó a contrapié, casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
-    },
-    {
-     "r": "1581523722622345306",
-     "i": 1,
-     "p": 9.0,
-     "por": "pase filtrado entre 2 rivales, jugada de 3 pases, casi sin chance (8% de xG), un misil (93 km/h)"
     },
     {
      "r": "1581563625343295538",
      "i": 0,
-     "p": 8.7,
-     "por": "jugada de 4 pases, arrancó con una recuperación, difícil (13% de xG), fuerte (78 km/h)"
+     "por": "2 paredes, arrancó con una recuperación, difícil (13% de xG), fuerte (78 km/h)"
+    },
+    {
+     "r": "1581523635271892992",
+     "i": 1,
+     "por": "jugada de 5 pases, tiraron una pared, buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊"
+    }
+   ],
+   "propuestos": 25,
+   "ranking": [
+    {
+     "r": "1581563625343295538",
+     "i": 0,
+     "p": 10.0,
+     "por": "2 paredes, arrancó con una recuperación, difícil (13% de xG), fuerte (78 km/h)"
+    },
+    {
+     "r": "1581523818172645416",
+     "i": 2,
+     "p": 9.9,
+     "por": "jugada de 5 pases, arrancó con una recuperación, casi sin chance (3% de xG), fuerte (88 km/h)"
+    },
+    {
+     "r": "1581523635271892992",
+     "i": 1,
+     "p": 9.0,
+     "por": "jugada de 5 pases, tiraron una pared, buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊"
+    },
+    {
+     "r": "1581563887646408715",
+     "i": 3,
+     "p": 6.8,
+     "por": "arrancó con una recuperación, entre 2 rivales, casi sin chance (2% de xG), al ángulo"
     },
     {
      "r": "1581523722622345306",
-     "i": 0,
-     "p": 8.6,
-     "por": "casi sin chance (3% de xG), un misil (98 km/h), al ángulo, con el arquero lejos, de lejos (18 m)"
+     "i": 1,
+     "p": 6.8,
+     "por": "jugada de 3 pases, pase filtrado entre 2 rivales, casi sin chance (8% de xG), un misil (93 km/h)"
     },
     {
      "r": "1581523635271892992",
      "i": 11,
-     "p": 8.1,
+     "p": 6.6,
      "por": "jugada de 6 pases, casi sin chance (6% de xG), fuerte (82 km/h), jugada larga"
     },
     {
-     "r": "1581524055692156968",
-     "i": 1,
-     "p": 7.9,
-     "por": "dejó atrás a 1 rival, casi sin chance (4% de xG), fuerte (89 km/h), jugada larga"
-    },
-    {
-     "r": "1581563887646408715",
-     "i": 6,
-     "p": 7.5,
-     "por": "dejó atrás a 1 rival, casi sin chance (9% de xG), fuerte (70 km/h), al ángulo"
-    },
-    {
-     "r": "1581563625343295538",
-     "i": 3,
-     "p": 7.5,
-     "por": "casi sin chance (4% de xG), fuerte (88 km/h), con el arquero lejos"
-    },
-    {
-     "r": "1581523840381489153",
-     "i": 1,
-     "p": 7.5,
-     "por": "casi sin chance (6% de xG), fuerte (84 km/h)"
-    },
-    {
-     "r": "1581563887646408715",
-     "i": 3,
-     "p": 7.3,
-     "por": "arrancó con una recuperación, entre 2 rivales, casi sin chance (2% de xG), de lejos (24 m)"
-    },
-    {
-     "r": "1581523818172645416",
-     "i": 1,
-     "p": 7.3,
-     "por": "casi sin chance (5% de xG), un misil (92 km/h)"
-    },
-    {
-     "r": "1581523655622664231",
-     "i": 0,
-     "p": 7.1,
-     "por": "entre 2 rivales, difícil (16% de xG), al ángulo, con el arquero lejos, fuerte (72 km/h)"
-    },
-    {
-     "r": "1581523635271892992",
-     "i": 1,
-     "p": 7.1,
-     "por": "jugada de 5 pases, arrancó con una recuperación"
+     "r": "1581523722622345306",
+     "i": 4,
+     "p": 6.5,
+     "por": "le pegó a contrapié, casi sin chance (5% de xG), fuerte (73 km/h), al ángulo, con el arquero lejos"
     },
     {
      "r": "1581523747993686086",
      "i": 0,
-     "p": 7.0,
-     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (85 km/h)"
+     "p": 6.4,
+     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (85 km/h), buena asistencia de kendry..."
+    },
+    {
+     "r": "1581524055692156968",
+     "i": 1,
+     "p": 6.1,
+     "por": "dejó atrás a 1 rival, casi sin chance (4% de xG), fuerte (89 km/h), jugada larga"
+    },
+    {
+     "r": "1581523613297803395",
+     "i": 0,
+     "p": 6.0,
+     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (74 km/h), buena asistencia de kendry..."
+    },
+    {
+     "r": "1581523722622345306",
+     "i": 0,
+     "p": 5.9,
+     "por": "casi sin chance (3% de xG), un misil (98 km/h), al ángulo, con el arquero lejos, de lejos (18 m)"
+    },
+    {
+     "r": "1581563887646408715",
+     "i": 6,
+     "p": 5.8,
+     "por": "dejó atrás a 1 rival, casi sin chance (9% de xG), fuerte (70 km/h), al ángulo"
+    },
+    {
+     "r": "1581523840381489153",
+     "i": 1,
+     "p": 5.7,
+     "por": "casi sin chance (6% de xG), fuerte (84 km/h), buena asistencia de xow"
+    },
+    {
+     "r": "1581563625343295538",
+     "i": 3,
+     "p": 5.4,
+     "por": "casi sin chance (4% de xG), fuerte (88 km/h), con el arquero lejos"
+    },
+    {
+     "r": "1581523818172645416",
+     "i": 1,
+     "p": 5.3,
+     "por": "casi sin chance (5% de xG), un misil (92 km/h), buena asistencia de presidentesmuertos"
     },
     {
      "r": "1581523635271892992",
      "i": 9,
-     "p": 6.9,
-     "por": "casi sin chance (3% de xG), fuerte (82 km/h)"
+     "p": 5.2,
+     "por": "casi sin chance (3% de xG), fuerte (82 km/h), buena asistencia de magolindo"
     },
     {
-     "r": "1581523613297803395",
+     "r": "1581523655622664231",
      "i": 0,
-     "p": 6.6,
-     "por": "arrancó con una recuperación, casi sin chance (9% de xG), fuerte (74 km/h)"
+     "p": 5.1,
+     "por": "entre 2 rivales, difícil (16% de xG), al ángulo, con el arquero lejos, fuerte (72 km/h)"
     },
     {
      "r": "1581523905619951666",
      "i": 0,
-     "p": 6.5,
+     "p": 5.0,
      "por": "centro con la pared, casi sin chance (8% de xG), fuerte (89 km/h), jugada larga (con 1 rival AFK)"
-    },
-    {
-     "r": "1581523980710314076",
-     "i": 4,
-     "p": 6.1,
-     "por": "casi sin chance (4% de xG), fuerte (72 km/h) (con 1 rival AFK)"
-    },
-    {
-     "r": "1581563887646408715",
-     "i": 1,
-     "p": 5.5,
-     "por": "difícil (25% de xG), fuerte (76 km/h)"
-    },
-    {
-     "r": "1581523942869434378",
-     "i": 0,
-     "p": 4.3,
-     "por": "pase filtrado entre 2 rivales, un misil (93 km/h), de lejos (19 m), jugada larga (atajable)"
-    },
-    {
-     "r": "1581523878499590174",
-     "i": 0,
-     "p": 3.2,
-     "por": "jugada de 7 pases, dejó atrás a 1 rival, un misil (95 km/h), de lejos (37 m) (regalado: arco libre)"
-    },
-    {
-     "r": "1581523613297803395",
-     "i": 1,
-     "p": 3.2,
-     "por": "ganaron un cuerpo a cuerpo en la jugada, un misil (95 km/h) (atajable)"
-    },
-    {
-     "r": "1581523878499590174",
-     "i": 2,
-     "p": 3.2,
-     "por": "le pegó a contrapié, arrancó con una recuperación (atajable)"
-    },
-    {
-     "r": "1581562957119230023",
-     "i": 0,
-     "p": 3.0,
-     "por": "arrancó con una recuperación, entre 2 rivales, fuerte (71 km/h) (atajable)"
-    },
-    {
-     "r": "1581523905619951666",
-     "i": 1,
-     "p": 2.8,
-     "por": "entre 2 rivales, fuerte (69 km/h)"
     },
     {
      "r": "1581523768873066538",
      "i": 2,
-     "p": 2.7,
+     "p": 4.4,
      "por": "jugada de 5 pases, 2 paredes, un misil (91 km/h), jugada larga (atajable)"
+    },
+    {
+     "r": "1581523980710314076",
+     "i": 4,
+     "p": 4.3,
+     "por": "casi sin chance (4% de xG), fuerte (72 km/h), buena asistencia de arambarri (con 1 rival AFK)"
+    },
+    {
+     "r": "1581563887646408715",
+     "i": 1,
+     "p": 3.8,
+     "por": "difícil (25% de xG), fuerte (76 km/h), buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊"
+    },
+    {
+     "r": "1581523878499590174",
+     "i": 2,
+     "p": 3.4,
+     "por": "arrancó con una recuperación, le pegó a contrapié, buena asistencia de arambarri (atajable)"
+    },
+    {
+     "r": "1581562957119230023",
+     "i": 0,
+     "p": 3.4,
+     "por": "arrancó con una recuperación, entre 2 rivales, fuerte (71 km/h), buena asistencia de arambarri (atajable)"
+    },
+    {
+     "r": "1581523878499590174",
+     "i": 0,
+     "p": 3.4,
+     "por": "jugada de 7 pases, dejó atrás a 1 rival, un misil (95 km/h), de lejos (37 m) (regalado: arco libre)"
+    },
+    {
+     "r": "1581523942869434378",
+     "i": 0,
+     "p": 3.0,
+     "por": "pase filtrado entre 2 rivales, un misil (93 km/h), de lejos (19 m), jugada larga (atajable)"
     },
     {
      "r": "1581563625343295538",
      "i": 1,
-     "p": 1.7,
-     "por": "pase filtrado entre 2 rivales, arrancó con una recuperación, fuerte (75 km/h) (atajable)"
+     "p": 2.3,
+     "por": "arrancó con una recuperación, pase filtrado entre 2 rivales, fuerte (75 km/h), buena asistencia de kendry... (atajable)"
     },
     {
-     "r": "1581523840381489153",
-     "i": 2,
-     "p": 1.7,
-     "por": "le pegó a contrapié, jugada de 3 pases (regalado: de cerca y sin nadie que tape)"
+     "r": "1581523613297803395",
+     "i": 1,
+     "p": 2.3,
+     "por": "ganaron un cuerpo a cuerpo en la jugada, un misil (95 km/h), buena asistencia de arambarri (atajable)"
     },
     {
      "r": "1581523697246928980",
      "i": 1,
-     "p": 1.2,
-     "por": "arrancó con una recuperación, un misil (100 km/h) (regalado: de cerca y sin nadie que tape)"
+     "p": 2.3,
+     "por": "arrancó con una recuperación, un misil (100 km/h), buena asistencia de Mateee_ (regalado: de cerca y sin nadie que tape)"
     },
     {
-     "r": "1581524030501032132",
-     "i": 0,
-     "p": 1.0,
-     "por": "fuerte (86 km/h), de lejos (28 m) (regalado: arco libre)"
-    },
-    {
-     "r": "1581562957119230023",
-     "i": 2,
-     "p": 0.8,
-     "por": "(atajable)"
-    },
-    {
-     "r": "1581523635271892992",
-     "i": 10,
-     "p": 0.7,
-     "por": "fuerte (83 km/h), de lejos (21 m) (regalado: arco libre)"
+     "r": "1581523905619951666",
+     "i": 1,
+     "p": 2.1,
+     "por": "entre 2 rivales, fuerte (69 km/h), buena asistencia de magofeo"
     },
     {
      "r": "1581523942869434378",
      "i": 1,
+     "p": 1.9,
+     "por": "arrancó con una recuperación, fuerte (87 km/h), de lejos (19 m), buena asistencia de arambarri (regalado: arco libre) (con 1 rival AFK)"
+    },
+    {
+     "r": "1581523840381489153",
+     "i": 2,
+     "p": 1.6,
+     "por": "jugada de 3 pases, le pegó a contrapié, buena asistencia de xow (regalado: de cerca y sin nadie que tape)"
+    },
+    {
+     "r": "1581524055692156968",
+     "i": 2,
+     "p": 1.5,
+     "por": "arrancó con una recuperación, un misil (91 km/h), jugada larga, buena asistencia de tomi g (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
+    },
+    {
+     "r": "1581524030501032132",
+     "i": 0,
+     "p": 0.8,
+     "por": "fuerte (86 km/h), de lejos (28 m), buena asistencia de Matee_ (regalado: arco libre)"
+    },
+    {
+     "r": "1581523635271892992",
+     "i": 10,
+     "p": 0.6,
+     "por": "fuerte (83 km/h), de lejos (21 m), buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (regalado: arco libre)"
+    },
+    {
+     "r": "1581523768873066538",
+     "i": 3,
      "p": 0.5,
-     "por": "arrancó con una recuperación, fuerte (87 km/h), de lejos (19 m) (regalado: arco libre) (con 1 rival AFK)"
+     "por": "tiraron una pared, fuerte (70 km/h), buena asistencia de arambarri (regalado: de cerca y sin nadie que tape) (con 2 rivales AFK)"
+    },
+    {
+     "r": "1581562957119230023",
+     "i": 2,
+     "p": 0.5,
+     "por": "buena asistencia de kendry... (atajable)"
+    },
+    {
+     "r": "1581523635271892992",
+     "i": 12,
+     "p": 0.4,
+     "por": "arrancó con una recuperación, fuerte (87 km/h) (regalado: arco libre) (con 2 rivales AFK)"
     },
     {
      "r": "1581523768873066538",
      "i": 4,
      "p": 0.1,
-     "por": "fuerte (76 km/h) (regalado: de cerca y sin nadie que tape)"
-    },
-    {
-     "r": "1581523635271892992",
-     "i": 4,
-     "p": 0.0,
-     "por": "fuerte (70 km/h) (regalado: de cerca y sin nadie que tape)"
-    },
-    {
-     "r": "1581524055692156968",
-     "i": 2,
-     "p": 0.0,
-     "por": "arrancó con una recuperación, un misil (91 km/h), jugada larga (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
+     "por": "fuerte (76 km/h), buena asistencia de kendry... (regalado: de cerca y sin nadie que tape)"
     },
     {
      "r": "1581524030501032132",
@@ -6018,31 +6040,25 @@
      "r": "1581523980710314076",
      "i": 5,
      "p": 0.0,
-     "por": "fuerte (86 km/h), de lejos (22 m) (regalado: arco libre) (con 1 rival AFK)"
+     "por": "fuerte (86 km/h), de lejos (22 m), buena asistencia de romualdo (regalado: arco libre) (con 1 rival AFK)"
+    },
+    {
+     "r": "1581523635271892992",
+     "i": 4,
+     "p": 0.0,
+     "por": "fuerte (70 km/h), buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (regalado: de cerca y sin nadie que tape)"
     },
     {
      "r": "1581523655622664231",
      "i": 2,
      "p": 0.0,
-     "por": "(regalado: de cerca y sin nadie que tape)"
-    },
-    {
-     "r": "1581523635271892992",
-     "i": 12,
-     "p": 0.0,
-     "por": "arrancó con una recuperación, fuerte (87 km/h) (regalado: arco libre) (con 2 rivales AFK)"
-    },
-    {
-     "r": "1581523768873066538",
-     "i": 3,
-     "p": 0.0,
-     "por": "tiraron una pared, fuerte (70 km/h) (regalado: de cerca y sin nadie que tape) (con 2 rivales AFK)"
+     "por": "buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (regalado: de cerca y sin nadie que tape)"
     },
     {
      "r": "1581563887646408715",
      "i": 5,
      "p": 0.0,
-     "por": "(atajable) (con 1 rival AFK)"
+     "por": "buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (atajable) (con 1 rival AFK)"
     }
    ]
   }
