@@ -79,6 +79,8 @@ button{font:inherit;color:inherit}
 .campania{min-height:56px}@media (max-width:640px){.campania{min-height:133px}}
 @media (min-width:641px){.afiche{min-height:410px}}
 .en-discord{min-height:39px}.en-discord[hidden]{visibility:hidden}
+/* lo escondido se esconde aunque la clase le ponga display (si no, «Ver todos» no escondía nada) */
+[hidden]:not(.en-discord){display:none!important}
 .campania div{display:flex;flex-direction:column}
 .campania b{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
 .campania span{font-size:14px;color:var(--gris)}
