@@ -259,6 +259,7 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 .historia-lead{margin:8px 0 0;color:var(--gris)}
 .gol-fecha{position:relative;overflow:hidden;margin:34px 0 6px;padding:20px 24px 18px 30px;border-radius:16px;background:var(--papel);border:1px solid var(--linea);display:grid;gap:2px;max-width:640px}
 .gol-fecha::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--rojo)}
+.revision,.disputa{color:#b45309;font-style:normal;font-weight:600}
 .gol-fecha .gf-que{color:var(--rojo);font-weight:700;font-size:15px}
 .gol-fecha b{font-weight:800;font-style:italic;font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.01em}
 .gol-fecha small{color:var(--gris);font-size:14px;margin-top:6px}
@@ -909,6 +910,7 @@ function resultados() {
     const datos = [];
     if ((r.goleadores || []).length) datos.push(`Goles: ${esc(juntar(r.goleadores))}`);
     if (r.figura) datos.push(`MVP: ${esc(r.figura)}`);
+    if (r.en_revision) datos.push(`<span class="revision">En revisión: si ${r.en_revision.goles > 1 ? "no valen los goles" : "no vale el gol"} en disputa, River ${r.en_revision.gf_sin} - ${r.en_revision.gc_sin}</span>`);
     if (r.rec && !r.rec_pagina) datos.push(`<a href="${esc(r.rec)}" target="_blank" rel="noopener">Ver la rec</a>`);
     const titulo = `River ${r.gf} - ${r.gc} ${r.rival || ""}`.trim();
     return `<li class="partido">
@@ -1038,7 +1040,7 @@ function abrirPartido(id) {
   const titulo = `River ${r.gf} - ${r.gc} ${r.rival || ""}`.trim();
   const goles = (r.goles_detalle || []).map((g) => `<li class="${g.river ? "nuestro" : "rival"}">
       <span class="min">${g.t != null ? reloj(g.t) : ""}</span>
-      <span>${g.river ? "⚽" : "·"} <b>${esc(g.autor || "?")}</b>${g.contra ? " (en contra)" : ""}${g.asist ? `, asistencia de ${esc(g.asist)}` : ""}${g.river ? "" : ` <small>(${esc(r.rival || "rival")})</small>`}</span></li>`).join("");
+      <span>${g.river ? "⚽" : "·"} <b>${esc(g.autor || "?")}</b>${g.contra ? " (en contra)" : ""}${g.estado === "disputa" ? ` <em class="disputa">(en disputa)</em>` : ""}${g.asist ? `, asistencia de ${esc(g.asist)}` : ""}${g.river ? "" : ` <small>(${esc(r.rival || "rival")})</small>`}</span></li>`).join("");
   const pos = typeof r.posesion === "number" ? r.posesion : null;
   $("partido-cuerpo").innerHTML = `<p>${esc(competencia(r))}${r.ts ? ` · ${esc(dia(r.ts))}` : ""}</p>
     <h3 id="partido-titulo">${esc(titulo)}</h3>
@@ -1645,6 +1647,12 @@ async function goles(d) {
   // la portada: primero los goles de la fecha y los nominados, después los más recientes
   const fondo = [...lista].sort((a, b) => (!!b.ganador - !!a.ganador) || (!!b.nominado - !!a.nominado) || (!!b.candidato - !!a.candidato) || ((b.ts || 0) - (a.ts || 0))).slice(0, 12);
   Portada.empezar(fondo);
+  // link directo a un gol (#gol/<id del partido>:<n° de gol>): lo usa River Bot cuando el clip no entra en Discord
+  const enlace = location.hash.match(/^#gol\/(.+)$/);
+  if (enlace) {
+    const k = decodeURIComponent(enlace[1]), c = lista.find((x) => x.k === k);
+    if (c) abrirGol(lista.filter((x) => x.semana === c.semana), k);
+  }
 }
 
 function historiaClub(h) {

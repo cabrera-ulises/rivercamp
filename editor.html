@@ -155,6 +155,16 @@ tr.afuera td{opacity:.4}
 .acciones{display:flex;flex-wrap:wrap;gap:8px}
 .discord{border-top:1px solid var(--linea);margin-top:16px;padding-top:12px}
 .discord ol{margin:8px 0 0;padding-left:22px;display:grid;gap:6px}
+.inv{margin-left:6px;padding:2px 8px;border-radius:8px;border:1px solid var(--linea);background:var(--panel2);color:var(--tinta);cursor:pointer}
+.inv.on{border-color:var(--corte);background:color-mix(in srgb,var(--corte) 25%,var(--panel2))}
+#como-queda{margin-top:14px}
+.cuentas{display:flex;flex-wrap:wrap;gap:10px}
+.cuenta{flex:1 1 140px;border:1px solid var(--linea);background:var(--panel2);border-radius:12px;padding:8px 12px}
+.cuenta small{display:block;color:var(--gris,#9aa3b2)}
+.cuenta b{font:800 22px "Barlow Condensed",sans-serif}
+.cuenta.total{border-color:var(--corte)}
+.aviso-q{margin:8px 0 0;font-size:.95em}
+.chico{padding:2px 10px;border-radius:8px;border:1px solid var(--linea);background:var(--panel2);color:var(--tinta);cursor:pointer}
 .tiempos{display:inline-block;font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta);background:var(--panel2);border:1px solid var(--corte);border-radius:8px;padding:0 10px;vertical-align:middle}
 
 @media (max-width:980px){
@@ -259,12 +269,14 @@ tr.afuera td{opacity:.4}
     <section class="tarjeta">
       <h2>¿Cuál es el 1T y el 2T?</h2>
       <p class="explica">En la rec hay un partido por cada vez que le dieron a empezar (también las pruebas y los reinicios).
-        Ya marcamos los dos más largos: fijate con ▶ y cambialo si no es así.</p>
+        Ya marcamos los dos más largos: fijate con ▶ y cambialo si no es así. Si un tiempo se cortó (reinicio, caída, RR), marcá
+        <b>todos los pedazos</b> como 1T o como 2T: se suman en orden. Con <b>—</b> se ignora (un lagtest, por ejemplo).</p>
       <div style="overflow-x:auto"><table>
         <thead><tr><th scope="col">Partido</th><th scope="col">Arranca</th><th scope="col" class="ocultar-chico">Duró</th>
           <th scope="col">Terminó</th><th scope="col">¿Qué es?</th><th scope="col"><span class="ocultar-chico">Mirar</span></th></tr></thead>
         <tbody id="partidos"></tbody>
       </table></div>
+      <div id="como-queda"></div>
     </section>
     <div class="col">
       <section class="tarjeta">
@@ -296,6 +308,7 @@ tr.afuera td{opacity:.4}
 
 <script src="editor/pako.min.js"></script>
 <script src="editor/hax-api.js"></script>
+<script src="editor/tiempos.js"></script>
 <script src="editor/visor-renderer.js"></script>
 <script>
 "use strict";
@@ -314,7 +327,12 @@ let API = null;
 try { API = abcHaxballAPI(window); } catch (e) { console.error(e); }
 
 let rec = null; // {nombre, bytes, total, segmentos, raros, chat, goles, estadio}
-const elegido = new Map(); // índice de partido -> "1T" | "2T"
+const elegido = new Map(); // índice de partido -> "1T" | "2T" (puede haber varios de cada uno: un tiempo cortado en pedazos)
+const invertido = new Set(); // pedazos a los que se les dio vuelta el lado a mano (en «tiempos» van con una i: 4i)
+let riverElegido = null; // «r» | «b» si la persona corrigió de qué color jugó River en el 1T
+let plantel = []; // los nombres del plantel (datos.json): así se sabe quién es River por los jugadores en cancha
+fetch("datos.json").then((r) => r.json()).then((d) => { plantel = (d.plantel || []).map((p) => p.nombre).filter(Boolean); if (rec) dibujar(); })
+  .catch(() => { /* sin plantel: River se pregunta */ });
 const corte = {a: 0, b: 0}; // el recorte, en cuadros
 
 // ---------- leer la rec de una (como el analizador del bot): partidos, goles con autor, chat ----------
@@ -332,11 +350,23 @@ function leer(bytes, avance) {
     try { total = new DataView(bytes.buffer, bytes.byteOffset).getUint32(8); } catch (e) { /* sin total: sin progreso */ }
     const cuadro = () => lector.getCurrentFrameNo();
     const jugador = (id) => { try { const p = lector.state.getPlayer(id); return p ? {nombre: String(p.name).trim(), team: p.team && p.team.id !== undefined ? p.team.id : p.team} : null; } catch (e) { return null; } };
-    const nuevo = () => { actual = {x: cuadro(), y: cuadro(), tiempo: 0, goles: [], marcador: [0, 0]}; ultimo = null; };
-    const cerrar = () => { if (actual && actual.tiempo > 1) partidos.push(actual); actual = null; };
+    const ids = new Set();
+    // quién jugó en cada equipo de cada partido (se mira de a ratos): sirve para saber de qué lado estaba River
+    const muestrear = () => {
+      if (!actual) return;
+      // los que ya estaban al empezar la rec no avisan que entraron: se prueban los primeros ids y además los que entraron después
+      const probar = new Set([...Array(120).keys(), ...ids]);
+      for (const id of probar) {
+        const j = jugador(id);
+        if (j && (j.team === 1 || j.team === 2) && j.nombre) (actual.jugadores[j.nombre] = actual.jugadores[j.nombre] || [0, 0])[j.team - 1] += 1;
+      }
+    };
+    const nuevo = () => { actual = {x: cuadro(), y: cuadro(), tiempo: 0, goles: [], marcador: [0, 0], jugadores: {}}; ultimo = null; };
+    const cerrar = () => { if (actual) muestrear(); if (actual && actual.tiempo > 1) partidos.push(actual); actual = null; };
     const toco = (id) => { if (typeof id === "number" && id >= 0) { const j = jugador(id); if (j) ultimo = j; } };
     try {
       lector = API.Replay.read(bytes.slice(), {
+        onPlayerJoin: (a) => { const id = typeof a === "number" ? a : a && typeof a.id === "number" ? a.id : null; if (id !== null) ids.add(id); },
         onGameStart: () => { cerrar(); nuevo(); terminado = false; },
         onGameStop: () => { cerrar(); terminado = false; },
         onGameEnd: () => { cerrar(); terminado = true; },
@@ -360,6 +390,7 @@ function leer(bytes, avance) {
           if (!actual) { if (terminado) return; nuevo(); } // la rec empezó con el partido en juego
           actual.tiempo = gs.timeElapsed;
           actual.y = cuadro();
+          if (cuadro() % 150 === 0) muestrear();
           actual.marcador = [gs.redScore, gs.blueScore];
           if (total && avance) avance(actual.y / total);
         },
@@ -402,6 +433,8 @@ async function abrir(nombre, buffer) {
     return;
   }
   elegido.clear();
+  invertido.clear();
+  riverElegido = null;
   // lo que haría el bot solo: los dos primeros partidos largos son el 1T y el 2T (aproximado: acá se cuentan las pausas)
   rec.segmentos.map((s, i) => [i, s]).filter(([, s]) => s.tiempo >= COMPLETO / FPS).slice(0, 2)
     .forEach(([i], k) => elegido.set(i, k === 0 ? "1T" : "2T"));
@@ -471,14 +504,17 @@ function dibujar() {
       <td>${reloj(x)}</td><td class="ocultar-chico">${reloj(tiempo * FPS)}</td>
       <td><b style="color:#ff8a83">${marcador[0]}</b> - <b style="color:#86aaf0">${marcador[1]}</b></td>
       <td><select data-i="${i}" class="${v ? "tiene" : ""}" aria-label="Qué es el partido ${i + 1}" ${adentro ? "" : "disabled"}>
-        ${op("", "—")}${op("1T", "1T")}${op("2T", "2T")}</select></td>
+        ${op("", "—")}${op("1T", "1T")}${op("2T", "2T")}</select>${v ? `<button type="button" class="inv ${invertido.has(i) ? "on" : ""}" data-inv="${i}" title="Dar vuelta los lados de este pedazo (si el bot no lo acomoda bien)" aria-label="Dar vuelta los lados del partido ${i + 1}">↔</button>` : ""}</td>
       <td><button type="button" data-ver="${x}" aria-label="Ver el partido ${i + 1}">▶<span class="ocultar-chico"> Ver</span></button></td></tr>`;
   }).join("") || `<tr><td colspan="6" class="gris">La rec no tiene ningún partido (nadie le dio a empezar).</td></tr>`;
   $("partidos").querySelectorAll("select").forEach((s) => s.addEventListener("change", () => {
-    if (s.value) {
-      for (const [k, t] of elegido) if (t === s.value) elegido.delete(k); // un solo 1T y un solo 2T
-      elegido.set(+s.dataset.i, s.value);
-    } else elegido.delete(+s.dataset.i);
+    if (s.value) elegido.set(+s.dataset.i, s.value); // puede haber varios 1T y varios 2T (un tiempo cortado en pedazos)
+    else { elegido.delete(+s.dataset.i); invertido.delete(+s.dataset.i); }
+    dibujar();
+  }));
+  $("partidos").querySelectorAll("[data-inv]").forEach((btn) => btn.addEventListener("click", () => {
+    const i = +btn.dataset.inv;
+    if (invertido.has(i)) invertido.delete(i); else invertido.add(i);
     dibujar();
   }));
   $("partidos").querySelectorAll("[data-ver]").forEach((btn) => btn.addEventListener("click", () => {
@@ -509,11 +545,44 @@ function resultado() {
   if (!recortada && !rec.raros.length) partes.push("No le cambiaste nada, así que también podés subir directamente la que abriste.");
   const de = (t) => lista.map((s, n) => elegido.get(s.i) === t ? n + 1 : null).filter(Boolean).join("+");
   const t1 = de("1T"), t2 = de("2T");
-  $("paso-tiempos").innerHTML = t1 && t2
-    ? `En <code>tiempos</code> poné <span class="tiempos">${t1},${t2}</span><br><small class="gris">Así el bot sabe que el 1T es el partido ${t1} y el 2T el ${t2} de la rec que bajaste.</small>`
+  const calc = comoQueda(lista);
+  $("paso-tiempos").innerHTML = calc.texto
+    ? `En <code>tiempos</code> poné <span class="tiempos">${calc.texto}</span><br><small class="gris">Así el bot sabe que el 1T son los partidos ${t1} y el 2T ${t2.includes("+") ? "los" : "el"} ${t2} de la rec que bajaste${calc.disputados.length ? ". Los goles de pedazos cortados quedan <b>en disputa</b> hasta que el staff los confirme" : ""}.</small>`
     : (t1 || t2) ? `Te falta marcar ${t1 ? "el 2T" : "el 1T"}. Si no, dejá <code>tiempos</code> vacío y el bot elige solo.`
                  : `Dejá <code>tiempos</code> vacío: el bot elige solo cuál es el 1T y cuál el 2T.`;
   $("queda").innerHTML = partes.join(" ");
+}
+
+// «Así va a quedar»: el total de cada tiempo y el global (sumando por equipo, no por color), lo que está en disputa y lo que hay que mirar
+function comoQueda(lista) {
+  const numeros = new Map(lista.map((s, n) => [s.i, n + 1]));
+  const r = TiemposRec.armar(rec.segmentos, numeros, elegido, invertido, {plantel, river: riverElegido});
+  const caja = $("como-queda");
+  if (!r.completo) { caja.innerHTML = ""; return r; }
+  const nombre = (l) => (l === "r" ? "rojo" : "azul");
+  const pedazos = (t) => r.piezas.filter((p) => p.tiempo === t).map((p) => p.n).join("+");
+  const marc = (t) => r.river.lado ? `River <b>${t.river}</b> - <b>${t.rival}</b>` : `<span style="color:#ff8a83">${t.rojo}</span> - <span style="color:#86aaf0">${t.azul}</span>`;
+  const cuentas = r.tiempos.map((t, k) => `<div class="cuenta"><small>${k + 1}T · partido${pedazos(k + 1).includes("+") ? "s" : ""} ${pedazos(k + 1)}</small><b>${marc(t)}</b></div>`).join("")
+    + `<div class="cuenta total"><small>Global</small><b>${marc(r.global)}</b></div>`;
+  const avisos = [];
+  if (r.river.lado) {
+    avisos.push(`River jugó de <b>${nombre(r.river.lado)}</b> en el 1T${r.river.elegido ? " (como lo dejaste)" : ` (por los jugadores: ${r.river.cuenta[r.river.lado]} del plantel)`}. `
+      + `<button type="button" class="chico" data-river="${r.river.lado === "r" ? "b" : "r"}">↔ Invertir los lados</button>`);
+  } else {
+    avisos.push(`❓ No pude saber de qué color jugó River en el 1T. ¿Cuál era? `
+      + `<button type="button" class="chico" data-river="r">Rojo</button> <button type="button" class="chico" data-river="b">Azul</button>`);
+  }
+  for (const p of r.piezas.filter((q) => q.incierto)) avisos.push(`❓ Partido ${p.n}: no pude saber si se dieron vuelta los colores (se sumó con los mismos). Si no es así, tocá ↔ en esa fila.`);
+  if (r.disputados.length) {
+    const lista_ = r.disputados.map((g) => `${g.enContra ? "en contra de " : ""}${esc(g.autor || "?")} (partido ${g.n})`).join(", ");
+    avisos.push(`⚠️ <b>En disputa</b> (pedazo cortado, lo confirma el staff): ${lista_}.${r.sinDisputa ? ` Si no valiera${r.disputados.length > 1 ? "n" : ""}: River <b>${r.sinDisputa.river}</b> - <b>${r.sinDisputa.rival}</b>.` : ""}`);
+  }
+  for (const s of r.sugerencias) avisos.push(`💡 El partido ${s.n} (${reloj(s.duracion * FPS)}, ${s.goles} ${s.goles === 1 ? "gol" : "goles"}) podría ser un pedazo del ${s.tiempo}. No lo sumé solo. `
+      + `<button type="button" class="chico" data-sumar="${s.i}|${s.tiempo}">Sumarlo al ${s.tiempo}</button>`);
+  caja.innerHTML = `<div class="cuentas">${cuentas}</div>` + avisos.map((a) => `<p class="aviso-q">${a}</p>`).join("");
+  caja.querySelectorAll("[data-river]").forEach((b) => b.addEventListener("click", () => { riverElegido = b.dataset.river; dibujar(); }));
+  caja.querySelectorAll("[data-sumar]").forEach((b) => b.addEventListener("click", () => { const [i, t] = b.dataset.sumar.split("|"); elegido.set(+i, t); dibujar(); }));
+  return r;
 }
 
 function bajar() {
