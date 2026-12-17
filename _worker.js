@@ -9,6 +9,51 @@ const PREFIJO_VIDEOS = "gol-fecha/";
 const MAX_BYTES_VIDEOS = 8 * 1024 * 1024 * 1024;
 const MAX_BYTES_VIDEO = 64 * 1024 * 1024;
 
+// ---- lo que aprende la IA en las PC (River Haxball → «La IA aprende en tu PC») ----
+// Cada instalación deja, por tamaño de partido, los números que le ganaron a la IA de la app. No tiene nada personal:
+// un id al azar de la instalación y números. Un proceso de GitHub los prueba jugando y suma solo los que ganan.
+const PREFIJO_IA = "ia/pendientes/";
+const CLASES_IA = ["pocos", "medio", "params"];
+const MAX_ENVIOS_IA = 300;
+function validarIA(d) {
+  if (!d || typeof d !== "object" || Array.isArray(d)) return "no es un objeto";
+  if (!/^cerebro_v\d{1,3}\.json$/.test(d.base || "")) return "base inválida";
+  if (!CLASES_IA.includes(d.clase)) return "clase inválida";
+  if (!d.params || typeof d.params !== "object") return "faltan los números";
+  const claves = Object.keys(d.params);
+  if (!claves.length || claves.length > 80) return "cantidad de números inválida";
+  for (const k of claves) {
+    const v = d.params[k];
+    if (!/^[a-zA-Z]{2,20}$/.test(k) || typeof v !== "number" || !Number.isFinite(v) || v < -5000 || v > 5000) return "número inválido: " + k;
+  }
+  return null;
+}
+async function recibirIA(request, env, id) {
+  if (!env.CLIPS) return new Response("Almacenamiento no configurado", { status: 503 });
+  if (!/^[a-z0-9-]{8,40}$/.test(id)) return new Response("id inválido", { status: 400 });
+  const largo = Number(request.headers.get("Content-Length"));
+  if (!Number.isSafeInteger(largo) || largo < 10 || largo > 20000) return new Response("Tamaño inválido", { status: 413 });
+  let d; try { d = JSON.parse(await request.text()); } catch { return new Response("JSON inválido", { status: 400 }); }
+  const error = validarIA(d);
+  if (error) return new Response(error, { status: 422 });
+  const clave = `${PREFIJO_IA}${id}-${d.clase}.json`;
+  const ya = await env.CLIPS.head(clave);
+  if (!ya) { const l = await env.CLIPS.list({ prefix: PREFIJO_IA, limit: MAX_ENVIOS_IA + 1 }); if (l.objects.length >= MAX_ENVIOS_IA) return new Response("Lleno por hoy", { status: 507 }); }
+  const limpio = { base: d.base, clase: d.clase, params: d.params, partidos: Number(d.partidos) || 0, app: String(d.app || "").slice(0, 20), cuando: Date.now() };
+  await env.CLIPS.put(clave, JSON.stringify(limpio), { httpMetadata: { contentType: "application/json" } });
+  return Response.json({ ok: true, clave });
+}
+async function listaIA(env) {
+  if (!env.CLIPS) return Response.json([]);
+  const l = await env.CLIPS.list({ prefix: PREFIJO_IA, limit: 1000 });
+  return Response.json(l.objects.map((o) => ({ clave: o.key.slice(PREFIJO_IA.length), subido: o.uploaded, tam: o.size })), { headers: { "Cache-Control": "no-store" } });
+}
+async function leerIA(env, nombre) {
+  if (!env.CLIPS || !/^[a-z0-9-]{8,40}-(pocos|medio|params)\.json$/.test(nombre)) return new Response("No encontrado", { status: 404 });
+  const o = await env.CLIPS.get(PREFIJO_IA + nombre);
+  return o ? new Response(o.body, { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } }) : new Response("No encontrado", { status: 404 });
+}
+
 function claveVideo(pathname) {
   const m = /^\/media\/gol-fecha\/(\d{4}-\d{2})\/([a-f0-9]{24})\.mp4$/.exec(pathname);
   return m ? `${PREFIJO_VIDEOS}${m[1]}/${m[2]}.mp4` : null;
@@ -112,6 +157,13 @@ async function buscarGol(clave) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/ia/lista") return listaIA(env);
+    if (url.pathname.startsWith("/api/ia/")) {
+      const nombre = url.pathname.slice("/api/ia/".length);
+      if (request.method === "PUT") return recibirIA(request, env, nombre.replace(/\.json$/, ""));
+      if (request.method === "GET") return leerIA(env, nombre);
+      return new Response("Método no permitido", { status: 405, headers: { Allow: "GET, PUT" } });
+    }
     if (url.pathname.startsWith("/api/clips/")) {
       if (request.method !== "PUT") return new Response("Método no permitido", {status: 405, headers: {Allow: "PUT"}});
       return guardarVideo(request, env, url.pathname);
