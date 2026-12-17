@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797538694,
+ "actualizado": 1797543374,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5148,6 +5148,19 @@
    }
   },
   {
+   "nombre": "JuiceTheKidd",
+   "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/88a246888b9f9a15e1b08cc77fd8e5cd.png?size=128",
+   "posiciones": [
+    "MCO",
+    "EXT",
+    "DC"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": null
+  },
+  {
    "nombre": "kendry",
    "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
    "posiciones": [
@@ -5413,19 +5426,6 @@
     },
     "pj_lujos": 5
    }
-  },
-  {
-   "nombre": "VALEN",
-   "avatar": "https://cdn.discordapp.com/avatars/905633590614818826/88a246888b9f9a15e1b08cc77fd8e5cd.png?size=128",
-   "posiciones": [
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": null
   },
   {
    "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
