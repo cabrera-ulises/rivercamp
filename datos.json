@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797547334,
+ "actualizado": 1797556634,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -11,14 +11,18 @@
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 9,
+  "pj": 10,
   "pg": 6,
   "pe": 1,
-  "pp": 2,
-  "gf": 24,
-  "gc": 14
+  "pp": 3,
+  "gf": 25,
+  "gc": 16
  },
  "goleadores": [
+  {
+   "nombre": "presidentesmuertos",
+   "goles": 3
+  },
   {
    "nombre": "flam🧉",
    "goles": 3
@@ -37,10 +41,6 @@
   },
   {
    "nombre": "gabi",
-   "goles": 2
-  },
-  {
-   "nombre": "presidentesmuertos",
    "goles": 2
   },
   {
@@ -63,7 +63,7 @@
  "asistidores": [
   {
    "nombre": "arambarri",
-   "asist": 8
+   "asist": 9
   },
   {
    "nombre": "xow",
@@ -106,17 +106,17 @@
   {
    "nombre": "arambarri",
    "nota": 6.8,
-   "pj": 8
+   "pj": 9
   },
   {
    "nombre": "presidentesmuertos",
-   "nota": 6.6,
-   "pj": 3
+   "nota": 6.7,
+   "pj": 4
   },
   {
    "nombre": "romualdo",
-   "nota": 6.5,
-   "pj": 5
+   "nota": 6.6,
+   "pj": 6
   },
   {
    "nombre": "𝘚𝘚𝘍",
@@ -124,9 +124,14 @@
    "pj": 3
   },
   {
+   "nombre": "bufa",
+   "nota": 6.4,
+   "pj": 3
+  },
+  {
    "nombre": "ns",
    "nota": 6.3,
-   "pj": 6
+   "pj": 7
   },
   {
    "nombre": "tomi g",
@@ -135,14 +140,23 @@
   },
   {
    "nombre": "flam🧉",
-   "nota": 6.0,
-   "pj": 5
+   "nota": 5.9,
+   "pj": 6
+  },
+  {
+   "nombre": "Riquelme (malo)",
+   "nota": 5.9,
+   "pj": 3
   }
  ],
  "mvps": [
   {
    "nombre": "arambarri",
    "veces": 3
+  },
+  {
+   "nombre": "romualdo",
+   "veces": 2
   },
   {
    "nombre": "presidentesmuertosRIVER",
@@ -161,10 +175,6 @@
    "veces": 1
   },
   {
-   "nombre": "romualdo",
-   "veces": 1
-  },
-  {
    "nombre": "Santiago Montiel(Eze_)",
    "veces": 1
   }
@@ -172,14 +182,18 @@
  "por_tipo": {
   "ofi": {
    "record": {
-    "pj": 9,
+    "pj": 10,
     "pg": 6,
     "pe": 1,
-    "pp": 2,
-    "gf": 24,
-    "gc": 14
+    "pp": 3,
+    "gf": 25,
+    "gc": 16
    },
    "goleadores": [
+    {
+     "nombre": "presidentesmuertos",
+     "goles": 3
+    },
     {
      "nombre": "flam🧉",
      "goles": 3
@@ -198,10 +212,6 @@
     },
     {
      "nombre": "gabi",
-     "goles": 2
-    },
-    {
-     "nombre": "presidentesmuertos",
      "goles": 2
     },
     {
@@ -224,7 +234,7 @@
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 8
+     "asist": 9
     },
     {
      "nombre": "xow",
@@ -267,17 +277,17 @@
     {
      "nombre": "arambarri",
      "nota": 6.8,
-     "pj": 8
+     "pj": 9
     },
     {
      "nombre": "presidentesmuertos",
-     "nota": 6.6,
-     "pj": 3
+     "nota": 6.7,
+     "pj": 4
     },
     {
      "nombre": "romualdo",
-     "nota": 6.5,
-     "pj": 5
+     "nota": 6.6,
+     "pj": 6
     },
     {
      "nombre": "𝘚𝘚𝘍",
@@ -285,9 +295,14 @@
      "pj": 3
     },
     {
+     "nombre": "bufa",
+     "nota": 6.4,
+     "pj": 3
+    },
+    {
      "nombre": "ns",
      "nota": 6.3,
-     "pj": 6
+     "pj": 7
     },
     {
      "nombre": "tomi g",
@@ -296,14 +311,23 @@
     },
     {
      "nombre": "flam🧉",
-     "nota": 6.0,
-     "pj": 5
+     "nota": 5.9,
+     "pj": 6
+    },
+    {
+     "nombre": "Riquelme (malo)",
+     "nota": 5.9,
+     "pj": 3
     }
    ],
    "mvps": [
     {
      "nombre": "arambarri",
      "veces": 3
+    },
+    {
+     "nombre": "romualdo",
+     "veces": 2
     },
     {
      "nombre": "presidentesmuertosRIVER",
@@ -322,18 +346,14 @@
      "veces": 1
     },
     {
-     "nombre": "romualdo",
-     "veces": 1
-    },
-    {
      "nombre": "Santiago Montiel(Eze_)",
      "veces": 1
     }
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 9,
-    "ofis": 9,
+    "pj": 10,
+    "ofis": 10,
     "amistosos": 0,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -357,7 +377,7 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 8
+     "cantidad": 9
     },
     "mvp": {
      "nombre": "arambarri",
@@ -365,7 +385,7 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 8
+     "cantidad": 9
     },
     "por_liga": [
      {
@@ -394,6 +414,15 @@
       "pp": 2,
       "gf": 4,
       "gc": 6
+     },
+     {
+      "liga": "AHPL",
+      "pj": 1,
+      "pg": 0,
+      "pe": 0,
+      "pp": 1,
+      "gf": 1,
+      "gc": 2
      }
     ]
    }
@@ -623,12 +652,12 @@
   },
   "todos": {
    "record": {
-    "pj": 25,
+    "pj": 26,
     "pg": 13,
     "pe": 2,
-    "pp": 10,
-    "gf": 67,
-    "gc": 55
+    "pp": 11,
+    "gf": 68,
+    "gc": 57
    },
    "goleadores": [
     {
@@ -644,15 +673,15 @@
      "goles": 6
     },
     {
+     "nombre": "presidentesmuertos",
+     "goles": 5
+    },
+    {
      "nombre": "kendry...",
      "goles": 5
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
-     "goles": 4
-    },
-    {
-     "nombre": "presidentesmuertos",
      "goles": 4
     },
     {
@@ -675,7 +704,7 @@
    "asistidores": [
     {
      "nombre": "arambarri",
-     "asist": 15
+     "asist": 16
     },
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
@@ -733,7 +762,12 @@
     {
      "nombre": "arambarri",
      "nota": 6.5,
-     "pj": 23
+     "pj": 24
+    },
+    {
+     "nombre": "romualdo",
+     "nota": 6.5,
+     "pj": 8
     },
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
@@ -756,14 +790,9 @@
      "pj": 14
     },
     {
-     "nombre": "romualdo",
-     "nota": 6.4,
-     "pj": 7
-    },
-    {
      "nombre": "presidentesmuertos",
-     "nota": 6.3,
-     "pj": 9
+     "nota": 6.4,
+     "pj": 10
     }
    ],
    "mvps": [
@@ -774,6 +803,10 @@
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 4
+    },
+    {
+     "nombre": "romualdo",
+     "veces": 2
     },
     {
      "nombre": "kendry...",
@@ -802,16 +835,12 @@
     {
      "nombre": "greaaaaaaa jp",
      "veces": 1
-    },
-    {
-     "nombre": "flam🧉",
-     "veces": 1
     }
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 25,
-    "ofis": 9,
+    "pj": 26,
+    "ofis": 10,
     "amistosos": 16,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -835,7 +864,7 @@
     },
     "asistidor": {
      "nombre": "arambarri",
-     "cantidad": 15
+     "cantidad": 16
     },
     "mvp": {
      "nombre": "arambarri",
@@ -843,7 +872,7 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 23
+     "cantidad": 24
     },
     "por_liga": [
      {
@@ -872,6 +901,15 @@
       "pp": 2,
       "gf": 4,
       "gc": 6
+     },
+     {
+      "liga": "AHPL",
+      "pj": 1,
+      "pg": 0,
+      "pe": 0,
+      "pp": 1,
+      "gf": 1,
+      "gc": 2
      }
     ]
    }
@@ -990,6 +1028,91 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1583291956300349490",
+   "goles_detalle": [
+    {
+     "t": 21.7,
+     "river": false,
+     "autor": "SBvilla22",
+     "asist": "1bauzz",
+     "contra": false
+    },
+    {
+     "t": 387.7,
+     "river": false,
+     "autor": "igna!",
+     "asist": "SBvilla22",
+     "contra": false
+    },
+    {
+     "t": 784.3,
+     "river": true,
+     "autor": "presidentesmuertos",
+     "asist": "arambarri",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1583291956300349490.hbr2",
+   "clips": [
+    {
+     "i": 2,
+     "autor": "presidentesmuertos",
+     "asist": "arambarri",
+     "min": 784.3,
+     "d": 64492,
+     "h": 65467,
+     "g": 65317,
+     "kmh": 90,
+     "contra": false,
+     "xg": 0.089,
+     "dist": 13,
+     "estilo": {
+      "pases": 6,
+      "paredes": 0,
+      "superados": 0,
+      "primera": true,
+      "control": 1,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 0,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": true,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.15,
+      "arquero": -4,
+      "arqueroFuera": 47,
+      "contrapie": false,
+      "tiroEntre": 4,
+      "rivales": 3
+     }
+    }
+   ],
+   "semana": "2026-51",
+   "ts": 1797292800,
+   "tipo": "ofi",
+   "liga": "AHPL",
+   "modo": "x7",
+   "rival": "Belgrano",
+   "gf": 1,
+   "gc": 2,
+   "goleadores": [
+    "presidentesmuertos"
+   ],
+   "figura": "romualdo (7.2)",
+   "posesion": 57,
+   "rec": "https://replay.thehax.pl/91e31cd4-9f04-485b-947e-95cdb6989a55",
+   "placa": "placas/1583291956300349490.png"
+  },
   {
    "id": "1581563887646408715",
    "goles_detalle": [
@@ -4782,9 +4905,9 @@
  ],
  "racha": [
   "G",
-  "G",
   "P",
   "G",
+  "P",
   "P"
  ],
  "plantel": [
@@ -4803,41 +4926,41 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 23,
+    "pj": 24,
     "goles": 8,
-    "asist": 15,
+    "asist": 16,
     "mvp": 6,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1797143400,
+    "ultimo": 1797292800,
     "lujos": {
+     "rf": 19,
+     "pasesFiltrados": 30,
+     "desmarques": 7,
+     "intercepciones": 187,
+     "intercepcionesPeligrosas": 32,
+     "despejes": 52,
+     "dejadas": 4,
+     "esquineos": 25,
      "falseos": 13,
      "salidasPresion": 5,
-     "pasesFiltrados": 29,
-     "intercepciones": 182,
      "aguantadas": 14,
-     "desmarques": 6,
-     "intercepcionesPeligrosas": 31,
-     "despejes": 50,
-     "esquineos": 22,
      "tuyaMia": 14,
      "olesPared": 6,
-     "rf": 18,
      "duelosGanados": 15,
      "toqueToque": 5,
      "tirosCortados": 6,
      "amaguesPase": 2,
      "pasesAtras": 1,
-     "dejadas": 3,
      "cuerpeosGanados": 3,
      "centrosPared": 3
     },
-    "pj_lujos": 23
+    "pj_lujos": 24
    }
   },
   {
@@ -4915,33 +5038,33 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 13,
-    "goles": 5,
+    "pj": 14,
+    "goles": 6,
     "asist": 3,
     "mvp": 2,
     "racha": [
-     "P",
      "G",
      "G",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797292800,
     "lujos": {
+     "rf": 5,
+     "intercepciones": 59,
+     "intercepcionesPeligrosas": 11,
+     "despejes": 7,
+     "duelosGanados": 3,
+     "dejadas": 3,
      "pasesFiltrados": 11,
-     "intercepciones": 54,
-     "intercepcionesPeligrosas": 9,
-     "despejes": 6,
      "falseos": 2,
-     "rf": 4,
-     "duelosGanados": 2,
      "desmarques": 3,
-     "dejadas": 2,
      "salidasPresion": 1,
      "centrosPared": 1,
      "tirosCortados": 1
     },
-    "pj_lujos": 13
+    "pj_lujos": 14
    }
   },
   {
@@ -4992,29 +5115,30 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 7,
+    "pj": 8,
     "goles": 1,
     "asist": 0,
     "mvp": 0,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1797143400,
+    "ultimo": 1797292800,
     "lujos": {
-     "pasesFiltrados": 6,
-     "intercepciones": 38,
-     "intercepcionesPeligrosas": 7,
+     "pasesFiltrados": 8,
+     "intercepciones": 48,
+     "intercepcionesPeligrosas": 9,
+     "despejes": 20,
+     "tuyaMia": 1,
      "tirosCortados": 7,
-     "despejes": 16,
      "dejadas": 2,
      "desmarques": 1,
      "duelosGanados": 1
     },
-    "pj_lujos": 7
+    "pj_lujos": 8
    }
   },
   {
@@ -5283,37 +5407,37 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 13,
+    "pj": 14,
     "goles": 0,
     "asist": 1,
     "mvp": 0,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1797143400,
+    "ultimo": 1797292800,
     "lujos": {
+     "desmarques": 2,
+     "intercepciones": 59,
+     "intercepcionesPeligrosas": 19,
+     "tirosCortados": 8,
+     "despejes": 29,
+     "esquineos": 6,
      "pasesFiltrados": 9,
-     "intercepciones": 52,
-     "intercepcionesPeligrosas": 17,
-     "tirosCortados": 7,
-     "despejes": 23,
      "duelosGanados": 3,
      "rf": 4,
-     "esquineos": 5,
      "tuyaMia": 3,
      "olesPared": 2,
      "toqueToque": 3,
      "pasesAtras": 1,
      "dejadas": 2,
      "aguantadas": 2,
-     "falseos": 1,
-     "desmarques": 1
+     "falseos": 1
     },
-    "pj_lujos": 13
+    "pj_lujos": 14
    }
   },
   {
@@ -5429,7 +5553,7 @@
   },
   {
    "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
-   "avatar": "https://cdn.discordapp.com/avatars/938087933523677266/4bd26f4fada39519b91e911ad31e0f99.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/938087933523677266/b8b2dec2355d1b2a8f7a580e5242a0d9.png?size=128",
    "posiciones": [
     "DFC",
     "LAT",
@@ -5596,8 +5720,8 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 25,
-  "ofis": 9,
+  "pj": 26,
+  "ofis": 10,
   "amistosos": 16,
   "mayor_goleada": {
    "ts": 1796603400,
@@ -5621,7 +5745,7 @@
   },
   "asistidor": {
    "nombre": "arambarri",
-   "cantidad": 15
+   "cantidad": 16
   },
   "mvp": {
    "nombre": "arambarri",
@@ -5629,7 +5753,7 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 23
+   "cantidad": 24
   },
   "por_liga": [
    {
@@ -5658,6 +5782,15 @@
     "pp": 2,
     "gf": 4,
     "gc": 6
+   },
+   {
+    "liga": "AHPL",
+    "pj": 1,
+    "pg": 0,
+    "pe": 0,
+    "pp": 1,
+    "gf": 1,
+    "gc": 2
    }
   ]
  },
@@ -6061,9 +6194,348 @@
      "por": "buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (atajable) (con 1 rival AFK)"
     }
    ]
+  },
+  "2026-51": {
+   "ranking": [
+    {
+     "r": "1583291956300349490",
+     "i": 2,
+     "p": 10.0,
+     "por": "jugada de 6 pases, arrancó con una recuperación, un misil (90 km/h), jugada larga (atajable)"
+    }
+   ],
+   "abierta": true,
+   "candidatos": [
+    {
+     "r": "1583291956300349490",
+     "i": 2,
+     "por": "jugada de 6 pases, arrancó con una recuperación, un misil (90 km/h), jugada larga (atajable)"
+    }
+   ]
   }
  },
  "lujos_semana": {
+  "2026-51": [
+   {
+    "r": "1583291956300349490",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "presidentesmuertos",
+    "texto": "bufa: intercepción (cortó a Iga Swiatek) · presidentesmuertos: RF con arambarri → gol de primera",
+    "desde": 64478,
+    "hasta": 65407,
+    "frame": 65317,
+    "valor": 1.05,
+    "rival": "Belgrano",
+    "ts": 1797292800
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "falseo",
+    "nombre": "Falseo",
+    "jugador": "Eze_#CAI",
+    "texto": "falseo (el rival mordió)",
+    "desde": 20338,
+    "hasta": 20554,
+    "frame": 20464,
+    "valor": 0.9,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "mordio": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "bufa",
+    "texto": "pase filtrado a arambarri",
+    "desde": 21702,
+    "hasta": 21965,
+    "frame": 21875,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "a": "arambarri",
+    "rivales": 2
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "presidentesmuertos",
+    "texto": "RF con arambarri",
+    "desde": 65124,
+    "hasta": 65364,
+    "frame": 65274,
+    "valor": 0.85,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "kmh": 91,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "cuerpeo",
+    "nombre": "Cuerpo a cuerpo",
+    "jugador": "Eze_#CAI",
+    "texto": "le ganó el cuerpo a cuerpo a kwon",
+    "desde": 22075,
+    "hasta": 22315,
+    "frame": 22225,
+    "valor": 0.55,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "cuerpeo",
+    "nombre": "Cuerpo a cuerpo",
+    "jugador": "Eze_#CAI",
+    "texto": "le ganó el cuerpo a cuerpo a nicofla2,4",
+    "desde": 41104,
+    "hasta": 41344,
+    "frame": 41254,
+    "valor": 0.55,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "dejada",
+    "nombre": "Dejada",
+    "jugador": "arambarri",
+    "texto": "se la dejó a ns",
+    "desde": 23288,
+    "hasta": 23573,
+    "frame": 23483,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "ns",
+    "texto": "esquineo y salió jugando con un pase",
+    "desde": 25955,
+    "hasta": 26195,
+    "frame": 26105,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "Eze_#CAI",
+    "texto": "esquineo y la despejó",
+    "desde": 32497,
+    "hasta": 32737,
+    "frame": 32647,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "Eze_#CAI",
+    "texto": "esquineo y la despejó",
+    "desde": 47521,
+    "hasta": 47761,
+    "frame": 47671,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "bufa",
+    "texto": "pase filtrado a presidentesmuertos",
+    "desde": 57705,
+    "hasta": 57943,
+    "frame": 57853,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "a": "presidentesmuertos",
+    "rivales": 1,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "dejada",
+    "nombre": "Dejada",
+    "jugador": "presidentesmuertos",
+    "texto": "se la dejó a arambarri",
+    "desde": 57763,
+    "hasta": 58018,
+    "frame": 57928,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "arambarri",
+    "texto": "esquineo y salió jugando con un pase",
+    "desde": 59263,
+    "hasta": 59503,
+    "frame": 59413,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "arambarri",
+    "texto": "esquineo y salió jugando con un pase",
+    "desde": 59675,
+    "hasta": 59915,
+    "frame": 59825,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "Eze_#CAI",
+    "texto": "pase filtrado a flam🧉",
+    "desde": 62445,
+    "hasta": 62809,
+    "frame": 62719,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "a": "flam🧉",
+    "rivales": 1,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "arambarri",
+    "texto": "esquineo y salió jugando",
+    "desde": 63048,
+    "hasta": 63288,
+    "frame": 63198,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "flam🧉",
+    "texto": "pase filtrado a Eze_#CAI",
+    "desde": 66347,
+    "hasta": 66638,
+    "frame": 66548,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "a": "Eze_#CAI",
+    "rivales": 1,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "arambarri",
+    "texto": "pase filtrado a ns",
+    "desde": 68312,
+    "hasta": 68541,
+    "frame": 68451,
+    "valor": 0.5,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "a": "ns",
+    "rivales": 1,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "pared",
+    "nombre": "Pared (tuya y mía)",
+    "jugador": "flam🧉",
+    "texto": "pared con Eze_#CAI",
+    "desde": 25604,
+    "hasta": 25844,
+    "frame": 25754,
+    "valor": 0.4,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "con": "Eze_#CAI",
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "pared",
+    "nombre": "Pared (tuya y mía)",
+    "jugador": "Eze_#CAI",
+    "texto": "pared con flam🧉",
+    "desde": 40576,
+    "hasta": 40816,
+    "frame": 40726,
+    "valor": 0.4,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "con": "flam🧉",
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "desmarque",
+    "nombre": "Desmarque",
+    "jugador": "ns",
+    "texto": "se desmarcó y le llegó el pase de presidentesmuertos",
+    "desde": 45499,
+    "hasta": 45887,
+    "frame": 45797,
+    "valor": 0.3,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   },
+   {
+    "r": "1583291956300349490",
+    "tipo": "desmarque",
+    "nombre": "Desmarque",
+    "jugador": "arambarri",
+    "texto": "se desmarcó y le llegó el pase de Eze_#CAI",
+    "desde": 46150,
+    "hasta": 46452,
+    "frame": 46362,
+    "valor": 0.3,
+    "rival": "Belgrano",
+    "ts": 1797292800,
+    "resto": true
+   }
+  ],
   "2026-50": [
    {
     "r": "1581523722622345306",
