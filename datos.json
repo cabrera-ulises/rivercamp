@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797573026,
+ "actualizado": 1797573085,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -12,11 +12,11 @@
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
   "pj": 12,
-  "pg": 6,
+  "pg": 7,
   "pe": 2,
-  "pp": 4,
+  "pp": 3,
   "gf": 30,
-  "gc": 22
+  "gc": 18
  },
  "goleadores": [
   {
@@ -192,11 +192,11 @@
   "ofi": {
    "record": {
     "pj": 12,
-    "pg": 6,
+    "pg": 7,
     "pe": 2,
-    "pp": 4,
+    "pp": 3,
     "gf": 30,
-    "gc": 22
+    "gc": 18
    },
    "goleadores": [
     {
@@ -387,7 +387,7 @@
      "gf": 4,
      "gc": 3
     },
-    "invicto_mas_largo": 6,
+    "invicto_mas_largo": 7,
     "ganando_mas_largo": 4,
     "goleador": {
      "nombre": "flam🧉",
@@ -427,11 +427,11 @@
      {
       "liga": "LIHAX",
       "pj": 3,
-      "pg": 0,
+      "pg": 1,
       "pe": 0,
-      "pp": 3,
+      "pp": 2,
       "gf": 7,
-      "gc": 10
+      "gc": 6
      },
      {
       "liga": "AHPL",
@@ -447,12 +447,12 @@
   },
   "amistoso": {
    "record": {
-    "pj": 16,
-    "pg": 7,
+    "pj": 17,
+    "pg": 8,
     "pe": 1,
     "pp": 8,
-    "gf": 43,
-    "gc": 41
+    "gf": 47,
+    "gc": 42
    },
    "goleadores": [
     {
@@ -488,11 +488,11 @@
      "goles": 2
     },
     {
-     "nombre": "pry 3223",
+     "nombre": "bufa",
      "goles": 1
     },
     {
-     "nombre": "Matee_",
+     "nombre": "pry 3223",
      "goles": 1
     }
    ],
@@ -550,14 +550,14 @@
      "pj": 4
     },
     {
-     "nombre": "gabi",
-     "nota": 6.6,
-     "pj": 4
-    },
-    {
      "nombre": "magolindo",
      "nota": 6.6,
      "pj": 3
+    },
+    {
+     "nombre": "gabi",
+     "nota": 6.5,
+     "pj": 5
     },
     {
      "nombre": "arambarri",
@@ -567,7 +567,7 @@
     {
      "nombre": "kendry...",
      "nota": 6.4,
-     "pj": 12
+     "pj": 13
     },
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
@@ -575,19 +575,19 @@
      "pj": 4
     },
     {
+     "nombre": "romualdo",
+     "nota": 6.4,
+     "pj": 3
+    },
+    {
      "nombre": "5 q",
      "nota": 6.3,
-     "pj": 4
+     "pj": 5
     },
     {
      "nombre": "Riquelme (Malo)",
      "nota": 6.2,
      "pj": 5
-    },
-    {
-     "nombre": "ns",
-     "nota": 6.1,
-     "pj": 7
     }
    ],
    "mvps": [
@@ -606,6 +606,10 @@
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
      "veces": 2
+    },
+    {
+     "nombre": "romualdo",
+     "veces": 1
     },
     {
      "nombre": "Mateee_",
@@ -630,9 +634,9 @@
    ],
    "historia": {
     "desde": 1796508813,
-    "pj": 16,
+    "pj": 17,
     "ofis": 0,
-    "amistosos": 16,
+    "amistosos": 17,
     "mayor_goleada": {
      "ts": 1797142200,
      "rival": "???",
@@ -670,12 +674,12 @@
   },
   "todos": {
    "record": {
-    "pj": 28,
-    "pg": 13,
+    "pj": 29,
+    "pg": 15,
     "pe": 3,
-    "pp": 12,
-    "gf": 73,
-    "gc": 63
+    "pp": 11,
+    "gf": 77,
+    "gc": 60
    },
    "goleadores": [
     {
@@ -715,7 +719,7 @@
      "goles": 3
     },
     {
-     "nombre": "𝘚𝘚𝘍",
+     "nombre": "bufa",
      "goles": 2
     }
    ],
@@ -785,7 +789,7 @@
     {
      "nombre": "gabi",
      "nota": 6.5,
-     "pj": 7
+     "pj": 8
     },
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
@@ -800,7 +804,7 @@
     {
      "nombre": "kendry...",
      "nota": 6.4,
-     "pj": 14
+     "pj": 15
     },
     {
      "nombre": "presidentesmuertos",
@@ -810,7 +814,7 @@
     {
      "nombre": "romualdo",
      "nota": 6.4,
-     "pj": 9
+     "pj": 10
     }
    ],
    "mvps": [
@@ -823,11 +827,11 @@
      "veces": 4
     },
     {
-     "nombre": "presidentesmuertos",
-     "veces": 2
+     "nombre": "romualdo",
+     "veces": 3
     },
     {
-     "nombre": "romualdo",
+     "nombre": "presidentesmuertos",
      "veces": 2
     },
     {
@@ -857,9 +861,9 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 28,
+    "pj": 29,
     "ofis": 12,
-    "amistosos": 16,
+    "amistosos": 17,
     "mayor_goleada": {
      "ts": 1796603400,
      "rival": "Porongoles FC B",
@@ -914,11 +918,11 @@
      {
       "liga": "LIHAX",
       "pj": 3,
-      "pg": 0,
+      "pg": 1,
       "pe": 0,
-      "pp": 3,
+      "pp": 2,
       "gf": 7,
-      "gc": 10
+      "gc": 6
      },
      {
       "liga": "AHPL",
@@ -1106,6 +1110,121 @@
    "placa": "placas/1583298734404665375.png"
   },
   {
+   "id": "1583360942299684897",
+   "goles_detalle": [
+    {
+     "t": 155.7,
+     "river": true,
+     "autor": "【Tz】A L A N",
+     "contra": true
+    },
+    {
+     "t": 166.4,
+     "river": true,
+     "autor": "nkozm.",
+     "contra": true
+    },
+    {
+     "t": 455.6,
+     "river": true,
+     "autor": "bufa",
+     "contra": false
+    },
+    {
+     "t": 661.3,
+     "river": false,
+     "autor": "moon",
+     "asist": "mel",
+     "contra": false
+    },
+    {
+     "t": 823.9,
+     "river": true,
+     "autor": "moon",
+     "contra": true
+    }
+   ],
+   "rec_pagina": "recs/1583360942299684897.hbr2",
+   "clips": [
+    {
+     "i": 0,
+     "autor": "【Tz】A L A N",
+     "min": 155.7,
+     "d": 9361,
+     "h": 9871,
+     "g": 9721,
+     "contra": true
+    },
+    {
+     "i": 1,
+     "autor": "nkozm.",
+     "min": 166.4,
+     "d": 10321,
+     "h": 10831,
+     "g": 10681,
+     "contra": true
+    },
+    {
+     "i": 2,
+     "autor": "bufa",
+     "min": 455.6,
+     "d": 28030,
+     "h": 28540,
+     "g": 28390,
+     "kmh": 90,
+     "contra": false,
+     "xg": 0.012,
+     "dist": 29,
+     "estilo": {
+      "pases": 0,
+      "paredes": 0,
+      "superados": 0,
+      "primera": false,
+      "control": 30,
+      "rf": false,
+      "rfPase": false,
+      "olePared": 0,
+      "afk": 2,
+      "amagues": 0,
+      "controlesPared": 0,
+      "salidasPresion": 0,
+      "filtrado": 0,
+      "filtradoHueco": null,
+      "desmarque": false,
+      "cuerpeo": false,
+      "recuperacion": true,
+      "toqueToque": false,
+      "aguantada": false,
+      "dejada": false,
+      "angulo": 0.16,
+      "arquero": 253,
+      "arqueroFuera": 528,
+      "contrapie": false,
+      "tiroEntre": 0,
+      "rivales": 0
+     }
+    }
+   ],
+   "semana": "2026-51",
+   "ts": 1797379200,
+   "tipo": "amistoso",
+   "liga": null,
+   "modo": "x5",
+   "rival": "???",
+   "gf": 4,
+   "gc": 1,
+   "goleadores": [
+    "【Tz】A L A N (en contra)",
+    "nkozm. (en contra)",
+    "bufa",
+    "moon (en contra)"
+   ],
+   "figura": "romualdo (6.9)",
+   "posesion": 45,
+   "rec": "https://replay.thehax.pl/f482edb7-e481-4c9e-bbcf-6795c7f6e637",
+   "placa": "placas/1583360942299684897.png"
+  },
+  {
    "id": "1583360525805293598",
    "goles_detalle": [
     {
@@ -1290,7 +1409,16 @@
    "modo": "x7",
    "rival": "Independiente",
    "gf": 3,
-   "gc": 4,
+   "gc": 0,
+   "df": {
+    "gana": "river",
+    "jugado": [
+     3,
+     4
+    ],
+    "motivo": null,
+    "tipo": "df"
+   },
    "goleadores": [
     "gabi",
     "arambarri",
@@ -5232,10 +5360,10 @@
   }
  ],
  "racha": [
-  "G",
   "P",
   "E",
-  "P",
+  "G",
+  "G",
   "P"
  ],
  "plantel": [
@@ -5262,7 +5390,7 @@
      "G",
      "P",
      "E",
-     "P",
+     "G",
      "P"
     ],
     "ultimo": 1797384600,
@@ -5443,35 +5571,37 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 9,
-    "goles": 1,
+    "pj": 10,
+    "goles": 2,
     "asist": 0,
     "mvp": 0,
     "racha": [
-     "P",
      "G",
      "P",
      "E",
+     "G",
      "P"
     ],
     "ultimo": 1797384600,
     "lujos": {
      "rf": 1,
-     "pasesFiltrados": 10,
+     "pasesFiltrados": 12,
      "cuerpeosGanados": 1,
-     "intercepciones": 58,
+     "intercepciones": 60,
      "intercepcionesPeligrosas": 13,
      "tirosCortados": 8,
      "despejes": 23,
      "dejadas": 3,
-     "toqueToque": 1,
+     "toqueToque": 2,
      "aguantadas": 1,
-     "tuyaMia": 3,
+     "tuyaMia": 5,
      "amaguesPase": 1,
+     "pasesAtras": 2,
+     "esquineos": 1,
      "desmarques": 1,
      "duelosGanados": 1
     },
-    "pj_lujos": 9
+    "pj_lujos": 10
    }
   },
   {
@@ -5543,7 +5673,7 @@
     "racha": [
      "G",
      "P",
-     "P"
+     "G"
     ],
     "ultimo": 1797298200,
     "lujos": {
@@ -5615,36 +5745,37 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 14,
+    "pj": 15,
     "goles": 5,
     "asist": 6,
     "mvp": 2,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
-     "P"
+     "P",
+     "G"
     ],
-    "ultimo": 1797143400,
+    "ultimo": 1797379200,
     "lujos": {
-     "pasesFiltrados": 10,
+     "falseos": 1,
+     "rf": 11,
+     "pasesFiltrados": 11,
+     "intercepciones": 109,
+     "tirosCortados": 3,
+     "duelosGanados": 6,
      "desmarques": 5,
-     "intercepciones": 102,
      "intercepcionesPeligrosas": 17,
      "despejes": 27,
-     "rf": 10,
      "aguantadas": 7,
      "esquineos": 11,
      "tuyaMia": 1,
-     "duelosGanados": 5,
      "olesPared": 2,
      "pasesAtras": 4,
      "cuerpeosGanados": 3,
-     "tirosCortados": 2,
      "dejadas": 1
     },
-    "pj_lujos": 14
+    "pj_lujos": 15
    }
   },
   {
@@ -5741,18 +5872,18 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 15,
+    "pj": 16,
     "goles": 0,
     "asist": 2,
     "mvp": 1,
     "racha": [
-     "P",
      "G",
      "P",
      "E",
-     "P"
+     "G",
+     "G"
     ],
-    "ultimo": 1797298200,
+    "ultimo": 1797379200,
     "lujos": {
      "rf": 6,
      "pasesFiltrados": 11,
@@ -5772,7 +5903,7 @@
      "aguantadas": 2,
      "falseos": 1
     },
-    "pj_lujos": 15
+    "pj_lujos": 16
    }
   },
   {
@@ -6056,9 +6187,9 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 28,
+  "pj": 29,
   "ofis": 12,
-  "amistosos": 16,
+  "amistosos": 17,
   "mayor_goleada": {
    "ts": 1796603400,
    "rival": "Porongoles FC B",
@@ -6113,11 +6244,11 @@
    {
     "liga": "LIHAX",
     "pj": 3,
-    "pg": 0,
+    "pg": 1,
     "pe": 0,
-    "pp": 3,
+    "pp": 2,
     "gf": 7,
-    "gc": 10
+    "gc": 6
    },
    {
     "liga": "AHPL",
@@ -6558,6 +6689,12 @@
      "por": "arrancó con una recuperación, dejó atrás a 1 rival, fuerte (89 km/h), buena asistencia de flam🧉 (regalado: de cerca y sin nadie que tape)"
     },
     {
+     "r": "1583360942299684897",
+     "i": 2,
+     "p": 1.0,
+     "por": "arrancó con una recuperación, un misil (90 km/h), de lejos (29 m) (regalado: arco libre) (con 2 rivales AFK)"
+    },
+    {
      "r": "1583302085766680797",
      "i": 0,
      "p": 0.2,
@@ -6586,6 +6723,19 @@
  },
  "lujos_semana": {
   "2026-51": [
+   {
+    "r": "1583360942299684897",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "5 q",
+    "texto": "5 q: intercepción (cortó a moon) → pase con la pared a romualdo · bufa: pared con 5 q · 5 q: pared con bufa · bufa: pared con 5 q · 5 q: toque-toque (5 q y bufa) · romualdo: control con la pared",
+    "desde": 29117,
+    "hasta": 30228,
+    "frame": 30138,
+    "valor": 1.75,
+    "rival": "???",
+    "ts": 1797379200
+   },
    {
     "r": "1583298734404665375",
     "tipo": "toqueToque",
@@ -6618,6 +6768,24 @@
     "ts": 1797292800
    },
    {
+    "r": "1583360942299684897",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "5 q",
+    "texto": "toque-toque (5 q y bufa)",
+    "desde": 29496,
+    "hasta": 29903,
+    "frame": 29813,
+    "valor": 1.0,
+    "rival": "???",
+    "ts": 1797379200,
+    "con": [
+     "5 q",
+     "bufa"
+    ],
+    "resto": true
+   },
+   {
     "r": "1583298734404665375",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -6628,7 +6796,22 @@
     "frame": 50544,
     "valor": 1.0,
     "rival": "Levite Hc",
-    "ts": 1797384600
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583360942299684897",
+    "tipo": "ole",
+    "nombre": "Ole con la pared",
+    "jugador": "gabi",
+    "texto": "ole con la pared",
+    "desde": 50531,
+    "hasta": 50852,
+    "frame": 50762,
+    "valor": 1.0,
+    "rival": "???",
+    "ts": 1797379200,
+    "resto": true
    },
    {
     "r": "1583302085766680797",
@@ -6642,6 +6825,21 @@
     "valor": 0.9,
     "rival": "Belgrano",
     "ts": 1797292800,
+    "mordio": true,
+    "resto": true
+   },
+   {
+    "r": "1583360942299684897",
+    "tipo": "falseo",
+    "nombre": "Falseo",
+    "jugador": "kendry...",
+    "texto": "falseo (el rival mordió)",
+    "desde": 37097,
+    "hasta": 37299,
+    "frame": 37209,
+    "valor": 0.9,
+    "rival": "???",
+    "ts": 1797379200,
     "mordio": true,
     "resto": true
    },
@@ -6763,6 +6961,36 @@
     "rival": "Levite Hc",
     "ts": 1797384600,
     "kmh": 95,
+    "resto": true
+   },
+   {
+    "r": "1583360942299684897",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "kendry...",
+    "texto": "RF",
+    "desde": 42437,
+    "hasta": 42623,
+    "frame": 42533,
+    "valor": 0.85,
+    "rival": "???",
+    "ts": 1797379200,
+    "kmh": 86,
+    "resto": true
+   },
+   {
+    "r": "1583360942299684897",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "gabi",
+    "texto": "RF",
+    "desde": 44482,
+    "hasta": 44668,
+    "frame": 44578,
+    "valor": 0.85,
+    "rival": "???",
+    "ts": 1797379200,
+    "kmh": 97,
     "resto": true
    },
    {
@@ -6963,6 +7191,52 @@
     "resto": true
    },
    {
+    "r": "1583360942299684897",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "bufa",
+    "texto": "pase filtrado a 5 q",
+    "desde": 15438,
+    "hasta": 15659,
+    "frame": 15569,
+    "valor": 0.5,
+    "rival": "???",
+    "ts": 1797379200,
+    "a": "5 q",
+    "rivales": 1,
+    "resto": true
+   },
+   {
+    "r": "1583360942299684897",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "5 q",
+    "texto": "esquineo y la despejó",
+    "desde": 19047,
+    "hasta": 19287,
+    "frame": 19197,
+    "valor": 0.5,
+    "rival": "???",
+    "ts": 1797379200,
+    "resto": true
+   },
+   {
+    "r": "1583360942299684897",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "5 q",
+    "texto": "pase filtrado a kendry...",
+    "desde": 20071,
+    "hasta": 20323,
+    "frame": 20233,
+    "valor": 0.5,
+    "rival": "???",
+    "ts": 1797379200,
+    "a": "kendry...",
+    "rivales": 2,
+    "resto": true
+   },
+   {
     "r": "1583302085766680797",
     "tipo": "filtrado",
     "nombre": "Pase filtrado",
@@ -7049,144 +7323,6 @@
     "desde": 25955,
     "hasta": 26195,
     "frame": 26105,
-    "valor": 0.5,
-    "rival": "Belgrano",
-    "ts": 1797292800,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "filtrado",
-    "nombre": "Pase filtrado",
-    "jugador": "Riquelme (malo)",
-    "texto": "pase filtrado a flam🧉",
-    "desde": 30235,
-    "hasta": 30576,
-    "frame": 30486,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "a": "flam🧉",
-    "rivales": 1,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "filtrado",
-    "nombre": "Pase filtrado",
-    "jugador": "flam🧉",
-    "texto": "pase filtrado a arambarri",
-    "desde": 31551,
-    "hasta": 31785,
-    "frame": 31695,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "a": "arambarri",
-    "rivales": 1,
-    "resto": true
-   },
-   {
-    "r": "1583302085766680797",
-    "tipo": "esquineo",
-    "nombre": "Esquineo",
-    "jugador": "Eze_#CAI",
-    "texto": "esquineo y la despejó",
-    "desde": 32497,
-    "hasta": 32737,
-    "frame": 32647,
-    "valor": 0.5,
-    "rival": "Belgrano",
-    "ts": 1797292800,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "aguantada",
-    "nombre": "Aguantó la pelota",
-    "jugador": "arambarri",
-    "texto": "aguantó la pelota con un rival encima y se la dio a gabi",
-    "desde": 34010,
-    "hasta": 34491,
-    "frame": 34401,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "filtrado",
-    "nombre": "Pase filtrado",
-    "jugador": "ns",
-    "texto": "pase filtrado a gabi",
-    "desde": 36959,
-    "hasta": 37203,
-    "frame": 37113,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "a": "gabi",
-    "rivales": 1,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "filtrado",
-    "nombre": "Pase filtrado",
-    "jugador": "flam🧉",
-    "texto": "pase filtrado a Riquelme (malo)",
-    "desde": 38924,
-    "hasta": 39289,
-    "frame": 39199,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "a": "Riquelme (malo)",
-    "rivales": 1,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "filtrado",
-    "nombre": "Pase filtrado",
-    "jugador": "flam🧉",
-    "texto": "pase filtrado a Riquelme (malo)",
-    "desde": 43014,
-    "hasta": 43274,
-    "frame": 43184,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "a": "Riquelme (malo)",
-    "rivales": 1,
-    "resto": true
-   },
-   {
-    "r": "1583360525805293598",
-    "tipo": "filtrado",
-    "nombre": "Pase filtrado",
-    "jugador": "Riquelme (malo)",
-    "texto": "pase filtrado a arambarri",
-    "desde": 43343,
-    "hasta": 43581,
-    "frame": 43491,
-    "valor": 0.5,
-    "rival": "Independiente",
-    "ts": 1797298200,
-    "a": "arambarri",
-    "rivales": 2,
-    "resto": true
-   },
-   {
-    "r": "1583302085766680797",
-    "tipo": "esquineo",
-    "nombre": "Esquineo",
-    "jugador": "Eze_#CAI",
-    "texto": "esquineo y la despejó",
-    "desde": 47521,
-    "hasta": 47761,
-    "frame": 47671,
     "valor": 0.5,
     "rival": "Belgrano",
     "ts": 1797292800,
