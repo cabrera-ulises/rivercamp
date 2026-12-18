@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797558224,
+ "actualizado": 1797558283,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -11,12 +11,12 @@
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 9,
+  "pj": 10,
   "pg": 6,
   "pe": 1,
-  "pp": 2,
-  "gf": 24,
-  "gc": 14
+  "pp": 3,
+  "gf": 25,
+  "gc": 16
  },
  "goleadores": [
   {
@@ -105,13 +105,13 @@
  "promedios": [
   {
    "nombre": "arambarri",
-   "nota": 6.8,
-   "pj": 8
+   "nota": 6.7,
+   "pj": 9
   },
   {
    "nombre": "presidentesmuertos",
    "nota": 6.6,
-   "pj": 3
+   "pj": 4
   },
   {
    "nombre": "romualdo",
@@ -124,25 +124,34 @@
    "pj": 3
   },
   {
+   "nombre": "bufa",
+   "nota": 6.4,
+   "pj": 3
+  },
+  {
    "nombre": "ns",
    "nota": 6.3,
    "pj": 6
   },
   {
    "nombre": "tomi g",
-   "nota": 6.1,
-   "pj": 3
+   "nota": 6.0,
+   "pj": 4
   },
   {
    "nombre": "flam🧉",
-   "nota": 6.0,
-   "pj": 5
+   "nota": 5.9,
+   "pj": 6
   }
  ],
  "mvps": [
   {
    "nombre": "arambarri",
    "veces": 3
+  },
+  {
+   "nombre": "presidentesmuertos",
+   "veces": 2
   },
   {
    "nombre": "presidentesmuertosRIVER",
@@ -157,10 +166,6 @@
    "veces": 1
   },
   {
-   "nombre": "presidentesmuertos",
-   "veces": 1
-  },
-  {
    "nombre": "romualdo",
    "veces": 1
   },
@@ -172,12 +177,12 @@
  "por_tipo": {
   "ofi": {
    "record": {
-    "pj": 9,
+    "pj": 10,
     "pg": 6,
     "pe": 1,
-    "pp": 2,
-    "gf": 24,
-    "gc": 14
+    "pp": 3,
+    "gf": 25,
+    "gc": 16
    },
    "goleadores": [
     {
@@ -266,13 +271,13 @@
    "promedios": [
     {
      "nombre": "arambarri",
-     "nota": 6.8,
-     "pj": 8
+     "nota": 6.7,
+     "pj": 9
     },
     {
      "nombre": "presidentesmuertos",
      "nota": 6.6,
-     "pj": 3
+     "pj": 4
     },
     {
      "nombre": "romualdo",
@@ -285,25 +290,34 @@
      "pj": 3
     },
     {
+     "nombre": "bufa",
+     "nota": 6.4,
+     "pj": 3
+    },
+    {
      "nombre": "ns",
      "nota": 6.3,
      "pj": 6
     },
     {
      "nombre": "tomi g",
-     "nota": 6.1,
-     "pj": 3
+     "nota": 6.0,
+     "pj": 4
     },
     {
      "nombre": "flam🧉",
-     "nota": 6.0,
-     "pj": 5
+     "nota": 5.9,
+     "pj": 6
     }
    ],
    "mvps": [
     {
      "nombre": "arambarri",
      "veces": 3
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "veces": 2
     },
     {
      "nombre": "presidentesmuertosRIVER",
@@ -318,10 +332,6 @@
      "veces": 1
     },
     {
-     "nombre": "presidentesmuertos",
-     "veces": 1
-    },
-    {
      "nombre": "romualdo",
      "veces": 1
     },
@@ -332,8 +342,8 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 9,
-    "ofis": 9,
+    "pj": 10,
+    "ofis": 10,
     "amistosos": 0,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -365,17 +375,17 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 8
+     "cantidad": 9
     },
     "por_liga": [
      {
       "liga": "LST",
-      "pj": 4,
+      "pj": 5,
       "pg": 3,
       "pe": 1,
-      "pp": 0,
-      "gf": 10,
-      "gc": 5
+      "pp": 1,
+      "gf": 11,
+      "gc": 7
      },
      {
       "liga": "LFH",
@@ -623,12 +633,12 @@
   },
   "todos": {
    "record": {
-    "pj": 25,
+    "pj": 26,
     "pg": 13,
     "pe": 2,
-    "pp": 10,
-    "gf": 67,
-    "gc": 55
+    "pp": 11,
+    "gf": 68,
+    "gc": 57
    },
    "goleadores": [
     {
@@ -733,7 +743,7 @@
     {
      "nombre": "arambarri",
      "nota": 6.5,
-     "pj": 23
+     "pj": 24
     },
     {
      "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
@@ -763,7 +773,7 @@
     {
      "nombre": "presidentesmuertos",
      "nota": 6.3,
-     "pj": 9
+     "pj": 10
     }
    ],
    "mvps": [
@@ -774,6 +784,10 @@
     {
      "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
      "veces": 4
+    },
+    {
+     "nombre": "presidentesmuertos",
+     "veces": 2
     },
     {
      "nombre": "kendry...",
@@ -802,16 +816,12 @@
     {
      "nombre": "greaaaaaaa jp",
      "veces": 1
-    },
-    {
-     "nombre": "flam🧉",
-     "veces": 1
     }
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 25,
-    "ofis": 9,
+    "pj": 26,
+    "ofis": 10,
     "amistosos": 16,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -843,17 +853,17 @@
     },
     "mas_partidos": {
      "nombre": "arambarri",
-     "cantidad": 23
+     "cantidad": 24
     },
     "por_liga": [
      {
       "liga": "LST",
-      "pj": 4,
+      "pj": 5,
       "pg": 3,
       "pe": 1,
-      "pp": 0,
-      "gf": 10,
-      "gc": 5
+      "pp": 1,
+      "gf": 11,
+      "gc": 7
      },
      {
       "liga": "LFH",
@@ -997,6 +1007,58 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1583298734404665375",
+   "goles_detalle": [
+    {
+     "t": 226.2,
+     "river": false,
+     "autor": "rocketman",
+     "asist": "30h",
+     "contra": false
+    },
+    {
+     "t": 451.2,
+     "river": true,
+     "autor": "ALMAAAAAAAAAAAAAA",
+     "contra": true
+    },
+    {
+     "t": 566.6,
+     "river": false,
+     "autor": "30h",
+     "asist": "ALMAAAAAAAAAAAAAA",
+     "contra": false
+    }
+   ],
+   "rec_pagina": "recs/1583298734404665375.hbr2",
+   "clips": [
+    {
+     "i": 1,
+     "autor": "ALMAAAAAAAAAAAAAA",
+     "min": 451.2,
+     "d": 28850,
+     "h": 29360,
+     "g": 29210,
+     "contra": true
+    }
+   ],
+   "semana": "2026-51",
+   "ts": 1797384600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "modo": "x5",
+   "rival": "Levite Hc",
+   "gf": 1,
+   "gc": 2,
+   "goleadores": [
+    "ALMAAAAAAAAAAAAAA (en contra)"
+   ],
+   "figura": "presidentesmuertos (6.7)",
+   "posesion": 39,
+   "rec": "https://replay.thehax.pl/9ec3ee7b-7514-43e8-b8cf-6b66b4725ad7",
+   "placa": "placas/1583298734404665375.png"
+  },
   {
    "id": "1581563887646408715",
    "goles_detalle": [
@@ -4789,9 +4851,9 @@
  ],
  "racha": [
   "G",
-  "G",
   "P",
   "G",
+  "P",
   "P"
  ],
  "plantel": [
@@ -4810,31 +4872,31 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 23,
+    "pj": 24,
     "goles": 8,
     "asist": 15,
     "mvp": 6,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1797143400,
+    "ultimo": 1797384600,
     "lujos": {
+     "rf": 20,
+     "desmarques": 8,
+     "intercepciones": 191,
+     "intercepcionesPeligrosas": 32,
+     "esquineos": 23,
      "falseos": 13,
      "salidasPresion": 5,
      "pasesFiltrados": 29,
-     "intercepciones": 182,
      "aguantadas": 14,
-     "desmarques": 6,
-     "intercepcionesPeligrosas": 31,
      "despejes": 50,
-     "esquineos": 22,
      "tuyaMia": 14,
      "olesPared": 6,
-     "rf": 18,
      "duelosGanados": 15,
      "toqueToque": 5,
      "tirosCortados": 6,
@@ -4844,7 +4906,7 @@
      "cuerpeosGanados": 3,
      "centrosPared": 3
     },
-    "pj_lujos": 23
+    "pj_lujos": 24
    }
   },
   {
@@ -4922,23 +4984,23 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 13,
+    "pj": 14,
     "goles": 5,
     "asist": 3,
-    "mvp": 2,
+    "mvp": 3,
     "racha": [
-     "P",
      "G",
      "G",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797384600,
     "lujos": {
+     "intercepciones": 57,
+     "intercepcionesPeligrosas": 10,
+     "despejes": 10,
      "pasesFiltrados": 11,
-     "intercepciones": 54,
-     "intercepcionesPeligrosas": 9,
-     "despejes": 6,
      "falseos": 2,
      "rf": 4,
      "duelosGanados": 2,
@@ -4948,7 +5010,7 @@
      "centrosPared": 1,
      "tirosCortados": 1
     },
-    "pj_lujos": 13
+    "pj_lujos": 14
    }
   },
   {
@@ -4999,29 +5061,35 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 7,
+    "pj": 8,
     "goles": 1,
     "asist": 0,
     "mvp": 0,
     "racha": [
      "G",
-     "G",
      "P",
      "G",
+     "P",
      "P"
     ],
-    "ultimo": 1797143400,
+    "ultimo": 1797384600,
     "lujos": {
-     "pasesFiltrados": 6,
-     "intercepciones": 38,
-     "intercepcionesPeligrosas": 7,
-     "tirosCortados": 7,
-     "despejes": 16,
-     "dejadas": 2,
+     "rf": 1,
+     "pasesFiltrados": 8,
+     "cuerpeosGanados": 1,
+     "intercepciones": 48,
+     "intercepcionesPeligrosas": 11,
+     "tirosCortados": 8,
+     "despejes": 19,
+     "dejadas": 3,
+     "toqueToque": 1,
+     "aguantadas": 1,
+     "tuyaMia": 2,
+     "amaguesPase": 1,
      "desmarques": 1,
      "duelosGanados": 1
     },
-    "pj_lujos": 7
+    "pj_lujos": 8
    }
   },
   {
@@ -5392,33 +5460,34 @@
    "debutante": false,
    "reserva": false,
    "stats": {
-    "pj": 5,
+    "pj": 6,
     "goles": 1,
     "asist": 2,
     "mvp": 0,
     "racha": [
-     "E",
      "G",
      "G",
      "G",
-     "G"
+     "G",
+     "P"
     ],
-    "ultimo": 1797129000,
+    "ultimo": 1797384600,
     "lujos": {
-     "rf": 6,
+     "falseos": 1,
+     "rf": 7,
+     "pasesFiltrados": 3,
+     "intercepciones": 28,
+     "intercepcionesPeligrosas": 4,
+     "tirosCortados": 2,
+     "despejes": 12,
+     "toqueToque": 2,
+     "esquineos": 6,
+     "tuyaMia": 4,
      "desmarques": 1,
-     "intercepciones": 21,
-     "intercepcionesPeligrosas": 3,
-     "tirosCortados": 1,
-     "despejes": 9,
-     "tuyaMia": 3,
      "cuerpeosGanados": 1,
-     "duelosGanados": 3,
-     "esquineos": 5,
-     "pasesFiltrados": 1,
-     "toqueToque": 1
+     "duelosGanados": 3
     },
-    "pj_lujos": 5
+    "pj_lujos": 6
    }
   },
   {
@@ -5603,8 +5672,8 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 25,
-  "ofis": 9,
+  "pj": 26,
+  "ofis": 10,
   "amistosos": 16,
   "mayor_goleada": {
    "ts": 1796603400,
@@ -5636,17 +5705,17 @@
   },
   "mas_partidos": {
    "nombre": "arambarri",
-   "cantidad": 23
+   "cantidad": 24
   },
   "por_liga": [
    {
     "liga": "LST",
-    "pj": 4,
+    "pj": 5,
     "pg": 3,
     "pe": 1,
-    "pp": 0,
-    "gf": 10,
-    "gc": 5
+    "pp": 1,
+    "gf": 11,
+    "gc": 7
    },
    {
     "liga": "LFH",
@@ -6068,9 +6137,342 @@
      "por": "buena asistencia de 𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊 (atajable) (con 1 rival AFK)"
     }
    ]
+  },
+  "2026-51": {
+   "ranking": [],
+   "abierta": true,
+   "candidatos": []
   }
  },
  "lujos_semana": {
+  "2026-51": [
+   {
+    "r": "1583298734404665375",
+    "tipo": "toqueToque",
+    "nombre": "Toque-toque",
+    "jugador": "tomi g",
+    "texto": "toque-toque (flam🧉 y bufa y tomi g)",
+    "desde": 13837,
+    "hasta": 14276,
+    "frame": 14186,
+    "valor": 1.1,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "con": [
+     "flam🧉",
+     "bufa",
+     "tomi g"
+    ]
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "combo",
+    "nombre": "Jugada con varios lujos",
+    "jugador": "bufa",
+    "texto": "bufa: intercepción peligrosa (cortó a bauti) → amague de pase sin X (amagó a tomi g, ALMAAAAAAAAAAAAAA se lo comió y la pasó a flam🧉) → pared con arambarri · tomi g: control con la pared → pase filtrado a arambarri · arambarri: pase con la pared a flam🧉",
+    "desde": 49799,
+    "hasta": 50634,
+    "frame": 50544,
+    "valor": 1.0,
+    "rival": "Levite Hc",
+    "ts": 1797384600
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "arambarri",
+    "texto": "RF",
+    "desde": 11321,
+    "hasta": 11510,
+    "frame": 11420,
+    "valor": 0.85,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "kmh": 68
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "arambarri",
+    "texto": "RF",
+    "desde": 16329,
+    "hasta": 16518,
+    "frame": 16428,
+    "valor": 0.85,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "kmh": 75,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "bufa",
+    "texto": "RF",
+    "desde": 34018,
+    "hasta": 34206,
+    "frame": 34116,
+    "valor": 0.85,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "kmh": 80,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "rf",
+    "nombre": "RF",
+    "jugador": "tomi g",
+    "texto": "RF",
+    "desde": 35522,
+    "hasta": 35708,
+    "frame": 35618,
+    "valor": 0.85,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "kmh": 95,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "bufa",
+    "texto": "pase filtrado a flam🧉",
+    "desde": 916,
+    "hasta": 1170,
+    "frame": 1080,
+    "valor": 0.65,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "a": "flam🧉",
+    "rivales": 3,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "cuerpeo",
+    "nombre": "Cuerpo a cuerpo",
+    "jugador": "bufa",
+    "texto": "le ganó el cuerpo a cuerpo a 30h",
+    "desde": 21356,
+    "hasta": 21596,
+    "frame": 21506,
+    "valor": 0.55,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "tomi g",
+    "texto": "pase filtrado a flam🧉",
+    "desde": 10400,
+    "hasta": 10633,
+    "frame": 10543,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "a": "flam🧉",
+    "rivales": 2,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "bufa",
+    "texto": "pase filtrado a arambarri",
+    "desde": 21795,
+    "hasta": 22035,
+    "frame": 21945,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "a": "arambarri",
+    "rivales": 2,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "aguantada",
+    "nombre": "Aguantó la pelota",
+    "jugador": "bufa",
+    "texto": "aguantó la pelota con un rival encima y se la dio a tomi g",
+    "desde": 49020,
+    "hasta": 49501,
+    "frame": 49411,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "tomi g",
+    "texto": "esquineo y la despejó",
+    "desde": 49261,
+    "hasta": 49501,
+    "frame": 49411,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "tomi g",
+    "texto": "pase filtrado a arambarri",
+    "desde": 50218,
+    "hasta": 50471,
+    "frame": 50381,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "a": "arambarri",
+    "rivales": 2,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "esquineo",
+    "nombre": "Esquineo",
+    "jugador": "arambarri",
+    "texto": "esquineo y salió jugando con un pase",
+    "desde": 50772,
+    "hasta": 51012,
+    "frame": 50922,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "dejada",
+    "nombre": "Dejada",
+    "jugador": "bufa",
+    "texto": "se la dejó a tomi g",
+    "desde": 53253,
+    "hasta": 53511,
+    "frame": 53421,
+    "valor": 0.5,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "amague",
+    "nombre": "Amague de pase sin X",
+    "jugador": "bufa",
+    "texto": "amague de pase sin X (amagó a tomi g, ALMAAAAAAAAAAAAAA se lo comió y la pasó a flam🧉)",
+    "desde": 49740,
+    "hasta": 50013,
+    "frame": 49923,
+    "valor": 0.45,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "a": "tomi g",
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "pared",
+    "nombre": "Pared (tuya y mía)",
+    "jugador": "bufa",
+    "texto": "pared con tomi g",
+    "desde": 43637,
+    "hasta": 43877,
+    "frame": 43787,
+    "valor": 0.4,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "con": "tomi g",
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "pared",
+    "nombre": "Pared (tuya y mía)",
+    "jugador": "tomi g",
+    "texto": "pared con bufa",
+    "desde": 43684,
+    "hasta": 43924,
+    "frame": 43834,
+    "valor": 0.4,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "con": "bufa",
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "pared",
+    "nombre": "Pared (tuya y mía)",
+    "jugador": "bufa",
+    "texto": "pared con arambarri",
+    "desde": 49791,
+    "hasta": 50031,
+    "frame": 49941,
+    "valor": 0.4,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "con": "arambarri",
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "desmarque",
+    "nombre": "Desmarque",
+    "jugador": "flam🧉",
+    "texto": "se desmarcó y le llegó el pase de arambarri",
+    "desde": 8580,
+    "hasta": 8936,
+    "frame": 8846,
+    "valor": 0.3,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "desmarque",
+    "nombre": "Desmarque",
+    "jugador": "arambarri",
+    "texto": "se desmarcó y le llegó el pase de presidentesmuertos",
+    "desde": 37519,
+    "hasta": 37812,
+    "frame": 37722,
+    "valor": 0.3,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   },
+   {
+    "r": "1583298734404665375",
+    "tipo": "desmarque",
+    "nombre": "Desmarque",
+    "jugador": "arambarri",
+    "texto": "se desmarcó y le llegó el pase de bufa",
+    "desde": 41217,
+    "hasta": 41487,
+    "frame": 41397,
+    "valor": 0.3,
+    "rival": "Levite Hc",
+    "ts": 1797384600,
+    "resto": true
+   }
+  ],
   "2026-50": [
    {
     "r": "1581523722622345306",
