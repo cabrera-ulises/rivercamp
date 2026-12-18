@@ -908,7 +908,7 @@ let todos = [], mostrando = 8;
 function resultados() {
   $("partidos").innerHTML = todos.slice(0, mostrando).map((r) => {
     const clase = r.gf > r.gc ? "g" : r.gf === r.gc ? "e" : "";
-    const estado = r.gf > r.gc ? "Ganamos" : r.gf === r.gc ? "Empatamos" : "Perdimos";
+    const estado = (r.gf > r.gc ? "Ganamos" : r.gf === r.gc ? "Empatamos" : "Perdimos") + (r.df ? " por DF" : "");
     const datos = [];
     if ((r.goleadores || []).length) datos.push(`Goles: ${esc(juntar(r.goleadores))}`);
     if (r.figura) datos.push(`MVP: ${esc(r.figura)}`);
@@ -919,6 +919,7 @@ function resultados() {
       <div class="fecha">${r.ts ? `<b>${corta(r.ts)}</b>${anio(r.ts)}` : ""}</div>
       <div><div class="cruce">River <span class="goles ${clase}" aria-label="${estado}">${r.gf} - ${r.gc}</span> ${esc(r.rival || "Rival sin nombre")}</div>
         <div class="detalle">${esc(competencia(r))}${datos.length ? ". " + datos.join(". ") : ""}</div>
+        ${r.df ? `<div class="detalle">⚖️ Por DF${r.df.jugado && r.df.jugado[0] != null ? ` (se jugó ${r.df.jugado[0]}-${r.df.jugado[1]})` : ""}${r.df.motivo ? `: ${esc(r.df.motivo)}` : ""}</div>` : ""}
         ${r.id ? `<button type="button" class="ver-partido" data-partido="${esc(r.id)}">${r.rec_pagina ? "Ver el partido y la rec" : "Ver el partido"}</button>` : ""}</div>
       ${r.placa ? `<button class="placa" data-grupo="placas" aria-label="Ver la placa de ${esc(titulo)}">
         <img src="${esc(r.placa)}" alt="${esc(titulo)}" loading="lazy"></button>` : ""}
