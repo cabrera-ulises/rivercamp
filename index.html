@@ -542,8 +542,8 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
       <button type="button" class="ver-todos" id="ver-lujos" aria-expanded="false" aria-controls="lujos-resto" hidden></button>
       <ol class="lista-goles-semana" id="lujos-resto" hidden></ol></div>
     <h3 id="titulo-resto">Todos los goles de la semana</h3>
-    <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button>
-    <ol class="lista-goles-semana" id="lista-goles-semana"></ol></div>
+    <ol class="lista-goles-semana" id="lista-goles-semana"></ol>
+    <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button></div>
   <div id="historia" hidden><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
     <table class="tabla-ligas" id="tabla-ligas" hidden><caption class="vacio" style="text-align:left;caption-side:top;margin-bottom:4px">Oficiales por liga</caption>
@@ -1588,14 +1588,27 @@ function archivoDeGoles(lista) {
     const desplegable = (boton, lista, cuantos, que, abierto) => {
       boton.hidden = !cuantos;
       const pintar = (si) => { lista.hidden = !si; boton.setAttribute("aria-expanded", si);
-        boton.textContent = si ? `Ocultar ${que}` : `Ver todos (${cuantos} más, en el orden del bot)`; };
+        boton.textContent = si ? `Ocultar ${que}` : que === "los otros lujos" ? `Ver los otros ${cuantos} lujos` : `Ver todos (${cuantos} más, en el orden del bot)`; };
       pintar(abierto);
       boton.onclick = () => pintar(lista.hidden);
     };
-    $("titulo-resto").textContent = fecha.length ? "El resto de los goles de la semana" : "Todos los goles de la semana";
+    // sin gol de la fecha (semana sin votación): se ven los 3 mejores según el bot y el resto detrás de «Ver todos»;
+    // con gol de la fecha arriba, todo el resto queda detrás del botón
+    const visibles = fecha.length ? 0 : Math.min(3, resto.length), ocultos = resto.length - visibles;
+    $("titulo-resto").textContent = fecha.length ? "El resto de los goles de la semana" : "Los mejores goles de la semana según el bot";
     $("titulo-resto").hidden = !resto.length;
     $("lista-goles-semana").innerHTML = resto.map(tarjeta).join("");
-    desplegable($("ver-goles"), $("lista-goles-semana"), fecha.length ? resto.length : 0, "el resto", !fecha.length);
+    const lis = [...$("lista-goles-semana").children];
+    const verGoles = $("ver-goles");
+    verGoles.hidden = !ocultos;
+    const pintarGoles = (abierto) => {
+      lis.forEach((li, n) => { li.hidden = !abierto && n >= visibles; });
+      $("lista-goles-semana").hidden = !abierto && !visibles;
+      verGoles.setAttribute("aria-expanded", abierto);
+      verGoles.textContent = abierto ? "Ocultar" : `Ver todos los goles (${ocultos} más, en el orden del bot)`;
+    };
+    pintarGoles(false);
+    verGoles.onclick = () => pintarGoles(verGoles.getAttribute("aria-expanded") !== "true");
     const lujos = (window.lujosSemana || {})[semana] || [];
     const lujosTop = lujos.filter((m) => !m.resto), lujosResto = lujos.filter((m) => m.resto);
     $("bloque-lujos").hidden = !lujosTop.length;
@@ -1608,7 +1621,8 @@ function archivoDeGoles(lista) {
     $("lujos-semana").innerHTML = lujosTop.map(tarjetaLujo).join("");
     $("lujos-resto").innerHTML = lujosResto.map((m, n) => tarjetaLujo(m, lujosTop.length + n)).join("");
     $("lujos-resto").setAttribute("start", lujosTop.length + 1);
-    desplegable($("ver-lujos"), $("lujos-resto"), lujosResto.length, "el resto", false);
+    desplegable($("ver-lujos"), $("lujos-resto"), lujosResto.length, "los otros lujos", false);
+    if (lujosResto.length && $("lujos-resto").hidden) $("ver-lujos").textContent = `Ver los otros ${lujosResto.length} lujos`;
     const clipsLujos = [...lujosTop, ...lujosResto].map((m, n) => ({k: `lujo:${semana}:${n}`, rec: m.rec, d: m.desde, h: m.hasta, g: m.frame, autor: m.jugador,
       titulo: `${n === 0 ? "✨ " : ""}${m.nombre} de ${m.jugador || "?"}`, sub: [m.rival ? `vs ${m.rival}` : "", m.ts ? corta(m.ts) : "", textoLujo(m)].filter(Boolean).join(" · ")}));
     document.querySelectorAll("#lujos-semana button, #lujos-resto button").forEach((b) => b.addEventListener("click", () => abrirGol(clipsLujos, clipsLujos[Number(b.dataset.lujo)]?.k)));
