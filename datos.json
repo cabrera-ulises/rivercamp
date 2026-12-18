@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797557204,
+ "actualizado": 1797557863,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -884,6 +884,20 @@
    "liga": "LST",
    "rival": "Potrero Street",
    "modo": "x5"
+  },
+  {
+   "ts": 1797642000,
+   "tipo": "ofi",
+   "liga": "LIHAX",
+   "rival": "Belgrano",
+   "modo": "x7",
+   "historial": {
+    "pj": 1,
+    "pg": 0,
+    "pe": 0,
+    "pp": 1,
+    "ultimo": "2-3"
+   }
   },
   {
    "ts": 1797730200,
