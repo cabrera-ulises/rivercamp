@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797556634,
+ "actualizado": 1797556694,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -13,9 +13,9 @@
  "record": {
   "pj": 10,
   "pg": 6,
-  "pe": 1,
-  "pp": 3,
-  "gf": 25,
+  "pe": 2,
+  "pp": 2,
+  "gf": 26,
   "gc": 16
  },
  "goleadores": [
@@ -184,9 +184,9 @@
    "record": {
     "pj": 10,
     "pg": 6,
-    "pe": 1,
-    "pp": 3,
-    "gf": 25,
+    "pe": 2,
+    "pp": 2,
+    "gf": 26,
     "gc": 16
    },
    "goleadores": [
@@ -369,7 +369,7 @@
      "gf": 4,
      "gc": 3
     },
-    "invicto_mas_largo": 5,
+    "invicto_mas_largo": 6,
     "ganando_mas_largo": 4,
     "goleador": {
      "nombre": "flam🧉",
@@ -419,9 +419,9 @@
       "liga": "AHPL",
       "pj": 1,
       "pg": 0,
-      "pe": 0,
-      "pp": 1,
-      "gf": 1,
+      "pe": 1,
+      "pp": 0,
+      "gf": 2,
       "gc": 2
      }
     ]
@@ -654,9 +654,9 @@
    "record": {
     "pj": 26,
     "pg": 13,
-    "pe": 2,
-    "pp": 11,
-    "gf": 68,
+    "pe": 3,
+    "pp": 10,
+    "gf": 69,
     "gc": 57
    },
    "goleadores": [
@@ -906,9 +906,9 @@
       "liga": "AHPL",
       "pj": 1,
       "pg": 0,
-      "pe": 0,
-      "pp": 1,
-      "gf": 1,
+      "pe": 1,
+      "pp": 0,
+      "gf": 2,
       "gc": 2
      }
     ]
@@ -1103,7 +1103,7 @@
    "liga": "AHPL",
    "modo": "x7",
    "rival": "Belgrano",
-   "gf": 1,
+   "gf": 2,
    "gc": 2,
    "goleadores": [
     "presidentesmuertos"
@@ -4908,7 +4908,7 @@
   "P",
   "G",
   "P",
-  "P"
+  "E"
  ],
  "plantel": [
   {
@@ -4935,7 +4935,7 @@
      "P",
      "G",
      "P",
-     "P"
+     "E"
     ],
     "ultimo": 1797292800,
     "lujos": {
@@ -5047,7 +5047,7 @@
      "G",
      "G",
      "G",
-     "P"
+     "E"
     ],
     "ultimo": 1797292800,
     "lujos": {
@@ -5124,7 +5124,7 @@
      "P",
      "G",
      "P",
-     "P"
+     "E"
     ],
     "ultimo": 1797292800,
     "lujos": {
@@ -5416,7 +5416,7 @@
      "P",
      "G",
      "P",
-     "P"
+     "E"
     ],
     "ultimo": 1797292800,
     "lujos": {
@@ -5787,9 +5787,9 @@
     "liga": "AHPL",
     "pj": 1,
     "pg": 0,
-    "pe": 0,
-    "pp": 1,
-    "gf": 1,
+    "pe": 1,
+    "pp": 0,
+    "gf": 2,
     "gc": 2
    }
   ]
