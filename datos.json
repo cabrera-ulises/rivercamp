@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797800606,
+ "actualizado": 1797803606,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5586,7 +5586,7 @@
    ],
    "cargo": null,
    "debutante": false,
-   "reserva": true,
+   "reserva": false,
    "stats": null
   },
   {
@@ -5974,38 +5974,11 @@
    "stats": null
   },
   {
-   "nombre": "BZ",
-   "avatar": "https://cdn.discordapp.com/avatars/1022647449665413132/bf16e898541e3daf368fdf18090627ed.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "Fabianni..",
-   "avatar": "https://cdn.discordapp.com/avatars/1165683590537937040/27fa6c2819196751ab1ad6e8f15ee942.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "night",
-   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
    "nombre": "𝘚𝘚𝘍",
    "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/ea58f4c93969ba6abe5b6114f171253b.png?size=128",
    "posiciones": [],
    "cargo": null,
-   "debutante": true,
+   "debutante": false,
    "reserva": false,
    "stats": {
     "pj": 4,
@@ -6038,6 +6011,33 @@
     },
     "pj_lujos": 4
    }
+  },
+  {
+   "nombre": "BZ",
+   "avatar": "https://cdn.discordapp.com/avatars/1022647449665413132/bf16e898541e3daf368fdf18090627ed.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "Fabianni..",
+   "avatar": "https://cdn.discordapp.com/avatars/1165683590537937040/27fa6c2819196751ab1ad6e8f15ee942.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "night",
+   "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
   }
  ],
  "ligas": [
