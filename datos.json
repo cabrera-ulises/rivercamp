@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797785666,
+ "actualizado": 1797800606,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 31,
+  "miembros": 32,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -5999,6 +5999,45 @@
    "debutante": true,
    "reserva": false,
    "stats": null
+  },
+  {
+   "nombre": "𝘚𝘚𝘍",
+   "avatar": "https://cdn.discordapp.com/avatars/1336028817763991575/ea58f4c93969ba6abe5b6114f171253b.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": {
+    "pj": 4,
+    "goles": 2,
+    "asist": 0,
+    "mvp": 1,
+    "racha": [
+     "P",
+     "P",
+     "E",
+     "G"
+    ],
+    "ultimo": 1797039000,
+    "lujos": {
+     "rf": 7,
+     "pasesAtras": 2,
+     "desmarques": 3,
+     "cuerpeosGanados": 1,
+     "intercepciones": 18,
+     "tirosCortados": 4,
+     "aguantadas": 2,
+     "esquineos": 3,
+     "tuyaMia": 6,
+     "intercepcionesPeligrosas": 2,
+     "despejes": 11,
+     "dejadas": 2,
+     "toqueToque": 1,
+     "pasesFiltrados": 2,
+     "duelosGanados": 1
+    },
+    "pj_lujos": 4
+   }
   }
  ],
  "ligas": [
