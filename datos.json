@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797719067,
+ "actualizado": 1797728727,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 35,
+  "miembros": 34,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -6067,52 +6067,6 @@
    "debutante": false,
    "reserva": false,
    "stats": null
-  },
-  {
-   "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)",
-   "avatar": "https://cdn.discordapp.com/avatars/938087933523677266/bb46080aad0fc39f74e0d995aebf4ff7.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO",
-    "EXT",
-    "DC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": {
-    "pj": 5,
-    "goles": 4,
-    "asist": 9,
-    "mvp": 4,
-    "racha": [
-     "P",
-     "G",
-     "G",
-     "G",
-     "P"
-    ],
-    "ultimo": 1797143400,
-    "lujos": {
-     "pasesFiltrados": 3,
-     "cuerpeosGanados": 3,
-     "intercepciones": 34,
-     "dejadas": 5,
-     "aguantadas": 2,
-     "esquineos": 8,
-     "olesPared": 1,
-     "rf": 9,
-     "desmarques": 1,
-     "despejes": 2,
-     "intercepcionesPeligrosas": 2,
-     "tirosCortados": 1,
-     "duelosGanados": 4,
-     "tuyaMia": 1
-    },
-    "pj_lujos": 5
-   }
   },
   {
    "nombre": "𝘚𝘚𝘍",
