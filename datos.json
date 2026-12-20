@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797734426,
+ "actualizado": 1797737427,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -938,13 +938,6 @@
   }
  },
  "proximos": [
-  {
-   "ts": 1797730200,
-   "tipo": "ofi",
-   "liga": "LST",
-   "rival": "Club Atletico Botella",
-   "modo": "x5"
-  },
   {
    "ts": 1797989400,
    "tipo": "ofi",
