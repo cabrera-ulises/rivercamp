@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797733047,
+ "actualizado": 1797734426,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 33,
+  "miembros": 32,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -5567,53 +5567,6 @@
      "amaguesPase": 3
     },
     "pj_lujos": 6
-   }
-  },
-  {
-   "nombre": "bufa",
-   "avatar": "https://cdn.discordapp.com/avatars/1341630076592197672/ac7bdd928f691a7f0d18e84697d9b1e1.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT",
-    "MC",
-    "MCO"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": {
-    "pj": 11,
-    "goles": 2,
-    "asist": 0,
-    "mvp": 0,
-    "racha": [
-     "P",
-     "E",
-     "G",
-     "G",
-     "P"
-    ],
-    "ultimo": 1797384600,
-    "lujos": {
-     "rf": 1,
-     "pasesFiltrados": 13,
-     "cuerpeosGanados": 3,
-     "intercepciones": 67,
-     "intercepcionesPeligrosas": 13,
-     "tirosCortados": 8,
-     "despejes": 24,
-     "dejadas": 3,
-     "toqueToque": 2,
-     "aguantadas": 1,
-     "tuyaMia": 5,
-     "amaguesPase": 1,
-     "falseos": 1,
-     "pasesAtras": 3,
-     "esquineos": 1,
-     "desmarques": 1,
-     "duelosGanados": 1
-    },
-    "pj_lujos": 11
    }
   },
   {
