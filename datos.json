@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797730046,
+ "actualizado": 1797733047,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 34,
+  "miembros": 33,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -5924,47 +5924,6 @@
    "debutante": false,
    "reserva": true,
    "stats": null
-  },
-  {
-   "nombre": "pry",
-   "avatar": "https://cdn.discordapp.com/embed/avatars/1.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": {
-    "pj": 5,
-    "goles": 2,
-    "asist": 1,
-    "mvp": 1,
-    "racha": [
-     "G",
-     "G",
-     "P",
-     "P",
-     "G"
-    ],
-    "ultimo": 1797381000,
-    "lujos": {
-     "rf": 14,
-     "cuerpeosGanados": 1,
-     "intercepciones": 29,
-     "intercepcionesPeligrosas": 4,
-     "despejes": 5,
-     "dejadas": 2,
-     "esquineos": 5,
-     "duelosGanados": 2,
-     "falseos": 1,
-     "pasesFiltrados": 4,
-     "toqueToque": 1,
-     "aguantadas": 3,
-     "salidasPresion": 1,
-     "tirosCortados": 1,
-     "olesPared": 1,
-     "desmarques": 1
-    },
-    "pj_lujos": 5
-   }
   },
   {
    "nombre": "riquelme (malo)",
