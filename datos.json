@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797822266,
+ "actualizado": 1797858086,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -955,6 +955,14 @@
  ],
  "noticias": [
   {
+   "id": "1584556194067124389",
+   "texto": "# 📅 Semana de River · 21/12 al 27/12\n## Esta semana\n🏆 Ofi LST vs Invictus King · <t:1797989400:F>\n🏆 Ofi LST vs Palmeiras · <t:1798248600:F>\n\n## La semana pasada\n🤝 2-2 vs Belgrano (AHPL)\n✅ 3-0 vs Independiente (LIHAX)\n✅ 4-1 vs ???\n❌ 1-2 vs ???\n✅ 3-1 vs ???\n❌ 1-2 vs Levite Hc (LST)\n**Balance:** ✅ 3 · 🤝 1 · ❌ 2\n**Goleadores:** Eze_#CAI · presidentesmuertos · gabi · arambarri · Riquelme (malo) · bufa · flam🧉 · pry · ns\n**Mejor nota de la semana:** ⭐ romualdo (7.3)\n**El tiro más fuerte:** 🚀 pry, a 10",
+   "ts": 1797858036,
+   "autor": "River Bot",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1584556194067124389"
+  },
+  {
    "id": "1583875872396550255",
    "texto": "🏆 **Gol de la fecha:** ⚽ **presidentesmuertos** (asistencia de Riquelme (Malo)) vs ??? · 88 km/h, de 17 m, 3% de chance · 3 votos. ¡Golazo!",
    "ts": 1797695834,
@@ -1025,14 +1033,6 @@
    "autor": "FacuCARP",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581112002502336543"
-  },
-  {
-   "id": "1581111990397702215",
-   "texto": "así me pagan",
-   "ts": 1797036874,
-   "autor": "FacuCARP",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581111990397702215"
   }
  ],
  "resultados": [
@@ -6551,6 +6551,9 @@
    ]
   },
   "2026-51": {
+   "ganador": null,
+   "votados": [],
+   "propuestos": 8,
    "ranking": [
     {
      "r": "1583360525805293598",
@@ -6605,24 +6608,6 @@
      "i": 0,
      "p": 0.4,
      "por": "un misil (93 km/h), de lejos (38 m), jugada larga, buena asistencia de Riquelme (malo) (regalado: arco libre) (con 2 rivales AFK)"
-    }
-   ],
-   "abierta": false,
-   "candidatos": [
-    {
-     "r": "1583360525805293598",
-     "i": 1,
-     "por": "jugada de 7 pases, 2 paredes, casi sin chance (5% de xG), un misil (96 km/h)"
-    },
-    {
-     "r": "1583302085766680797",
-     "i": 3,
-     "por": "jugada de 6 pases, arrancó con una recuperación, un misil (90 km/h), jugada larga (atajable)"
-    },
-    {
-     "r": "1583360525805293598",
-     "i": 5,
-     "por": "casi sin chance (5% de xG), fuerte (72 km/h), buena asistencia de arambarri"
     }
    ]
   }
