@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797902726,
+ "actualizado": 1797905367,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 31,
+  "miembros": 34,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -6033,6 +6033,33 @@
   {
    "nombre": "night",
    "avatar": "https://cdn.discordapp.com/avatars/1579558564823961612/8bee4894d909587145ae856c895566c4.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "piolin",
+   "avatar": "https://cdn.discordapp.com/avatars/1528976508264120391/258a4cc97f935f6ede8f7eb03d2fb684.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "srz",
+   "avatar": "https://cdn.discordapp.com/avatars/1315784568246374426/b7092115f40c17f06f11186462cfe615.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": true,
+   "reserva": false,
+   "stats": null
+  },
+  {
+   "nombre": "✦",
+   "avatar": "https://cdn.discordapp.com/avatars/293821407543033857/d25067fe29b4d1c5c9f786f0f0ea6968.png?size=128",
    "posiciones": [],
    "cargo": null,
    "debutante": true,
