@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797908487,
+ "actualizado": 1797909207,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -955,6 +955,14 @@
  ],
  "noticias": [
   {
+   "id": "1584770721174003854",
+   "texto": "@Jugador de River Plate \nDe la parte de FacuCARP, y lo digo en nombre de la comision, le mandamos felicitaciones a @Charles Leclerc por celebrar su cumpleaños, idolo del club y que cuando estuvo en el mismo hacia todo por querer mejorar.",
+   "ts": 1797909183,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1584770721174003854"
+  },
+  {
    "id": "1584556194067124389",
    "texto": "# 📅 Semana de River · 21/12 al 27/12\n## Esta semana\n🏆 Ofi LST vs Invictus King · <t:1797989400:F>\n🏆 Ofi LST vs Palmeiras · <t:1798248600:F>\n\n## La semana pasada\n🤝 2-2 vs Belgrano (AHPL)\n✅ 3-0 vs Independiente (LIHAX)\n✅ 4-1 vs ???\n❌ 1-2 vs ???\n✅ 3-1 vs ???\n❌ 1-2 vs Levite Hc (LST)\n**Balance:** ✅ 3 · 🤝 1 · ❌ 2\n**Goleadores:** Eze_#CAI · presidentesmuertos · gabi · arambarri · Riquelme (malo) · bufa · flam🧉 · pry · ns\n**Mejor nota de la semana:** ⭐ romualdo (7.3)\n**El tiro más fuerte:** 🚀 pry, a 10",
    "ts": 1797858036,
@@ -1025,14 +1033,6 @@
    "autor": "arambarri",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581425534368350220"
-  },
-  {
-   "id": "1581112002502336543",
-   "texto": "hijos deputa",
-   "ts": 1797036877,
-   "autor": "FacuCARP",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581112002502336543"
   }
  ],
  "resultados": [
