@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797905367,
+ "actualizado": 1797907766,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -6051,7 +6051,10 @@
   {
    "nombre": "srz",
    "avatar": "https://cdn.discordapp.com/avatars/1315784568246374426/b7092115f40c17f06f11186462cfe615.png?size=128",
-   "posiciones": [],
+   "posiciones": [
+    "GK",
+    "LAT"
+   ],
    "cargo": null,
    "debutante": true,
    "reserva": false,
