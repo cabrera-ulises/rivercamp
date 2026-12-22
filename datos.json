@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797907766,
+ "actualizado": 1797908487,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 34,
+  "miembros": 33,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -5676,50 +5676,6 @@
      "esquineos": 1
     },
     "pj_lujos": 1
-   }
-  },
-  {
-   "nombre": "kendry",
-   "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
-   "posiciones": [
-    "MC"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": {
-    "pj": 16,
-    "goles": 5,
-    "asist": 6,
-    "mvp": 2,
-    "racha": [
-     "P",
-     "G",
-     "P",
-     "G",
-     "G"
-    ],
-    "ultimo": 1797381000,
-    "lujos": {
-     "rf": 12,
-     "centrosPared": 1,
-     "pasesAtras": 5,
-     "desmarques": 6,
-     "intercepciones": 114,
-     "intercepcionesPeligrosas": 18,
-     "aguantadas": 8,
-     "esquineos": 12,
-     "tuyaMia": 2,
-     "falseos": 1,
-     "pasesFiltrados": 11,
-     "tirosCortados": 3,
-     "duelosGanados": 6,
-     "despejes": 27,
-     "olesPared": 2,
-     "cuerpeosGanados": 3,
-     "dejadas": 1
-    },
-    "pj_lujos": 16
    }
   },
   {
