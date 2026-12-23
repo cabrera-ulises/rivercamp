@@ -199,6 +199,13 @@ nav a:hover{background:var(--fondo2)}
 .ligas li{padding:14px 0;border-bottom:1px solid var(--linea)}
 .ligas b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif;color:var(--tinta)}
 .ligas span{color:var(--gris);font-size:15px}
+.ligas .ver-partido{display:block}
+#reglas{width:min(94vw,640px)}
+#reglas .ficha{max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain}
+.reglas-resumen{margin:12px 0 16px;padding:12px 14px;list-style:none;border-radius:12px;background:color-mix(in srgb,var(--rojo) 9%,transparent);display:grid;gap:4px}
+#reglas details{border-top:1px solid var(--linea)}
+#reglas summary{padding:12px 2px;min-height:44px;cursor:pointer;color:var(--tinta);font-weight:700}
+#reglas details ul{margin:0 0 14px;padding-left:20px;display:grid;gap:7px;line-height:1.45}
 
 /* ---------- guía ---------- */
 .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
@@ -661,6 +668,9 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <span id="vg-estado" class="vg-estado" aria-live="polite"></span>
   </div>
 </dialog>
+<dialog id="reglas" aria-labelledby="reglas-titulo">
+  <div class="ficha" id="reglas-cuerpo"></div>
+</dialog>
 <dialog id="ficha" aria-labelledby="ficha-nombre">
   <div class="ficha" id="ficha-cuerpo"></div>
 </dialog>
@@ -1036,6 +1046,32 @@ function abrirFicha(clave) {
 }
 $("ficha").addEventListener("close", () => { if (location.hash.startsWith("#jugador/")) history.replaceState(null, "", "#plantel"); });
 $("ficha").addEventListener("click", (e) => { if (e.target === $("ficha")) $("ficha").close(); });
+
+/* ---------- el reglamento de cada liga (reglas.json se baja recién al abrir el primero) ---------- */
+let reglasLigas = null;
+async function abrirReglas(nombre) {
+  const cuerpo = $("reglas-cuerpo");
+  const cerrar = `<div class="acciones"><button type="button" id="cerrar-reglas">Cerrar</button></div>`;
+  const pintar = (html) => { cuerpo.innerHTML = `<h3 id="reglas-titulo">Reglas de ${esc(nombre)}</h3>${html}${cerrar}`; $("cerrar-reglas").onclick = () => $("reglas").close(); };
+  pintar("<p>Cargando…</p>");
+  $("reglas").showModal();
+  try {
+    if (!reglasLigas) {
+      const r = await fetch("reglas.json");
+      if (!r.ok) throw new Error(r.status);
+      reglasLigas = await r.json();
+    }
+    const l = reglasLigas[nombre];
+    if (!l) return pintar("<p>El reglamento de esta liga todavía no está cargado.</p>");
+    const lista = (t) => `<ul>${t.split("\n").filter((x) => x.trim()).map((x) => `<li>${esc(x.replace(/^\s*[-*]\s*/, "").replace(/\*\*/g, ""))}</li>`).join("")}</ul>`;
+    pintar(`<ul class="reglas-resumen">${l.resumen.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      ${l.temas.map(([t, x]) => `<details><summary>${esc(t)}</summary>${lista(x)}</details>`).join("")}`);
+  } catch {
+    pintar("<p>No se pudo cargar el reglamento. Fijate la conexión y probá de nuevo.</p>");
+  }
+}
+$("lista-ligas").addEventListener("click", (e) => { const b = e.target.closest("[data-reglas]"); if (b) abrirReglas(b.dataset.reglas); });
+$("reglas").addEventListener("click", (e) => { if (e.target === $("reglas")) $("reglas").close(); });
 
 /* ---------- página de cada partido (link para compartir: #partido/id) ---------- */
 const reloj = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
@@ -1810,7 +1846,8 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}${l.equipo === "reserva" ? " · Reserva" : ""}</b>
     <span>${esc((l.modos || []).join(" y ") || l.abreviacion || "")}</span>
-    ${l.link ? `<br><a href="${esc(l.link)}" target="_blank" rel="noopener">Entrar al Discord de la liga</a>` : ""}</li>`).join("")
+    ${l.link ? `<br><a href="${esc(l.link)}" target="_blank" rel="noopener">Entrar al Discord de la liga</a>` : ""}
+    ${l.reglas ? `<button type="button" class="ver-partido" data-reglas="${esc(l.nombre)}" aria-label="Ver las reglas de ${esc(l.nombre)}">Ver las reglas</button>` : ""}</li>`).join("")
     || `<li><p class="vacio">Todavía no hay ligas cargadas.</p></li>`;
   minecraft(d.minecraft, d.discord, d.invitacion);
   contar();

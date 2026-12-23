@@ -1,0 +1,193 @@
+{
+ "LIHAX": {
+  "resumen": [
+   "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
+   "Si un equipo abandona: +3 al que se queda",
+   "Firmar: hasta 60 minutos antes del ofi",
+   "Tirar anti-DF: hasta 60 minutos antes"
+  ],
+  "temas": [
+   [
+    "Partidos",
+    "- Liga: 10 minutos por tiempo. Si empatan, queda el empate: no hay tiempo extra.\n- Copas (Libertadores, Sudamericana y Copa Argentina): 15 minutos por tiempo. Si hace falta desempatar, 2 tiempos extra de 5 minutos.\n- Al terminar el primer tiempo los equipos cambian de lado.\n- La SS es obligatoria en los partidos oficiales."
+   ],
+   [
+    "Copas",
+    "- Libertadores: clasifican el 1.º y el 4.º de la Liga (el 4.º, con repechaje).\n- Copa Argentina: la juegan todos, sin importar la posición en la Liga.\n- Repechaje: el 4.º de la Liga juega contra el campeón de la Copa Argentina. Si el campeón ya está clasificado por la Liga, el 4.º pasa directo."
+   ],
+   [
+    "Pausas",
+    "- 2 pausas (P) por partido para cada capitán.\n- Solo cuando termina la jugada y nadie está atacando. Prohibido pausar durante un ataque del rival: pueden sancionar al capitán y al club."
+   ],
+   [
+    "Plantel y firmas",
+    "- Mínimo 8 jugadores firmados para inscribirse, máximo 18.\n- Hay que firmar al menos 1 hora antes del oficial; si no, el jugador no está habilitado.\n- Para cancelar el contrato hay que haber jugado al menos 5 oficiales con el club.\n- El contrato es por una o más temporadas, según lo que arregle cada jugador con su equipo."
+   ],
+   [
+    "Informes",
+    "- Al terminar cada partido, el capitán o el subcapitán publica el informe: resultado, goleadores, asistencias, estadísticas, MVP e incidencias."
+   ],
+   [
+    "Anti-DF",
+    "- Se tira al menos 1 hora antes del oficial, etiquetando al responsable del rival.\n- Puede durar hasta 2 días después de la fecha original (si era el lunes 30/11, hasta el miércoles 2/12).\n- Después de tirarlo hay que arreglar sí o sí un día y una hora, y pasar la captura en el canal de la liga.\n- Si no hay acuerdo, se juega 2 días después, a la hora original del fixture."
+   ],
+   [
+    "Convivencia",
+    "- Prohibido el contenido +18 o gore, los links sospechosos, las estafas, el spam y el doxeo. Puede terminar en baneo permanente."
+   ]
+  ]
+ },
+ "LST": {
+  "resumen": [
+   "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
+   "Si un equipo abandona: +3 al que se queda",
+   "Firmar: hasta 45 minutos antes del ofi",
+   "Tirar anti-DF: hasta 60 minutos antes"
+  ],
+  "temas": [
+   [
+    "Partidos",
+    "- 2 tiempos de 7 minutos. Si un equipo saca 7 goles de diferencia, gana automáticamente.\n- Canchas: x3, la clásica de las públicas (Bazinga). x5: LHL, GLH o Novato.\n- Si por error pusieron 14 minutos, se corta en el 7. Si pusieron 3, se agregan 4.\n- Si un titular se cae y el rival estaba justo (5 en x5, 3 en x3), se espera como máximo 1 minuto; si no vuelve, arranca el partido.\n- Pelota bugeada: si se sale de toda la cancha es rr, se reanuda el tiempo y el gol no cuenta. Si se bugea en una línea del mapa sigue, y el gol vale."
+   ],
+   [
+    "Cómo se organiza",
+    "- El local crea el host el día y la hora del fixture. Si se olvidaron y pasaron 15 minutos, los DT acuerdan otro día sin pasarse de la fecha límite.\n- El host es de 20 lugares, con 1 libre para el staff.\n- Antes de arrancar todos los que juegan hacen la SS y se hace una prueba de lag de 30 segundos.\n- No se cambia el host si le va lag a 1 o 2. Si le va lag a todo un equipo, se juega 1 tiempo en el host de cada uno.\n- Si los equipos son de países distintos se puede usar script; si no, 1 tiempo en el host de cada uno.\n- La rec es obligatoria: sin rec, el partido se repite.\n- Si va a haber árbitro, avisan antes. Cuando entra se le pide una SS para confirmar que es él, y recién ahí se le da admin."
+   ],
+   [
+    "SS",
+    "- Una sola imagen con Discord (tu usuario) y Haxball (tu nick, con click derecho; en celu, manteniendo apretado).\n- El nombre del host se tiene que ver de fondo. La hora es opcional.\n- Si tu nick de Haxball es igual al de Discord, no hace falta mostrarlo.\n- Con una SS mal hecha se descuentan los goles y las asistencias de ese jugador.\n- Los que no juegan (por ejemplo, un DT) no la necesitan."
+   ],
+   [
+    "Firmas y habilitados",
+    "- Se ficha en el foro de sedes: «ficho a @jugador», o el jugador pone «firmo». Etiquetarlo sin aclarar no alcanza. El jugador tiene que estar en el server de la liga.\n- Hay que firmar 45 minutos antes del oficial (a los 44 ya no vale).\n- No está habilitado si firmó en otro club de la liga, si está sancionado o si el plantel está completo.\n- Las estadísticas de un inhabilitado no cuentan.\n- Alineación indebida: con 1 inhabilitado no pasa nada; con 2, el oficial lo gana el rival.\n- Artículo: con «uso art» se habilita a un jugador que se olvidó de firmar, sin importar cuánto falte."
+   ],
+   [
+    "DF",
+    "- Hay que crear el host igual, mandárselo a los responsables del rival y esperar 15 minutos desde la hora del oficial, con al menos 2 jugadores en x3 o 4 en x5. Sacar captura.\n- También se puede cobrar en el medio del partido si el rival se va y queda con 1 jugador en x3 o con 3 en x5, o si se van todos. Con pruebas.\n- Si el rival llegó tarde (más de 15 minutos) y jugaron igual, después no se puede cobrar.\n- Cobrarse el DF sin haberle mandado el host al DT rival es sanción."
+   ],
+   [
+    "Anti-DF",
+    "- Se pide 1 hora antes del oficial, etiquetando al DT rival: «tiro anti @…».\n- Después hay que acordar día y hora sin pasarse de la fecha límite.\n- Si no queda un día y una hora claros, no se pasa solo al día siguiente ni al otro.\n- Si el rival no puede ningún día, se cobra el DF normal: host a la hora del fixture."
+   ],
+   [
+    "Convivencia",
+    "- Gore o porno: 1 semana de aislamiento. Links ajenos: 3 días. Desvirtuar: 1 día."
+   ]
+  ]
+ },
+ "AHPL": {
+  "resumen": [
+   "DF: 1-0",
+   "Si un equipo abandona: vale como un DF",
+   "Firmar: hasta 60 minutos antes del ofi",
+   "Tirar anti-DF: hasta 60 minutos antes",
+   "Anti-DF por temporada: 5",
+   "Artículos por temporada: 3"
+  ],
+  "temas": [
+   [
+    "Partidos",
+    "- x5: 2 tiempos de 7 minutos (14 en total). x7: 2 tiempos de 10 (20 en total).\n- Mínimo por equipo: 4 jugadores en x5 y 6 habilitados en x7. Con menos, DF a favor del que tenga más; si a los dos les faltan, doble DF (nadie suma).\n- Mapas: el oficial de la liga (no es obligatorio), LHL o Bazinga.\n- Gol de oro: en fase eliminatoria, si empatan, se juega sin límite de tiempo hasta el primer gol.\n- Camisetas: el uniforme oficial, bien distinto al del rival. Si se confunden, las de default.\n- MrHost o X Hosting: solo si los dos equipos están de acuerdo, y con SS obligatoria.\n- El cambio de horario se pide con tiempo en el canal cambio-de-horario y con acuerdo del rival."
+   ],
+   [
+    "SS",
+    "- Obligatoria siempre. Se tienen que ver el nick de Haxball, la hora exacta y el usuario de Discord.\n- Si está mal o falta, no cuentan los goles ni las asistencias de ese jugador.\n- Si salís y volvés a entrar, hay que mandar otra SS."
+   ],
+   [
+    "Firmas y plantel",
+    "- Hay que firmar en el foro del equipo al menos 1 hora antes del oficial.\n- El mercado está siempre abierto.\n- Plantel: máximo 25 (puede subir con un boost). Mínimo 8 en x5 y 10 en x7.\n- Un club por división. Excepciones: con un boost, o entre un club y su cantera si comparten división.\n- Artículos: 3 por temporada, para habilitar a un jugador cuando falta menos de 1 hora.\n- Alineación indebida: si juegan 1 minuto con 2 o más inhabilitados (sin firma, firmados tarde o sin SS), DF en contra."
+   ],
+   [
+    "Rec y reclamos",
+    "- La rec es obligatoria y se manda hasta 2 días después de la fecha del fixture. Si no, doble DF.\n- Los reclamos van con pruebas, en su canal, y solo el mismo día en que se mandó el informe."
+   ],
+   [
+    "Admin y pausas",
+    "- El admin es solo para el DT, el capitán y el subcapitán. Si lo tiene otro y comete una falta, la sanción es doble: para él y para el responsable.\n- La pausa se pide con «P», avisando varias veces, con la pelota en una zona segura o en una esquina. Máximo 1 minuto; después se reanuda aunque falte gente."
+   ],
+   [
+    "DF",
+    "- Vale 1-0 y no 3-0 desde el 16/11/26 (regla 24). También cuando el rival abandona.\n- Para cobrarlo hay que probar que el host se le mandó bien al rival, que no se presentó y que se esperaron 15 minutos desde que se mandó."
+   ],
+   [
+    "Anti-DF",
+    "- Se tira como máximo 1 hora antes. Hay 5 por club entre todas las competencias de la temporada (la pretemporada no cuenta).\n- La nueva fecha la acuerdan los responsables de los dos clubes. No pasa solo al día siguiente.\n- El límite son 2 días después de la fecha del fixture. Si ese segundo día todavía no hay acuerdo, se juega ese día a la hora del fixture."
+   ],
+   [
+    "Fundir el club",
+    "- Si un club funde con la temporada en marcha: 2 temporadas de sanción para DT, C y SC, y 1 para los jugadores.\n- Los primeros en cancelar, hasta el 50% del plantel (sin contar a los responsables), se salvan. Tienen 12 horas desde el aviso.\n- La sanción es solo para la modalidad en la que fundió."
+   ]
+  ]
+ },
+ "LFH": {
+  "resumen": [
+   "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
+   "Si un equipo abandona: +3 al que se queda",
+   "Tirar anti-DF: hasta 60 minutos antes"
+  ],
+  "temas": [
+   [
+    "Inscripción",
+    "- Plantilla oficial completa, con mínimo 7 y máximo 20 jugadores.\n- Cada club tiene DT, CAP y SUB-CAP.\n- Ningún jugador puede estar en dos clubes de la misma división.\n- Mantener los datos actualizados."
+   ],
+   [
+    "Partidos",
+    "- Respetar el fixture y los horarios, y presentarse con jugadores suficientes.\n- Mandar las pruebas del resultado."
+   ],
+   [
+    "DF",
+    "- Se cobra el mismo día del oficial, con 4 jugadores, si fue en el horario asignado o acordado.\n- Etiquetar al staff: «Cobro DF contra tal equipo @staff».\n- Adjuntar captura de la sala y de los chats con el DT, CAP o SUB-CAP del rival.\n- No se permiten denuncias falsas."
+   ],
+   [
+    "Anti-DF",
+    "- Se pide como máximo 1 hora antes del oficial (si es a las 21:00, hasta las 20:00).\n- Etiquetar a los responsables del rival y al staff: «Tiro anti-df @responsables @staff»."
+   ],
+   [
+    "Pruebas y fichajes",
+    "- Las capturas tienen que ser claras y sin editar. El staff puede pedir más pruebas. Hay que respetar los plazos de reclamo.\n- Los fichajes se anuncian oficialmente y se respetan los períodos de fichajes."
+   ],
+   [
+    "Sanciones",
+    "- Advertencia, suspensión, descuento de puntos, pérdida del partido o expulsión de la liga.\n- Desconocer el reglamento no exime de cumplirlo. Lo que no esté previsto lo decide la administración."
+   ]
+  ]
+ },
+ "Haxmebol FUT 5": {
+  "resumen": [
+   "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
+   "Si un equipo abandona: +3 al que se queda",
+   "Firmar: hasta 60 minutos antes del ofi",
+   "Anti-DF por temporada: 3"
+  ],
+  "temas": [
+   [
+    "Partidos",
+    "- 5 contra 5, 2 tiempos de 7 minutos.\n- Los DT de los dos equipos tienen que tener admin.\n- Se puede empezar cuando los dos tienen mínimo 4 jugadores.\n- La pausa (P) se pide en el chat del oficial y se ejecuta cuando no hay jugada de gol ni peligro."
+   ],
+   [
+    "SS",
+    "- Se hace antes del oficial. Se tienen que leer la hora, la fecha, el usuario de Discord y el nombre en el host.\n- Si falta o está mal, se anulan los goles y las asistencias de ese jugador."
+   ],
+   [
+    "Firmas",
+    "- Hay que firmar en el foro del club 1 hora antes del oficial. Si no, hay sanción."
+   ],
+   [
+    "DF",
+    "- El capitán manda el host por MD al capitán rival y, si no contesta, al subcapitán.\n- Si no contesta ninguno y pasaron 15 minutos desde que se creó el host, se puede cobrar.\n- Van dos capturas al canal de la copa: los mensajes al capitán y al subcapitán, y el host con el equipo (mínimo 4 personas)."
+   ],
+   [
+    "Anti-DF y horarios",
+    "- 3 anti-DF por equipo. Se avisa en el canal de anti-DF con la fecha y el rival.\n- Se juega dentro de los 2 días. Si no, doble DF.\n- Cambio de horario: lo acuerdan los 2 capitanes y mandan la captura con el acuerdo, la fecha, la hora y el partido."
+   ],
+   [
+    "Rec e informe",
+    "- Al terminar, el DT de uno de los dos equipos hace el informe y manda la rec. Si no, el oficial se repite."
+   ],
+   [
+    "Convivencia",
+    "- Falta de respeto o spam: mute. NSFW o filtrar datos de alguien: ban permanente."
+   ]
+  ]
+ }
+}
