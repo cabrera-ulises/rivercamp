@@ -4,7 +4,9 @@
    "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
    "Si un equipo abandona: +3 al que se queda",
    "Firmar: hasta 60 minutos antes del ofi",
-   "Tirar anti-DF: hasta 60 minutos antes"
+   "Tirar anti-DF: hasta 60 minutos antes",
+   "Anti-DF por temporada: 3",
+   "Artículos por temporada: 3"
   ],
   "temas": [
    [
@@ -32,6 +34,10 @@
     "- Se tira al menos 1 hora antes del oficial, etiquetando al responsable del rival.\n- Puede durar hasta 2 días después de la fecha original (si era el lunes 30/11, hasta el miércoles 2/12).\n- Después de tirarlo hay que arreglar sí o sí un día y una hora, y pasar la captura en el canal de la liga.\n- Si no hay acuerdo, se juega 2 días después, a la hora original del fixture."
    ],
    [
+    "Contadores",
+    "- La liga lleva la cuenta de cada club: DF hasta 3, anti-DF hasta 3 y artículos hasta 3."
+   ],
+   [
     "Convivencia",
     "- Prohibido el contenido +18 o gore, los links sospechosos, las estafas, el spam y el doxeo. Puede terminar en baneo permanente."
    ]
@@ -42,7 +48,8 @@
    "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
    "Si un equipo abandona: +3 al que se queda",
    "Firmar: hasta 45 minutos antes del ofi",
-   "Tirar anti-DF: hasta 60 minutos antes"
+   "Tirar anti-DF: hasta 60 minutos antes",
+   "Artículos por temporada: 4"
   ],
   "temas": [
    [
@@ -59,7 +66,7 @@
    ],
    [
     "Firmas y habilitados",
-    "- Se ficha en el foro de sedes: «ficho a @jugador», o el jugador pone «firmo». Etiquetarlo sin aclarar no alcanza. El jugador tiene que estar en el server de la liga.\n- Hay que firmar 45 minutos antes del oficial (a los 44 ya no vale).\n- No está habilitado si firmó en otro club de la liga, si está sancionado o si el plantel está completo.\n- Las estadísticas de un inhabilitado no cuentan.\n- Alineación indebida: con 1 inhabilitado no pasa nada; con 2, el oficial lo gana el rival.\n- Artículo: con «uso art» se habilita a un jugador que se olvidó de firmar, sin importar cuánto falte."
+    "- Se ficha en el foro de sedes: «ficho a @jugador», o el jugador pone «firmo». Etiquetarlo sin aclarar no alcanza. El jugador tiene que estar en el server de la liga.\n- Hay que firmar 45 minutos antes del oficial (a los 44 ya no vale).\n- No está habilitado si firmó en otro club de la liga, si está sancionado o si el plantel está completo.\n- Las estadísticas de un inhabilitado no cuentan.\n- Alineación indebida: con 1 inhabilitado no pasa nada; con 2, el oficial lo gana el rival.\n- Artículos: 4 por club. Con «uso art» se habilita a un jugador que se olvidó de firmar, sin importar cuánto falte."
    ],
    [
     "DF",
@@ -67,7 +74,11 @@
    ],
    [
     "Anti-DF",
-    "- Se pide 1 hora antes del oficial, etiquetando al DT rival: «tiro anti @…».\n- Después hay que acordar día y hora sin pasarse de la fecha límite.\n- Si no queda un día y una hora claros, no se pasa solo al día siguiente ni al otro.\n- Si el rival no puede ningún día, se cobra el DF normal: host a la hora del fixture."
+    "- Sirve para postergar el partido y no perderlo por DF. Se puede tirar siempre que sea 1 hora antes del oficial, etiquetando a los capitanes rivales: «tiro anti @…».\n- Después hay que acordar día y hora sin pasarse de la fecha límite.\n- Si no queda un día y una hora claros, no se pasa solo al día siguiente ni al otro.\n- Si el rival no puede ningún día, se cobra el DF normal: host a la hora del fixture."
+   ],
+   [
+    "Cambio de hora",
+    "- Sirve para pasar un oficial a otra hora u otro día.\n- Se coordina con el capitán rival y se manda una captura o confirmación del acuerdo."
    ],
    [
     "Convivencia",
@@ -123,7 +134,9 @@
   "resumen": [
    "DF: 3-0 (la liga no lo aclara: es el valor de siempre)",
    "Si un equipo abandona: +3 al que se queda",
-   "Tirar anti-DF: hasta 60 minutos antes"
+   "Tirar anti-DF: hasta 60 minutos antes",
+   "Anti-DF por temporada: 3",
+   "Artículos por temporada: 3"
   ],
   "temas": [
    [
@@ -141,6 +154,10 @@
    [
     "Anti-DF",
     "- Se pide como máximo 1 hora antes del oficial (si es a las 21:00, hasta las 20:00).\n- Etiquetar a los responsables del rival y al staff: «Tiro anti-df @responsables @staff»."
+   ],
+   [
+    "Contadores",
+    "- La liga lleva la cuenta de cada club: DF hasta 3, anti-DF hasta 3 y artículos hasta 3."
    ],
    [
     "Pruebas y fichajes",
