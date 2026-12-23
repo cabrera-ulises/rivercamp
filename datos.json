@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798047074,
+ "actualizado": 1798056748,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -6018,7 +6018,8 @@
     "x7"
    ],
    "link": "https://discord.gg/ekC8JuWMPV",
-   "equipo": "primera"
+   "equipo": "primera",
+   "reglas": true
   },
   {
    "nombre": "LST",
@@ -6027,7 +6028,8 @@
     "x5"
    ],
    "link": "https://discord.gg/wmP7aXAEdK",
-   "equipo": "primera"
+   "equipo": "primera",
+   "reglas": true
   },
   {
    "nombre": "AHPL",
@@ -6036,7 +6038,8 @@
     "x7"
    ],
    "link": "https://discord.gg/YGAQAgufPZ",
-   "equipo": "primera"
+   "equipo": "primera",
+   "reglas": true
   },
   {
    "nombre": "LFH",
@@ -6045,7 +6048,8 @@
     "x5"
    ],
    "link": "https://discord.gg/FVEGBfpt5T",
-   "equipo": "primera"
+   "equipo": "primera",
+   "reglas": true
   },
   {
    "nombre": "Haxmebol FUT 5",
@@ -6054,7 +6058,8 @@
     "x5"
    ],
    "link": "https://discord.gg/6MuRnxR6Nz",
-   "equipo": "primera"
+   "equipo": "primera",
+   "reglas": true
   }
  ],
  "historia": {
