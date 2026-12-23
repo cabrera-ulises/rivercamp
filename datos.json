@@ -1,10 +1,10 @@
 {
  "club": "River Camp #5",
- "actualizado": 1797919706,
+ "actualizado": 1798047074,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
-  "miembros": 33,
+  "miembros": 32,
   "recs": "1577486191622881301",
   "app": "1577412528210845717"
  },
@@ -938,13 +938,6 @@
   }
  },
  "proximos": [
-  {
-   "ts": 1797989400,
-   "tipo": "ofi",
-   "liga": "LST",
-   "rival": "Invictus King",
-   "modo": "x5"
-  },
   {
    "ts": 1798248600,
    "tipo": "ofi",
@@ -5808,7 +5801,7 @@
   },
   {
    "nombre": "olveira.t&k",
-   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/a_544ce5839662cd3282c4be5e02f2180e.gif?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1147957859980689468/7283216f76b7e2025200bc858c797d1f.png?size=128",
    "posiciones": [
     "MCO",
     "EXT"
@@ -5874,6 +5867,15 @@
     },
     "pj_lujos": 10
    }
+  },
+  {
+   "nombre": "tebam",
+   "avatar": "https://cdn.discordapp.com/avatars/751214244116299776/612c41c60b40b8aaee76670ec75987b2.png?size=128",
+   "posiciones": [],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
+   "stats": null
   },
   {
    "nombre": "tomi g",
@@ -5996,30 +5998,12 @@
    "stats": null
   },
   {
-   "nombre": "piolin",
-   "avatar": "https://cdn.discordapp.com/avatars/1528976508264120391/258a4cc97f935f6ede8f7eb03d2fb684.png?size=128",
-   "posiciones": [],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
    "nombre": "srz",
    "avatar": "https://cdn.discordapp.com/avatars/1315784568246374426/b7092115f40c17f06f11186462cfe615.png?size=128",
    "posiciones": [
     "GK",
     "LAT"
    ],
-   "cargo": null,
-   "debutante": true,
-   "reserva": false,
-   "stats": null
-  },
-  {
-   "nombre": "✦",
-   "avatar": "https://cdn.discordapp.com/avatars/293821407543033857/d25067fe29b4d1c5c9f786f0f0ea6968.png?size=128",
-   "posiciones": [],
    "cargo": null,
    "debutante": true,
    "reserva": false,
