@@ -708,7 +708,7 @@ let grupo = [], actual = 0;
 function mostrar(i) {
   actual = (i + grupo.length) % grupo.length;
   const img = grupo[actual].querySelector("img");
-  visor.querySelector("img").src = img.src;
+  visor.querySelector("img").src = img.dataset.entera || img.src;  // en la lista va la miniatura; en grande, la placa entera
   visor.querySelector("img").alt = img.alt;
   visor.querySelector("p").textContent = img.alt;
   visor.querySelectorAll(".flecha").forEach((f) => f.hidden = grupo.length < 2);
@@ -934,7 +934,8 @@ function resultados() {
           : `Por DF${r.df.jugado && r.df.jugado[0] != null ? ` (se jugó ${r.df.jugado[0]}-${r.df.jugado[1]})` : ""}`}${r.df.motivo ? `: ${esc(r.df.motivo)}` : ""}</div>` : ""}
         ${r.id ? `<button type="button" class="ver-partido" data-partido="${esc(r.id)}">${r.rec_pagina ? "Ver el partido y la rec" : "Ver el partido"}</button>` : ""}</div>
       ${r.placa ? `<button class="placa" data-grupo="placas" aria-label="Ver la placa de ${esc(titulo)}">
-        <img src="${esc(r.placa)}" alt="${esc(titulo)}" loading="lazy"></button>` : ""}
+        <img src="${esc(r.placa.replace(/^(placas\/.+)\.png$/, "$1-m.webp"))}" data-entera="${esc(r.placa)}" alt="${esc(titulo)}" width="480" height="270" loading="lazy" decoding="async"
+          onerror="this.onerror=null;this.src=this.dataset.entera"></button>` : ""}
     </li>`;
   }).join("") || `<li class="partido"><p class="vacio" style="grid-column:1/-1">Todavía no hay resultados. Aparecen solos cuando se sube la rec de un partido.</p></li>`;
   $("ver-mas").hidden = todos.length <= mostrando;
