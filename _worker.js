@@ -54,6 +54,80 @@ async function leerIA(env, nombre) {
   return o ? new Response(o.body, { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } }) : new Response("No encontrado", { status: 404 });
 }
 
+// ---- amigos del club (River Haxball): quién está jugando, sólo entre los del server ----
+// Para entrar, la app manda la llave que Discord le dio a esa persona: acá se comprueba que sea de la app del club y que
+// esté en el server, y la llave se tira. A cambio recibe un pase firmado (30 días). Sin pase no se ve ni se publica nada.
+// Lo que cada uno muestra lo elige en la app, y se borra solo a los 6 minutos sin noticias.
+const PREFIJO_AMIGOS = "amigos/";
+const PASE_DIAS = 30, VIGENCIA_AMIGOS = 6 * 60 * 1000;
+const b64 = (bytes) => btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const deB64 = (t) => Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+const respuesta = (datos, status = 200) => Response.json(datos, { status, headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });
+async function firmaAmigos(env) {
+  // la clave sale del secreto que ya tiene la página, separada por uso: con un pase no se puede subir clips ni al revés
+  return crypto.subtle.importKey("raw", new TextEncoder().encode(`amigos-v1:${env.CLIP_UPLOAD_TOKEN}`), { name: "HMAC", hash: "SHA-256" }, false, ["sign", "verify"]);
+}
+async function hacerPase(env, datos) {
+  const cuerpo = b64(new TextEncoder().encode(JSON.stringify(datos)));
+  return `${cuerpo}.${b64(await crypto.subtle.sign("HMAC", await firmaAmigos(env), new TextEncoder().encode(cuerpo)))}`;
+}
+async function leerPase(request, env) {
+  const m = /^Bearer ([\w-]{20,600})\.([\w-]{43})$/.exec(request.headers.get("Authorization") || "");
+  if (!m) return null;
+  try {
+    if (!(await crypto.subtle.verify("HMAC", await firmaAmigos(env), deB64(m[2]), new TextEncoder().encode(m[1])))) return null;
+    const d = JSON.parse(new TextDecoder().decode(deB64(m[1])));
+    return d.v > Date.now() && /^\d{15,22}$/.test(d.id) ? d : null;
+  } catch { return null; }
+}
+async function entrarAmigos(request) {
+  let llave; try { const t = await request.text(); llave = t.length < 2000 ? JSON.parse(t).llave : null; } catch { /* abajo */ }
+  if (!/^[\w.-]{10,400}$/.test(llave || "")) return { error: "Pedido inválido", status: 400 };
+  const pedir = (ruta) => fetch(`https://discord.com/api/v10${ruta}`, { headers: { Authorization: `Bearer ${llave}`, "User-Agent": "RiverCamp (https://rivercamp.pages.dev, 1)" } });
+  const rClub = await fetch(`${ORIGEN}/datos.json`, { cf: { cacheTtl: 300, cacheEverything: true } });
+  const club = rClub.ok ? (await rClub.json()).discord : null;
+  if (!club?.id || !club?.app) return { error: "No pude leer los datos del club. Probá en un rato.", status: 503 };
+  const [rYo, rServers] = await Promise.all([pedir("/oauth2/@me"), pedir("/users/@me/guilds")]);
+  if ([rYo, rServers].some((r) => r.status === 429 || r.status >= 500)) return { error: "Discord está ocupado. Probá en un rato.", status: 503 };
+  if (!rYo.ok || !rServers.ok) return { error: "Discord no reconoció el permiso. Probá de nuevo.", status: 401 };
+  const [yo, servers] = await Promise.all([rYo.json(), rServers.json()]);
+  if (String(yo.application?.id) !== String(club.app) || !yo.user?.id) return { error: "Ese permiso no es de la app del club.", status: 403 };
+  if (!Array.isArray(servers) || !servers.some((g) => String(g.id) === String(club.id))) return { error: "Tu cuenta no está en el Discord de River Camp.", status: 403 };
+  const u = yo.user;
+  return { id: String(u.id), n: String(u.global_name || u.username).slice(0, 40), a: /^(a_)?[a-f0-9]{32}$/.test(u.avatar || "") ? u.avatar : "", v: Date.now() + PASE_DIAS * 864e5 };
+}
+async function amigos(request, env, ctx, ruta) {
+  if (!env.CLIPS || !env.CLIP_UPLOAD_TOKEN) return respuesta({ error: "Todavía no está configurado." }, 503);
+  if (ruta === "/entrar" && request.method === "POST") {
+    let d; try { d = await entrarAmigos(request); } catch { d = { error: "No pude hablar con Discord. Probá en un rato.", status: 503 }; }
+    return d.error ? respuesta({ error: d.error }, d.status) : respuesta({ pase: await hacerPase(env, d), id: d.id, nombre: d.n, vence: d.v });
+  }
+  const yo = await leerPase(request, env);
+  if (!yo) return respuesta({ error: "Volvé a conectarte con el club." }, 401);
+  const clave = `${PREFIJO_AMIGOS}${yo.id}`;
+  if (ruta === "/yo" && request.method === "DELETE") { await env.CLIPS.delete(clave); return respuesta({ ok: true }); }
+  if (ruta === "/yo" && request.method === "PUT") {
+    let d; try { const t = await request.text(); d = t.length < 1000 ? JSON.parse(t) : null; } catch { d = null; }
+    if (!d || !["menu", "sala", "entrenar"].includes(d.estado)) return respuesta({ error: "Pedido inválido" }, 400);
+    const x = { n: yo.n, a: yo.a, e: d.estado };
+    if (d.estado === "sala" && /^[\w-]{6,30}$/.test(d.codigo || "")) { x.c = d.codigo; x.s = String(d.sala || "").replace(/\s+/g, " ").trim().slice(0, 60); }
+    await env.CLIPS.put(clave, "", { customMetadata: { d: encodeURIComponent(JSON.stringify(x)) } });
+    return respuesta({ ok: true });
+  }
+  if (ruta === "" && request.method === "GET") {
+    const l = await env.CLIPS.list({ prefix: PREFIJO_AMIGOS, limit: 500, include: ["customMetadata"] }), ahora = Date.now(), salida = [], viejos = [];
+    for (const o of l.objects) {
+      const hace = ahora - new Date(o.uploaded).getTime(), id = o.key.slice(PREFIJO_AMIGOS.length);
+      if (hace > VIGENCIA_AMIGOS) { viejos.push(o.key); continue; }
+      if (id === yo.id) continue;
+      try { const x = JSON.parse(decodeURIComponent(o.customMetadata.d)); salida.push({ id, nombre: x.n, avatar: x.a, estado: x.e, codigo: x.c, sala: x.s }); } catch { /* roto */ }
+    }
+    if (viejos.length) ctx?.waitUntil?.(env.CLIPS.delete(viejos));
+    return respuesta({ amigos: salida });
+  }
+  return respuesta({ error: "No existe" }, 404);
+}
+
 function claveVideo(pathname) {
   const m = /^\/media\/gol-fecha\/(\d{4}-\d{2})\/([a-f0-9]{24})\.mp4$/.exec(pathname);
   return m ? `${PREFIJO_VIDEOS}${m[1]}/${m[2]}.mp4` : null;
@@ -155,8 +229,9 @@ async function buscarGol(clave) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/amigos" || url.pathname.startsWith("/api/amigos/")) return amigos(request, env, ctx, url.pathname.slice("/api/amigos".length));
     if (url.pathname === "/api/ia/lista") return listaIA(env);
     if (url.pathname.startsWith("/api/ia/")) {
       const nombre = url.pathname.slice("/api/ia/".length);
