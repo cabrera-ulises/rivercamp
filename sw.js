@@ -1,7 +1,7 @@
 // River Camp #5: deja la página lista para abrir aunque no haya señal, con los últimos datos que bajó.
 // Los datos del club (datos.json, reglas.json, tablas.json, partidos.ics) y la página siempre se piden primero a internet;
 // las imágenes y las fuentes se guardan y se usan desde el celu.
-const CACHE = "rivercamp-v2";
+const CACHE = "rivercamp-v3";
 const BASE = ["./", "index.html", "manifest.webmanifest", "img/rivercamp-marca.svg", "img/rivercamp-logo-claro.svg",
               "img/rivercamp-logo-oscuro.svg", "fuentes/barlow-400.woff2", "fuentes/barlow-600.woff2", "fuentes/condensed-700.woff2", "fuentes/condensed-800.woff2", "img/escudo-rc.webp", "img/rivercamp-marca-192.png"];
 
@@ -39,7 +39,7 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin === location.origin) {
-    if (req.mode === "navigate") return e.respondWith(primeroInternet(req, "index.html"));
+    if (req.mode === "navigate") return e.respondWith(primeroInternet(req, /\/$|index\.html$/.test(url.pathname) ? "index.html" : url.pathname));  // cada página con su copia
     if (/\/(datos\.json|reglas\.json|tablas\.json|partidos\.ics)$/.test(url.pathname)) {
       return e.respondWith(primeroInternet(req, url.pathname.split("/").pop()));  // sin el ?hora, una sola copia
     }

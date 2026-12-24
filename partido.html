@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partido · River Camp #5</title>
+<meta name="description" content="La rec del partido con sus estadísticas: goles, tiros, jugadas y los números de cada jugador.">
+<meta name="theme-color" content="#0a0e15">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
+<link rel="preload" href="fuentes/condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<style>
+:root{color-scheme:dark;
+  --fondo:#0a0e15;--panel:#111723;--panel2:#18202f;--linea:#253047;--texto:#d7deea;--gris:#97a3b8;--tinta:#fff;
+  --rojo:#d1121c;--rojo2:#a50d16;--river:#ff5a5f;--rival:#9db1d6;--r:#e5534b;--b:#4f80e1;--ahora:#f2a33a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:var(--fondo);scroll-behavior:smooth}
+body{margin:0;color:var(--texto);font:16px/1.5 Barlow,system-ui,sans-serif}
+h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;color:var(--tinta);line-height:1.05;margin:0;font-weight:800}
+a{color:#ff7b81;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ahora);outline-offset:2px;border-radius:6px}
+.ancho{max-width:1400px;margin:0 auto;padding:0 clamp(12px,3vw,32px)}
+.gris{color:var(--gris)}
+.barra{display:flex;align-items:center;gap:16px;min-height:56px;border-bottom:1px solid var(--linea)}
+.barra a{color:var(--texto);text-decoration:none;font-weight:600;padding:8px 0}
+.barra a:hover{color:var(--tinta)}
+.barra .esp{flex:1}
+.cabeza{padding:20px 0 14px}
+.cabeza h1{font-size:clamp(30px,5vw,52px);display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .35em}
+.cabeza h1 .res{font-variant-numeric:tabular-nums;color:var(--tinta)}
+.cabeza h1 .rival{color:var(--rival)}
+.cabeza h1 .river{color:var(--river)}
+.cabeza p{margin:6px 0 0;color:var(--gris)}
+/* reproductor */
+.escenario{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:16px}
+.reproductor{border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--linea);align-self:start}
+.visor{position:relative;background:#1a1d21;outline:none}
+.visor canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer}
+.marcador{position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:9px;padding:5px 14px;background:rgba(12,16,24,.9);
+  border-radius:0 0 12px 12px;color:#fff;font:800 24px "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;pointer-events:none;white-space:nowrap}
+.marcador i{width:20px;height:20px;border-radius:5px}.marcador i.r{background:var(--r)}.marcador i.b{background:var(--b)}
+.marcador .reloj{margin-left:14px}
+.tapa{position:absolute;inset:0;display:grid;place-items:center;background:rgba(10,14,21,.72);border:0;width:100%;color:#fff;font-weight:700;font-size:18px;text-align:center;padding:20px}
+.tapa b{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;background:var(--rojo);font-size:28px;margin:0 auto 10px;padding-left:5px}
+.buscando{position:absolute;inset:auto 0 14px;text-align:center;color:#fff;font-weight:600;pointer-events:none;text-shadow:0 1px 4px #000}
+.controles{background:#0c1018;padding:8px 12px 10px;border-top:1px solid var(--linea)}
+.linea{position:relative;height:58px;margin:0 0 8px;cursor:pointer;touch-action:pan-y;user-select:none}
+.pista{position:absolute;left:0;right:0;top:27px;height:6px;border-radius:3px;background:#2a3446;overflow:hidden}
+.pista i{position:absolute;left:0;top:0;bottom:0;background:#66738c}
+.m{position:absolute;width:3px;transform:translateX(-1.5px);border-radius:2px;pointer-events:none}
+.m.q1{bottom:33px;background:var(--river)}.m.q0{top:35px;background:var(--rival)}
+.m.gol{width:12px;height:12px;border-radius:50%;transform:translateX(-6px);box-shadow:0 0 0 2px #0c1018,0 0 0 3.5px currentColor}
+.m.gol.q1{bottom:42px;color:var(--river)}.m.gol.q0{top:44px;color:var(--rival)}
+.cabezal{position:absolute;top:21px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(0,0,0,.4);pointer-events:none}
+.fantasma{position:absolute;top:-8px;transform:translateX(-50%);background:#fff;color:#000;font:700 12px Barlow,sans-serif;border-radius:6px;padding:0 6px;pointer-events:none}
+.fila{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fila button{border:1px solid rgba(255,255,255,.16);background:#151c29;color:#fff;border-radius:10px;min-width:44px;height:44px;padding:0 11px;font-weight:700}
+.fila button:hover{border-color:rgba(255,255,255,.45)}
+.fila .play{background:var(--rojo);border-color:var(--rojo);min-width:54px}
+.fila .hora{font-variant-numeric:tabular-nums;font-weight:700;color:#fff;margin:0 6px}
+.fila .hora span{color:var(--gris);font-weight:500}
+.fila .esp{flex:1}
+.leyenda{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--gris);margin:8px 2px 0}
+.leyenda i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.reproductor:fullscreen{display:flex;flex-direction:column;border:0;border-radius:0}
+.reproductor:fullscreen .visor{flex:1;min-height:0}.reproductor:fullscreen canvas{height:100%;aspect-ratio:auto}.reproductor:fullscreen .leyenda{display:none}
+/* jugadas */
+.lado{position:relative;min-height:380px}
+.lado-dentro{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--linea);border-radius:16px;overflow:hidden}
+.filtros{display:flex;gap:4px;padding:6px;border-bottom:1px solid var(--linea)}
+.filtros button{flex:1;border:0;background:none;border-radius:9px;min-height:44px;color:var(--gris);font-weight:700}
+.filtros button[aria-pressed=true]{background:var(--panel2);color:var(--tinta)}
+.jugadas{list-style:none;margin:0;padding:6px;overflow-y:auto;flex:1;position:relative}
+.jugadas button{display:grid;grid-template-columns:44px 1fr;gap:0 8px;width:100%;text-align:left;border:0;background:none;padding:8px;border-radius:9px;min-height:44px}
+.jugadas button:hover{background:var(--panel2)}
+.jugadas .t{font-variant-numeric:tabular-nums;color:var(--gris);font-size:14px}
+.jugadas b.q1{color:var(--river)}.jugadas b.q0{color:var(--rival)}
+.jugadas small{grid-column:2;color:var(--gris);font-size:14px}
+.jugadas small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.jugadas .ahora{background:color-mix(in srgb,var(--ahora) 14%,transparent);box-shadow:inset 3px 0 0 var(--ahora)}
+.jugadas .esgol{font-weight:700}
+.vacia{padding:16px;color:var(--gris)}
+/* números */
+.numeros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 48px}
+.tarjeta{background:var(--panel);border:1px solid var(--linea);border-radius:16px;padding:18px 20px}
+.tarjeta.todo{grid-column:1/-1}
+.tarjeta h2{font-size:26px;margin-bottom:4px}
+.tarjeta>p{margin:0 0 12px;color:var(--gris);font-size:15px}
+.versus{display:grid;gap:12px;margin:12px 0 0}
+.versus div{display:grid;grid-template-columns:1fr auto 1fr;gap:4px 10px;align-items:baseline}
+.versus dt{grid-column:2;grid-row:1;color:var(--gris);font-size:15px;text-align:center}
+.versus dd{margin:0;font:800 24px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;grid-row:1}
+.versus dd:first-of-type{grid-column:1;color:var(--river)}.versus dd:last-of-type{grid-column:3;text-align:right;color:var(--rival)}
+.versus .b{grid-column:1/-1;display:flex;gap:3px;height:8px}
+.versus .b i{display:block;border-radius:4px;background:var(--river);min-width:3px}.versus .b i+i{background:var(--rival)}
+.equipos{display:flex;justify-content:space-between;font-weight:700;margin-top:10px}
+svg{display:block;width:100%;height:auto}
+svg text{font:600 13px Barlow,sans-serif;fill:var(--gris)}
+.tiro{cursor:pointer}.tiro:hover,.tiro:focus-visible{stroke:#fff;stroke-width:3;outline:none}
+.detalle{min-height:1.5em;margin:10px 0 0!important}
+.tabla{overflow-x:auto;margin:0 -20px;padding:0 20px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--linea)}
+th:first-child,td:first-child{text-align:left;position:sticky;left:-20px;background:var(--panel);padding-left:20px;max-width:210px;overflow:hidden;text-overflow:ellipsis}
+th{padding:0}th button{border:0;background:none;color:var(--gris);font-weight:600;font-size:14px;padding:10px 8px;min-height:44px;width:100%;text-align:inherit}
+th:first-child{padding-left:20px}th:first-child button{padding-left:0}
+th[aria-sort] button{color:var(--tinta)}
+td.nota{font-weight:700;color:var(--tinta)}
+td.luj{text-align:left;color:var(--gris);font-size:14px}
+td .q1{color:var(--river);font-weight:700}td .q0{color:var(--rival);font-weight:700}
+.error{padding:40px 0;max-width:60ch}
+@media (max-width:1020px){.escenario{grid-template-columns:minmax(0,1fr)}.lado{min-height:0}.lado-dentro{position:static;height:340px}}
+@media (max-width:760px){.numeros{grid-template-columns:minmax(0,1fr)}.tarjeta{padding:16px}.tabla{margin:0 -16px;padding:0 16px}th:first-child,td:first-child{left:-16px;padding-left:16px;max-width:150px}
+  .chico-no{display:none!important}.marcador{font-size:20px}.visor canvas{aspect-ratio:4/3}.fila{justify-content:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="ancho"><nav class="barra" aria-label="River Camp #5"><a href="./#resultados">← Partidos</a><span class="esp"></span><a id="bajar-rec" download hidden>Bajar la rec</a><a id="editar-rec" class="chico-no" hidden>Editar</a></nav></header>
+<main class="ancho">
+  <div class="cabeza"><h1 id="titulo">Cargando el partido…</h1><p id="meta"></p></div>
+  <div class="error" id="error" hidden></div>
+  <section class="escenario" id="escenario" aria-label="La rec" hidden>
+    <div class="reproductor" id="reproductor">
+      <div class="visor" id="visor">
+        <canvas id="cancha"></canvas>
+        <div class="marcador" id="marcador" hidden><i class="r"></i><span id="gr">0</span><span>-</span><span id="gb">0</span><i class="b"></i><span class="reloj" id="reloj">00:00</span></div>
+        <button type="button" class="tapa" id="tapa"><span><b aria-hidden="true">▶</b><span id="tapa-texto">Ver la rec</span></span></button>
+        <div class="buscando" id="buscando" hidden>Buscando…</div>
+      </div>
+      <div class="controles" id="controles" hidden>
+        <div class="linea" id="linea" role="slider" tabindex="0" aria-label="Momento de la rec" aria-valuemin="0">
+          <div class="pista"><i id="visto"></i></div><div id="marcas"></div><div class="cabezal" id="cabezal"></div><div class="fantasma" id="fantasma" hidden></div>
+        </div>
+        <div class="fila">
+          <button type="button" id="antes" title="Jugada anterior" aria-label="Jugada anterior">⏮</button>
+          <button type="button" class="play" id="play" aria-label="Reproducir">▶</button>
+          <button type="button" id="despues" title="Jugada siguiente" aria-label="Jugada siguiente">⏭</button>
+          <button type="button" id="atras" aria-label="Volver 5 segundos">−5s</button>
+          <button type="button" id="adelante" aria-label="Adelantar 5 segundos">+5s</button>
+          <button type="button" id="velocidad" aria-label="Velocidad: normal">1x</button>
+          <span class="hora" id="hora">0:00 <span>/ 0:00</span></span><span class="esp"></span>
+          <button type="button" id="camara">Ver toda la cancha</button>
+          <button type="button" id="pantalla" title="Pantalla completa (F)" aria-label="Pantalla completa">⛶</button>
+        </div>
+        <p class="leyenda"><span><i style="background:var(--river)"></i>River, arriba</span><span id="ley-rival"></span><span>Círculo: gol · Raya: tiro, más alta si era más clara</span></p>
+      </div>
+    </div>
+    <aside class="lado" aria-label="Jugadas"><div class="lado-dentro">
+      <div class="filtros" id="filtros"><button type="button" data-ver="todo" aria-pressed="true">Todo</button><button type="button" data-ver="tiros" aria-pressed="false">Chances</button><button type="button" data-ver="lujos" aria-pressed="false">Lujos</button></div>
+      <ol class="jugadas" id="jugadas"></ol></div></aside>
+  </section>
+  <section class="numeros" id="numeros" aria-label="Estadísticas" hidden>
+    <div class="tarjeta"><h2>Cara a cara</h2><div class="equipos"><span style="color:var(--river)">River</span><span id="nom-rival" style="color:var(--rival)"></span></div><dl class="versus" id="versus"></dl></div>
+    <div class="tarjeta"><h2>Quién mereció más</h2><p>Los goles que se esperaban por las chances de cada uno (xG), minuto a minuto.</p><div id="carrera"></div></div>
+    <div class="tarjeta todo"><h2>Tiros</h2><p>River ataca para la derecha y el rival para la izquierda. Más grande: chance más clara. Relleno: fue al arco. Tocá uno para verlo.</p><div id="mapa"></div><p class="detalle" id="detalle" aria-live="polite"></p></div>
+    <div class="tarjeta todo"><h2>Jugadores</h2><p>Tocá una columna para ordenar.</p><div class="tabla"><table id="tabla"></table></div></div>
+  </section>
+</main>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id), FPS = 60;
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const mmss = (seg) => { const s = Math.max(0, Math.floor(seg)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const coma = (x, n = 1) => (x ?? 0).toFixed(n).replace(".", ",");
+const id = (new URLSearchParams(location.search).get("id") || "").replace(/\D/g, "");
+let E = null, P = null, rival = "Rival", eventos = [];
+
+const traer = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+(async () => {
+  const [club, est] = await Promise.allSettled([traer("datos.json"), id ? traer(`partidos/${id}.json`) : Promise.reject()]);
+  P = club.status === "fulfilled" ? (club.value.resultados || []).find((r) => String(r.id) === id) : null;
+  E = est.status === "fulfilled" ? est.value : null;
+  if (!P && !E) {
+    $("titulo").textContent = "No encontré ese partido";
+    $("error").hidden = false;
+    $("error").innerHTML = navigator.onLine === false ? "Parece que no tenés internet. Probá de nuevo cuando vuelva." : 'Puede que se haya borrado o que el link esté cortado. <a href="./#resultados">Ver todos los partidos</a>.';
+    return;
+  }
+  const nombre = (P?.rival || "").replace(/\?/g, "").trim(); rival = nombre || "Rival sin nombre";
+  const gf = P ? P.gf : E.goles.filter((g) => g.q).length, gc = P ? P.gc : E.goles.filter((g) => !g.q).length;
+  $("titulo").innerHTML = `<span class="river">River</span> <span class="res">${esc(gf)} - ${esc(gc)}</span> <span class="rival">${esc(rival)}</span>`;
+  document.title = `River ${gf} - ${gc} ${rival} · River Camp #5`;
+  const cuando = P?.ts ? new Date(P.ts * 1000).toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long", timeZone: "America/Argentina/Buenos_Aires"}) : "";
+  $("meta").textContent = [P?.tipo === "ofi" ? P.liga || "Oficial" : P?.tipo === "amistoso" ? "Amistoso" : "", P?.modo, cuando, P?.figura ? `MVP: ${P.figura}` : ""].filter(Boolean).join(" · ");
+  const rec = P?.rec_pagina || `recs/${id}.hbr2`;
+  $("bajar-rec").href = rec; $("bajar-rec").hidden = false;
+  $("editar-rec").href = `editor.html?rec=${encodeURIComponent(rec)}`; $("editar-rec").hidden = false;
+  $("escenario").hidden = false;
+  if (E) { armarEventos(); numeros(); } else { document.querySelector(".lado").hidden = true; $("escenario").style.gridTemplateColumns = "minmax(0,1fr)"; }
+  $("tapa").onclick = () => cargarRec(rec);
+  if (E && location.hash.startsWith("#f")) cargarRec(rec, Number(location.hash.slice(2)) || 0);
+})();
+
+/* ---------- jugadas ---------- */
+function armarEventos() {
+  const golEn = (f) => E.goles.some((g) => g.f != null && Math.abs(g.f - f) < 150);
+  eventos = [
+    ...E.goles.filter((g) => g.f != null).map((g) => ({c: "gol", q: g.q, f: g.f, d: g.d ?? g.f - 300, t: g.t, h: `Gol de ${g.n || "?"}${g.c ? " (en contra)" : ""}`,
+      s: [g.a ? `asistencia de ${g.a}` : "", g.k ? `${g.k} km/h` : "", g.m != null ? `de ${g.m} m` : "", g.e ? "en disputa" : ""].filter(Boolean).join(" · ")})),
+    ...E.tiros.filter((t) => t.f != null && !t.g && (t.xg || 0) >= 0.08 && !golEn(t.f)).map((t) => ({c: "tiro", q: t.q, f: t.f, d: t.f - 210, t: t.t, h: `Chance de ${t.n}`, s: `${Math.round(t.xg * 100)}% de gol${t.o ? " · fue al arco" : ""}`})),
+    ...E.momentos.map((m) => ({c: "lujo", q: m.q, f: m.f, d: m.d ?? m.f - 180, t: null, h: `${m.e} · ${m.n}`, s: m.s.toLowerCase() === m.e.toLowerCase() ? "" : m.s})),
+  ].sort((a, b) => a.f - b.f);
+  // el minuto de los lujos: se saca de la jugada con reloj más cercana
+  const conReloj = [...E.tiros.filter((t) => t.f != null), ...E.goles.filter((g) => g.f != null)].sort((a, b) => a.f - b.f);
+  for (const e of eventos) if (e.t == null && conReloj.length) { const c = conReloj.reduce((a, b) => (Math.abs(b.f - e.f) < Math.abs(a.f - e.f) ? b : a)); e.t = Math.max(0, c.t + (e.f - c.f) / FPS); }
+  verJugadas("todo");
+}
+let ver = "todo";
+function verJugadas(cual) {
+  ver = cual;
+  const lista = eventos.map((e, i) => [e, i]).filter(([e]) => cual === "todo" || (cual === "lujos") === (e.c === "lujo"));
+  $("jugadas").innerHTML = lista.map(([e, i]) => `<li><button type="button" data-i="${i}" class="${e.c === "gol" ? "esgol" : ""}"><span class="t">${mmss(e.t || 0)}</span><b class="q${e.q}">${e.c === "gol" ? "⚽ " : ""}${esc(e.h)}</b>${e.s ? `<small>${esc(e.s)}</small>` : ""}</button></li>`).join("")
+    || `<li class="vacia">No hubo ninguna en este partido.</li>`;
+  marcada = -2;
+}
+$("filtros").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; for (const x of $("filtros").children) x.setAttribute("aria-pressed", x === b); verJugadas(b.dataset.ver); });
+$("jugadas").addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) verJugada(eventos[+b.dataset.i]); });
+const verJugada = (e) => { irA(Math.max(0, e.d), true); if (innerWidth <= 1020) $("reproductor").scrollIntoView({block: "start"}); };
+
+/* ---------- números ---------- */
+function numeros() {
+  $("numeros").hidden = false; $("nom-rival").textContent = rival;
+  $("ley-rival").innerHTML = `<i style="background:var(--rival)"></i>${esc(rival)}, abajo`;
+  const a = E.river, b = E.rival, pc = (x) => (x.pas ? Math.round((100 * x.ok) / x.pas) : 0);
+  const filas = [["Posesión", a.pos, b.pos, "%"], ["Tiros", a.rem, b.rem], ["Al arco", a.arco, b.arco], ["Goles esperados (xG)", a.xg, b.xg, "", 2], ["Pases", a.pas, b.pas], ["Pases bien", pc(a), pc(b), "%"], ["Atajadas", a.ataj, b.ataj]];
+  $("versus").innerHTML = filas.filter((f) => f[1] != null && f[2] != null).map(([n, x, y, u = "", d]) => { const s = x + y || 1, v = (z) => (d ? coma(z, d) : z) + u;
+    return `<div><dt>${n}</dt><dd>${v(x)}</dd><dd>${v(y)}</dd><span class="b" aria-hidden="true"><i style="width:${(100 * x) / s || 50}%"></i><i style="width:${(100 * y) / s || 50}%"></i></span></div>`; }).join("");
+  carrera(); mapa(); tabla("nota");
+}
+function carrera() {
+  const W = innerWidth > 760 ? 560 : 340, H = innerWidth > 760 ? 270 : 230, L = 34, B = 26, T = 14, R = 12, dur = Math.max(E.dur || 0, ...E.tiros.map((t) => t.t), 60), tope = Math.max(1, Math.ceil(Math.max(E.river.xg, E.rival.xg) * 1.12 * 2) / 2);
+  const x = (t) => L + ((W - L - R) * t) / dur, y = (v) => T + (H - T - B) * (1 - v / tope), linea = (q) => {
+    let s = 0, d = `M${x(0)} ${y(0)}`; for (const t of E.tiros.filter((t) => t.q === q).sort((a, b) => a.t - b.t)) { d += `H${x(t.t).toFixed(1)}`; s += t.xg || 0; d += `V${y(s).toFixed(1)}`; } return [d + `H${x(dur)}`, s]; };
+  const en = (q, t) => E.tiros.filter((z) => z.q === q && z.t <= t + 1).reduce((s, z) => s + (z.xg || 0), 0), paso = tope > 6 ? 2 : tope > 2 ? 1 : 0.5;
+  let s = ""; for (let v = 0; v <= tope + 0.01; v += paso) s += `<path d="M${L} ${y(v)}H${W - R}" stroke="var(--linea)"/><text x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${coma(v, paso < 1 ? 1 : 0)}</text>`;
+  const cada = dur > 1100 || W < 400 ? 300 : 180; for (let t = 0; t <= dur - 30; t += cada) s += `<text x="${x(t)}" y="${H - 6}" text-anchor="${t ? "middle" : "start"}">${t / 60}'</text>`;
+  if (E.mitades.length === 2) s += `<path d="M${x(E.mitades[0])} ${T}V${H - B}" stroke="var(--gris)" stroke-dasharray="3 5"/><text x="${x(E.mitades[0]) + 6}" y="${T + 10}">2T</text>`;
+  for (const [q, c] of [[0, "var(--rival)"], [1, "var(--river)"]]) { const [d] = linea(q); s += `<path d="${d}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>`;
+    s += E.goles.filter((g) => g.q === q).map((g) => `<circle cx="${x(g.t)}" cy="${y(en(q, g.t))}" r="6" fill="${c}" stroke="var(--panel)" stroke-width="2"><title>${mmss(g.t)} · Gol de ${esc(g.n)}</title></circle>`).join(""); }
+  const dif = E.river.xg - E.rival.xg, quien = Math.abs(dif) < 0.4 ? "Por las chances, fue parejo." : `Por las chances, ${dif > 0 ? "River" : esc(rival)} mereció más.`;
+  $("carrera").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Goles esperados: River ${coma(E.river.xg, 2)}, ${esc(rival)} ${coma(E.rival.xg, 2)}">${s}</svg><p style="margin:10px 0 0"><b style="color:var(--river)">River ${coma(E.river.xg, 2)}</b> · <b style="color:var(--rival)">${esc(rival)} ${coma(E.rival.xg, 2)}</b>. ${quien}</p>`;
+}
+function mapa() {
+  const grande = innerWidth > 760, W = grande ? 1000 : 480, H = grande ? 480 : 250, m = 14, X = (t) => m + (W - 2 * m) * (t.q ? t.x : 1 - t.x), Y = (t) => m + (H - 2 * m) * (t.q ? t.y : 1 - t.y), l = 'fill="none" stroke="#3a475f" stroke-width="2"';
+  const puntos = E.tiros.map((t, i) => [t, i]).sort((a, b) => a[0].g - b[0].g || (b[0].xg || 0) - (a[0].xg || 0)).map(([t, i]) => { const c = t.q ? "var(--river)" : "var(--rival)", r = 7 + 26 * Math.sqrt(Math.min(1, t.xg || 0));
+    return `<circle class="tiro" data-i="${i}" tabindex="0" role="button" aria-label="${mmss(t.t)}, ${esc(t.n)}, ${t.g ? "gol" : t.o ? "al arco" : "afuera"}" cx="${X(t).toFixed(1)}" cy="${Y(t).toFixed(1)}" r="${r.toFixed(1)}" fill="${c}" fill-opacity="${t.g ? 1 : t.o ? 0.6 : 0.06}" stroke="${t.g ? "#fff" : c}" stroke-width="${t.g ? 3.5 : 2}"/>`; }).join("");
+  $("mapa").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Mapa de tiros"><rect x="${m}" y="${m}" width="${W - 2 * m}" height="${H - 2 * m}" rx="6" ${l}/><path d="M${W / 2} ${m}V${H - m}" ${l}/><circle cx="${W / 2}" cy="${H / 2}" r="${H * 0.155}" ${l}/><path d="M${m} ${H * 0.4}h-9v${H * 0.2}h9M${W - m} ${H * 0.4}h9v${H * 0.2}h-9" fill="none" stroke="#c9d3e6" stroke-width="3"/>${puntos}</svg>`;
+}
+function tiro(i, saltar) {
+  const t = E.tiros[i];
+  $("detalle").innerHTML = `<b style="color:var(--${t.q ? "river" : "rival"})">${esc(t.n)}</b>, ${mmss(t.t)}: ${t.g ? "gol" : t.o ? "al arco" : "afuera"}, de ${esc(t.d)} m a ${esc(t.k)} km/h, ${Math.round((t.xg || 0) * 100)}% de gol. ${t.f != null ? `<button type="button" id="ver-tiro" style="border:1px solid var(--linea);background:var(--panel2);border-radius:999px;padding:6px 14px;min-height:40px">▶ Verlo en la rec</button>` : ""}`;
+  if (t.f != null) $("ver-tiro").onclick = () => { irA(t.f - 210, true); $("reproductor").scrollIntoView({block: "start"}); };
+}
+$("mapa").addEventListener("click", (e) => { const c = e.target.closest("[data-i]"); if (c) tiro(+c.dataset.i); });
+$("mapa").addEventListener("keydown", (e) => { const c = e.target.closest("[data-i]"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); tiro(+c.dataset.i); } });
+let orden = null, baja = true;
+function tabla(clave) {
+  baja = clave === orden ? !baja : clave !== "n"; orden = clave;
+  const pas = (j) => (j.pas ? j.ok / j.pas : -1), val = (j) => (clave === "ok" ? pas(j) : clave === "n" ? j.n.toLowerCase() : j[clave] ?? -1);
+  const js = [...E.jugadores].sort((a, b) => (val(a) < val(b) ? -1 : val(a) > val(b) ? 1 : 0) * (baja ? -1 : 1));
+  const cols = [["n", "Jugador"], ["nota", "Nota"], ["g", "Goles"], ["a", "Asist."], ["rem", "Tiros"], ["xg", "xG"], ["pas", "Pases"], ["ok", "Bien"], ["pos", "Con pelota"], ["ataj", "Ataj."], ["min", "Min."]];
+  $("tabla").innerHTML = `<thead><tr>${cols.map(([k, t]) => `<th scope="col"${k === clave ? ` aria-sort="${baja ? "descending" : "ascending"}"` : ""}><button type="button" data-k="${k}">${t}${k === clave ? (baja ? " ↓" : " ↑") : ""}</button></th>`).join("")}<th scope="col"><button type="button" disabled style="text-align:left;cursor:default">Lo que más hizo</button></th></tr></thead><tbody>${js.map((j) =>
+    `<tr><td title="${esc(j.n)}"><span class="q${j.q}">${esc(j.n)}</span>${j.gk ? " 🧤" : ""}</td><td class="nota">${j.nota == null ? "" : coma(j.nota)}</td><td>${j.g || ""}</td><td>${j.a || ""}</td><td>${j.rem || ""}</td><td>${j.xg ? coma(j.xg, 2) : ""}</td><td>${j.pas}</td><td>${j.pas ? Math.round(100 * pas(j)) + "%" : ""}</td><td>${mmss(j.pos)}</td><td>${j.ataj || ""}</td><td>${Math.round(j.min)}</td><td class="luj">${esc(j.luj.join(", "))}</td></tr>`).join("")}</tbody>`;
+}
+$("tabla").addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) { tabla(b.dataset.k); $("tabla").querySelector(`[data-k="${b.dataset.k}"]`).focus(); } });
+
+/* ---------- la rec (se baja recién cuando la quieren ver) ---------- */
+let API = null, lector = null, dibujo = null, total = 1, anda = false, busca = false, destino = null, sigue = true, velocidad = 1, pedido = null, estado = "nada", marcada = -2;
+const guion = (src) => new Promise((ok, mal) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => mal(new Error(src)); document.head.append(s); });
+async function cargarRec(url, cuadro) {
+  if (cuadro != null) pedido = {f: cuadro, r: true};
+  if (estado !== "nada") return;
+  estado = "cargando"; $("tapa-texto").textContent = "Cargando la rec…";
+  try {
+    window.JSON5 = window.JSON5 || {parse: JSON.parse, stringify: JSON.stringify};
+    const [bytes] = await Promise.all([fetch(url).then((r) => { if (!r.ok) throw new Error("rec " + r.status); return r.arrayBuffer(); }), guion("editor/pako.min.js"), guion("editor/hax-api.js").then(() => guion("editor/visor-renderer.js"))]);
+    API = API || abcHaxballAPI(window);
+    abrir(new Uint8Array(bytes));
+  } catch (e) { console.error(e); estado = "nada"; $("tapa-texto").textContent = "No pude abrir la rec. Tocá para probar de nuevo."; }
+}
+function textura(base) {
+  const c = document.createElement("canvas"); c.width = c.height = 64; const x = c.getContext("2d"); x.fillStyle = base; x.fillRect(0, 0, 64, 64); let s = 7; const azar = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 700; i++) { x.fillStyle = azar() < 0.5 ? "rgba(0,0,0,0.05)" : "rgba(255,255,255,0.04)"; x.fillRect(azar() * 64, azar() * 64, 2, 2); } return c;
+}
+function abrir(bytes) {
+  dibujo = new RendererHaxball(API, {canvas: $("cancha"), paintGame: true, images: {grass: textura("#718C5A"), concrete: textura("#555555"), concrete2: textura("#4A4A4A")}});
+  const si = (n) => (...a) => { if (!busca) try { dibujo[n](...a); } catch { /* sólo es el cartel */ } };
+  globalThis.__hxRaros = [];
+  total = new DataView(bytes.buffer, bytes.byteOffset).getUint32(8) || 1;
+  lector = API.Replay.read(bytes, {onTeamGoal: si("onTeamGoal"), onGameStart: si("onGameStart"), onGameEnd: si("onGameEnd"), onTimeIsUp: si("onTimeIsUp")}, {});
+  total = lector.maxFrameNo || total;
+  dibujo.room = lector; dibujo.initialize();
+  lector.onDestinationTimeReached = () => { busca = false; $("buscando").hidden = true; centrar(); if (destino != null) { const f = destino; destino = null; return irA(f); } lector.setSpeed(anda ? velocidad : 0); };
+  lector.onEnd = () => { anda = false; lector.setSpeed(0); botonPlay(); };
+  estado = "lista"; $("tapa").hidden = true; $("controles").hidden = false; $("marcador").hidden = false; $("linea").setAttribute("aria-valuemax", Math.round(total / FPS));
+  marcas(); camara(true);
+  // sin pedido: desde el saque (los primeros minutos de una rec suelen ser de espera)
+  const p = eventos.length && E.tiros.find((t) => t.f != null), saque = p ? Math.max(0, p.f - p.t * FPS - 60) : 0;
+  irA(pedido ? pedido.f : saque, true); pedido = null;
+  requestAnimationFrame(pintar);
+}
+function marcas() {
+  if (!E) return;
+  const pc = (f) => `${((100 * f) / total).toFixed(2)}%`;
+  $("marcas").innerHTML = E.tiros.filter((t) => t.f != null && !t.g).map((t) => `<i class="m q${t.q}" style="left:${pc(t.f)};height:${(4 + 14 * Math.sqrt(t.xg || 0)).toFixed(0)}px"></i>`).join("")
+    + E.goles.filter((g) => g.f != null).map((g) => `<i class="m gol q${g.q}" style="left:${pc(g.f)};background:currentColor"></i>`).join("");
+}
+function pintar() {
+  if (!lector) return;
+  try {
+    if (!sigue) dibujo.setOrigin({x: 0, y: 0});
+    dibujo.render();
+    const gs = lector.gameState, f = lector.getCurrentFrameNo(), pc = `${((100 * Math.min(f, total)) / total).toFixed(2)}%`;
+    $("gr").textContent = gs ? gs.redScore : 0; $("gb").textContent = gs ? gs.blueScore : 0; $("reloj").textContent = gs ? mmss(gs.timeElapsed).padStart(5, "0") : "00:00";
+    $("cabezal").style.left = $("visto").style.width = pc;
+    const seg = Math.floor(f / FPS); if (seg !== pintar.seg) { pintar.seg = seg; $("hora").innerHTML = `${mmss(seg)} <span>/ ${mmss(total / FPS)}</span>`; $("linea").setAttribute("aria-valuenow", seg); $("linea").setAttribute("aria-valuetext", mmss(seg)); }
+    let k = -1; for (let i = 0; i < eventos.length && eventos[i].d <= f; i++) if (f <= eventos[i].f + 90) k = i;
+    if (k !== marcada) { marcada = k; for (const b of $("jugadas").querySelectorAll("[data-i]")) { const y = +b.dataset.i === k; b.classList.toggle("ahora", y); if (y) $("jugadas").scrollTop = b.parentNode.offsetTop - $("jugadas").clientHeight / 2; } }
+  } catch { /* un cuadro que no se pudo dibujar: sigue con el próximo */ }
+  requestAnimationFrame(pintar);
+}
+const cuadro = () => (lector ? lector.getCurrentFrameNo() : 0);
+function centrar() { const b = lector?.gameState?.physicsState?.discs?.[0]; if (b && sigue) dibujo.setOrigin({x: b.pos.x, y: b.pos.y}); }
+function irA(f, reproducir) {  // para atrás tarda un poco: la rec se vuelve a jugar desde el principio
+  if (!lector) return cargarRec(P?.rec_pagina || `recs/${id}.hbr2`, f);
+  f = Math.max(0, Math.min(total - 1, Math.round(f)));
+  if (reproducir) { anda = true; botonPlay(); }
+  if (busca) { destino = f; return; }
+  busca = true; const a = cuadro(); $("buscando").hidden = f > a && f - a < 10 * FPS; lector.setSpeed(0); lector.setCurrentFrameNo(f);
+}
+function botonPlay() { $("play").textContent = anda ? "❚❚" : "▶"; $("play").setAttribute("aria-label", anda ? "Pausar" : "Reproducir"); }
+function playPausa() { if (!lector) return; anda = !anda; if (anda && cuadro() >= total - FPS) return irA(0, true); botonPlay(); if (!busca) lector.setSpeed(anda ? velocidad : 0); }
+function camara(s) {
+  sigue = s; $("camara").textContent = s ? "Ver toda la cancha" : "Seguir la pelota";
+  if (!dibujo) return; dibujo.followMode = s;
+  const c = $("cancha").getBoundingClientRect(), st = lector?.gameState?.stadium || {width: 1000, height: 500};
+  if (s) { dibujo.zoomCoeff = innerWidth > 760 ? 1 : 0.62; centrar(); } else dibujo.zoomCoeff = Math.min((c.width || 900) / (2 * st.width + 60), (c.height || 500) / (2 * st.height + 60));
+}
+const deFila = (x) => { const c = $("linea").getBoundingClientRect(); return Math.max(0, Math.min(1, (x - c.left) / c.width)) * total; };
+let arrastra = false;
+const fantasma = (x) => { const f = deFila(x); $("fantasma").hidden = false; $("fantasma").style.left = `${(100 * f) / total}%`; $("fantasma").textContent = mmss(f / FPS); };
+$("linea").addEventListener("pointerdown", (e) => { arrastra = true; $("linea").setPointerCapture(e.pointerId); fantasma(e.clientX); });
+$("linea").addEventListener("pointermove", (e) => { if (arrastra || e.pointerType === "mouse") fantasma(e.clientX); });
+$("linea").addEventListener("pointerup", (e) => { if (arrastra) irA(deFila(e.clientX)); arrastra = false; if (e.pointerType !== "mouse") $("fantasma").hidden = true; });
+$("linea").addEventListener("pointercancel", () => { arrastra = false; $("fantasma").hidden = true; });
+$("linea").addEventListener("pointerleave", () => { if (!arrastra) $("fantasma").hidden = true; });
+$("play").onclick = playPausa; $("cancha").onclick = playPausa;
+$("atras").onclick = () => irA(cuadro() - 5 * FPS); $("adelante").onclick = () => irA(cuadro() + 5 * FPS);
+const saltar = (d) => { const f = cuadro(), l = eventos.filter((e) => ver === "todo" || (ver === "lujos") === (e.c === "lujo")), e = d > 0 ? l.find((x) => x.d > f + 30) : l.filter((x) => x.d < f - 150).pop(); if (e) irA(e.d, true); };
+$("antes").onclick = () => saltar(-1); $("despues").onclick = () => saltar(1);
+$("velocidad").onclick = () => { const v = [0.5, 1, 2, 4]; velocidad = v[(v.indexOf(velocidad) + 1) % v.length]; $("velocidad").textContent = `${String(velocidad).replace(".", ",")}x`; $("velocidad").setAttribute("aria-label", `Velocidad: ${velocidad === 1 ? "normal" : velocidad}`); if (lector && anda && !busca) lector.setSpeed(velocidad); };
+$("camara").onclick = () => camara(!sigue);
+$("pantalla").onclick = () => (document.fullscreenElement ? document.exitFullscreen() : $("reproductor").requestFullscreen?.().catch(() => {}));
+const reencuadrar = () => { if (!sigue) setTimeout(() => camara(false), 60); };
+addEventListener("resize", reencuadrar); document.addEventListener("fullscreenchange", reencuadrar);
+document.addEventListener("keydown", (e) => {
+  if (!lector || e.ctrlKey || e.metaKey || e.altKey || (e.target.closest("button,a,.tiro") && (e.key === " " || e.key === "Enter"))) return;
+  const f = cuadro();
+  if (e.key === " " || e.key === "k") playPausa(); else if (e.key === "ArrowLeft") irA(f - 5 * FPS); else if (e.key === "ArrowRight") irA(f + 5 * FPS); else if (e.key === "f" || e.key === "F") $("pantalla").click(); else return;
+  e.preventDefault();
+});
+</script>
+</body>
+</html>
