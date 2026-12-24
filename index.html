@@ -49,14 +49,14 @@ document.documentElement.classList.add("con-paginas");
 :root{color-scheme:light dark;
   --papel:light-dark(#ffffff,#141414);--tinta:light-dark(#000000,#f4f4f4);--texto:light-dark(#2a2a2a,#d9d9d9);
   --gris:light-dark(#6b6b6b,#a3a3a3);--linea:light-dark(#e6e6e6,#2e2e2e);--fondo2:light-dark(#f5f5f5,#1d1d1d);
-  --rojo:#d1121c;--rojo2:#9e0b13;--gana:light-dark(#0f7a3a,#4fd086);--empata:light-dark(#8a6100,#e9b54a)}
+  --rojo:#d1121c;--rojo2:#9e0b13;--rojo-t:light-dark(#c8101a,#ff6a70);--gana-f:#0f7a3a;--empata-f:#8a6100;--gana:light-dark(#0f7a3a,#4fd086);--empata:light-dark(#8a6100,#e9b54a)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{margin:0;background:var(--papel);color:var(--texto);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;color:var(--tinta);line-height:1;margin:0}
 h2{font-size:clamp(32px,4.4vw,46px);font-weight:800;margin-bottom:18px}
-a{color:var(--rojo);text-underline-offset:3px}
+a{color:var(--rojo-t);text-underline-offset:3px}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}
 .franja{padding:clamp(36px,5vw,64px) max(5vw,18px)}
@@ -101,9 +101,9 @@ button{font:inherit;color:inherit}
 .racha{display:flex;align-items:center;gap:6px;margin-top:2px}
 .racha span{font-size:14px;color:var(--gris);margin-right:4px}
 .racha i{font:800 15px/26px "Barlow Condensed",sans-serif;font-style:normal;width:26px;height:26px;border-radius:6px;text-align:center;color:#fff;background:var(--rojo)}
-.racha i.g{background:var(--gana)}.racha i.e{background:var(--empata)}
+.racha i.g{background:var(--gana-f)}.racha i.e{background:var(--empata-f)}
 .afiche{min-height:330px;background:var(--papel);color:var(--texto);border-radius:18px;padding:clamp(20px,3vw,30px);box-shadow:0 24px 48px -24px #0009;position:relative;z-index:1}
-.afiche small{display:block;color:var(--rojo);font-weight:700;font-size:15px}
+.afiche small{display:block;color:var(--rojo-t);font-weight:700;font-size:15px}
 .afiche h2{font-size:clamp(40px,5.6vw,64px);font-weight:800;font-style:italic;margin:6px 0 4px;letter-spacing:-.01em}
 .afiche h2 em{font-style:inherit;color:var(--gris);font-weight:600;font-size:.55em;vertical-align:.25em;margin:0 .15em}
 .afiche .cuando{font-size:18px;margin:0 0 18px}
@@ -113,7 +113,7 @@ button{font:inherit;color:inherit}
 .cuenta div{background:var(--fondo2);border-radius:10px;padding:10px 6px;text-align:center}
 .cuenta b{display:block;font:800 clamp(28px,4vw,40px)/1 "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
 .cuenta span{font-size:13px;color:var(--gris)}
-.afiche .ahora{font:800 30px/1.1 "Barlow Condensed",sans-serif;color:var(--rojo);margin:0}
+.afiche .ahora{font:800 30px/1.1 "Barlow Condensed",sans-serif;color:var(--rojo-t);margin:0}
 .afiche .otros{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--linea);list-style:none;display:grid;gap:6px;font-size:15px}
 .afiche .otros li{display:flex;justify-content:space-between;gap:12px}
 .afiche .otros span{color:var(--gris);white-space:nowrap}
@@ -124,7 +124,7 @@ button{font:inherit;color:inherit}
   display:flex;align-items:center;gap:4px;padding:6px max(5vw,18px)}
 .menu a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--tinta);font-weight:600;padding:10px 14px;border-radius:8px;position:relative;transition:color .2s,background .2s}
 .menu a:hover{background:var(--fondo2)}
-.menu a[aria-current]{color:var(--rojo)}
+.menu a[aria-current]{color:var(--rojo-t)}
 .menu a[aria-current]::after{content:"";position:absolute;left:14px;right:14px;bottom:3px;height:3px;border-radius:2px;background:currentColor}
 .menu svg{display:none;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .menu .menu-marca{padding:4px;margin-right:8px}.menu-marca img{display:block;border-radius:9px}
@@ -159,7 +159,8 @@ footer p{margin:0}footer p+p{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 
 .fecha b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;color:var(--tinta)}
 .cruce{font:700 clamp(22px,2.6vw,28px)/1.1 "Barlow Condensed",sans-serif;color:var(--tinta);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .goles{font-variant-numeric:tabular-nums;padding:2px 10px;border-radius:6px;color:#fff;background:var(--rojo)}
-.goles.g{background:var(--gana)}.goles.e{background:var(--empata)}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.goles.g{background:var(--gana-f)}.goles.e{background:var(--empata-f)}
 .detalle{font-size:15px;color:var(--gris);margin-top:4px}
 .detalle a{white-space:nowrap}
 .placa{border:0;padding:0;background:none;cursor:zoom-in;border-radius:8px;overflow:hidden;width:150px;aspect-ratio:16/9;display:block}
@@ -173,7 +174,7 @@ footer p{margin:0}footer p+p{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 
 .ranking{list-style:none;margin:0;padding:0;counter-reset:r}
 .ranking li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--linea);counter-increment:r}
 .ranking li::before{content:counter(r);font:700 18px "Barlow Condensed",sans-serif;color:var(--gris)}
-.ranking li:first-child::before{color:var(--rojo)}
+.ranking li:first-child::before{color:var(--rojo-t)}
 .ranking li.nada{display:block}.ranking li.nada::before{content:none}
 .barra{height:6px;border-radius:3px;background:var(--rojo);margin-top:4px;opacity:.85}
 .ranking b{font:800 22px "Barlow Condensed",sans-serif;color:var(--tinta);font-variant-numeric:tabular-nums}
@@ -189,7 +190,7 @@ footer p{margin:0}footer p+p{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 
 /* ---------- cómo sumarse y glosario ---------- */
 .pasos{margin:0 0 28px;padding:0;list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px 28px}
 .pasos li{counter-increment:p;padding-top:12px;border-top:3px solid var(--rojo)}
-.pasos li::before{content:"Paso " counter(p);display:block;font:700 15px "Barlow Condensed",sans-serif;color:var(--rojo)}
+.pasos li::before{content:"Paso " counter(p);display:block;font:700 15px "Barlow Condensed",sans-serif;color:var(--rojo-t)}
 .pasos b{display:block;font:700 22px/1.15 "Barlow Condensed",sans-serif;color:var(--tinta);margin:2px 0 4px}
 .boton{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--rojo);color:#fff;font-weight:700;text-decoration:none}
 .boton:hover{background:var(--rojo2)}
@@ -307,7 +308,7 @@ dialog p{color:#fff;text-align:center;margin:10px 0 0;font-weight:600}
 .rapidas{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
 .rapidas button{flex:0 1 auto}
 .rapidas button{border:1.5px solid var(--linea);background:var(--papel);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;cursor:pointer}
-.rapidas button:hover{border-color:var(--rojo);color:var(--rojo)}
+.rapidas button:hover{border-color:var(--rojo);color:var(--rojo-t)}
 .chat form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--linea)}
 .chat input{flex:1;font:inherit;font-size:15px;border:1.5px solid var(--linea);border-radius:999px;padding:10px 14px;background:var(--papel);color:var(--texto)}
 .chat form button{border:0;background:var(--rojo);color:#fff;border-radius:999px;padding:0 16px;font-weight:700;cursor:pointer}
@@ -330,8 +331,8 @@ footer{padding:26px max(5vw,18px);color:var(--gris);font-size:15px;border-top:1p
 .historia-lead{margin:8px 0 0;color:var(--gris)}
 .gol-fecha{position:relative;overflow:hidden;margin:34px 0 6px;padding:20px 24px 18px 30px;border-radius:16px;background:var(--papel);border:1px solid var(--linea);display:grid;gap:2px;max-width:640px}
 .gol-fecha::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--rojo)}
-.revision,.disputa{color:#b45309;font-style:normal;font-weight:600}
-.gol-fecha .gf-que{color:var(--rojo);font-weight:700;font-size:15px}
+.revision,.disputa{color:light-dark(#a34a08,#f0a35a);font-style:normal;font-weight:600}
+.gol-fecha .gf-que{color:var(--rojo-t);font-weight:700;font-size:15px}
 .gol-fecha b{font-weight:800;font-style:italic;font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.01em}
 .gol-fecha small{color:var(--gris);font-size:14px;margin-top:6px}
 .records{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
@@ -493,7 +494,7 @@ button.ver-partido:hover{border-color:var(--rojo)}
 .gol-tarjeta{width:100%;height:100%;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;padding:12px 14px;border-radius:14px;
   border:1px solid var(--linea);background:var(--papel);color:var(--texto);cursor:pointer;font:inherit}
 .gol-tarjeta:hover{border-color:var(--rojo)}
-.gol-tarjeta .play{grid-row:span 3;width:40px;height:40px;border-radius:50%;background:var(--fondo2);display:grid;place-items:center;color:var(--rojo);font-size:15px}
+.gol-tarjeta .play{grid-row:span 3;width:40px;height:40px;border-radius:50%;background:var(--fondo2);display:grid;place-items:center;color:var(--rojo-t);font-size:15px}
 .gol-tarjeta b{font-weight:800;font-size:19px;color:var(--tinta);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .gol-tarjeta span,.gol-tarjeta small{color:var(--gris);font-size:14px}
 .gol-tarjeta .sello{justify-self:start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--fondo2);color:var(--tinta)}
@@ -563,6 +564,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 </nav>
 
 <main>
+<h1 class="solo-lector" id="h-pagina" hidden></h1>
 <div class="indice-caja" id="indice" hidden><div class="indice"></div></div>
 <section class="franja" id="ultimos" data-pag="inicio"><div class="ancho">
   <h2>Últimos partidos</h2>
@@ -2165,6 +2167,7 @@ function ir(guardado) {
     document.querySelectorAll("[data-pag]").forEach((s) => s.classList.toggle("va", s.dataset.pag === pag));
     document.querySelectorAll(".menu [data-ir]").forEach((a) => (a.dataset.ir === pag ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     document.title = pag === "inicio" ? TITULO : `${PAGINAS[pag]} · River Camp #5`;
+    $("h-pagina").hidden = pag === "inicio"; $("h-pagina").textContent = PAGINAS[pag];
     pintarIndice();
   }
   const s = e && e.closest("[data-pag]"), arriba = !e || (s === primeraDe(pag) && (e === s || e.id === "archivo-goles"));
