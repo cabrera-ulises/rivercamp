@@ -200,6 +200,25 @@ nav a:hover{background:var(--fondo2)}
 .ligas b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif;color:var(--tinta)}
 .ligas span{color:var(--gris);font-size:15px}
 .ligas .ver-partido{display:block}
+#tabla-liga{width:min(94vw,680px)}
+#tabla-liga .ficha{max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain}
+.va-liga{color:var(--tinta)!important;font-weight:700}
+#lista-ligas .ver-partido{display:inline-flex;margin-right:8px}
+.posiciones{width:100%;border-collapse:collapse;margin:14px 0 6px;font-variant-numeric:tabular-nums}
+.posiciones th,.posiciones td{padding:9px 6px;text-align:right;border-top:1px solid var(--linea)}
+.posiciones th{border-top:0;font-size:13px;font-weight:600;opacity:.75}
+.posiciones th:nth-child(2),.posiciones td:nth-child(2){text-align:left;width:99%;overflow-wrap:anywhere}
+.posiciones td:last-child{font-weight:800;color:var(--tinta)}
+.posiciones tr.nosotros td{background:color-mix(in srgb,var(--rojo) 12%,transparent);color:var(--tinta);font-weight:800}
+.posiciones tr.corte td{border-bottom:2px solid var(--rojo)}
+.partidos-liga{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:2px}
+.partidos-liga li{display:grid;grid-template-columns:1fr auto 1fr;gap:4px 10px;align-items:center;padding:9px 6px;border-top:1px solid var(--linea)}
+.partidos-liga li>:first-child{text-align:right}
+.partidos-liga li small{grid-column:1/-1;text-align:center;opacity:.75}
+.partidos-liga li.nosotros{background:color-mix(in srgb,var(--rojo) 9%,transparent);color:var(--tinta)}
+#tabla-liga details{border-top:1px solid var(--linea)}
+#tabla-liga summary{padding:12px 2px;min-height:44px;cursor:pointer;color:var(--tinta);font-weight:700}
+@media(max-width:460px){.posiciones .poco{display:none}}
 #reglas{width:min(94vw,640px)}
 #reglas .ficha{max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain}
 .reglas-resumen{margin:12px 0 16px;padding:12px 14px;list-style:none;border-radius:12px;background:color-mix(in srgb,var(--rojo) 9%,transparent);display:grid;gap:4px}
@@ -668,6 +687,9 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <span id="vg-estado" class="vg-estado" aria-live="polite"></span>
   </div>
 </dialog>
+<dialog id="tabla-liga" aria-labelledby="tabla-titulo">
+  <div class="ficha" id="tabla-cuerpo"></div>
+</dialog>
 <dialog id="reglas" aria-labelledby="reglas-titulo">
   <div class="ficha" id="reglas-cuerpo"></div>
 </dialog>
@@ -1073,6 +1095,41 @@ async function abrirReglas(nombre) {
 }
 $("lista-ligas").addEventListener("click", (e) => { const b = e.target.closest("[data-reglas]"); if (b) abrirReglas(b.dataset.reglas); });
 $("reglas").addEventListener("click", (e) => { if (e.target === $("reglas")) $("reglas").close(); });
+
+/* ---------- la tabla y los partidos de cada liga (tablas.json, también recién al abrir) ---------- */
+let tablasLigas = null;
+async function abrirTabla(nombre) {
+  const pintar = (html) => { $("tabla-cuerpo").innerHTML = `<h3 id="tabla-titulo">${esc(nombre)}</h3>${html}<div class="acciones"><button type="button" id="cerrar-tabla">Cerrar</button></div>`; $("cerrar-tabla").onclick = () => $("tabla-liga").close(); };
+  pintar("<p>Cargando…</p>");
+  $("tabla-liga").showModal();
+  try {
+    if (!tablasLigas) {
+      const r = await fetch("tablas.json");
+      if (!r.ok) throw new Error(r.status);
+      tablasLigas = await r.json();
+    }
+    const t = tablasLigas[nombre];
+    if (!t) return pintar("<p>La tabla de esta liga todavía no está cargada.</p>");
+    const n = (v) => (v == null ? "" : esc(String(v)));
+    const dif = (f) => (f.gf == null || f.gc == null ? "" : `${f.gf > f.gc ? "+" : ""}${f.gf - f.gc}`);
+    const posiciones = (filas, corte) => `<table class="posiciones"><thead><tr><th scope="col" aria-label="Puesto"></th><th scope="col">Equipo</th>
+      <th scope="col"><abbr title="Partidos jugados">PJ</abbr></th><th scope="col" class="poco"><abbr title="Ganados">G</abbr></th><th scope="col" class="poco"><abbr title="Empatados">E</abbr></th><th scope="col" class="poco"><abbr title="Perdidos">P</abbr></th>
+      <th scope="col"><abbr title="Diferencia de gol">DG</abbr></th><th scope="col"><abbr title="Puntos">Pts</abbr></th></tr></thead><tbody>
+      ${filas.map((f, i) => `<tr class="${f.equipo === "River" ? "nosotros" : ""}${corte && i + 1 === corte && corte < filas.length ? " corte" : ""}"><td>${i + 1}</td><td>${esc(f.equipo)}</td><td>${n(f.pj)}</td><td class="poco">${n(f.pg)}</td><td class="poco">${n(f.pe)}</td><td class="poco">${n(f.pp)}</td><td>${dif(f)}</td><td>${n(f.pts)}</td></tr>`).join("")}</tbody></table>`;
+    const partido = (p) => `<li class="${p.local === "River" || p.visitante === "River" ? "nosotros" : ""}"><span>${esc(p.local)}</span><b>${p.gl == null ? "vs" : `${n(p.gl)} - ${n(p.gv)}`}</b><span>${esc(p.visitante)}</span>
+      ${p.ts || p.fase ? `<small>${esc([p.ts ? dia(p.ts) : "", p.fase || ""].filter(Boolean).join(" · "))}</small>` : ""}</li>`;
+    const lista = (titulo, ps, abierto) => (ps.length ? `<details${abierto ? " open" : ""}><summary>${titulo} (${ps.length})</summary><ul class="partidos-liga">${ps.map(partido).join("")}</ul></details>` : "");
+    const jugados = t.partidos.filter((p) => p.gl != null).reverse(), vienen = t.partidos.filter((p) => p.gl == null);
+    pintar(`${t.situacion ? `<p>${esc(t.situacion)}</p>` : ""}${t.filas.length ? posiciones(t.filas, t.clasifican) : ""}
+      ${t.filas.length ? `<p><small>${t.fuente === "oficial" ? `La que publicó la liga, cargada el ${esc(dia(t.ts))}.` : "Calculada con los resultados cargados."}${t.clasifican ? ` Clasifican ${n(t.clasifican)}.` : ""}</small></p>` : ""}
+      ${lista("Los que vienen", vienen, true)}${lista("Resultados", jugados, false)}
+      ${(t.anteriores || []).slice().reverse().map((a) => `<details><summary>Temporada que terminó el ${esc(dia(a.hasta))}</summary>${posiciones(a.filas)}</details>`).join("")}`);
+  } catch {
+    pintar("<p>No se pudo cargar la tabla. Fijate la conexión y probá de nuevo.</p>");
+  }
+}
+$("lista-ligas").addEventListener("click", (e) => { const b = e.target.closest("[data-tabla]"); if (b) abrirTabla(b.dataset.tabla); });
+$("tabla-liga").addEventListener("click", (e) => { if (e.target === $("tabla-liga")) $("tabla-liga").close(); });
 
 /* ---------- página de cada partido (link para compartir: #partido/id) ---------- */
 const reloj = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
@@ -1847,7 +1904,9 @@ fetch(`datos.json?${Date.now()}`).then((r) => r.json()).then((d) => {
   plantel(d.plantel);
   $("lista-ligas").innerHTML = (d.ligas || []).map((l) => `<li><b>${esc(l.nombre)}${l.equipo === "reserva" ? " · Reserva" : ""}</b>
     <span>${esc((l.modos || []).join(" y ") || l.abreviacion || "")}</span>
+    ${l.va ? `<br><span class="va-liga">River va ${esc(String(l.va.puesto))}.º de ${esc(String(l.va.de))}, con ${esc(String(l.va.pts))} ${l.va.pts === 1 ? "punto" : "puntos"}</span>` : ""}
     ${l.link ? `<br><a href="${esc(l.link)}" target="_blank" rel="noopener">Entrar al Discord de la liga</a>` : ""}
+    ${l.tabla ? `<button type="button" class="ver-partido" data-tabla="${esc(l.nombre)}" aria-label="Ver la tabla y los partidos de ${esc(l.nombre)}">Ver la tabla</button>` : ""}
     ${l.reglas ? `<button type="button" class="ver-partido" data-reglas="${esc(l.nombre)}" aria-label="Ver las reglas de ${esc(l.nombre)}">Ver las reglas</button>` : ""}</li>`).join("")
     || `<li><p class="vacio">Todavía no hay ligas cargadas.</p></li>`;
   minecraft(d.minecraft, d.discord, d.invitacion);

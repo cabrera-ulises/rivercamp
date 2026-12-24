@@ -21,7 +21,7 @@ function validarIA(d) {
   if (!CLASES_IA.includes(d.clase)) return "clase inválida";
   if (!d.params || typeof d.params !== "object") return "faltan los números";
   const claves = Object.keys(d.params);
-  if (!claves.length || claves.length > 80) return "cantidad de números inválida";
+  if (!claves.length || claves.length > 160) return "cantidad de números inválida";
   for (const k of claves) {
     const v = d.params[k];
     if (!/^[a-zA-Z]{2,20}$/.test(k) || typeof v !== "number" || !Number.isFinite(v) || v < -5000 || v > 5000) return "número inválido: " + k;
