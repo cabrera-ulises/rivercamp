@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798168494,
+ "actualizado": 1798168914,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -948,6 +948,14 @@
  ],
  "noticias": [
   {
+   "id": "1585859926910173316",
+   "texto": "la feliz navida a todos.",
+   "ts": 1798168870,
+   "autor": "Pereyra",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1585859926910173316"
+  },
+  {
    "id": "1585858223133696101",
    "texto": "@​everyone \n# Feliz navidad a todos ustedes, abrazos.",
    "ts": 1798168464,
@@ -1018,14 +1026,6 @@
    "autor": "River Bot",
    "imagen": true,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1583149302836887654"
-  },
-  {
-   "id": "1582019546167119968",
-   "texto": "# 📅 Semana de River · 14/12 al 20/12\n## Esta semana\n🏆 Ofi AHPL vs Belgrano · <t:1797292800:F>\n🏆 Ofi LIHAX vs Independiente · <t:1797298200:F>\n🏆 Ofi LST vs Levite Hc · <t:1797384600:F>\n🏆 Ofi LST vs Potrero Street · <t:1797557400:F>\n🏆 Ofi LST vs Club Atletico Botella · <t:1797730200:F>\n\n## La semana pasada\n❌ 2-3 vs EDLP (LIHAX)\n❌ 6-7 vs ???\n✅ 2-1 vs Independiente\n❌ 1-2 vs Independiente\n🤝 3-3 vs Stade Brestois 29 (LST)\n✅ 2-1 vs ???\n✅ 4-2 vs ???\n❌ 2-3 vs ???\n✅ 2-1 vs Columbus Crew (LST)\n✅ 3-0 vs La ",
-   "ts": 1797253252,
-   "autor": "River Bot",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1582019546167119968"
   }
  ],
  "resultados": [
