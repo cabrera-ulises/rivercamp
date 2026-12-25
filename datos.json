@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798156794,
+ "actualizado": 1798168494,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -948,6 +948,14 @@
  ],
  "noticias": [
   {
+   "id": "1585858223133696101",
+   "texto": "@​everyone \n# Feliz navidad a todos ustedes, abrazos.",
+   "ts": 1798168464,
+   "autor": "FacuCARP",
+   "imagen": false,
+   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1585858223133696101"
+  },
+  {
    "id": "1584770721174003854",
    "texto": "@Jugador de River Plate \nDe la parte de FacuCARP, y lo digo en nombre de la comision, le mandamos felicitaciones a @Charles Leclerc por celebrar su cumpleaños, idolo del club y que cuando estuvo en el mismo hacia todo por querer mejorar.",
    "ts": 1797909183,
@@ -1018,14 +1026,6 @@
    "autor": "River Bot",
    "imagen": false,
    "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1582019546167119968"
-  },
-  {
-   "id": "1581425534368350220",
-   "texto": "# 📢 FICHAJES RIVER PLATE: A FIRMAR\nLos jugadores taggeados tienen que **firmar en el foro de cada liga indicada**. Si no firmás, no quedás habilitado. 🔴⚪\n\n### LIHAX\nhttps://discord.com/channels/1487977686528692266/1577097146178609173\n- @Bounou\n- @bufa\n- @Laavys\n- @martuu\n- @mago Love Sosa\n\n### HAXMEBOL\nhttps://discord.com/channels/1578816251663220758/1579544961076961320\n- @Bounou\n- @bufa\n- @𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊(retirado)\n- @Laavys\n- @martuu\n- @mago Love Sosa\n- @H. Acuña\n\n### LFH\nhttps://discord.com/channe",
-   "ts": 1797111628,
-   "autor": "arambarri",
-   "imagen": false,
-   "link": "https://discord.com/channels/1541960323425112154/1577486116783915118/1581425534368350220"
   }
  ],
  "resultados": [
