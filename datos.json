@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798253994,
+ "actualizado": 1798255974,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -937,15 +937,7 @@
    }
   }
  },
- "proximos": [
-  {
-   "ts": 1798248600,
-   "tipo": "ofi",
-   "liga": "LST",
-   "rival": "Palmeiras",
-   "modo": "x5"
-  }
- ],
+ "proximos": [],
  "noticias": [
   {
    "id": "1585859926910173316",
