@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798218714,
+ "actualizado": 1798252674,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5755,8 +5755,8 @@
    }
   },
   {
-   "nombre": "NS",
-   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/32d9cc4872541a71f0a3125d290254a1.png?size=128",
+   "nombre": "Melashka",
+   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/c6d45d53f09926be713ce4568979547b.png?size=128",
    "posiciones": [
     "DFC",
     "LAT"
@@ -5764,40 +5764,7 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": {
-    "pj": 18,
-    "goles": 1,
-    "asist": 2,
-    "mvp": 2,
-    "racha": [
-     "E",
-     "G",
-     "G",
-     "P",
-     "G"
-    ],
-    "ultimo": 1797381000,
-    "lujos": {
-     "intercepciones": 73,
-     "tirosCortados": 13,
-     "intercepcionesPeligrosas": 22,
-     "despejes": 34,
-     "duelosGanados": 6,
-     "esquineos": 8,
-     "rf": 6,
-     "pasesFiltrados": 11,
-     "pasesAtras": 2,
-     "tuyaMia": 4,
-     "amaguesPase": 1,
-     "desmarques": 2,
-     "olesPared": 2,
-     "toqueToque": 3,
-     "dejadas": 2,
-     "aguantadas": 2,
-     "falseos": 1
-    },
-    "pj_lujos": 18
-   }
+   "stats": null
   },
   {
    "nombre": "olveira.t&k",
