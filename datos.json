@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798324494,
+ "actualizado": 1798352633,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5548,18 +5548,6 @@
    }
   },
   {
-   "nombre": "chicas no se peleen por mi",
-   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/1901f831ba5857b3d8f43b1008253e8b.png?size=128",
-   "posiciones": [
-    "DFC",
-    "LAT"
-   ],
-   "cargo": null,
-   "debutante": false,
-   "reserva": false,
-   "stats": null
-  },
-  {
    "nombre": "el 5 que le gusta crear juego",
    "avatar": "https://cdn.discordapp.com/avatars/737892971067998218/7bbda6b80af20eb0e8d523aea09c678a.png?size=128",
    "posiciones": [
@@ -5777,6 +5765,18 @@
    "cargo": null,
    "debutante": false,
    "reserva": true,
+   "stats": null
+  },
+  {
+   "nombre": "Renx",
+   "avatar": "https://cdn.discordapp.com/avatars/1391944856317857792/1901f831ba5857b3d8f43b1008253e8b.png?size=128",
+   "posiciones": [
+    "DFC",
+    "LAT"
+   ],
+   "cargo": null,
+   "debutante": false,
+   "reserva": false,
    "stats": null
   },
   {
