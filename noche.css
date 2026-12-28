@@ -87,3 +87,5 @@ dialog::backdrop{background:rgba(8,6,9,.8);backdrop-filter:blur(6px)}
 footer{border-top-color:#ffffff1a}
 /* el asistente va a la derecha, así no tapa el menú */
 @media (min-width:761px){.con-paginas .burbuja,.chat{left:auto;right:18px}}
+.con-paginas .burbuja{display:none}  /* el asistente se abre desde el buscador */
+.bajada-l{margin:-6px 0 18px;color:var(--gris)}

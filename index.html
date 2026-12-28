@@ -533,6 +533,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 @media(max-width:620px){.vg-controles{flex-wrap:wrap}.vg-estado{flex-basis:100%;text-align:center}}
 </style>
 <link rel="stylesheet" href="noche.css">
+<link rel="stylesheet" href="club.css">
 <script src="escudos.js"></script>
 </head>
 <body>
@@ -558,10 +559,10 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <a class="menu-marca" href="#inicio" aria-label="River Camp #5, inicio" tabindex="-1"><img src="img/rivercamp-marca.svg" alt="" width="36" height="36"></a>
   <a href="#inicio" data-ir="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Inicio</a>
   <a href="#resultados" data-ir="partidos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Partidos</a>
-  <a href="#goleadores" data-ir="numeros"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-5"/></svg>Números</a>
-  <a href="#archivo-goles" data-ir="goles"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg>Goles</a>
-  <a href="#plantel" data-ir="club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V6z"/></svg>Club</a>
-  <a href="#guia" data-ir="ayuda"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-1 .7-1.5 1.2-1.5 2.3M12 17h.01"/></svg>Ayuda</a>
+  <a href="#plantel" data-ir="jugadores"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.600 3.600 0 0 1 0 6.400M18 14.500c2.200.7 3.500 2.600 3.500 5.500"/></svg>Jugadores</a>
+  <a href="#archivo-goles" data-ir="goles"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.500l5.500 3.500-5.500 3.500z"/></svg>Goles</a>
+  <a href="#historia" data-ir="club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 7.500-8 9-4.500-1.500-8-4-8-9V6z"/></svg>Club</a>
+  <button type="button" class="buscar-m" data-buscar aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>Buscar<kbd aria-hidden="true">/</kbd></button>
 </nav>
 
 <main>
@@ -595,9 +596,13 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <button class="mas" id="ver-mas" hidden>Ver más resultados</button>
 </div></section>
 
+<section class="franja" id="rivales" data-pag="partidos" hidden><div class="ancho"><h2>Rivales</h2><ul class="rivales" id="lista-rivales"></ul><button type="button" class="mas" id="mas-rivales" hidden></button></div></section>
+
 <section class="franja" id="ligas" data-pag="partidos"><div class="ancho"><h2>Ligas donde jugamos</h2><ul class="ligas" id="lista-ligas"></ul></div></section>
 
-<section class="franja" id="goleadores" data-pag="numeros"><div class="ancho">
+<section class="franja suave" id="plantel" data-pag="jugadores"><div class="ancho"><h2>Plantel</h2><div id="lista-plantel"></div></div></section>
+
+<section class="franja" id="goleadores" data-pag="jugadores"><div class="ancho">
   <div class="que-partidos" id="que-partidos" role="group" aria-label="Qué partidos cuentan" hidden>
     <button type="button" data-tipo="ofi" aria-pressed="false">Oficiales</button>
     <button type="button" data-tipo="amistoso" aria-pressed="false">Amistosos</button>
@@ -618,6 +623,8 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <p class="vacio" style="margin-top:22px;font-size:15px" id="que-cuenta">Las asistencias y las notas salen de las recs.</p>
 </div></section>
 
+<section class="franja suave" id="logros" data-pag="jugadores" hidden><div class="ancho"><h2>Logros</h2><p class="bajada-l">Se ganan solos, con cada rec que se analiza.</p><ul class="muro" id="lista-logros"></ul></div></section>
+
 <section class="franja" id="goles" data-pag="goles"><div class="ancho">
   <p class="vacio" id="sin-goles">Buscando los goles en las recs…</p>
   <div class="gol-fecha" id="gol-fecha" hidden></div>
@@ -635,7 +642,6 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button></div>
 </div></section>
 
-<section class="franja suave" id="plantel" data-pag="club"><div class="ancho"><h2>Plantel</h2><div id="lista-plantel"></div></div></section>
 
 <section class="franja" id="historia" data-pag="club" hidden><div class="ancho"><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
@@ -676,7 +682,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   </div>
 </div></section>
 
-<section class="franja" id="guia" data-pag="ayuda"><div class="ancho">
+<section class="franja" id="guia" data-pag="club"><div class="ancho">
   <h2>Cómo sacar la SS</h2>
   <p style="max-width:62ch;margin:0 0 20px">Para firmar en una liga te piden una captura donde se vea tu nick y tu avatar dentro de Haxball. Tocá cada imagen para verla en grande.</p>
   <div class="capturas">
@@ -686,13 +692,13 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   </div>
 </div></section>
 
-<section class="franja" id="glosario" data-pag="ayuda"><div class="ancho">
+<section class="franja" id="glosario" data-pag="club"><div class="ancho">
   <h2>Glosario</h2>
   <p style="max-width:62ch;margin:0 0 18px">Las palabras que vas a leer todo el tiempo en el Discord y en las ligas.</p>
   <dl class="glosario" id="lista-glosario"></dl>
 </div></section>
 
-<section class="franja" id="minecraft" data-pag="ayuda"><div class="ancho mc">
+<section class="franja" id="minecraft" data-pag="club"><div class="ancho mc">
   <div>
     <p class="mc-cartel">Un server de Minecraft para el club</p>
     <h2>River Camp Craft</h2>
@@ -758,6 +764,12 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 <dialog id="ficha" aria-labelledby="ficha-nombre">
   <div class="ficha" id="ficha-cuerpo"></div>
 </dialog>
+
+<dialog id="rival" aria-labelledby="rival-nombre"><div class="ficha" id="rival-cuerpo"></div></dialog>
+<dialog id="comparar" aria-labelledby="comparar-titulo"><div class="ficha" id="comparar-cuerpo"></div></dialog>
+<dialog id="buscador" aria-label="Buscar en la página"><label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>
+  <input id="buscar-texto" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Jugador, rival, fecha…" role="combobox" aria-expanded="true" aria-controls="buscar-lista" aria-autocomplete="list"></label>
+  <div id="buscar-lista" role="listbox" aria-label="Resultados"></div><p class="solo-lector" id="buscar-cuantos" role="status"></p></dialog>
 
 <button class="burbuja" id="abrir-chat" aria-expanded="false" aria-controls="chat" aria-label="Abrir el asistente de River Camp #5">
   <img src="img/rivercamp-marca.svg" alt=""></button>
@@ -1067,7 +1079,7 @@ function plantel(lista) {
   lujosDelClub(lista);
   document.querySelectorAll("[data-jugador]").forEach((b) => b.addEventListener("click", () => abrirFicha(b.dataset.jugador)));
   const enlace = location.hash.match(/^#jugador\/(.+)$/);
-  if (enlace) abrirFicha(decodeURIComponent(enlace[1]));
+  if (enlace) setTimeout(() => abrirFicha(decodeURIComponent(enlace[1])));  // cuando ya está club.js
 }
 
 /* ---------- los lujos que mide River Bot en las recs ---------- */
@@ -1130,8 +1142,8 @@ function abrirFicha(clave) {
       <div><b>${st.asist}</b><span>asistencias</span></div><div><b>${st.mvp}</b><span>MVP</span></div></div>
       ${(st.racha || []).length ? `<div class="racha" aria-label="Sus últimos partidos, del más viejo al más nuevo: ${st.racha.map((x) => nombreRacha[x]).join(", ")}"><span>Sus últimos partidos</span>${st.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>` : ""}`
       : `<p style="margin-top:16px">Todavía no tiene partidos con rec, o juega en Haxball con otro nick que el del Discord.</p>`}
-    ${lujosDeLaFicha(st)}
-    <div class="acciones"><button type="button" id="compartir-ficha">Compartir</button><button type="button" id="cerrar-ficha">Cerrar</button></div>`;
+    ${Club.logrosFicha(j)}${lujosDeLaFicha(st)}
+    <div class="acciones">${st && plantelActual.filter((x) => x.stats).length > 1 ? `<button type="button" data-comparar="${esc(clave)}">Comparar</button>` : ""}<button type="button" id="compartir-ficha">Compartir</button><button type="button" id="cerrar-ficha">Cerrar</button></div>`;
   $("cerrar-ficha").onclick = () => $("ficha").close();
   $("compartir-ficha").onclick = async () => {
     const url = `${location.origin}${location.pathname}#jugador/${encodeURIComponent(clave)}`;
@@ -1893,7 +1905,7 @@ function abrirChat(abrir) {
   if (abrir) {
     if (!mensajes.children.length) agregar("Bienvenido. Soy el asistente de River Camp #5. Puedo informarle sobre los próximos partidos, los resultados, las estadísticas y el plantel del club. ¿En qué puedo ayudarle?", "bot");
     $("pregunta").focus();
-  } else $("abrir-chat").focus();
+  }
 }
 $("abrir-chat").addEventListener("click", () => abrirChat(true));
 $("cerrar-chat").addEventListener("click", () => abrirChat(false));
@@ -2138,13 +2150,13 @@ function contar() {
 /* ---------- páginas ----------
    Todo sigue en un solo archivo: cada sección dice a qué página pertenece (data-pag) y se muestra la que corresponde al link.
    Los links de siempre (#ligas, #glosario, #partido/…, #jugador/…, #gol/…, ?clip=…) abren la página donde está eso. */
-const PAGINAS = {inicio: "Inicio", partidos: "Partidos", numeros: "Números", goles: "Goles", club: "Club", ayuda: "Ayuda"};
+const PAGINAS = {inicio: "Inicio", partidos: "Partidos", jugadores: "Jugadores", goles: "Goles", club: "Club"};
 const TITULO = document.title, lugares = new Map();
 let pagActual = "";
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 function destinoDe(hash) {  // [página, sección]
   const h = decodeURIComponent(hash.replace(/^#/, ""));
-  if (/^partido\//.test(h)) return ["partidos"]; if (/^jugador\//.test(h)) return ["club"]; if (/^gol\//.test(h)) return ["goles"];
+  if (/^(partido|rival)\//.test(h)) return ["partidos"]; if (/^(jugador|comparar)\//.test(h)) return ["jugadores"]; if (/^gol\//.test(h)) return ["goles"];
   if (!h) return [new URLSearchParams(location.search).get("clip") || new URLSearchParams(location.search).get("gol") ? "goles" : "inicio"];
   const e = document.getElementById(h), s = e && e.closest("[data-pag]");
   return s ? [s.dataset.pag, e] : ["inicio"];
@@ -2202,5 +2214,6 @@ document.addEventListener("error", (e) => {
   }
 }, true);
 </script>
+<script src="club.js"></script>
 </body>
 </html>

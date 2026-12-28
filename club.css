@@ -1,0 +1,46 @@
+/* buscador, rivales, logros y comparar (club.js) */
+.menu .buscar-m{margin-left:auto;display:flex;align-items:center;gap:10px;min-height:42px;padding:0 14px;border:0;border-radius:11px;background:#0b090c99;box-shadow:inset 0 2px 6px rgba(0,0,0,.4);color:var(--gris);font:600 15px Barlow,sans-serif;cursor:pointer}
+.menu .buscar-m:hover{color:#fff;background:#0b090ccc}.menu .buscar-m svg{display:block;width:19px;height:19px}.buscar-m kbd{padding:1px 7px;border-radius:5px;background:#ffffff1c;font:600 13px Barlow,sans-serif;color:#fff}
+@media (max-width:760px){.menu .buscar-m{flex:1;flex-direction:column;justify-content:center;gap:2px;margin:0;padding:7px 0 6px;min-height:0;background:none;box-shadow:none;color:var(--tinta);font-size:12px;line-height:1.2}.menu .buscar-m svg{width:23px;height:23px}.buscar-m kbd{display:none}}
+#buscador{width:min(640px,calc(100vw - 24px));max-height:min(640px,84vh);margin-top:9vh;padding:0;border:0;border-radius:18px;overflow:hidden;color:var(--texto);background:linear-gradient(180deg,#2b262e,#17141a);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 40px 90px rgba(0,0,0,.8)}
+#buscador[open]{display:flex;flex-direction:column}
+#buscador label{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #ffffff17}
+#buscador label svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--gris);stroke-width:2.2;stroke-linecap:round}
+#buscar-texto{flex:1;min-width:0;border:0;outline:0;background:none;color:#fff;font:600 21px Barlow,sans-serif}#buscar-texto::placeholder{color:#97909b}
+#buscar-lista{overflow-y:auto;padding:10px;display:grid;gap:4px;scrollbar-width:thin}
+#buscar-lista [role=option]{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;width:100%;min-height:58px;padding:8px 12px;border:0;border-radius:12px;background:none;color:var(--tinta);text-align:left;font:inherit;cursor:pointer}
+#buscar-lista [role=option]>svg:not(.escudo-n){justify-self:center;width:22px;height:22px;fill:none;stroke:var(--gris);stroke-width:2.2}
+#buscar-lista img,#buscar-lista .escudo-n{width:40px;height:40px;object-fit:cover;border-radius:50%}#buscar-lista .escudo-n{border-radius:0;object-fit:contain}
+#buscar-lista [aria-selected=true],#buscar-lista [role=option]:hover{background:#ffffff17}
+#buscar-lista b,#buscar-lista small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#buscar-lista small{color:var(--gris);font-size:14px}
+.ayuda-b{margin:8px 10px 12px;color:var(--gris)}.ayuda-b button{padding:5px 12px;border:0;border-radius:9px;background:var(--n-boton);box-shadow:var(--n-som-b);color:#fff;font:600 14px Barlow,sans-serif;cursor:pointer;margin:4px 2px}
+
+.rivales{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.rivales button{display:grid;justify-items:center;gap:8px;width:100%;height:100%;align-content:start;padding:20px 14px;border:0;border-radius:15px;background:var(--n-placa);box-shadow:var(--n-som);color:var(--tinta);font:inherit;text-align:center;cursor:pointer;transition:transform .18s cubic-bezier(.2,.8,.3,1),filter .18s}
+.rivales button:hover{transform:translateY(-4px);filter:brightness(1.12)}.rivales .escudo-n{width:92px;height:92px;filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
+.rivales b{font:800 25px/1.05 "Barlow Condensed",sans-serif;overflow-wrap:anywhere}.rivales span{color:var(--gris);font-size:14.5px}
+@media (max-width:640px){.rivales{grid-template-columns:1fr 1fr}.rivales .escudo-n{width:70px;height:70px}.rivales button{padding:16px 10px}}
+.duelo-r{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center}.duelo-r>div{display:grid;justify-items:center;gap:8px;font:800 24px/1.05 "Barlow Condensed",sans-serif;color:#fff;overflow-wrap:anywhere}
+.duelo-r .escudo-n{width:96px;height:96px;margin:0}.duelo-r strong{font:800 60px/1 "Barlow Condensed",sans-serif;color:#fff;white-space:nowrap}.duelo-r small{display:block;margin-top:6px;font:600 14px Barlow,sans-serif;color:var(--gris)}
+.duelo-r+p{margin-top:16px!important;text-align:center!important}.aviso-r{padding:10px 14px;border-radius:11px;background:#d6141f33;color:#fff!important}
+.cruces{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px}.cruces li>*{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;padding:10px 12px;border:0;border-radius:11px;background:#ffffff0d;color:var(--tinta);font:inherit;text-align:left}
+.cruces button{cursor:pointer}.cruces button:hover{background:#ffffff1c}.cruces small{display:block;color:var(--gris);font-size:14px}.cruces i{font-style:normal;font-weight:600;color:var(--rojo-t)}.cruces .goles{font:800 23px/1.2 "Barlow Condensed",sans-serif;white-space:nowrap}
+
+.medalla{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:linear-gradient(160deg,#c98a56,#6f3f1c);box-shadow:inset 0 2px 0 #ffffff59,inset 0 -3px 0 #0000004d,0 8px 16px -6px #000}
+.medalla svg{width:27px;height:27px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.medalla.n2{background:linear-gradient(160deg,#cfd4dc,#6d7480)}.medalla.n3{background:linear-gradient(160deg,#f2c84b,#96670c)}.medalla.n4{background:linear-gradient(160deg,#ff5a64,#8f0a13)}
+.muro{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}.muro>li{display:flex;gap:16px;padding:20px;border-radius:15px;background:var(--n-placa);box-shadow:var(--n-som)}.muro>li>div{flex:1;min-width:0}
+.muro h3{margin:0 0 8px;font:800 24px/1.1 "Barlow Condensed",sans-serif}.muro ol{list-style:none;margin:0 -8px;padding:0}.muro ol button{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:1px 10px;align-items:center;width:100%;min-height:48px;padding:5px 8px;border:0;border-radius:10px;background:none;color:var(--tinta);font:inherit;text-align:left;cursor:pointer}
+.muro ol button:hover{background:#ffffff14}.muro ol img{grid-row:1/3;width:32px;height:32px;border-radius:50%;object-fit:cover}.muro ol b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.muro ol span{grid-column:2;color:var(--gris);font-size:13.5px}.muro ol i{grid-area:1/3/3/4;font:800 25px "Barlow Condensed",sans-serif}.muro p{margin:8px 0 0;color:var(--gris);font-size:14px}
+.logros-f{margin-top:16px}.logros-f h4{font:700 15px Barlow,sans-serif;margin:0 0 8px;color:var(--gris)}.logros-f ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}.logros-f li{display:flex;align-items:center;gap:10px;color:var(--tinta)}
+.logros-f .medalla{width:40px;height:40px}.logros-f .medalla svg{width:21px;height:21px}.logros-f small{display:block;color:var(--gris);font-size:13.5px}.logros-f p{margin-top:10px}
+
+.lados{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:14px 0;color:var(--gris)}.lados label{display:grid;justify-items:center;gap:8px;min-width:0}.lados img{width:64px;height:64px;border-radius:50%;object-fit:cover;margin:0}.lados select{max-width:100%;min-height:44px;padding:0 10px;border:0;border-radius:10px;background:#423c47;color:#fff;font:600 16px Barlow,sans-serif}
+.versus{width:100%;border-collapse:separate;border-spacing:0 6px;table-layout:fixed}.versus th{width:38%;padding:0 6px;font:600 14px/1.2 Barlow,sans-serif;color:var(--gris);text-align:center}.versus td{position:relative;height:36px;padding:0 10px;border-radius:8px;background:#ffffff0d;overflow:hidden;color:var(--tinta)}
+.versus td:last-child{text-align:right}.versus td i{position:absolute;inset:0 0 0 auto;background:#6b6570}.versus td:last-child i{inset:0 auto 0 0}.versus td.gana i{background:linear-gradient(90deg,#a30c16,#d6141f)}.versus td b{position:relative;font:800 20px "Barlow Condensed",sans-serif;color:#fff}
+.versus td:first-child{text-align:right}.versus td:last-child{text-align:left}
+/* las fichas largas se recorren adentro, con los botones siempre a mano */
+#ficha,#rival,#comparar{width:min(620px,calc(100vw - 20px));max-width:none;max-height:none;padding:0;overflow:visible}
+#ficha .ficha,#rival .ficha,#comparar .ficha{max-height:calc(100dvh - 40px);overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;padding-bottom:0}
+#ficha .acciones,#rival .acciones,#comparar .acciones{position:sticky;bottom:0;margin:16px -22px 0;padding:12px 22px 16px;background:linear-gradient(transparent,#1a171d 26%)}
+@media (max-width:640px){.duelo-r>div{font-size:19px}.duelo-r .escudo-n{width:76px;height:76px}.duelo-r strong{font-size:50px}}
+@media (max-width:760px){.menu a:not(.menu-marca),.menu .buscar-m{flex:1 1 0;min-width:0}}

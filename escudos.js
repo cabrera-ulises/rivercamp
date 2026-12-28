@@ -9,6 +9,7 @@
   const color = (n) => { if (!llave(n)) return COLORES[6]; let h = 7; for (const c of String(n).toLowerCase()) h = (h * 31 + c.charCodeAt(0)) >>> 0; return COLORES[h % COLORES.length]; };
   const archivos = new Map(); let num = 0;
   window.Escudos = {
+    llave,
     listos: fetch("img/escudos/lista.json").then((r) => (r.ok ? r.json() : [])).then((l) => { for (const x of l) archivos.set(llave(x.archivo.replace(/\.\w+$/, "")), x); }).catch(() => {}),
     river: '<img class="escudo-n" src="img/escudo.png" alt="Escudo de River Camp" width="384" height="384">',
     de(n) {
