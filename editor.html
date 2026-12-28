@@ -204,7 +204,7 @@ body{background:radial-gradient(1000px 460px at 76% -8%,rgba(214,20,31,.3),trans
 <section class="cargar" id="cargar">
   <h1>Editor de recs</h1>
   <p>Mirá la rec como en el juego, marcá cuál es el 1T y el 2T, recortala y bajala lista para subir al bot con
-    <code>/subir-rec</code>. Si es de una sala de HaxOfi que se bugueó, se arregla sola.</p>
+    <code>/rec subir</code>. Si es de una sala de HaxOfi que se bugueó, se arregla sola.</p>
   <div class="soltar" id="soltar">
     <div class="icono" aria-hidden="true">📼</div>
     <p style="margin:10px 0 14px">Arrastrá la rec (<code>.hbr2</code>) acá, o</p>
@@ -304,7 +304,7 @@ body{background:radial-gradient(1000px 460px at 76% -8%,rgba(214,20,31,.3),trans
         <div class="discord">
           <b>Después, en Discord:</b>
           <ol>
-            <li>Escribí <code>/subir-rec</code> y en <code>rec</code> poné el archivo que bajaste.</li>
+            <li>Escribí <code>/rec subir</code> y en <code>rec</code> poné el archivo que bajaste.</li>
             <li>Elegí el partido (o el rival).</li>
             <li id="paso-tiempos"></li>
           </ol>
@@ -557,7 +557,7 @@ function resultado() {
   const t1 = de("1T"), t2 = de("2T");
   const calc = comoQueda(lista);
   $("paso-tiempos").innerHTML = calc.texto
-    ? `Va guardado en el nombre de la rec que bajás (<code>${esc(nombreEditada())}</code>): subila con <code>/subir-rec</code> y el bot lo lee solo. Si la subís de otra forma, en <code>tiempos</code> poné <span class="tiempos">${calc.texto}</span><br><small class="gris">Así el bot sabe que el 1T son los partidos ${t1} y el 2T ${t2.includes("+") ? "los" : "el"} ${t2} de la rec que bajaste${calc.disputados.length ? ". Los goles de pedazos cortados quedan <b>en disputa</b> hasta que el staff los confirme" : ""}.</small>`
+    ? `Va guardado en el nombre de la rec que bajás (<code>${esc(nombreEditada())}</code>): subila con <code>/rec subir</code> y el bot lo lee solo. Si la subís de otra forma, en <code>tiempos</code> poné <span class="tiempos">${calc.texto}</span><br><small class="gris">Así el bot sabe que el 1T son los partidos ${t1} y el 2T ${t2.includes("+") ? "los" : "el"} ${t2} de la rec que bajaste${calc.disputados.length ? ". Los goles de pedazos cortados quedan <b>en disputa</b> hasta que el staff los confirme" : ""}.</small>`
     : (t1 || t2) ? `Te falta marcar ${t1 ? "el 2T" : "el 1T"}. Si no, dejá <code>tiempos</code> vacío y el bot elige solo.`
                  : `Dejá <code>tiempos</code> vacío: el bot elige solo cuál es el 1T y cuál el 2T.`;
   $("queda").innerHTML = partes.join(" ");
@@ -595,7 +595,7 @@ function comoQueda(lista) {
   return r;
 }
 
-// el nombre de la rec editada lleva lo que marcaste, así el bot lo lee solo al subirla (sin copiar nada en /subir-rec):
+// el nombre de la rec editada lleva lo que marcaste, así el bot lo lee solo al subirla (sin copiar nada en /rec subir):
 // «-t2p3c4i» = tiempos 2+3,4i (p = +, c = coma, i = dado vuelta) y «-rojo»/«-azul» = de qué color jugó River en el 1T
 function nombreEditada() {
   const base = rec.nombre.replace(/\.hbr2?$/i, "").replace(/-editada(-t[0-9pci]+)?(-(rojo|azul))?$/i, "");
