@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798462914,
+ "actualizado": 1798481185,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5756,7 +5756,29 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": {
+    "pj": 1,
+    "goles": 0,
+    "asist": 1,
+    "mvp": 0,
+    "racha": [
+     "P"
+    ],
+    "ultimo": 1796514852,
+    "lujos": {
+     "rf": 4,
+     "pasesFiltrados": 1,
+     "cuerpeosGanados": 2,
+     "intercepciones": 10,
+     "intercepcionesPeligrosas": 2,
+     "tirosCortados": 2,
+     "despejes": 5,
+     "duelosGanados": 1,
+     "esquineos": 1,
+     "tuyaMia": 1
+    },
+    "pj_lujos": 1
+   }
   },
   {
    "nombre": "P R I N C E",
@@ -5777,7 +5799,40 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": {
+    "pj": 20,
+    "goles": 2,
+    "asist": 3,
+    "mvp": 2,
+    "racha": [
+     "E",
+     "G",
+     "G",
+     "P",
+     "G"
+    ],
+    "ultimo": 1797381000,
+    "lujos": {
+     "intercepciones": 93,
+     "tirosCortados": 13,
+     "intercepcionesPeligrosas": 27,
+     "despejes": 42,
+     "duelosGanados": 7,
+     "esquineos": 9,
+     "rf": 7,
+     "pasesFiltrados": 11,
+     "pasesAtras": 3,
+     "tuyaMia": 4,
+     "amaguesPase": 1,
+     "desmarques": 3,
+     "olesPared": 2,
+     "toqueToque": 3,
+     "dejadas": 2,
+     "aguantadas": 2,
+     "falseos": 1
+    },
+    "pj_lujos": 20
+   }
   },
   {
    "nombre": "riquelme (malo)",
@@ -5834,7 +5889,40 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": {
+    "pj": 16,
+    "goles": 5,
+    "asist": 6,
+    "mvp": 2,
+    "racha": [
+     "P",
+     "G",
+     "P",
+     "G",
+     "G"
+    ],
+    "ultimo": 1797381000,
+    "lujos": {
+     "rf": 12,
+     "centrosPared": 1,
+     "pasesAtras": 5,
+     "desmarques": 6,
+     "intercepciones": 114,
+     "intercepcionesPeligrosas": 18,
+     "aguantadas": 8,
+     "esquineos": 12,
+     "tuyaMia": 2,
+     "falseos": 1,
+     "pasesFiltrados": 11,
+     "tirosCortados": 3,
+     "duelosGanados": 6,
+     "despejes": 27,
+     "olesPared": 2,
+     "cuerpeosGanados": 3,
+     "dejadas": 1
+    },
+    "pj_lujos": 16
+   }
   },
   {
    "nombre": "tomi g",
@@ -5888,7 +5976,38 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": {
+    "pj": 8,
+    "goles": 8,
+    "asist": 1,
+    "mvp": 1,
+    "racha": [
+     "E",
+     "G",
+     "G",
+     "G",
+     "G"
+    ],
+    "ultimo": 1797379200,
+    "lujos": {
+     "olesPared": 3,
+     "rf": 8,
+     "intercepciones": 38,
+     "intercepcionesPeligrosas": 3,
+     "dejadas": 1,
+     "esquineos": 1,
+     "pasesFiltrados": 2,
+     "despejes": 7,
+     "duelosGanados": 2,
+     "desmarques": 1,
+     "aguantadas": 3,
+     "tuyaMia": 2,
+     "amaguesPase": 1,
+     "cuerpeosGanados": 1,
+     "tirosCortados": 1
+    },
+    "pj_lujos": 8
+   }
   },
   {
    "nombre": "𝘚𝘚𝘍",
