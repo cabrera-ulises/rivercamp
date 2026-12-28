@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798481185,
+ "actualizado": 1798482140,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -11,11 +11,11 @@
  "fotos": [],
  "asistente": "https://rivercamp-asistente.cabrera-ulises080610.workers.dev",
  "record": {
-  "pj": 12,
-  "pg": 7,
+  "pj": 13,
+  "pg": 8,
   "pe": 2,
   "pp": 3,
-  "gf": 30,
+  "gf": 33,
   "gc": 18
  },
  "goleadores": [
@@ -191,11 +191,11 @@
  "por_tipo": {
   "ofi": {
    "record": {
-    "pj": 12,
-    "pg": 7,
+    "pj": 13,
+    "pg": 8,
     "pe": 2,
     "pp": 3,
-    "gf": 30,
+    "gf": 33,
     "gc": 18
    },
    "goleadores": [
@@ -370,8 +370,8 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 12,
-    "ofis": 12,
+    "pj": 13,
+    "ofis": 13,
     "amistosos": 0,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -408,11 +408,11 @@
     "por_liga": [
      {
       "liga": "LST",
-      "pj": 5,
-      "pg": 3,
+      "pj": 6,
+      "pg": 4,
       "pe": 1,
       "pp": 1,
-      "gf": 11,
+      "gf": 14,
       "gc": 7
      },
      {
@@ -674,11 +674,11 @@
   },
   "todos": {
    "record": {
-    "pj": 31,
-    "pg": 16,
+    "pj": 32,
+    "pg": 17,
     "pe": 3,
     "pp": 12,
-    "gf": 81,
+    "gf": 84,
     "gc": 63
    },
    "goleadores": [
@@ -861,8 +861,8 @@
    ],
    "historia": {
     "desde": 1796344200,
-    "pj": 31,
-    "ofis": 12,
+    "pj": 32,
+    "ofis": 13,
     "amistosos": 19,
     "mayor_goleada": {
      "ts": 1796603400,
@@ -899,11 +899,11 @@
     "por_liga": [
      {
       "liga": "LST",
-      "pj": 5,
-      "pg": 3,
+      "pj": 6,
+      "pg": 4,
       "pe": 1,
       "pp": 1,
-      "gf": 11,
+      "gf": 14,
       "gc": 7
      },
      {
@@ -1021,6 +1021,34 @@
   }
  ],
  "resultados": [
+  {
+   "id": "1587173852751073550",
+   "goles_detalle": [],
+   "rec_pagina": null,
+   "clips": [],
+   "semana": "2026-52",
+   "ts": 1798248600,
+   "tipo": "ofi",
+   "liga": "LST",
+   "modo": "x5",
+   "rival": "Palmeiras",
+   "gf": 3,
+   "gc": 0,
+   "df": {
+    "gana": "river",
+    "jugado": [
+     null,
+     null
+    ],
+    "motivo": null,
+    "tipo": "df"
+   },
+   "goleadores": [],
+   "figura": null,
+   "posesion": null,
+   "rec": null,
+   "placa": "placas/1587173852751073550.png"
+  },
   {
    "id": "1583298734404665375",
    "goles_detalle": [
@@ -5245,115 +5273,14 @@
    "posesion": 47,
    "rec": "https://replay.thehax.pl/6027ec56-02a8-4dc6-8b5b-4634931e7eb6",
    "placa": "placas/1581523471287058525.png"
-  },
-  {
-   "id": "1581523439280324649",
-   "goles_detalle": [
-    {
-     "t": 399.4,
-     "river": false,
-     "autor": "igna!",
-     "asist": "chimi",
-     "contra": false
-    },
-    {
-     "t": 1058.9,
-     "river": true,
-     "autor": "flam🧉",
-     "asist": "殿Renato🖤",
-     "contra": false
-    },
-    {
-     "t": 1109.8,
-     "river": false,
-     "autor": "igna!",
-     "asist": "Ayrton",
-     "contra": false
-    },
-    {
-     "t": 1168.9,
-     "river": false,
-     "autor": "chimi",
-     "asist": "igna!",
-     "contra": false
-    },
-    {
-     "t": 1198.6,
-     "river": true,
-     "autor": "𝒮𝒶𝓁𝓋𝒶.",
-     "asist": "arambarri",
-     "contra": false
-    }
-   ],
-   "rec_pagina": "recs/1581523439280324649.hbr2",
-   "clips": [
-    {
-     "i": 1,
-     "autor": "flam🧉",
-     "asist": "殿Renato🖤",
-     "min": 1058.9,
-     "d": 69358,
-     "h": 69868,
-     "g": 69718,
-     "kmh": 69,
-     "contra": false,
-     "xg": 0.326,
-     "dist": 6,
-     "estilo": {
-      "pases": 0,
-      "paredes": 0,
-      "superados": 0,
-      "primera": false,
-      "control": 0,
-      "rf": false,
-      "rfPase": false,
-      "olePared": 0,
-      "afk": 1,
-      "amagues": 0,
-      "controlesPared": 0,
-      "salidasPresion": 0,
-      "filtrado": 0,
-      "filtradoHueco": null,
-      "centroPared": false,
-      "desmarque": false,
-      "cuerpeo": false,
-      "recuperacion": true,
-      "toqueToque": false,
-      "aguantada": false,
-      "dejada": false,
-      "angulo": 0.46,
-      "arquero": 54,
-      "arqueroFuera": 110,
-      "contrapie": false,
-      "tiroEntre": 1,
-      "rivales": 0
-     }
-    }
-   ],
-   "semana": "2026-49",
-   "ts": 1796430600,
-   "tipo": "ofi",
-   "liga": "LIHAX",
-   "modo": "x7",
-   "rival": "Belgrano",
-   "gf": 2,
-   "gc": 3,
-   "goleadores": [
-    "flam🧉",
-    "𝒮𝒶𝓁𝓋𝒶."
-   ],
-   "figura": "romualdo (7.2)",
-   "posesion": 39,
-   "rec": "https://replay.thehax.pl/2eaeb798-1250-439b-94c3-fcc70935a9b4",
-   "placa": "placas/1581523439280324649.png"
   }
  ],
  "racha": [
   "G",
-  "G",
   "P",
   "G",
-  "P"
+  "P",
+  "G"
  ],
  "plantel": [
   {
@@ -6152,8 +6079,8 @@
  ],
  "historia": {
   "desde": 1796344200,
-  "pj": 31,
-  "ofis": 12,
+  "pj": 32,
+  "ofis": 13,
   "amistosos": 19,
   "mayor_goleada": {
    "ts": 1796603400,
@@ -6190,11 +6117,11 @@
   "por_liga": [
    {
     "liga": "LST",
-    "pj": 5,
-    "pg": 3,
+    "pj": 6,
+    "pg": 4,
     "pe": 1,
     "pp": 1,
-    "gf": 11,
+    "gf": 14,
     "gc": 7
    },
    {
@@ -6319,12 +6246,6 @@
      "i": 0,
      "p": 6.2,
      "por": "casi sin chance (2% de xG), fuerte (66 km/h), de lejos (20 m), buena asistencia de gabi"
-    },
-    {
-     "r": "1581523439280324649",
-     "i": 1,
-     "p": 1.5,
-     "por": "arrancó con una recuperación, fuerte (69 km/h), buena asistencia de 殿Renato🖤 (regalado: de cerca y sin nadie que tape) (con 1 rival AFK)"
     }
    ]
   },
@@ -6673,6 +6594,11 @@
      "por": "un misil (93 km/h), de lejos (38 m), jugada larga, buena asistencia de Riquelme (malo) (regalado: arco libre) (con 2 rivales AFK)"
     }
    ]
+  },
+  "2026-52": {
+   "ranking": [],
+   "abierta": false,
+   "candidatos": []
   }
  },
  "lujos_semana": {
@@ -8093,21 +8019,6 @@
     "resto": true
    },
    {
-    "r": "1581523439280324649",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "殿Renato🖤",
-    "texto": "RF",
-    "desde": 17658,
-    "hasta": 17845,
-    "frame": 17755,
-    "valor": 0.85,
-    "rival": "Belgrano",
-    "ts": 1796430600,
-    "kmh": 98,
-    "resto": true
-   },
-   {
     "r": "1581523549749776395",
     "tipo": "combo",
     "nombre": "Jugada con varios lujos",
@@ -8257,21 +8168,6 @@
     "resto": true
    },
    {
-    "r": "1581523439280324649",
-    "tipo": "rf",
-    "nombre": "RF",
-    "jugador": "arambarri",
-    "texto": "RF",
-    "desde": 38266,
-    "hasta": 38452,
-    "frame": 38362,
-    "valor": 0.85,
-    "rival": "Belgrano",
-    "ts": 1796430600,
-    "kmh": 70,
-    "resto": true
-   },
-   {
     "r": "1581523549749776395",
     "tipo": "rf",
     "nombre": "RF",
@@ -8363,20 +8259,6 @@
     "resto": true
    },
    {
-    "r": "1581523439280324649",
-    "tipo": "combo",
-    "nombre": "Jugada con varios lujos",
-    "jugador": "arambarri",
-    "texto": "romualdo: intercepción peligrosa (cortó a igna!) · FacuCARP: atajó un remate de nicofla2,4 · arambarri: esquineo y salió desbordando → le ganó el cuerpo a cuerpo a chimi → control con la pared",
-    "desde": 21281,
-    "hasta": 22168,
-    "frame": 22078,
-    "valor": 0.8,
-    "rival": "Belgrano",
-    "ts": 1796430600,
-    "resto": true
-   },
-   {
     "r": "1581523549749776395",
     "tipo": "filtrado",
     "nombre": "Pase filtrado",
@@ -8421,20 +8303,6 @@
     "resto": true
    },
    {
-    "r": "1581523439280324649",
-    "tipo": "combo",
-    "nombre": "Jugada con varios lujos",
-    "jugador": "FacuCARP",
-    "texto": "FacuCARP: esquineo y la despejó → aguantó la pelota con un rival encima y se la dio a arambarri · arambarri: despeje",
-    "desde": 20590,
-    "hasta": 20958,
-    "frame": 20868,
-    "valor": 0.75,
-    "rival": "Belgrano",
-    "ts": 1796430600,
-    "resto": true
-   },
-   {
     "r": "1581523549749776395",
     "tipo": "centro",
     "nombre": "Centro con la pared",
@@ -8447,6 +8315,67 @@
     "rival": "Porongoles FC B",
     "ts": 1796603400,
     "a": "arambarri",
+    "resto": true
+   },
+   {
+    "r": "1581523549749776395",
+    "tipo": "centro",
+    "nombre": "Centro con la pared",
+    "jugador": "arambarri",
+    "texto": "centro con la pared (le llegó a flam🧉)",
+    "desde": 17832,
+    "hasta": 18124,
+    "frame": 18034,
+    "valor": 0.7,
+    "rival": "Porongoles FC B",
+    "ts": 1796603400,
+    "a": "flam🧉",
+    "resto": true
+   },
+   {
+    "r": "1581523549749776395",
+    "tipo": "centro",
+    "nombre": "Centro con la pared",
+    "jugador": "presidentesmuertos",
+    "texto": "centro con la pared (le llegó a flam🧉)",
+    "desde": 23898,
+    "hasta": 24113,
+    "frame": 24023,
+    "valor": 0.7,
+    "rival": "Porongoles FC B",
+    "ts": 1796603400,
+    "a": "flam🧉",
+    "resto": true
+   },
+   {
+    "r": "1581523549749776395",
+    "tipo": "centro",
+    "nombre": "Centro con la pared",
+    "jugador": "arambarri",
+    "texto": "centro con la pared (le llegó a presidentesmuertos)",
+    "desde": 31118,
+    "hasta": 31386,
+    "frame": 31296,
+    "valor": 0.7,
+    "rival": "Porongoles FC B",
+    "ts": 1796603400,
+    "a": "presidentesmuertos",
+    "resto": true
+   },
+   {
+    "r": "1581523549749776395",
+    "tipo": "filtrado",
+    "nombre": "Pase filtrado",
+    "jugador": "arambarri",
+    "texto": "pase filtrado a presidentesmuertos",
+    "desde": 19520,
+    "hasta": 19869,
+    "frame": 19779,
+    "valor": 0.65,
+    "rival": "Porongoles FC B",
+    "ts": 1796603400,
+    "a": "presidentesmuertos",
+    "rivales": 3,
     "resto": true
    }
   ]
