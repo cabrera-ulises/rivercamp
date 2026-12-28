@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar a la sala · River Camp #5</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0c0f">
+<link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;color:#f3f1ee;font:17px/1.5 Barlow,system-ui,sans-serif;text-align:center;
+  background:radial-gradient(900px 480px at 50% -10%,rgba(209,18,28,.5),transparent 70%),radial-gradient(700px 400px at 50% 112%,rgba(209,18,28,.28),transparent 70%),#0e0c0f}
+main{width:min(430px,100%);display:grid;justify-items:center}
+img{width:156px;height:156px;filter:drop-shadow(0 18px 22px rgba(0,0,0,.7)) drop-shadow(0 0 30px rgba(227,6,19,.4))}
+h1{margin:18px 0 6px;font:800 46px/1 "Barlow Condensed",Barlow,sans-serif}
+p{margin:0;color:#cdc8cf}
+a.b{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;margin-top:12px;padding:10px 20px;border-radius:12px;color:#fff;font-weight:600;font-size:18px;text-decoration:none;
+  background:linear-gradient(180deg,#46414b,#302c34);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 10px rgba(0,0,0,.4);transition:transform .14s,filter .14s}
+a.b.ir{margin-top:26px;background:linear-gradient(180deg,#f0333d,#b30a15);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 14px 34px -6px rgba(209,18,28,.7)}
+a.b:hover{transform:translateY(-2px);filter:brightness(1.1)}a.b:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+small{display:block;margin-top:20px;color:#bdb8c0;font-size:15px}small a{color:#fff}
+@media (prefers-reduced-motion:reduce){a.b{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <img src="img/escudo.png" alt="Escudo de River Camp">
+  <h1 id="titulo">Entrando a la sala</h1>
+  <p id="texto">Si te pregunta, dejá que abra River Haxball.</p>
+  <a class="b ir" id="app">Abrir en River Haxball</a>
+  <a class="b" id="web">Entrar por haxball.com</a>
+  <small id="pie">La contraseña está en el mensaje de Discord. ¿No tenés la app? <a href="https://github.com/cabrera-ulises/river-haxball/releases/latest">Bajala acá</a>.</small>
+</main>
+<script>
+const c = new URLSearchParams(location.search).get("c") || "", $ = (i) => document.getElementById(i);
+if (!/^[\w-]{6,30}$/.test(c)) {
+  $("titulo").textContent = "Ese link no sirve"; $("texto").textContent = "Le falta el código de la sala. Pedí el link de nuevo en Discord.";
+  $("app").hidden = $("web").hidden = $("pie").hidden = true;
+} else {
+  $("web").href = "https://www.haxball.com/play?c=" + c;
+  $("app").href = "riverhaxball://sala/" + c;
+  if (/android|iphone|ipad|mobile/i.test(navigator.userAgent)) {  // la app es para Windows: en el celu, directo a Haxball
+    $("app").hidden = true; $("web").classList.add("ir"); $("texto").textContent = "En el celular se entra por la página de Haxball."; $("titulo").textContent = "Entrar a la sala";
+  } else setTimeout(() => { location.href = $("app").href; }, 250);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+name: Lista de escudos
+on:
+  push:
+    branches: [main]
+    paths: ["img/escudos/**"]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node img/escudos/armar_lista.js
+      - run: |
+          git config user.name "River Bot"; git config user.email "bot@users.noreply.github.com"
+          git add img/escudos/lista.json; git diff --cached --quiet && exit 0
+          git commit -m "Lista de escudos"; for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 3; done; exit 1
