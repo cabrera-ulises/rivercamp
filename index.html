@@ -1282,13 +1282,13 @@ function golDeLaFecha(g) {
 // Se dibujan con el mismo lector y dibujante que el editor de recs (se cargan recién cuando hacen falta).
 // Cada gol: {rec, d, h} = desde y hasta la jugada en cuadros de la rec (60 por segundo), sacados del análisis de River Bot.
 const Goles = (() => {
-  let api = null, texturas = null;
+  let api = null;
   const recs = new Map();
   const script = (src) => new Promise((ok, mal) => {
     const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => mal(new Error(src)); document.head.appendChild(s);
   });
   const libs = () => api || (api = (async () => {
-    for (const s of ["editor/pako.min.js", "editor/hax-api.js", "editor/visor-renderer.js"]) await script(s);
+    for (const s of ["editor/pako.min.js", "editor/hax-api.js", "editor/visor-renderer.js", "editor/texturas.js"]) await script(s);
     window.JSON5 = window.JSON5 || {parse: JSON.parse, stringify: JSON.stringify};
     return abcHaxballAPI(window);
   })().catch((e) => { api = null; throw e; }));
@@ -1296,15 +1296,6 @@ const Goles = (() => {
     if (!recs.has(url)) recs.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.arrayBuffer(); })
       .then((b) => new Uint8Array(b)).catch((e) => { recs.delete(url); throw e; }));
     return recs.get(url);
-  };
-  const textura = (base) => {
-    const c = document.createElement("canvas"); c.width = c.height = 64;
-    const x = c.getContext("2d");
-    x.fillStyle = base; x.fillRect(0, 0, 64, 64);
-    let semilla = 7;
-    const azar = () => ((semilla = (semilla * 16807) % 2147483647) / 2147483647);
-    for (let i = 0; i < 700; i++) { x.fillStyle = azar() < 0.5 ? "rgba(0,0,0,0.05)" : "rgba(255,255,255,0.04)"; x.fillRect(azar() * 64, azar() * 64, 2, 2); }
-    return c;
   };
   const todos = new Set();
   addEventListener("resize", () => todos.forEach((r) => r.ajustar()));
@@ -1318,11 +1309,10 @@ const Goles = (() => {
     async jugar(clip) {
       const token = ++this.token;
       const API = await libs();
-      const bytes = await bajar(clip.rec);
+      const [bytes, images] = await Promise.all([bajar(clip.rec), texturasCancha()]);
       if (token !== this.token) return false;
       this.soltar();
-      texturas = texturas || {grass: textura("#718C5A"), concrete: textura("#555555"), concrete2: textura("#4A4A4A")};
-      const renderer = new RendererHaxball(API, {canvas: this.canvas, paintGame: true, images: texturas});
+      const renderer = new RendererHaxball(API, {canvas: this.canvas, paintGame: true, images});
       globalThis.__hxRaros = []; // las recs de HaxOfi traen un evento raro: el lector parchado lo saltea
       const si = (n) => (...a) => { if (!this.buscando) try { renderer[n](...a); } catch (e) { /* solo es el cartel */ } };
       const lector = API.Replay.read(bytes.slice(), {onTeamGoal: si("onTeamGoal"), onGameStart: si("onGameStart"),

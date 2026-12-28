@@ -308,6 +308,7 @@ tr.afuera td{opacity:.4}
 <script src="editor/hax-api.js"></script>
 <script src="editor/tiempos.js"></script>
 <script src="editor/visor-renderer.js"></script>
+<script src="editor/texturas.js"></script>
 <script>
 "use strict";
 const $ = (id) => document.getElementById(id);
@@ -639,25 +640,13 @@ const VELOCIDADES = [0.5, 1, 2, 4, 8];
 let velocidad = 1, pestanaActiva = -2;
 const marcado = {gol: -2, chat: -2};
 
-function textura(base) {
-  const c = document.createElement("canvas"); c.width = c.height = 64;
-  const x = c.getContext("2d");
-  x.fillStyle = base; x.fillRect(0, 0, 64, 64);
-  let semilla = 7;
-  const azar = () => ((semilla = (semilla * 16807) % 2147483647) / 2147483647);
-  for (let i = 0; i < 700; i++) {
-    x.fillStyle = azar() < 0.5 ? "rgba(0,0,0,0.05)" : "rgba(255,255,255,0.04)";
-    x.fillRect(azar() * 64, azar() * 64, 2, 2);
-  }
-  return c;
-}
-
-function abrirVisor(bytes) {
+async function abrirVisor(bytes) {
   cerrarVisor();
   if (!window.RendererHaxball) return;
+  const images = await texturasCancha();
+  if (rec?.bytes !== bytes) return; // mientras cargaban abrió otra
   try {
-    const renderer = new RendererHaxball(API, {canvas: $("cancha"), paintGame: true,
-      images: {grass: textura("#718C5A"), concrete: textura("#555555"), concrete2: textura("#4A4A4A")}});
+    const renderer = new RendererHaxball(API, {canvas: $("cancha"), paintGame: true, images});
     const si = (nombre) => (...a) => { if (!visor.buscando) try { renderer[nombre](...a); } catch (e) { /* solo es el cartel */ } };
     globalThis.__hxRaros = [];
     const lector = API.Replay.read(bytes.slice(), {onTeamGoal: si("onTeamGoal"), onGameStart: si("onGameStart"),

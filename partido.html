@@ -277,17 +277,14 @@ async function cargarRec(url, cuadro) {
   estado = "cargando"; $("tapa-texto").textContent = "Cargando la rec…";
   try {
     window.JSON5 = window.JSON5 || {parse: JSON.parse, stringify: JSON.stringify};
-    const [bytes] = await Promise.all([fetch(url).then((r) => { if (!r.ok) throw new Error("rec " + r.status); return r.arrayBuffer(); }), guion("editor/pako.min.js"), guion("editor/hax-api.js").then(() => guion("editor/visor-renderer.js"))]);
+    const [bytes] = await Promise.all([fetch(url).then((r) => { if (!r.ok) throw new Error("rec " + r.status); return r.arrayBuffer(); }), guion("editor/pako.min.js"), guion("editor/hax-api.js").then(() => guion("editor/visor-renderer.js")), guion("editor/texturas.js")]);
+    const images = await texturasCancha();
     API = API || abcHaxballAPI(window);
-    abrir(new Uint8Array(bytes));
+    abrir(new Uint8Array(bytes), images);
   } catch (e) { console.error(e); estado = "nada"; $("tapa-texto").textContent = "No pude abrir la rec. Tocá para probar de nuevo."; }
 }
-function textura(base) {
-  const c = document.createElement("canvas"); c.width = c.height = 64; const x = c.getContext("2d"); x.fillStyle = base; x.fillRect(0, 0, 64, 64); let s = 7; const azar = () => (s = (s * 16807) % 2147483647) / 2147483647;
-  for (let i = 0; i < 700; i++) { x.fillStyle = azar() < 0.5 ? "rgba(0,0,0,0.05)" : "rgba(255,255,255,0.04)"; x.fillRect(azar() * 64, azar() * 64, 2, 2); } return c;
-}
-function abrir(bytes) {
-  dibujo = new RendererHaxball(API, {canvas: $("cancha"), paintGame: true, images: {grass: textura("#718C5A"), concrete: textura("#555555"), concrete2: textura("#4A4A4A")}});
+function abrir(bytes, images) {
+  dibujo = new RendererHaxball(API, {canvas: $("cancha"), paintGame: true, images});
   const si = (n) => (...a) => { if (!busca) try { dibujo[n](...a); } catch { /* sólo es el cartel */ } };
   globalThis.__hxRaros = [];
   total = new DataView(bytes.buffer, bytes.byteOffset).getUint32(8) || 1;
