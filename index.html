@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>River Camp #5 · Haxball</title>
 <meta name="description" content="River Camp #5, el club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
-<meta name="theme-color" content="#d1121c">
+<meta name="theme-color" content="#0e0c0f">
 <meta property="og:title" content="River Camp #5">
 <meta property="og:description" content="El club de River Plate en Haxball: próximo partido, resultados, estadísticas, plantel y cómo sumarse.">
 <meta property="og:url" content="https://rivercamp.pages.dev/">
@@ -532,6 +532,8 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 @media(max-width:620px){.vg-menu-descarga{align-items:stretch;flex-direction:column}.vg-opcion select{max-width:none;width:100%}.vg-menu-descarga button{width:100%}}
 @media(max-width:620px){.vg-controles{flex-wrap:wrap}.vg-estado{flex-basis:100%;text-align:center}}
 </style>
+<link rel="stylesheet" href="noche.css">
+<script src="escudos.js"></script>
 </head>
 <body>
 <header class="franja portada" id="portada" data-pag="inicio">
@@ -542,8 +544,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <div class="club">
       <div class="marca-club"><img class="escudo-rc" src="img/escudo-rc.webp" alt="Escudo de River Camp #5" width="300" height="300" fetchpriority="high">
       <h1 class="logo"><picture>
-        <source srcset="img/rivercamp-logo-oscuro.svg" media="(prefers-color-scheme: dark)">
-        <img src="img/rivercamp-logo-claro.svg" alt="River Camp #5" width="801" height="358"></picture></h1></div>
+        <img src="img/rivercamp-logo-oscuro.svg" alt="River Camp #5" width="801" height="358"></picture></h1></div>
       <p>El club de River Plate en Haxball. Todo lo que pasa en el Discord, acá.</p>
       <a class="en-discord" id="en-discord" target="_blank" rel="noopener" style="visibility:hidden"><span class="vivo"></span><span id="en-discord-texto"></span></a>
       <div class="campania" id="campania" aria-label="Campaña en oficiales"></div>
@@ -905,29 +906,30 @@ const yaJugado = (e, jugados) => (jugados || []).some((r) => r.tipo === e.tipo &
 function afiche(proximos, jugados) {
   const ahora = Date.now() / 1000;
   const lista = (proximos || []).filter((e) => e.ts > ahora - 2 * 3600 && !yaJugado(e, jugados));
-  if (!lista.length) {
-    $("afiche").innerHTML = `<small>Próximo partido</small><h2>A confirmar</h2>
-      <p class="cuando">Cuando el staff programe el próximo partido, aparece acá.</p>${enlacesCalendario()}`;
+  const duelo = (rival, medio) => `<div class="duelo"><div>${Escudos.river}River</div>${medio}<div>${Escudos.de(rival)}${esc(rival || "Rival")}</div></div>`;
+  const pintar = (rival) => $("portada").style.setProperty("--rival-rgb", Escudos.rgb(rival));
+  if (!lista.length) {  // sin partido en agenda, la portada es del último que se jugó
+    const u = (jugados || [])[0];
+    if (!u) { $("afiche").innerHTML = `<h2 class="texto">Ya viene el próximo</h2><p class="cuando">Cuando el staff programe el partido, aparece acá.</p>${enlacesCalendario()}`; return; }
+    const como = (u.gf > u.gc ? "Ganamos" : u.gf < u.gc ? "Perdimos" : "Empatamos") + (u.df ? (u.df.tipo === "abandono" ? " por abandono" : " por DF") : "");
+    pintar(u.rival);
+    $("afiche").innerHTML = `<small>El último: ${esc(competencia(u))}${u.modo ? `, ${esc(u.modo)}` : ""}</small>${duelo(u.rival, `<h2>${u.gf} - ${u.gc}</h2>`)}
+      <p class="cuando">${como} el ${esc(dia(u.ts))}</p>${u.id ? `<div class="acciones-af"><button type="button" class="boton" data-partido="${esc(u.id)}">${u.rec_pagina ? "Ver el partido y la rec" : "Ver el partido"}</button></div>` : ""}${enlacesCalendario()}`;
     return;
   }
   const [p, ...resto] = lista;
-  $("afiche").innerHTML = `<small>${esc(competencia(p))}${p.modo ? `, ${esc(p.modo)}` : ""}</small>
-    <h2>River <em>vs</em> ${esc(p.rival || "a confirmar")}</h2>
-    <p class="cuando">${esc(dia(p.ts))}, a las ${hora(p.ts)}</p>${previa(p)}<div id="cuenta"></div>
+  pintar(p.rival);
+  $("afiche").innerHTML = `<small>${esc(competencia(p))}${p.modo ? `, ${esc(p.modo)}` : ""}</small>${duelo(p.rival, '<h2 id="cuenta" role="timer"></h2>')}
+    <p class="cuando">${esc(dia(p.ts))}, a las ${hora(p.ts)}</p>${previa(p)}
     ${resto.length ? `<ul class="otros">${resto.slice(0, 3).map((e) =>
       `<li>${esc(competencia(e))} vs ${esc(e.rival || "a confirmar")}<span>${corta(e.ts)} ${hora(e.ts)}</span></li>`).join("")}</ul>` : ""}
     ${enlacesCalendario()}`;
+  const dos = (n) => String(n).padStart(2, "0");
   const tic = () => {
-    const falta = p.ts - Date.now() / 1000;
-    if (falta <= 0) {
-      $("cuenta").className = "";
-      $("cuenta").innerHTML = `<p class="ahora">${falta > -2 * 3600 ? "Se está jugando" : "Ya se jugó"}</p>`;
-      return;
-    }
-    const partes = [[Math.floor(falta / 86400), "días"], [Math.floor(falta % 86400 / 3600), "horas"],
-                    [Math.floor(falta % 3600 / 60), "minutos"], [Math.floor(falta % 60), "segundos"]];
-    $("cuenta").className = "cuenta";
-    $("cuenta").innerHTML = partes.map(([n, t]) => `<div><b>${String(n).padStart(2, "0")}</b><span>${t}</span></div>`).join("");
+    const falta = Math.round(p.ts - Date.now() / 1000), c = $("cuenta");
+    c.className = falta <= 0 ? "texto" : "";
+    c.textContent = falta <= 0 ? (falta > -2 * 3600 ? "Se está jugando" : "Ya se jugó") : falta >= 48 * 3600 ? `${Math.round(falta / 86400)} días`
+      : `${Math.floor(falta / 3600)}:${dos(Math.floor(falta / 60) % 60)}:${dos(falta % 60)}`;
   };
   tic();
   setInterval(tic, 1000);
@@ -957,7 +959,7 @@ async function discordDelClub(d) {
   if (!invitacion) return;
   if (widget && info.id) {  // el widget oficial de Discord: quién está conectado y el botón para entrar
     if (!$("widget-discord")) {
-      const oscuro = matchMedia("(prefers-color-scheme: dark)").matches;
+      const oscuro = true;
       $("invitacion-sumate").innerHTML = `<iframe id="widget-discord" class="widget-discord" title="El Discord de River Camp #5"
         src="https://discord.com/widget?id=${encodeURIComponent(info.id)}&theme=${oscuro ? "dark" : "light"}" width="350" height="420"
         allowtransparency="true" frameborder="0" loading="lazy"
@@ -1008,7 +1010,7 @@ function filaPartido(r) {
     if (r.rec && !r.rec_pagina) datos.push(`<a href="${esc(r.rec)}" target="_blank" rel="noopener">Ver la rec</a>`);
     const titulo = `River ${r.gf} - ${r.gc} ${r.rival || ""}`.trim();
     return `<li class="partido">
-      <div class="fecha">${r.ts ? `<b>${corta(r.ts)}</b>${anio(r.ts)}` : ""}</div>
+      <div class="fecha">${r.ts ? `<b>${corta(r.ts)}</b>${anio(r.ts)}` : ""}</div>${Escudos.de(r.rival)}
       <div><div class="cruce">River <span class="goles ${clase}" aria-label="${estado}">${r.gf} - ${r.gc}</span> ${esc(r.rival || "Rival sin nombre")}</div>
         <div class="detalle">${esc(competencia(r))}${datos.length ? ". " + datos.join(". ") : ""}</div>
         ${r.df ? `<div class="detalle">⚖️ ${r.df.tipo === "abandono"
@@ -1029,7 +1031,7 @@ $("ver-mas").addEventListener("click", () => { mostrando += 8; resultados(); });
 function resumenes(d) {
   $("lista-ultimos").innerHTML = todos.slice(0, 3).map(filaPartido).join(""); $("ultimos").hidden = !todos.length;
   const ahora = Date.now() / 1000, vienen = (d.proximos || []).filter((e) => e.ts > ahora - 2 * 3600 && !yaJugado(e, d.resultados));
-  $("lista-proximos").innerHTML = vienen.map((e) => `<li class="partido"><div class="fecha"><b>${corta(e.ts)}</b>${hora(e.ts)}</div>
+  $("lista-proximos").innerHTML = vienen.map((e) => `<li class="partido"><div class="fecha"><b>${corta(e.ts)}</b>${hora(e.ts)}</div>${Escudos.de(e.rival)}
     <div><div class="cruce">River vs ${esc(e.rival || "a confirmar")}</div><div class="detalle">${esc(competencia(e))}${e.modo ? `, ${esc(e.modo)}` : ""}. ${esc(dia(e.ts))}</div></div></li>`).join("");
   $("proximos").hidden = !vienen.length;
 }
@@ -1238,7 +1240,7 @@ function abrirPartido(id) {
   history.replaceState(history.state, "", `#partido/${encodeURIComponent(id)}`);
   $("partido").showModal();
 }
-for (const l of ["partidos", "lista-ultimos"]) $(l).addEventListener("click", (e) => { const b = e.target.closest("[data-partido]"); if (b) abrirPartido(b.dataset.partido); });
+for (const l of ["partidos", "lista-ultimos", "afiche"]) $(l).addEventListener("click", (e) => { const b = e.target.closest("[data-partido]"); if (b) abrirPartido(b.dataset.partido); });
 $("partido").addEventListener("close", () => { if (location.hash.startsWith("#partido/")) history.replaceState(history.state, "", hashDeAca()); });
 $("partido").addEventListener("click", (e) => { if (e.target === $("partido")) $("partido").close(); });
 
@@ -1273,7 +1275,7 @@ function golDeLaFecha(g) {
   if (!g || !g.autor) return;
   const datosGol = [g.kmh ? `${g.kmh} km/h` : "", g.dist != null ? `de ${g.dist} metros` : ""].filter(Boolean).join(", ");
   $("gol-fecha").innerHTML = `<span class="gf-que">Gol de la fecha</span>
-    <b>${esc(g.autor)}</b><span>vs ${esc(g.rival || "rival")}${g.asist ? `, con asistencia de ${esc(g.asist)}` : ""}${datosGol ? ` · ${esc(datosGol)}` : ""}</span>
+    <b>${esc(g.autor)}</b><span>vs ${esc(g.rival || "rival sin nombre")}${g.asist ? `, con asistencia de ${esc(g.asist)}` : ""}${datosGol ? ` · ${esc(datosGol)}` : ""}</span>
     <small>Lo votó el server de Discord${g.ts ? `, partido del ${esc(corta(g.ts))}` : ""}.</small>`;
   $("gol-fecha").hidden = false;
 }
@@ -1945,11 +1947,10 @@ $("form-chat").addEventListener("submit", async (e) => {
   }
 });
 
-window.__datos.then((d) => {
+Promise.all([window.__datos, Escudos.listos]).then(([d]) => {
   // un rival cargado como "???" (amistoso sin nombre) se muestra como "rival sin nombre", no con signos de pregunta
-  const sinNombre = (x) => { if (x && /^\s*\?+\s*$/.test(x.rival || "")) x.rival = ""; };
-  (d.resultados || []).forEach(sinNombre);
-  ["mayor_goleada", "mas_goles"].forEach((k) => sinNombre(d.historia && d.historia[k]));
+  // «???» es un rival que no se cargó: se saca de todos lados y cada parte dice «sin nombre»
+  (function sinNombre(x) { if (!x || typeof x !== "object") return; if (typeof x.rival === "string" && /^\s*\?+\s*$/.test(x.rival)) x.rival = ""; Object.values(x).forEach(sinNombre); })(d);
   club = d;
   const rec = d.record || {};
   $("campania").innerHTML = [[rec.pj, "oficiales"], [rec.pg, "ganados"], [rec.pe, "empatados"], [rec.pp, "perdidos"],

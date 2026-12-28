@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Partido · River Camp #5</title>
 <meta name="description" content="La rec del partido con sus estadísticas: goles, tiros, jugadas y los números de cada jugador.">
-<meta name="theme-color" content="#0a0e15">
+<meta name="theme-color" content="#0e0c0f">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
 <link rel="preload" href="fuentes/condensed-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -117,6 +117,18 @@ td .q1{color:var(--river);font-weight:700}td .q0{color:var(--rival);font-weight:
   .chico-no{display:none!important}.marcador{font-size:20px}.visor canvas{aspect-ratio:4/3}.fila{justify-content:center}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<style>
+/* el estilo Noche, igual que el resto de la página */
+:root{--fondo:#0e0c0f;--panel:#1e1b21;--panel2:#2a262e;--linea:#3a343e;--texto:#dedad8;--gris:#bcb6bf;--tinta:#f7f4f1;--rojo:#d6141f;--rojo2:#a30c16;
+  --n-som:inset 0 1px 0 rgba(255,255,255,.13),0 20px 38px -20px rgba(0,0,0,.9)}
+body{background:radial-gradient(1000px 460px at 76% -8%,rgba(214,20,31,.3),transparent 70%),radial-gradient(800px 500px at 4% 108%,rgba(214,20,31,.14),transparent 70%),var(--fondo);background-attachment:fixed}
+.barra{border-bottom-color:#ffffff1a}
+.escudo-n{display:inline-block;width:1.5em;height:1.5em;vertical-align:-.34em;margin:0 .12em}
+.reproductor{border:0;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 34px 70px -24px #000}
+.controles,.marcador{background:linear-gradient(180deg,#29242c,#1a171d)!important}
+.tapa{background:rgba(14,12,15,.74)!important}.tapa b{background:linear-gradient(180deg,#ee3a44,#b20d18)!important;box-shadow:0 14px 30px rgba(214,20,31,.6)}
+</style>
+<script src="escudos.js"></script>
 </head>
 <body>
 <header class="ancho"><nav class="barra" aria-label="River Camp #5"><a href="./#resultados">← Partidos</a><span class="esp"></span><a id="bajar-rec" download hidden>Bajar la rec</a><a id="editar-rec" class="chico-no" hidden>Editar</a></nav></header>
@@ -182,7 +194,8 @@ const traer = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status)
   }
   const nombre = (P?.rival || "").replace(/\?/g, "").trim(); rival = nombre || "Rival sin nombre";
   const gf = P ? P.gf : E.goles.filter((g) => g.q).length, gc = P ? P.gc : E.goles.filter((g) => !g.q).length;
-  $("titulo").innerHTML = `<span class="river">River</span> <span class="res">${esc(gf)} - ${esc(gc)}</span> <span class="rival">${esc(rival)}</span>`;
+  $("titulo").innerHTML = `<span class="river">${Escudos.river}River</span> <span class="res">${esc(gf)} - ${esc(gc)}</span> <span class="rival">${esc(rival)}${Escudos.de(rival)}</span>`;
+  Escudos.listos.then(() => { const e = $("titulo").querySelector(".rival .escudo-n"); if (e) e.outerHTML = Escudos.de(rival); });
   document.title = `River ${gf} - ${gc} ${rival} · River Camp #5`;
   const cuando = P?.ts ? new Date(P.ts * 1000).toLocaleDateString("es-AR", {weekday: "long", day: "numeric", month: "long", timeZone: "America/Argentina/Buenos_Aires"}) : "";
   $("meta").textContent = [P?.tipo === "ofi" ? P.liga || "Oficial" : P?.tipo === "amistoso" ? "Amistoso" : "", P?.modo, cuando, P?.figura ? `MVP: ${P.figura}` : ""].filter(Boolean).join(" · ");

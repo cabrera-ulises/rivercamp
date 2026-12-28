@@ -1,0 +1,89 @@
+/* El estilo Noche: el mismo de River Haxball (placas con degradé, luces de la tribuna, escudos). Va después de los estilos
+   de cada página y sólo cambia el aspecto. */
+:root{color-scheme:dark;
+  --papel:#1e1b21;--tinta:#f7f4f1;--texto:#dedad8;--gris:#bcb6bf;--linea:#3a343e;--fondo2:#2a262e;--rojo:#d6141f;--rojo2:#a30c16;--rojo-t:#ff7a80;
+  --gana-f:#1c7f42;--empata-f:#77600f;--gana:#6fdc98;--empata:#edc364;
+  --n-negro:#0e0c0f;--n-placa:linear-gradient(180deg,#29242c,#1b181e 60%);--n-boton:linear-gradient(180deg,#46414b,#302c34);--n-rojo:linear-gradient(180deg,#ee3a44,#b20d18);
+  --n-som:inset 0 1px 0 rgba(255,255,255,.13),0 20px 38px -20px rgba(0,0,0,.9);--n-som-b:inset 0 1px 0 rgba(255,255,255,.18),0 4px 10px rgba(0,0,0,.4);
+  --n-som-r:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 0 rgba(0,0,0,.22),0 12px 26px -8px rgba(214,20,31,.65)}
+html{background:var(--n-negro)}
+body{background:radial-gradient(1100px 620px at 82% 640px,rgba(214,20,31,.17),transparent 70%),radial-gradient(900px 700px at 6% 1500px,rgba(214,20,31,.12),transparent 70%),var(--n-negro)}
+.suave{background:none}
+:focus-visible{outline-color:#fff}
+.escudo-n{display:block;flex:none;object-fit:contain}
+
+/* botones */
+.boton,.entrar-discord,.ficha .acciones a,.que-partidos button[aria-pressed=true],.selector button[aria-pressed=true],.chat form button{background:var(--n-rojo);box-shadow:var(--n-som-r);border:0}
+.boton,.mas,.ver-partido,button.ver-partido,.calendario a,.indice a,.ficha .acciones a,.ver-todos,.semanas button,.rapidas button{border-radius:11px!important;transition:transform .14s cubic-bezier(.2,.8,.3,1),filter .14s}
+.mas,button.ver-partido,.calendario a,.indice a,.ficha .acciones a.sec,.ver-todos,.semanas button,.rapidas button{background:var(--n-boton);box-shadow:var(--n-som-b);border:0;color:var(--tinta)}
+.semanas button[aria-pressed=true]{background:var(--n-rojo);box-shadow:var(--n-som-r);color:#fff}
+.boton:hover,.mas:hover,button.ver-partido:hover,.calendario a:hover,.indice a:hover,.ficha .acciones a:hover,.ver-todos:hover,.semanas button:hover{filter:brightness(1.13);transform:translateY(-2px)}
+.boton:hover{background:var(--n-rojo)}
+.boton:active,.mas:active,button.ver-partido:active,.indice a:active{transform:translateY(1px) scale(.98)}
+button.ver-partido{min-height:40px;padding:0 16px;font-size:15px}
+.que-partidos,.selector{background:#0b090c99;border-color:transparent;border-radius:13px;box-shadow:inset 0 2px 6px rgba(0,0,0,.4)}
+.que-partidos button,.selector button{border-radius:10px}
+
+/* menú */
+.menu{background:linear-gradient(180deg,rgba(33,29,36,.94),rgba(18,15,20,.94));border-bottom:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 12px 26px -12px rgba(0,0,0,.8)}
+.menu a{border-radius:10px;padding:10px 16px}
+.menu a:hover{background:rgba(255,255,255,.11)}
+.menu a[aria-current]:not(.menu-marca){color:#17151a;background:linear-gradient(180deg,#fff,#dcd7d2);box-shadow:0 6px 16px -4px rgba(0,0,0,.7)}
+.menu a[aria-current]::after{display:none}
+@media (max-width:760px){.menu{border-top:0;box-shadow:0 -12px 26px -10px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.12)}.menu a{margin:0 1px}}
+
+/* portada: los dos escudos y la cuenta, arriba del gol que se juega de fondo */
+.portada{min-height:min(720px,92vh);display:flex;align-items:flex-end;background:#120d14;padding-top:64px}
+.portada::before{display:none}
+.portada::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(640px 380px at 0 24%,rgba(226,30,42,.4),transparent 70%),radial-gradient(640px 380px at 100% 30%,rgba(var(--rival-rgb,120,130,150),.3),transparent 70%),linear-gradient(0deg,var(--n-negro),transparent 26%)}
+.fondo-goles::after{background:radial-gradient(90% 80% at 50% 42%,rgba(14,12,15,.44),rgba(14,12,15,.9))}
+.portada .ancho{width:100%;grid-template-columns:minmax(0,1fr);gap:26px;justify-items:center}
+.afiche{order:-1;width:min(900px,100%);min-height:0!important;padding:0;background:none;box-shadow:none;text-align:center;color:#eceae8}
+.afiche small{color:#fff;font-size:19px;font-weight:600;text-shadow:0 2px 10px #000}
+.afiche .duelo{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(10px,3vw,44px);align-items:center;margin:10px 0 0}
+.afiche .duelo>div{display:grid;justify-items:center;gap:12px;font:800 clamp(24px,4.4vw,46px)/1 "Barlow Condensed",sans-serif;color:#fff;text-shadow:0 3px 14px #000;overflow-wrap:anywhere}
+.afiche .duelo .escudo-n{width:clamp(88px,17vw,190px);height:clamp(88px,17vw,190px);filter:drop-shadow(0 18px 20px rgba(0,0,0,.7)) drop-shadow(0 0 30px rgba(226,30,42,.42))}
+.afiche .duelo>div:last-child .escudo-n{filter:drop-shadow(0 18px 20px rgba(0,0,0,.7)) drop-shadow(0 0 30px rgba(var(--rival-rgb,120,130,150),.42))}
+.afiche h2{margin:0;font:800 clamp(44px,10.5vw,112px)/1 "Barlow Condensed",sans-serif;letter-spacing:-1px;font-variant-numeric:tabular-nums;white-space:nowrap;text-shadow:0 4px 20px #000}
+.afiche h2.texto{font-size:clamp(32px,6vw,66px);white-space:normal}
+.afiche .cuando{margin:16px 0 0;font-size:19px;color:#fff;text-shadow:0 2px 10px #000}
+.afiche .previa{margin:4px 0 0;color:#d8d3d9;font-size:16px}
+.afiche .otros{border-top:0;max-width:520px;margin:16px auto 0;padding:0}.afiche .otros span{color:#d8d3d9}
+.afiche .calendario{display:grid;justify-items:center;margin-top:12px}.afiche .calendario ul{justify-content:center}
+.afiche .acciones-af{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
+.club{width:100%;flex-flow:row wrap;align-items:center;justify-content:center;gap:12px 34px;padding:16px 24px!important;border-radius:16px;background:linear-gradient(180deg,rgba(45,40,49,.9),rgba(26,23,29,.92));box-shadow:var(--n-som)}
+.club .escudo-rc,.club>p{display:none}.club h1.logo img{width:132px}
+.club .campania{margin:0;min-height:0;gap:10px 26px}.club .racha{margin:0}
+.club .campania b{font-size:31px}
+.que-gol{box-shadow:var(--n-som-b);background:rgba(24,20,27,.86)}
+@media (max-width:640px){.portada{padding-top:66px;min-height:0}.club{gap:14px 20px}.club h1.logo img{width:110px}.club .campania{justify-content:center;min-height:0!important}.club .campania b{font-size:27px}.afiche small{font-size:16px}}
+
+/* partidos: cada uno, una placa con su escudo */
+.partidos{border-top:0;display:grid;gap:10px}
+.partido,.partido:hover{grid-template-columns:66px 62px minmax(0,1fr) auto;padding:14px 18px;border:0;border-radius:15px;background:var(--n-placa);box-shadow:var(--n-som);transition:transform .18s cubic-bezier(.2,.8,.3,1),filter .18s}
+.partido:hover{transform:translateX(5px);filter:brightness(1.1)}
+.partido.espera{min-height:112px}
+.partido .escudo-n{width:62px;height:62px}
+.partido>.vacio{grid-column:1/-1}
+.goles{border-radius:8px;padding:3px 12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.placa{border-radius:11px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+@media (max-width:640px){.partido,.partido:hover{grid-template-columns:46px minmax(0,1fr);gap:8px 14px;padding:14px;align-items:start}.partido .fecha{grid-column:1/-1;display:flex;gap:6px;align-items:baseline}.partido .fecha b{font-size:17px}.partido .escudo-n{width:46px;height:46px}.partido .placa{grid-column:1/-1;width:100%}}
+
+/* el resto de las placas */
+.tres>div,.dos>div,#bloque-notas,.lujos-club,.pasos li,.record,.ligas li,.discord,.gol-fecha,.glosario div,.jugadores .jugador,.modos button,.cuenta div{background:var(--n-placa);box-shadow:var(--n-som);border:0;border-radius:15px}
+.tres>div,.dos>div,#bloque-notas,.lujos-club{padding:22px 24px}
+.tres>div h2{font-size:32px}
+.ranking li{border-bottom-color:#ffffff14}.ranking li:last-child{border-bottom:0}
+.barra,.barra-pos i{background:linear-gradient(90deg,#8f0a13,#ee3a44)}
+.pasos li{padding:18px 20px}.pasos li::before{display:none}
+.pasos{gap:14px}.ligas{gap:12px}.ligas li,.glosario div{padding:18px 20px}.glosario{gap:12px}
+.gol-fecha::before{display:none}
+.jugadores .jugador{border-radius:999px;padding:6px 16px 6px 6px}.jugadores .jugador:hover{border:0;filter:brightness(1.15)}
+.modos button[aria-pressed=true]{box-shadow:var(--n-som),0 0 0 2px var(--rojo),0 12px 30px -14px rgba(214,20,31,.8)}
+.cancha,.zoom img{box-shadow:0 0 0 1px rgba(255,255,255,.1),0 26px 50px -20px #000}
+.ficha,.chat{background:radial-gradient(560px 260px at 84% -12%,rgba(214,20,31,.34),transparent 72%),linear-gradient(180deg,#29242c,#17141a 50%);border:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 40px 90px rgba(0,0,0,.8)}
+.chat header{background:none}.msj.yo{background:var(--n-rojo)}
+dialog::backdrop{background:rgba(8,6,9,.8);backdrop-filter:blur(6px)}
+footer{border-top-color:#ffffff1a}
+/* el asistente va a la derecha, así no tapa el menú */
+@media (min-width:761px){.con-paginas .burbuja,.chat{left:auto;right:18px}}
