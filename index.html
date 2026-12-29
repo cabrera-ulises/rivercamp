@@ -535,6 +535,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 <link rel="stylesheet" href="noche.css">
 <link rel="stylesheet" href="club.css">
 <script src="escudos.js"></script>
+<script src="relato.js"></script>
 </head>
 <body>
 <header class="franja portada" id="portada" data-pag="inicio">
@@ -561,7 +562,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <a href="#resultados" data-ir="partidos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Partidos</a>
   <a href="#plantel" data-ir="jugadores"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.600 3.600 0 0 1 0 6.400M18 14.500c2.200.7 3.500 2.600 3.500 5.500"/></svg>Jugadores</a>
   <a href="#archivo-goles" data-ir="goles"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.500l5.500 3.500-5.500 3.500z"/></svg>Goles</a>
-  <a href="#historia" data-ir="club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 7.500-8 9-4.500-1.500-8-4-8-9V6z"/></svg>Club</a>
+  <a href="#temporada" data-ir="club"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 7.500-8 9-4.500-1.500-8-4-8-9V6z"/></svg>Club</a>
   <button type="button" class="buscar-m" data-buscar aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>Buscar<kbd aria-hidden="true">/</kbd></button>
 </nav>
 
@@ -583,6 +584,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <li><b>Firmá en las ligas</b>Con la SS de tu nick y avatar quedás habilitado para los oficiales.</li>
   </ol>
   <p id="invitacion-sumate"><a class="boton" href="#guia">Ver cómo sacar la SS</a></p>
+  <p><a class="mas" href="app.html">Bajar River Haxball, la app del club</a></p>
 </div></section>
 
 <section class="franja" id="proximos" data-pag="partidos" hidden><div class="ancho">
@@ -642,6 +644,9 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button></div>
 </div></section>
 
+
+<section class="franja" id="temporada" data-pag="club" hidden><div class="ancho"><h2>La temporada, contada</h2><p class="historia-lead" id="temporada-lead"></p>
+    <ol class="relato" id="relato"></ol><button type="button" class="ver-todos" id="ver-relato" aria-expanded="false" aria-controls="relato" hidden></button></div></section>
 
 <section class="franja" id="historia" data-pag="club" hidden><div class="ancho"><h2>Historia del club</h2><p class="historia-lead" id="historia-lead"></p>
     <div class="records" id="records"></div>
@@ -727,7 +732,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
 </main>
 
 <footer><p id="pie">Los datos los carga River Bot desde el Discord del club.</p>
-  <p><a href="editor.html">Editor de recs</a> <a href="visor/">Visor de recs</a> <a href="#glosario">Glosario</a> <a href="#minecraft">Minecraft</a></p></footer>
+  <p><a href="app.html">River Haxball, la app</a> <a href="editor.html">Editor de recs</a> <a href="visor/">Visor de recs</a> <a href="#glosario">Glosario</a> <a href="#minecraft">Minecraft</a></p></footer>
 
 <dialog id="visor" aria-label="Imagen en grande">
   <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
@@ -1274,6 +1279,7 @@ function estadisticas(d, tipo) {
   ranking("lista-asist", s.asistidores, "asist", "asistencias");
   $("bloque-notas").hidden = !(s.promedios || []).length;
   ranking("lista-notas", s.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
+  temporada(d.resultados);
   historiaClub(d.historia);  // está en Club: siempre la completa, no cambia con el filtro de Números
   $("que-cuenta").textContent = `Cuentan ${NOMBRE_TIPO[tipo]}. Las asistencias y las notas salen de las recs.`;
 }
@@ -1847,6 +1853,16 @@ async function goles(d) {
   }
 }
 
+function temporada(todos) {
+  const l = (todos || []).filter((r) => r.tipo === "ofi" && Number.isFinite(r.gf) && Number.isFinite(r.gc)).sort((a, b) => b.ts - a.ts);
+  $("temporada").hidden = !l.length || !window.Relato;
+  if ($("temporada").hidden) return;
+  $("temporada-lead").textContent = "Los últimos " + Relato.resumen(l);
+  $("relato").innerHTML = l.map((r, i) => { const x = Relato.contar(r), como = r.gf > r.gc ? "gana" : r.gf < r.gc ? "pierde" : "empata";
+    return `<li class="${como}"${i > 4 ? " hidden" : ""}><time datetime="${new Date(r.ts * 1000).toISOString()}">${esc(dia(r.ts))}${r.liga ? `, ${esc(r.liga)}` : ""}</time><h3>${esc(x.titulo)}</h3><p>${esc(x.texto)}${x.figura ? ` La figura: ${esc(x.figura)}.` : ""}</p>${r.rec_pagina ? `<a class="mas" href="partido.html?id=${encodeURIComponent(r.id)}">Ver el partido</a>` : ""}</li>`; }).join("");
+  const b = $("ver-relato"); b.hidden = l.length < 6; b.textContent = `Ver los ${l.length}`;
+  b.onclick = () => { const abre = b.getAttribute("aria-expanded") !== "true"; b.setAttribute("aria-expanded", String(abre)); [...$("relato").children].forEach((x, i) => { x.hidden = !abre && i > 4; }); b.textContent = abre ? "Ver menos" : `Ver los ${l.length}`; };
+}
 function historiaClub(h) {
   $("historia").hidden = !(h && h.pj);
   $("tabla-ligas").hidden = true;

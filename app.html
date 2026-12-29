@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>River Haxball, la app del club · River Camp #5</title>
+<meta name="description" content="Bajá River Haxball para Windows: es gratis y es Haxball con estadio, clips, rutina para entrenar y todo lo del club. Cómo instalarla paso a paso.">
+<meta name="theme-color" content="#0e0c0f">
+<link rel="icon" type="image/svg+xml" href="img/rivercamp-marca.svg">
+<link rel="stylesheet" href="fuentes/fuentes.css">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;color:#dedad8;font:17px/1.55 Barlow,system-ui,sans-serif;background:radial-gradient(1000px 560px at 80% -4%,rgba(214,20,31,.42),transparent 70%),#0e0c0f}
+main,nav{width:min(1040px,100% - 40px);margin:0 auto}
+nav{padding:18px 0}nav a{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+h1{margin:0;font:800 clamp(46px,8vw,82px)/.95 "Barlow Condensed",Barlow,sans-serif;color:#fff;text-wrap:balance}
+h2{margin:0 0 18px;font:700 36px/1.05 "Barlow Condensed",Barlow,sans-serif;color:#fff}
+.arriba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center;padding:26px 0 64px}
+.arriba p{max-width:44ch;margin:16px 0 26px;font-size:19px}
+.boton{display:inline-flex;align-items:center;min-height:60px;padding:0 30px;border-radius:14px;color:#fff;font-weight:700;font-size:20px;text-decoration:none;background:linear-gradient(180deg,#ee3a44,#b20d18);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 14px 34px -8px rgba(214,20,31,.7);transition:transform .14s,filter .14s}
+.boton:hover{filter:brightness(1.1);transform:translateY(-2px)}.boton:active{transform:translateY(1px)}
+.dato{display:block;margin-top:12px;color:#bcb6bf;font-size:15px}
+img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 30px 60px -24px #000}
+section{padding:0 0 60px}
+ol{list-style:none;counter-reset:p;margin:0;padding:0;display:grid;gap:14px;max-width:760px}
+ol li{counter-increment:p;position:relative;padding:18px 20px 18px 70px;border-radius:16px;background:linear-gradient(180deg,#29242c,#1b181e)}
+ol li::before{content:counter(p);position:absolute;left:20px;top:15px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#d6141f;color:#fff;font-weight:700}
+li b{display:block;color:#fff;font-size:19px}
+kbd{padding:2px 9px;border-radius:7px;background:#46414b;color:#fff;font:600 .92em Barlow,sans-serif;white-space:nowrap}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:26px}.dos p{margin:14px 0 0}.dos b{color:#fff}
+details{max-width:760px;border-bottom:1px solid #3a343e}summary{padding:16px 0;color:#fff;font-weight:600;font-size:18px;cursor:pointer}details p{margin:0 0 18px;max-width:66ch}
+code{font-size:13.5px;overflow-wrap:anywhere;color:#fff}a{color:#ff9a9f}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:760px){.arriba,.dos{grid-template-columns:1fr}.arriba{gap:30px;padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){.boton{transition:none}}
+</style>
+</head>
+<body>
+<nav><a href="./">← River Camp #5</a></nav>
+<main>
+<div class="arriba"><div>
+  <h1>River Haxball</h1>
+  <p>El Haxball de siempre, con estadio, clips de tus goles, rutina para entrenar y todo lo del club. Gratis, para Windows.</p>
+  <a class="boton" id="bajar" href="https://github.com/cabrera-ulises/river-haxball/releases/latest">Bajar para Windows</a>
+  <span class="dato" id="version" role="status"></span>
+  </div><img src="img/app-cancha.webp" alt="Una sala con el estadio de River alrededor de la cancha" width="1200" height="675"></div>
+
+<section id="instalar"><h2>Cómo se instala</h2><ol>
+  <li><b>Abrí el archivo que bajaste</b>Se llama River-Haxball-Setup y está en Descargas.</li>
+  <li><b>Si Windows avisa que protegió tu PC</b>Tocá <kbd>Más información</kbd> y después <kbd>Ejecutar de todas formas</kbd>. Sale porque la app no está firmada: el certificado se paga todos los años y esto es gratis. Hacelo sólo con el archivo bajado de esta página.</li>
+  <li><b>Siguiente, siguiente y listo</b>Queda en el escritorio. Poné tu nick y ya podés entrar a una sala.</li>
+</ol></section>
+
+<section><h2>Lo que trae</h2><div class="dos">
+  <div><img src="img/app-rutina.webp" alt="Los seis ejercicios de la rutina" loading="lazy" width="1200" height="670"><p><b>Una rutina para mejorar.</b> Seis ejercicios con reloj que se cuentan solos, y una prueba para encontrar tu extrapolation.</p></div>
+  <div><img src="img/app-girar.webp" alt="Practicando el ejercicio de girar alrededor de la pelota" loading="lazy" width="1200" height="670"><p><b>Partidos contra la IA.</b> Sin internet, de 1 contra 1 a 7 contra 7, con el ping que elijas.</p></div>
+</div></section>
+
+<section><h2>Dudas</h2>
+<details><summary>¿Tiene virus?</summary><p>No. El código es público, está en <a href="https://github.com/cabrera-ulises/river-haxball">GitHub</a>, y el instalador se arma ahí mismo. Como la baja poca gente y no tiene firma, algún antivirus puede desconfiar. No hace falta apagar el antivirus para usarla.</p><p id="huella" hidden>Para comprobar que tu archivo es el nuestro, en PowerShell escribí <code>Get-FileHash</code> y arrastrá el archivo. Tiene que dar: <code id="sha"></code></p></details>
+<details><summary>¿Hay que estar en el Discord para usarla?</summary><p>No. La bajás y jugás. El Discord sirve para ver a los del club conectados y las cosas de los partidos.</p></details>
+<details><summary>¿Anda en celular, Mac o Linux?</summary><p>No, por ahora sólo en Windows 10 y 11. En el celu podés jugar desde haxball.com.</p></details>
+<details><summary>¿Cómo se actualiza?</summary><p>Sola: cuando hay una versión nueva te avisa adentro de la app. Tus ajustes quedan como estaban.</p></details>
+<details><summary>Me anda lenta o a tirones</summary><p>En Ajustes, Cancha, elegí calidad Baja. Después, en Ajustes, Juego, dejá los FPS en Monitor: pedir de más en una PC justa hace que ande peor.</p></details>
+<details><summary>Le doy doble clic y no abre</summary><p>Fijate que la descarga haya terminado (pesa unos 120 MB) y reiniciá la PC. Si sigue igual, contalo en el <a href="./#sumate">Discord del club</a> con una captura.</p></details>
+</section>
+</main>
+<script>
+// la última versión, directo de GitHub; si no contesta, el botón lleva a la página de descargas
+fetch("https://api.github.com/repos/cabrera-ulises/river-haxball/releases/latest").then((r) => (r.ok ? r.json() : null)).then((r) => {
+  const a = r && (r.assets || []).find((x) => /\.exe$/.test(x.name)); if (!a || !/^https:\/\/github\.com\/cabrera-ulises\/river-haxball\//.test(a.browser_download_url)) return;
+  document.getElementById("bajar").href = a.browser_download_url;
+  document.getElementById("version").textContent = `Versión ${r.tag_name.replace(/^v/, "")}, del ${new Date(r.published_at).toLocaleDateString("es-AR", { day: "numeric", month: "long" })}. Pesa ${Math.round(a.size / 1048576)} MB.`;
+  if (/^sha256:[0-9a-f]{64}$/.test(a.digest || "")) { document.getElementById("sha").textContent = a.digest.slice(7).toUpperCase(); document.getElementById("huella").hidden = false; }
+}).catch(() => {});
+</script>
+</body>
+</html>

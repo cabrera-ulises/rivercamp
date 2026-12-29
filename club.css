@@ -44,3 +44,11 @@
 #ficha .acciones,#rival .acciones,#comparar .acciones{position:sticky;bottom:0;margin:16px -22px 0;padding:12px 22px 16px;background:linear-gradient(transparent,#1a171d 26%)}
 @media (max-width:640px){.duelo-r>div{font-size:19px}.duelo-r .escudo-n{width:76px;height:76px}.duelo-r strong{font-size:50px}}
 @media (max-width:760px){.menu a:not(.menu-marca),.menu .buscar-m{flex:1 1 0;min-width:0}}
+
+/* la temporada contada: una línea de tiempo con el color del resultado */
+.relato{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0;max-width:760px}
+.relato li{position:relative;padding:0 0 26px 30px;border-left:2px solid var(--linea)}
+.relato li::before{content:"";position:absolute;left:-8px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--gris);box-shadow:0 0 0 4px var(--n-negro,#0e0c0f)}
+.relato li.gana::before{background:var(--gana)}.relato li.empata::before{background:var(--empata)}.relato li.pierde::before{background:var(--rojo-t)}
+.relato time{color:var(--gris);font-size:15px}.relato h3{margin:2px 0 4px;font:700 27px/1.1 "Barlow Condensed",Barlow,sans-serif;color:var(--tinta)}
+.relato p{margin:0 0 10px;max-width:62ch}
