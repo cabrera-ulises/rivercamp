@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798538131,
+ "actualizado": 1798588590,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -937,7 +937,15 @@
    }
   }
  },
- "proximos": [],
+ "proximos": [
+  {
+   "ts": 1798589700,
+   "tipo": "ofi",
+   "liga": "AHPL",
+   "rival": "KMD",
+   "modo": "x7"
+  }
+ ],
  "noticias": [
   {
    "id": "1587092987664662689",
