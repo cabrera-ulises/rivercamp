@@ -1,6 +1,6 @@
 {
  "club": "River Camp #5",
- "actualizado": 1798612049,
+ "actualizado": 1798613233,
  "invitacion": "https://discord.gg/2P8RqzBzkc",
  "discord": {
   "id": "1541960323425112154",
@@ -5338,6 +5338,45 @@
      "centrosPared": 3
     },
     "pj_lujos": 28
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523400784879649",
+     "ts": 1796344200,
+     "rival": "Potrero reserva",
+     "gf": 4,
+     "gc": 3
+    },
+    "pg": 14,
+    "pe": 3,
+    "dobles": 2,
+    "mejor": {
+     "id": "1581563625343295538",
+     "ts": 1797142200,
+     "rival": "???",
+     "gf": 4,
+     "gc": 1,
+     "goles": 2,
+     "asist": 0,
+     "figura": true
+    },
+    "victima": {
+     "rival": "Porongoles FC B",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "gabi",
+     "goles": 4
+    },
+    "elo": {
+     "puesto": 3,
+     "elo": 1032,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "6776c88ac97aacdc889bedffacbfhdgfhheffhfhfefjjgec68eghhgefheefegfdggjge96dhffjihihgkhfhfggggjij96mfihhkiljjjjjkjiiiihhh73jffkjjfijjhjijhhgffefc61zihkkjjjkkjkjghhkgffeb72kokkojijjjimknjhhhhhfcb4chhhfefeddghgffdegeffde479abbdeccbcbbcbbdeeggab79bcb9bcabcbb9bbaedfgebbaa85556478a875466789aab9c",
+     "pj": 12
+    }
    }
   },
   {
@@ -5381,6 +5420,42 @@
      "esquineos": 2
     },
     "pj_lujos": 3
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523439280324649",
+     "ts": 1796430600,
+     "rival": "Belgrano",
+     "gf": 2,
+     "gc": 3
+    },
+    "pg": 1,
+    "pe": 0,
+    "dobles": 0,
+    "mejor": {
+     "id": "1581523878499590174",
+     "ts": 1797039000,
+     "rival": "La Crema",
+     "gf": 3,
+     "gc": 0,
+     "goles": 0,
+     "asist": 1,
+     "figura": false
+    },
+    "victima": null,
+    "socio": {
+     "nombre": "gabi",
+     "goles": 1
+    },
+    "elo": {
+     "puesto": 17,
+     "elo": 977,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "c6335447998celn87ac142408a67hff9aenfhotkf3bb54309a99mkhb86mjaki956aa73006mcglktidamglide7594i6207ptrquymjijhrggfda98e370alxqnrommqwmohggicfda562pquwvrnomvnpjdfgfdbh3465aosvztrfsmowihiikfb9a4009mvnflihbkkheb998ca56010abgddgdbhekdc8a559d95030aegfigeghfgbc9ah97b981037868ebfeddgba468566d5240",
+     "pj": 3
+    }
    }
   },
   {
@@ -5393,7 +5468,8 @@
    "cargo": "Sub-Capitan",
    "debutante": false,
    "reserva": true,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "Pereyra",
@@ -5407,7 +5483,8 @@
    "cargo": "Sub-Capitan",
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "presidentesmuertos",
@@ -5450,6 +5527,45 @@
      "tirosCortados": 1
     },
     "pj_lujos": 16
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523400784879649",
+     "ts": 1796344200,
+     "rival": "Potrero reserva",
+     "gf": 4,
+     "gc": 3
+    },
+    "pg": 9,
+    "pe": 2,
+    "dobles": 1,
+    "mejor": {
+     "id": "1581523549749776395",
+     "ts": 1796603400,
+     "rival": "Porongoles FC B",
+     "gf": 5,
+     "gc": 0,
+     "goles": 2,
+     "asist": 1,
+     "figura": true
+    },
+    "victima": {
+     "rival": "Porongoles FC B",
+     "goles": 2
+    },
+    "socio": {
+     "nombre": "arambarri",
+     "goles": 4
+    },
+    "elo": {
+     "puesto": 7,
+     "elo": 1011,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "1253223229bb988a997767b62257b966b9ddehbcb9a7aad400599dd9c9aaciikd7799bb3079bbdfbecdcdkhnib9bada3pdfbfgdddcdeefdcghaceda3pjjjjcbfefifgdbfddfdef91hlhmkd999ddefedfdacegd60znmccea9ecebbbdiaadfgfa0669bgfbb9cabaddechffijc2249cffdbciccbbacfc9cemg523a8a8bcbefifccda8bddiea5367344557ba7437655a6af8",
+     "pj": 7
+    }
    }
   },
   {
@@ -5489,6 +5605,36 @@
      "amaguesPase": 3
     },
     "pj_lujos": 6
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523613297803395",
+     "ts": 1796778000,
+     "rival": "EDLP",
+     "gf": 2,
+     "gc": 3
+    },
+    "pg": 2,
+    "pe": 1,
+    "dobles": 0,
+    "mejor": {
+     "id": "1581523747993686086",
+     "ts": 1796943600,
+     "rival": "???",
+     "gf": 2,
+     "gc": 1,
+     "goles": 0,
+     "asist": 0,
+     "figura": true
+    },
+    "victima": null,
+    "socio": null,
+    "elo": {
+     "puesto": 5,
+     "elo": 1018,
+     "de": 22
+    },
+    "calor": null
    }
   },
   {
@@ -5502,7 +5648,8 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "Eze_ʀᴠ",
@@ -5516,7 +5663,8 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "fasodeporro",
@@ -5528,7 +5676,8 @@
    "cargo": null,
    "debutante": false,
    "reserva": true,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "gattusini",
@@ -5541,7 +5690,8 @@
    "cargo": null,
    "debutante": false,
    "reserva": true,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "H. Acuña",
@@ -5578,6 +5728,30 @@
      "toqueToque": 1
     },
     "pj_lujos": 3
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523655622664231",
+     "ts": 1796841000,
+     "rival": "Independiente",
+     "gf": 2,
+     "gc": 1
+    },
+    "pg": 2,
+    "pe": 0,
+    "dobles": 0,
+    "mejor": null,
+    "victima": null,
+    "socio": null,
+    "elo": {
+     "puesto": 21,
+     "elo": 967,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "4503555494620220000000007fcccedcaca65abb40000000bdcccaa8dcffabc99c0534328kgeaacdjjfddbabgc523033aznhfhggggfhfhefkcb064209krqkikgejpjghifjfj80260eunljjgnihiklhfgifba0300bnjlgimnnfchjjkde6666000ageifhklhechf9hkgb7800008gacbdbdeedeiehhe7600000dgda89ac7abccffcb8750000973047863756334456400000",
+     "pj": 2
+    }
    }
   },
   {
@@ -5613,7 +5787,8 @@
      "esquineos": 1
     },
     "pj_lujos": 1
-   }
+   },
+   "carrera": null
   },
   {
    "nombre": "Laavys",
@@ -5645,7 +5820,8 @@
      "tuyaMia": 3
     },
     "pj_lujos": 2
-   }
+   },
+   "carrera": null
   },
   {
    "nombre": "mago Love Sosa",
@@ -5660,7 +5836,8 @@
    "cargo": null,
    "debutante": false,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "Matee_",
@@ -5704,6 +5881,45 @@
      "tuyaMia": 1
     },
     "pj_lujos": 6
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523697246928980",
+     "ts": 1796842200,
+     "rival": "Independiente",
+     "gf": 1,
+     "gc": 2
+    },
+    "pg": 4,
+    "pe": 1,
+    "dobles": 1,
+    "mejor": {
+     "id": "1581523980710314076",
+     "ts": 1797043800,
+     "rival": "LPGA",
+     "gf": 4,
+     "gc": 2,
+     "goles": 2,
+     "asist": 0,
+     "figura": true
+    },
+    "victima": {
+     "rival": "LPGA",
+     "goles": 3
+    },
+    "socio": {
+     "nombre": "arambarri",
+     "goles": 2
+    },
+    "elo": {
+     "puesto": 2,
+     "elo": 1038,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "372232466679487787988b7b00434abaeegcdeeaghgcadfb000228ghhiijfebcffccbfi7002357cjgfjfgiacgfdfejg803222adgmhhkkilkhjgjfnh740254djrojnhgikebhgmhkn730449chkrrkhljkfiignngn300035afmqplmklmienompln60006ckiqvqkjlgjghijiljh600bcgonuqomjhhfgfhmpkjd900079kskgjknlmjjilmpnkjh545478ba76aad97bca8acgoz",
+     "pj": 6
+    }
    }
   },
   {
@@ -5742,7 +5958,8 @@
      "tuyaMia": 1
     },
     "pj_lujos": 1
-   }
+   },
+   "carrera": null
   },
   {
    "nombre": "P R I N C E",
@@ -5751,7 +5968,8 @@
    "cargo": null,
    "debutante": false,
    "reserva": true,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "Renx",
@@ -5800,6 +6018,45 @@
      "falseos": 1
     },
     "pj_lujos": 20
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523400784879649",
+     "ts": 1796344200,
+     "rival": "Potrero reserva",
+     "gf": 4,
+     "gc": 3
+    },
+    "pg": 10,
+    "pe": 2,
+    "dobles": 0,
+    "mejor": {
+     "id": "1583360525805293598",
+     "ts": 1797298200,
+     "rival": "Independiente",
+     "gf": 3,
+     "gc": 0,
+     "goles": 0,
+     "asist": 1,
+     "figura": true
+    },
+    "victima": {
+     "rival": "Potrero reserva",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "Santiago Montiel(Eze_)",
+     "goles": 1
+    },
+    "elo": {
+     "puesto": 12,
+     "elo": 1003,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "9774258688abda9aa97988b7meca789bbcdded9acbde9883uzpqrwacddfccdaabbc95660bgccbqdfgffecaaccca58740dhffypiipgfhccbddcda77209gewdhfmigdhdca9bgb67531oxxeidhofdacfbdcced76610hcdcaegjhgedgfdd9dfb7440dfdffcegddecdkdabbdhdbc3fkhgdggcfecaeceabdbe5649pejfggffdcdcadccccdf6735fa68b8b78777848975365872",
+     "pj": 8
+    }
    }
   },
   {
@@ -5852,6 +6109,45 @@
      "intercepcionesPeligrosas": 2
     },
     "pj_lujos": 10
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523594834608311",
+     "ts": 1796616347,
+     "rival": "CC",
+     "gf": 0,
+     "gc": 1
+    },
+    "pg": 5,
+    "pe": 2,
+    "dobles": 0,
+    "mejor": {
+     "id": "1583360525805293598",
+     "ts": 1797298200,
+     "rival": "Independiente",
+     "gf": 3,
+     "gc": 0,
+     "goles": 1,
+     "asist": 0,
+     "figura": false
+    },
+    "victima": {
+     "rival": "EDLP",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "kendry...",
+     "goles": 1
+    },
+    "elo": {
+     "puesto": 18,
+     "elo": 976,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "hh8dgecfcjjhgjfffaedigk9jikwoloilfjghjlmmirmjja3biimqifhjjgjghlleflhid704ldimihgigmlklmjgjnmlka5cdfponilmompqnllnlkpppe4plhnrrqmnovnllopqmkjoga3gnmqvtllstvrokmqlmkkgkd09szwusuqrnpqpmkpolkkpqi38mookkeghhkiihbgfgaafgb24bdhfeafdceegggdifbifdb87ekfddcfeeegfigggjffd9ge5bb6888abab99dfcdbfcd9ja",
+     "pj": 9
+    }
    }
   },
   {
@@ -5898,6 +6194,45 @@
      "dejadas": 1
     },
     "pj_lujos": 16
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523471287058525",
+     "ts": 1796508813,
+     "rival": "OLI",
+     "gf": 0,
+     "gc": 3
+    },
+    "pg": 8,
+    "pe": 0,
+    "dobles": 0,
+    "mejor": {
+     "id": "1581562957119230023",
+     "ts": 1797140700,
+     "rival": "???",
+     "gf": 2,
+     "gc": 3,
+     "goles": 1,
+     "asist": 1,
+     "figura": true
+    },
+    "victima": {
+     "rival": "Independiente",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "gabi",
+     "goles": 2
+    },
+    "elo": {
+     "puesto": 6,
+     "elo": 1017,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "bbbc6dbagdcabcdb8dgcca97elljijigknlmljhfgklmha75aiimlkjmllkkkiilmjlpl797bhkpqmnqpqpqqsqsytxuplf79ilnpqrrtrsrsrqtstuxzyh66dkjmosopopqrooporsrsn901dfjoqmlpnupqtqrhopqtj504bjmmnompprptomnopnvri809fhnpmmlmlpopoknoqszuea2bhkjkkkjoonnkjjlmnnpngg2smlkjmklknmomkljpntrsjhdkedbbbdc9cighejegcfdjgkm",
+     "pj": 12
+    }
    }
   },
   {
@@ -5943,6 +6278,45 @@
      "duelosGanados": 3
     },
     "pj_lujos": 6
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523722622345306",
+     "ts": 1796862600,
+     "rival": "Stade Brestois 29",
+     "gf": 3,
+     "gc": 3
+    },
+    "pg": 4,
+    "pe": 1,
+    "dobles": 0,
+    "mejor": {
+     "id": "1581523722622345306",
+     "ts": 1796862600,
+     "rival": "Stade Brestois 29",
+     "gf": 3,
+     "gc": 3,
+     "goles": 1,
+     "asist": 1,
+     "figura": false
+    },
+    "victima": {
+     "rival": "Stade Brestois 29",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "arambarri",
+     "goles": 2
+    },
+    "elo": {
+     "puesto": 16,
+     "elo": 982,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "ric98gegdgc9aechikfabafkjjcefkijkjjltsmmhkfadhgd7e9dghhigdjlrouhgdgfe7cd8ciimhmdeifhmmhdchgje7a6adojkipjephjjmkgkmlghc796ckkfkjjnmtkpmlmkihmphc48gjhioijmsnpplmlhkqfljb4arwztoossglhjiqljmkmujd3aopqoktonieeisgfllsljid6dlkjonmigecgdeegefhegkaaitlhlkijgjdhoqolkkegghcdlridgbccdfgeua9caa98fgkf",
+     "pj": 6
+    }
    }
   },
   {
@@ -5991,6 +6365,45 @@
      "tirosCortados": 1
     },
     "pj_lujos": 8
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523471287058525",
+     "ts": 1796508813,
+     "rival": "OLI",
+     "gf": 0,
+     "gc": 3
+    },
+    "pg": 4,
+    "pe": 1,
+    "dobles": 1,
+    "mejor": {
+     "id": "1581523507639099413",
+     "ts": 1796514852,
+     "rival": "???",
+     "gf": 5,
+     "gc": 6,
+     "goles": 4,
+     "asist": 1,
+     "figura": true
+    },
+    "victima": {
+     "rival": "EDLP",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "arambarri",
+     "goles": 4
+    },
+    "elo": {
+     "puesto": 13,
+     "elo": 996,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "deheheglf9cb9bdkkffgidlpfafkigpuqtuvqptuqsormqol4b8fikusurqyptpoqmnljhlc06bdjgwtqxutvrqmomkifef9478bjhossswstrvpnmjikhc5869ghkrmrpzxtrqqllpokh80d7cfortuqoryvmmpolmeijc166agjtwtosrtsrqlnkigijf439chtspnpmolnljilhfgkjk679ckmsrontmknlkjkjjilnldafppskdiimjjiikmmootrlojcuql7853adf58a6aafjfggpl",
+     "pj": 8
+    }
    }
   },
   {
@@ -6034,6 +6447,45 @@
      "duelosGanados": 1
     },
     "pj_lujos": 4
+   },
+   "carrera": {
+    "desde": {
+     "id": "1581523471287058525",
+     "ts": 1796508813,
+     "rival": "OLI",
+     "gf": 0,
+     "gc": 3
+    },
+    "pg": 1,
+    "pe": 1,
+    "dobles": 0,
+    "mejor": {
+     "id": "1581523878499590174",
+     "ts": 1797039000,
+     "rival": "La Crema",
+     "gf": 3,
+     "gc": 0,
+     "goles": 1,
+     "asist": 0,
+     "figura": true
+    },
+    "victima": {
+     "rival": "Stade Brestois 29",
+     "goles": 1
+    },
+    "socio": {
+     "nombre": "hola soy tomi g",
+     "goles": 1
+    },
+    "elo": {
+     "puesto": 11,
+     "elo": 1006,
+     "de": 22
+    },
+    "calor": {
+     "mapa": "eifhgegfjca87a9cc9404000hadmllonlkkkehcbdhb6a9406dfojkiihdfhegcfeb8a47a29hgkjmolmnliljhghcgecci08kflgjqruqmnotpgmjjfada53dfhlqmmqsmmrllpllebiea06fjomklminilpoikngfcej92dhcfokmnqlqoptpqpnohgfa03behiirsssplonlgninigge648fgnkpouqkonjjgmgefg8hi6dlmuzwqqmnqmlkilnihdae9ilpnmmmnommlkgieklegehd7",
+     "pj": 4
+    }
    }
   },
   {
@@ -6043,7 +6495,8 @@
    "cargo": null,
    "debutante": true,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "Fabianni..",
@@ -6052,7 +6505,8 @@
    "cargo": null,
    "debutante": true,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "night",
@@ -6061,7 +6515,8 @@
    "cargo": null,
    "debutante": true,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
   },
   {
    "nombre": "srz",
@@ -6073,7 +6528,164 @@
    "cargo": null,
    "debutante": true,
    "reserva": false,
-   "stats": null
+   "stats": null,
+   "carrera": null
+  }
+ ],
+ "ranking": [
+  {
+   "puesto": 1,
+   "nombre": "𝖎𝖙𝖔𝖘𝖍𝖎 𝖘𝖆𝖊",
+   "elo": 1048,
+   "cambio": 15,
+   "pj": 5
+  },
+  {
+   "puesto": 2,
+   "nombre": "Mateee_",
+   "elo": 1038,
+   "cambio": 16,
+   "pj": 4
+  },
+  {
+   "puesto": 3,
+   "nombre": "arambarri",
+   "elo": 1032,
+   "cambio": -2,
+   "pj": 28
+  },
+  {
+   "puesto": 4,
+   "nombre": "5 q",
+   "elo": 1026,
+   "cambio": -1,
+   "pj": 5
+  },
+  {
+   "puesto": 5,
+   "nombre": "𝗕𝗼𝘂𝗻𝗼𝘂",
+   "elo": 1018,
+   "cambio": 12,
+   "pj": 6
+  },
+  {
+   "puesto": 6,
+   "nombre": "kendry...",
+   "elo": 1017,
+   "cambio": -12,
+   "pj": 16
+  },
+  {
+   "puesto": 7,
+   "nombre": "presidentesmuertos",
+   "elo": 1011,
+   "cambio": 16,
+   "pj": 12
+  },
+  {
+   "puesto": 8,
+   "nombre": "romualdo",
+   "elo": 1010,
+   "cambio": 5,
+   "pj": 11
+  },
+  {
+   "puesto": 9,
+   "nombre": "presidentesmuertosRIVER",
+   "elo": 1008,
+   "cambio": 8,
+   "pj": 3
+  },
+  {
+   "puesto": 10,
+   "nombre": "magolindo",
+   "elo": 1006,
+   "cambio": -11,
+   "pj": 3
+  },
+  {
+   "puesto": 11,
+   "nombre": "𝘚𝘚𝘍",
+   "elo": 1006,
+   "cambio": 16,
+   "pj": 4
+  },
+  {
+   "puesto": 12,
+   "nombre": "ns",
+   "elo": 1003,
+   "cambio": 11,
+   "pj": 18
+  },
+  {
+   "puesto": 13,
+   "nombre": "gabi",
+   "elo": 996,
+   "cambio": 0,
+   "pj": 8
+  },
+  {
+   "puesto": 14,
+   "nombre": "bufa",
+   "elo": 992,
+   "cambio": 9,
+   "pj": 11
+  },
+  {
+   "puesto": 15,
+   "nombre": "pry 3223",
+   "elo": 990,
+   "cambio": 4,
+   "pj": 3
+  },
+  {
+   "puesto": 16,
+   "nombre": "tomi g",
+   "elo": 982,
+   "cambio": -8,
+   "pj": 5
+  },
+  {
+   "puesto": 17,
+   "nombre": "FacuCARP",
+   "elo": 977,
+   "cambio": -6,
+   "pj": 3
+  },
+  {
+   "puesto": 18,
+   "nombre": "Riquelme (malo)",
+   "elo": 976,
+   "cambio": -5,
+   "pj": 5
+  },
+  {
+   "puesto": 19,
+   "nombre": "Riquelme (Malo)",
+   "elo": 973,
+   "cambio": -15,
+   "pj": 4
+  },
+  {
+   "puesto": 20,
+   "nombre": "magofeo",
+   "elo": 968,
+   "cambio": -14,
+   "pj": 3
+  },
+  {
+   "puesto": 21,
+   "nombre": "h. acuña",
+   "elo": 967,
+   "cambio": -10,
+   "pj": 3
+  },
+  {
+   "puesto": 22,
+   "nombre": "flam🧉",
+   "elo": 952,
+   "cambio": -14,
+   "pj": 12
   }
  ],
  "ligas": [
