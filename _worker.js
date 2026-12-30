@@ -128,6 +128,87 @@ async function amigos(request, env, ctx, ruta) {
   return respuesta({ error: "No existe" }, 404);
 }
 
+// ---- el panel del staff (staff.html): Capitán y Sub-Capitán ----
+// Acá no se decide nada: se comprueba quién habla y se pasan mensajes entre la persona y River Bot (bot/panel_web.py).
+//  · El bot firma todo lo que manda con su llave (Ed25519). La parte pública está en datos.json, que sólo puede escribir él.
+//  · La persona entra con un link firmado por el bot (vale 10 minutos) y queda con una cookie que el código de la página no puede leer.
+//  · Lo que se ve, sólo si el bot la tiene en la lista del staff ahora. Lo que se pide, el bot lo vuelve a revisar antes de hacerlo.
+const PREFIJO_COLA = "staff/cola/", ESTADO_STAFF = "staff/estado.json", SESION_DIAS = 14, MAX_COLA = 10;
+const PEDIDOS_STAFF = ["programar", "dia", "cancelar", "resultado", "host", "rival", "deshacer"];
+const texto8 = (t) => new TextEncoder().encode(t);
+async function deElBot(que, texto, firma) {
+  if (!/^[\w-]{86}$/.test(firma || "")) return false;
+  const r = await fetch(`${ORIGEN}/datos.json`, { cf: { cacheTtl: 300, cacheEverything: true } });
+  const llave = r.ok ? (await r.json()).staff_llave : null;
+  if (!/^[\w-]{43}$/.test(llave || "")) return false;
+  const k = await crypto.subtle.importKey("raw", deB64(llave), { name: "Ed25519" }, false, ["verify"]);
+  return crypto.subtle.verify({ name: "Ed25519" }, k, deB64(firma), texto8(`${que}\n${texto}`));
+}
+async function claveSesion(env) {
+  return crypto.subtle.importKey("raw", await crypto.subtle.digest("SHA-256", texto8(`staff-sesion|${env.CLIP_UPLOAD_TOKEN}`)), { name: "HMAC", hash: "SHA-256" }, false, ["sign", "verify"]);
+}
+async function leerSesion(request, env) {
+  const m = /(?:^|;\s*)rc_staff=([\w-]{10,400})\.([\w-]{43})(?:;|$)/.exec(request.headers.get("Cookie") || ""); if (!m) return null;
+  try {
+    if (!(await crypto.subtle.verify("HMAC", await claveSesion(env), deB64(m[2]), texto8(m[1])))) return null;
+    const x = JSON.parse(new TextDecoder().decode(deB64(m[1]))); return x.v > Date.now() && /^\d{15,22}$/.test(x.id) ? x : null;
+  } catch { return null; }
+}
+const galleta = (valor, segundos) => `rc_staff=${valor}; Path=/api/staff; Max-Age=${segundos}; HttpOnly; Secure; SameSite=Strict`;
+const conGalleta = (datos, g) => { const r = respuesta(datos); r.headers.set("Set-Cookie", g); return r; };
+async function leerCorto(request, tope) { const t = await request.text(); return t.length <= tope ? t : null; }
+async function staff(request, env, ruta) {
+  if (!env.CLIPS || !env.CLIP_UPLOAD_TOKEN) return respuesta({ error: "Todavía no está configurado." }, 503);
+  if (ruta.startsWith("/bot/")) {
+    if (request.method !== "POST") return respuesta({ error: "No existe" }, 404);
+    const cuerpo = await leerCorto(request, 300000), ts = request.headers.get("X-Momento") || "";
+    if (cuerpo === null || !/^\d{13}$/.test(ts) || Math.abs(Date.now() - Number(ts)) > 120000) return respuesta({ error: "Pedido inválido" }, 400);
+    const huella = [...new Uint8Array(await crypto.subtle.digest("SHA-256", texto8(cuerpo)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+    if (!(await deElBot("bot", `${ruta}\n${ts}\n${huella}`, request.headers.get("X-Firma")))) return respuesta({ error: "No autorizado" }, 401);
+    if (ruta === "/bot/estado") {
+      let d; try { d = JSON.parse(cuerpo); } catch { d = null; }
+      if (!Array.isArray(d?.staff) || !d.datos) return respuesta({ error: "Pedido inválido" }, 400);
+      await env.CLIPS.put(ESTADO_STAFF, JSON.stringify({ staff: d.staff.map(String), datos: d.datos, ts: Date.now() }), { httpMetadata: { contentType: "application/json" } });
+      return respuesta({ ok: true });
+    }
+    if (ruta === "/bot/tomar") {  // se borran antes de entregarlos: un pedido se hace una vez o ninguna, nunca dos
+      const l = await env.CLIPS.list({ prefix: PREFIJO_COLA, limit: MAX_COLA }), pedidos = [];
+      for (const o of l.objects) { const x = await env.CLIPS.get(o.key); if (!x) continue; const p = await x.json().catch(() => null); await env.CLIPS.delete(o.key); if (p) pedidos.push(p); }
+      return respuesta({ pedidos });
+    }
+    return respuesta({ error: "No existe" }, 404);
+  }
+  if (request.method === "POST") {  // sólo desde la página misma
+    const de = request.headers.get("Origin");
+    if (de !== new URL(request.url).origin || !/^application\/json/.test(request.headers.get("Content-Type") || "")) return respuesta({ error: "Pedido inválido" }, 403);
+  }
+  if (ruta === "/entrar" && request.method === "POST") {
+    let pase; try { pase = JSON.parse((await leerCorto(request, 2000)) || "{}").pase; } catch { pase = null; }
+    const m = /^([\w-]{10,600})\.([\w-]{86})$/.exec(pase || "");
+    if (!m || !(await deElBot("entrar", m[1], m[2]).catch(() => false))) return respuesta({ error: "Ese link no sirve. Pedí otro con /panel en Discord." }, 401);
+    let x; try { x = JSON.parse(new TextDecoder().decode(deB64(m[1]))); } catch { x = null; }
+    if (!x || !/^\d{15,22}$/.test(x.id) || !(x.v > Date.now())) return respuesta({ error: "Ese link ya venció. Pedí otro con /panel en Discord." }, 401);
+    const cuerpo = b64(texto8(JSON.stringify({ id: x.id, n: String(x.n || "").slice(0, 40), v: Date.now() + SESION_DIAS * 864e5 })));
+    return conGalleta({ ok: true }, galleta(`${cuerpo}.${b64(await crypto.subtle.sign("HMAC", await claveSesion(env), texto8(cuerpo)))}`, SESION_DIAS * 86400));
+  }
+  if (ruta === "/salir" && request.method === "POST") return conGalleta({ ok: true }, galleta("", 0));
+  const yo = await leerSesion(request, env); if (!yo) return respuesta({ error: "Entrá con el link del bot." }, 401);
+  const guardado = await env.CLIPS.get(ESTADO_STAFF), e = guardado ? await guardado.json().catch(() => null) : null;
+  if (!e) return respuesta({ error: "El bot todavía no mandó nada. Probá en un minuto." }, 503);
+  if (!e.staff.includes(yo.id)) { const r = respuesta({ error: "El panel es para Capitán y Sub-Capitán." }, 403); r.headers.set("Set-Cookie", galleta("", 0)); return r; }
+  if (ruta === "" && request.method === "GET") return respuesta({ yo: { id: yo.id, nombre: yo.n }, ts: e.ts, ahora: Date.now(), datos: e.datos });
+  if (ruta === "/pedir" && request.method === "POST") {
+    let p; try { p = JSON.parse((await leerCorto(request, 3000)) || "null"); } catch { p = null; }
+    if (!p || !PEDIDOS_STAFF.includes(p.tipo) || !p.datos || typeof p.datos !== "object" || Array.isArray(p.datos)) return respuesta({ error: "Pedido inválido" }, 400);
+    if (Date.now() - e.ts > 12 * 60 * 1000) return respuesta({ error: "El bot no contesta hace rato. No mandé nada: probá cuando vuelva." }, 503);
+    const l = await env.CLIPS.list({ prefix: PREFIJO_COLA, limit: MAX_COLA }); if (l.objects.length >= MAX_COLA) return respuesta({ error: "Hay muchos pedidos esperando. Probá en un minuto." }, 429);
+    const id = `${Date.now()}-${crypto.randomUUID().slice(0, 8)}`;
+    await env.CLIPS.put(`${PREFIJO_COLA}${id}.json`, JSON.stringify({ id, ts: Date.now(), quien: yo.id, tipo: p.tipo, datos: p.datos }), { httpMetadata: { contentType: "application/json" } });
+    return respuesta({ id });
+  }
+  return respuesta({ error: "No existe" }, 404);
+}
+
 function claveVideo(pathname) {
   const m = /^\/media\/gol-fecha\/(\d{4}-\d{2})\/([a-f0-9]{24})\.mp4$/.exec(pathname);
   return m ? `${PREFIJO_VIDEOS}${m[1]}/${m[2]}.mp4` : null;
@@ -239,6 +320,7 @@ export default {
       if (request.method === "GET") return leerIA(env, nombre);
       return new Response("Método no permitido", { status: 405, headers: { Allow: "GET, PUT" } });
     }
+    if (url.pathname === "/api/staff" || url.pathname.startsWith("/api/staff/")) return staff(request, env, url.pathname.slice("/api/staff".length));
     if (url.pathname.startsWith("/api/clips/")) {
       if (request.method !== "PUT") return new Response("Método no permitido", {status: 405, headers: {Allow: "PUT"}});
       return guardarVideo(request, env, url.pathname);
