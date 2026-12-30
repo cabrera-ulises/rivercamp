@@ -49,3 +49,8 @@ test("sumate: llega al bot, se borra recién cuando avisó, uno por día y sin r
   assert.ok(![...m.keys()].some((k) => k.includes("1.1.1.1"))); assert.ok(m.has("staff/estado.json"));
   for (let i = 0; i < 20; i++) assert.equal((await mandar(yo, { ip: "2.2.2." + i })).s, 200); assert.equal((await mandar(yo, { ip: "3.3.3.3" })).s, 429);
 });
+
+test("cualquiera puede preguntar si el bot está vivo, y no se entera de nada más", async () => {
+  await bot("/bot/estado", { ...estado, en: "hosting" }); const r = await (await worker.fetch(new Request(U + "/api/bot"), env, {})).json();
+  assert.deepEqual(Object.keys(r).sort(), ["en", "hace"]); assert.equal(r.en, "hosting"); assert.ok(r.hace < 5);
+});

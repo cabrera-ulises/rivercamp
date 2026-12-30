@@ -159,6 +159,11 @@ const conGalleta = (datos, g) => { const r = respuesta(datos); r.headers.set("Se
 async function leerCorto(request, tope) { const t = await request.text(); return t.length <= tope ? t : null; }
 // ---- «Quiero jugar en River»: el formulario de la portada. El bot lo toma y lo cuenta en #comisión ----
 const PREFIJO_SUMATE = "sumate/cola/", MARCA_SUMATE = "sumate/hoy/", MAX_SUMATE = 20;
+// ¿está vivo el bot, y dónde? Lo pregunta River Bot de Windows antes de prender otro encima. No dice nada más
+async function vivoElBot(env) {
+  const x = env.CLIPS ? await env.CLIPS.get(ESTADO_STAFF) : null, e = x ? await x.json().catch(() => null) : null;
+  return respuesta({ hace: e?.ts ? Math.round((Date.now() - e.ts) / 1000) : null, en: e?.en || null });
+}
 async function sumate(request, env) {
   if (!env.CLIPS) return respuesta({ error: "Todavía no está configurado." }, 503);
   if (request.method !== "POST" || request.headers.get("Origin") !== new URL(request.url).origin || !/^application\/json/.test(request.headers.get("Content-Type") || "")) return respuesta({ error: "Pedido inválido" }, 403);
@@ -188,7 +193,7 @@ async function staff(request, env, ruta) {
     if (ruta === "/bot/estado") {
       let d; try { d = JSON.parse(cuerpo); } catch { d = null; }
       if (!Array.isArray(d?.staff) || !d.datos) return respuesta({ error: "Pedido inválido" }, 400);
-      await env.CLIPS.put(ESTADO_STAFF, JSON.stringify({ staff: d.staff.map(String), datos: d.datos, ts: Date.now() }), { httpMetadata: { contentType: "application/json" } });
+      await env.CLIPS.put(ESTADO_STAFF, JSON.stringify({ staff: d.staff.map(String), datos: d.datos, en: d.en === "pc" ? "pc" : "hosting", ts: Date.now() }), { httpMetadata: { contentType: "application/json" } });
       return respuesta({ ok: true });
     }
     if (ruta === "/bot/tomar") {  // se borran antes de entregarlos: un pedido se hace una vez o ninguna, nunca dos
@@ -344,6 +349,7 @@ export default {
       if (request.method === "GET") return leerIA(env, nombre);
       return new Response("Método no permitido", { status: 405, headers: { Allow: "GET, PUT" } });
     }
+    if (url.pathname === "/api/bot" && request.method === "GET") return vivoElBot(env);
     if (url.pathname === "/api/sumate") return sumate(request, env);
     if (url.pathname === "/api/staff" || url.pathname.startsWith("/api/staff/")) return staff(request, env, url.pathname.slice("/api/staff".length));
     if (url.pathname.startsWith("/api/clips/")) {
