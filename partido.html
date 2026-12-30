@@ -168,6 +168,7 @@ body{background:radial-gradient(1000px 460px at 76% -8%,rgba(214,20,31,.3),trans
   <section class="numeros" id="numeros" aria-label="Estadísticas" hidden>
     <div class="tarjeta"><h2>Cara a cara</h2><div class="equipos"><span style="color:var(--river)">River</span><span id="nom-rival" style="color:var(--rival)"></span></div><dl class="versus" id="versus"></dl></div>
     <div class="tarjeta"><h2>Quién mereció más</h2><p>Los goles que se esperaban por las chances de cada uno (xG), minuto a minuto.</p><div id="carrera"></div></div>
+    <div class="tarjeta todo" id="caja-aprieta" hidden><h2>Quién apretaba</h2><p>Arriba, la pelota en el campo de ellos. Abajo, en el nuestro. Los puntos son los goles.</p><div id="aprieta"></div></div>
     <div class="tarjeta todo"><h2>Tiros</h2><p>River ataca para la derecha y el rival para la izquierda. Más grande: chance más clara. Relleno: fue al arco. Tocá uno para verlo.</p><div id="mapa"></div><p class="detalle" id="detalle" aria-live="polite"></p></div>
     <div class="tarjeta todo"><h2>Jugadores</h2><p>Tocá una columna para ordenar.</p><div class="tabla"><table id="tabla"></table></div></div>
   </section>
@@ -242,7 +243,7 @@ function numeros() {
   const filas = [["Posesión", a.pos, b.pos, "%"], ["Tiros", a.rem, b.rem], ["Al arco", a.arco, b.arco], ["Goles esperados (xG)", a.xg, b.xg, "", 2], ["Pases", a.pas, b.pas], ["Pases bien", pc(a), pc(b), "%"], ["Atajadas", a.ataj, b.ataj]];
   $("versus").innerHTML = filas.filter((f) => f[1] != null && f[2] != null).map(([n, x, y, u = "", d]) => { const s = x + y || 1, v = (z) => (d ? coma(z, d) : z) + u;
     return `<div><dt>${n}</dt><dd>${v(x)}</dd><dd>${v(y)}</dd><span class="b" aria-hidden="true"><i style="width:${(100 * x) / s || 50}%"></i><i style="width:${(100 * y) / s || 50}%"></i></span></div>`; }).join("");
-  carrera(); mapa(); tabla("nota");
+  carrera(); aprieta(); mapa(); tabla("nota");
 }
 function carrera() {
   const W = innerWidth > 760 ? 560 : 340, H = innerWidth > 760 ? 270 : 230, L = 34, B = 26, T = 14, R = 12, dur = Math.max(E.dur || 0, ...E.tiros.map((t) => t.t), 60), tope = Math.max(1, Math.ceil(Math.max(E.river.xg, E.rival.xg) * 1.12 * 2) / 2);
@@ -256,6 +257,20 @@ function carrera() {
     s += E.goles.filter((g) => g.q === q).map((g) => `<circle cx="${x(g.t)}" cy="${y(en(q, g.t))}" r="6" fill="${c}" stroke="var(--panel)" stroke-width="2"><title>${mmss(g.t)} · Gol de ${esc(g.n)}</title></circle>`).join(""); }
   const dif = E.river.xg - E.rival.xg, quien = Math.abs(dif) < 0.4 ? "Por las chances, fue parejo." : `Por las chances, ${dif > 0 ? "River" : esc(rival)} mereció más.`;
   $("carrera").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Goles esperados: River ${coma(E.river.xg, 2)}, ${esc(rival)} ${coma(E.rival.xg, 2)}">${s}</svg><p style="margin:10px 0 0"><b style="color:var(--river)">River ${coma(E.river.xg, 2)}</b> · <b style="color:var(--rival)">${esc(rival)} ${coma(E.rival.xg, 2)}</b>. ${quien}</p>`;
+}
+// en qué campo estuvo la pelota, cada 10 s y suavizado (E.ap, de 0 nuestro arco a 100 el de ellos). Las recs de antes no lo tienen
+function aprieta() {
+  const a = E.ap; $("caja-aprieta").hidden = !a || a.length < 6; if ($("caja-aprieta").hidden) return;
+  const W = innerWidth > 760 ? 1160 : 340, H = innerWidth > 760 ? 220 : 190, B = 24, T = 10, dur = Math.max(E.dur || 0, a.length * 10), M = (H - B + T) / 2, x = (t) => (W * t) / dur, F = [1, 2, 3, 2, 1];
+  const v = a.map((_, i) => { let s = 0, n = 0; F.forEach((f, k) => { const z = a[i + k - 2]; if (z != null) { s += f * z; n += f; } }); return n ? s / n - 50 : 0; }), tope = Math.max(15, ...v.map(Math.abs)), y = (z) => M - ((M - T) * z) / tope;
+  const area = (signo) => `M0 ${M}` + v.map((z, i) => `L${x(i * 10 + 5).toFixed(1)} ${y(signo * z > 0 ? z : 0).toFixed(1)}`).join("") + `L${W} ${M}Z`;
+  let s = `<path d="${area(1)}" fill="var(--river)"/><path d="${area(-1)}" fill="var(--rival)"/><path d="M0 ${M}H${W}" stroke="var(--linea)"/>`;
+  const cada = dur > 1100 || W < 400 ? 300 : 180; for (let t = 0; t <= dur - 30; t += cada) s += `<text x="${x(t)}" y="${H - 4}" text-anchor="${t ? "middle" : "start"}">${t / 60}'</text>`;
+  if (E.mitades.length === 2) s += `<path d="M${x(E.mitades[0])} ${T}V${H - B}" stroke="var(--gris)" stroke-dasharray="3 5"/>`;
+  s += E.goles.map((g) => `<circle cx="${x(g.t).toFixed(1)}" cy="${g.q ? T + 4 : H - B - 6}" r="6" fill="${g.q ? "var(--river)" : "var(--rival)"}" stroke="#fff" stroke-width="2"><title>${mmss(g.t)} · Gol de ${esc(g.n)}</title></circle>`).join("");
+  const van = v.filter((z) => z > 3).length, ellos = v.filter((z) => z < -3).length, tot = van + ellos || 1, p = Math.round((100 * van) / tot);
+  const dice = p >= 58 ? `River apretó más: el ${p}% del tiempo en que alguno apretaba.` : p <= 42 ? `${esc(rival)} apretó más: el ${100 - p}% del tiempo en que alguno apretaba.` : "Se repartieron los momentos.";
+  $("aprieta").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${dice}">${s}</svg><p style="margin:10px 0 0">${dice}</p>`;
 }
 function mapa() {
   const grande = innerWidth > 760, W = grande ? 1000 : 480, H = grande ? 480 : 250, m = 14, X = (t) => m + (W - 2 * m) * (t.q ? t.x : 1 - t.x), Y = (t) => m + (H - 2 * m) * (t.q ? t.y : 1 - t.y), l = 'fill="none" stroke="#3a475f" stroke-width="2"';

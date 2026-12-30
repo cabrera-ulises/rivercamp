@@ -618,6 +618,9 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <div id="bloque-notas" hidden><h2>Mejor nota promedio</h2>
     <p class="vacio" style="margin:-8px 0 12px" id="notas-lead">Jugadores con al menos 3 partidos con rec. La nota la calcula River Bot al analizar cada partido.</p>
     <ol class="ranking" id="lista-notas" style="max-width:560px"></ol></div>
+  <div id="bloque-elo" hidden><h2>Ranking del club</h2>
+    <p class="vacio" style="margin:-8px 0 12px">Se arranca con 1000 puntos. Sube el que rinde más de lo que se esperaba de él en cada partido con rec, oficial o amistoso. Hacen falta 3 partidos.</p>
+    <ol class="ranking" id="lista-elo" style="max-width:560px"></ol></div>
   <div class="lujos-club" id="lujos-club" hidden><h2>Los lujos del club</h2>
     <p class="vacio" style="margin:0">Lo que mide River Bot en las recs. Elegí qué ver.</p>
     <div class="semanas" id="tipos-lujo" role="group" aria-label="Qué lujo"></div>
@@ -1145,10 +1148,11 @@ function abrirFicha(clave) {
       <div><h3 id="ficha-nombre">${esc(j.nombre)}</h3><p>${esc([j.cargo, pos].filter(Boolean).join(" · "))}</p></div></div>
     ${st ? `<div class="numeros"><div><b>${st.pj}</b><span>partidos</span></div><div><b>${st.goles}</b><span>goles</span></div>
       <div><b>${st.asist}</b><span>asistencias</span></div><div><b>${st.mvp}</b><span>MVP</span></div></div>
+      ${j.carrera && j.carrera.elo ? `<p>En el ranking del club: ${j.carrera.elo.puesto}º, con ${j.carrera.elo.elo} puntos.</p>` : ""}
       ${(st.racha || []).length ? `<div class="racha" aria-label="Sus últimos partidos, del más viejo al más nuevo: ${st.racha.map((x) => nombreRacha[x]).join(", ")}"><span>Sus últimos partidos</span>${st.racha.map((x) => `<i class="${x === "G" ? "g" : x === "E" ? "e" : ""}" aria-hidden="true">${x}</i>`).join("")}</div>` : ""}`
       : `<p style="margin-top:16px">Todavía no tiene partidos con rec, o juega en Haxball con otro nick que el del Discord.</p>`}
-    ${Club.logrosFicha(j)}${lujosDeLaFicha(st)}
-    <div class="acciones">${st && plantelActual.filter((x) => x.stats).length > 1 ? `<button type="button" data-comparar="${esc(clave)}">Comparar</button>` : ""}<button type="button" id="compartir-ficha">Compartir</button><button type="button" id="cerrar-ficha">Cerrar</button></div>`;
+    ${j.carrera && j.carrera.calor ? Carrera.calor(j.carrera.calor) : ""}${Club.logrosFicha(j)}${lujosDeLaFicha(st)}
+    <div class="acciones">${j.carrera && st ? `<button type="button" class="temporada-boton" data-carrera="${esc(clave)}">Ver su temporada</button>` : ""}${st && plantelActual.filter((x) => x.stats).length > 1 ? `<button type="button" data-comparar="${esc(clave)}">Comparar</button>` : ""}<button type="button" id="compartir-ficha">Compartir</button><button type="button" id="cerrar-ficha">Cerrar</button></div>`;
   $("cerrar-ficha").onclick = () => $("ficha").close();
   $("compartir-ficha").onclick = async () => {
     const url = `${location.origin}${location.pathname}#jugador/${encodeURIComponent(clave)}`;
@@ -1279,6 +1283,8 @@ function estadisticas(d, tipo) {
   ranking("lista-asist", s.asistidores, "asist", "asistencias");
   $("bloque-notas").hidden = !(s.promedios || []).length;
   ranking("lista-notas", s.promedios, "nota", "de nota promedio", (x) => `${x.pj} PJ`);
+  $("bloque-elo").hidden = !(d.ranking || []).length;
+  if ((d.ranking || []).length) ranking("lista-elo", d.ranking, "elo", "puntos", (x) => `${x.cambio > 0 ? "+" : ""}${x.cambio} en el último, ${x.pj} PJ`);
   temporada(d.resultados);
   historiaClub(d.historia);  // está en Club: siempre la completa, no cambia con el filtro de Números
   $("que-cuenta").textContent = `Cuentan ${NOMBRE_TIPO[tipo]}. Las asistencias y las notas salen de las recs.`;
@@ -2172,7 +2178,7 @@ let pagActual = "";
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 function destinoDe(hash) {  // [página, sección]
   const h = decodeURIComponent(hash.replace(/^#/, ""));
-  if (/^(partido|rival)\//.test(h)) return ["partidos"]; if (/^(jugador|comparar)\//.test(h)) return ["jugadores"]; if (/^gol\//.test(h)) return ["goles"];
+  if (/^(partido|rival)\//.test(h)) return ["partidos"]; if (/^(jugador|comparar|temporada-de)\//.test(h)) return ["jugadores"]; if (/^gol\//.test(h)) return ["goles"];
   if (!h) return [new URLSearchParams(location.search).get("clip") || new URLSearchParams(location.search).get("gol") ? "goles" : "inicio"];
   const e = document.getElementById(h), s = e && e.closest("[data-pag]");
   return s ? [s.dataset.pag, e] : ["inicio"];
@@ -2231,5 +2237,6 @@ document.addEventListener("error", (e) => {
 }, true);
 </script>
 <script src="club.js"></script>
+<script src="carrera.js"></script>
 </body>
 </html>
