@@ -37,3 +37,15 @@ test("un pedido llega una sola vez y con el nombre de quien lo hizo", async () =
   for (let i = 0; i < 10; i++) assert.equal((await pedir("/pedir", { cookie, cuerpo: p })).s, 200); assert.equal((await pedir("/pedir", { cookie, cuerpo: p })).s, 429); await bot("/bot/tomar", {});
   const ahora = Date.now; Date.now = () => ahora() + 13 * 60e3; try { assert.equal((await pedir("/pedir", { cookie, cuerpo: p })).s, 503); } finally { Date.now = ahora; }  // el bot no contesta
 });
+
+test("sumate: llega al bot, se borra recién cuando avisó, uno por día y sin robots", async () => {
+  const mandar = async (c, { ip = "1.1.1.1", origen = U } = {}) => { const r = await worker.fetch(new Request(U + "/api/sumate", { method: "POST", headers: { "Content-Type": "application/json", "CF-Connecting-IP": ip, ...(origen ? { Origin: origen } : {}) }, body: JSON.stringify(c) }), env, {}); return { s: r.status, d: await r.json() }; };
+  const yo = { nick: "ark", discord: "pota", puesto: "volante", horarios: "a la  noche", cuenta: "x".repeat(900) };
+  assert.equal((await mandar(yo, { origen: "https://malo.com" })).s, 403); assert.equal((await mandar({ nick: "a" })).s, 400);
+  assert.equal((await mandar({ ...yo, web: "http://spam" }, { ip: "9.9.9.9" })).s, 200); assert.deepEqual((await bot("/bot/tomar", {})).d.sumate, []);
+  assert.equal((await mandar(yo)).s, 200); assert.equal((await mandar(yo)).s, 429);
+  const a = (await bot("/bot/tomar", {})).d.sumate; assert.equal(a.length, 1); assert.equal(a[0].datos.horarios, "a la noche"); assert.equal(a[0].datos.cuenta.length, 300);
+  assert.equal((await bot("/bot/tomar", {})).d.sumate.length, 1); assert.deepEqual((await bot("/bot/tomar", { sumate_listos: [a[0].id, "../staff/estado"] })).d.sumate, []);
+  assert.ok(![...m.keys()].some((k) => k.includes("1.1.1.1"))); assert.ok(m.has("staff/estado.json"));
+  for (let i = 0; i < 20; i++) assert.equal((await mandar(yo, { ip: "2.2.2." + i })).s, 200); assert.equal((await mandar(yo, { ip: "3.3.3.3" })).s, 429);
+});

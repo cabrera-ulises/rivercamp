@@ -157,6 +157,26 @@ async function leerSesion(request, env) {
 const galleta = (valor, segundos) => `rc_staff=${valor}; Path=/api/staff; Max-Age=${segundos}; HttpOnly; Secure; SameSite=Strict`;
 const conGalleta = (datos, g) => { const r = respuesta(datos); r.headers.set("Set-Cookie", g); return r; };
 async function leerCorto(request, tope) { const t = await request.text(); return t.length <= tope ? t : null; }
+// ---- «Quiero jugar en River»: el formulario de la portada. El bot lo toma y lo cuenta en #comisión ----
+const PREFIJO_SUMATE = "sumate/cola/", MARCA_SUMATE = "sumate/hoy/", MAX_SUMATE = 20;
+async function sumate(request, env) {
+  if (!env.CLIPS) return respuesta({ error: "Todavía no está configurado." }, 503);
+  if (request.method !== "POST" || request.headers.get("Origin") !== new URL(request.url).origin || !/^application\/json/.test(request.headers.get("Content-Type") || "")) return respuesta({ error: "Pedido inválido" }, 403);
+  let x; try { x = JSON.parse((await leerCorto(request, 3000)) || "null"); } catch { x = null; }
+  if (!x || typeof x !== "object") return respuesta({ error: "Pedido inválido" }, 400);
+  if (x.web) return respuesta({ ok: true });  // una casilla que las personas no ven: la llenó un robot
+  const t = (k, n) => String(typeof x[k] === "string" ? x[k] : "").replace(/\s+/g, " ").trim().slice(0, n);
+  const datos = { nick: t("nick", 25), discord: t("discord", 37), puesto: t("puesto", 12), horarios: t("horarios", 100), cuenta: t("cuenta", 300) };
+  if (datos.nick.length < 2 || datos.discord.length < 2) return respuesta({ error: "Falta tu nick o tu usuario de Discord." }, 400);
+  // uno por día desde cada conexión: se guarda una huella que cambia todos los días, no la dirección
+  const dia = new Date().toISOString().slice(0, 10), h = new Uint8Array(await crypto.subtle.digest("SHA-256", texto8(`${dia}|${request.headers.get("CF-Connecting-IP") || ""}|${env.CLIP_UPLOAD_TOKEN || ""}`))), marca = `${MARCA_SUMATE}${dia}/${[...h.slice(0, 12)].map((b) => b.toString(16).padStart(2, "0")).join("")}`;
+  if (await env.CLIPS.get(marca)) return respuesta({ error: "Ya mandaste uno hoy. El staff te va a escribir por Discord." }, 429);
+  const l = await env.CLIPS.list({ prefix: PREFIJO_SUMATE, limit: MAX_SUMATE }); if (l.objects.length >= MAX_SUMATE) return respuesta({ error: "Hay muchos pedidos esperando. Entrá al Discord y presentate ahí." }, 429);
+  const viejas = await env.CLIPS.list({ prefix: MARCA_SUMATE, limit: 50 }); for (const o of viejas.objects) if (!o.key.startsWith(MARCA_SUMATE + dia)) await env.CLIPS.delete(o.key);
+  const id = `${Date.now()}-${crypto.randomUUID().slice(0, 8)}`;
+  await env.CLIPS.put(marca, "1"); await env.CLIPS.put(`${PREFIJO_SUMATE}${id}.json`, JSON.stringify({ id, ts: Date.now(), datos }), { httpMetadata: { contentType: "application/json" } });
+  return respuesta({ ok: true });
+}
 async function staff(request, env, ruta) {
   if (!env.CLIPS || !env.CLIP_UPLOAD_TOKEN) return respuesta({ error: "Todavía no está configurado." }, 503);
   if (ruta.startsWith("/bot/")) {
@@ -174,7 +194,11 @@ async function staff(request, env, ruta) {
     if (ruta === "/bot/tomar") {  // se borran antes de entregarlos: un pedido se hace una vez o ninguna, nunca dos
       const l = await env.CLIPS.list({ prefix: PREFIJO_COLA, limit: MAX_COLA }), pedidos = [];
       for (const o of l.objects) { const x = await env.CLIPS.get(o.key); if (!x) continue; const p = await x.json().catch(() => null); await env.CLIPS.delete(o.key); if (p) pedidos.push(p); }
-      return respuesta({ pedidos });
+      let listos; try { listos = JSON.parse(cuerpo).sumate_listos; } catch { listos = null; }
+      for (const id of Array.isArray(listos) ? listos.slice(0, 20) : []) if (/^[\w-]{10,40}$/.test(id)) await env.CLIPS.delete(`${PREFIJO_SUMATE}${id}.json`);
+      const q = await env.CLIPS.list({ prefix: PREFIJO_SUMATE, limit: 5 }), sumate = [];  // éstos se borran recién cuando el bot dice que avisó
+      for (const o of q.objects) { const x = await env.CLIPS.get(o.key), p = x && await x.json().catch(() => null); if (p) sumate.push(p); else await env.CLIPS.delete(o.key); }
+      return respuesta({ pedidos, sumate });
     }
     return respuesta({ error: "No existe" }, 404);
   }
@@ -320,6 +344,7 @@ export default {
       if (request.method === "GET") return leerIA(env, nombre);
       return new Response("Método no permitido", { status: 405, headers: { Allow: "GET, PUT" } });
     }
+    if (url.pathname === "/api/sumate") return sumate(request, env);
     if (url.pathname === "/api/staff" || url.pathname.startsWith("/api/staff/")) return staff(request, env, url.pathname.slice("/api/staff".length));
     if (url.pathname.startsWith("/api/clips/")) {
       if (request.method !== "PUT") return new Response("Método no permitido", {status: 405, headers: {Allow: "PUT"}});

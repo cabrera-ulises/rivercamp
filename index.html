@@ -583,6 +583,16 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
     <li><b>Hacé la prueba</b>El staff te avisa cuándo y cómo te van a ver jugar.</li>
     <li><b>Firmá en las ligas</b>Con la SS de tu nick y avatar quedás habilitado para los oficiales.</li>
   </ol>
+  <form id="form-sumate" class="form-sumate"><h3>¿Querés jugar con nosotros?</h3><p>Dejá tus datos y el staff te escribe por Discord.</p>
+    <div class="campos">
+      <label>Tu nick de Haxball<input name="nick" required minlength="2" maxlength="25" autocomplete="off"></label>
+      <label>Tu usuario de Discord<input name="discord" required minlength="2" maxlength="37" autocomplete="off" spellcheck="false" placeholder="El que figura en tu perfil"></label>
+      <label>De qué jugás<select name="puesto"><option value="cualquiera">Donde haga falta</option><option value="arquero">Arquero</option><option value="defensor">Defensor</option><option value="volante">Volante</option><option value="delantero">Delantero</option></select></label>
+      <label>Cuándo podés<input name="horarios" maxlength="100" placeholder="Ej: de lunes a viernes, después de las 21"></label>
+      <label class="ancho-t">Contanos algo (opcional)<textarea name="cuenta" maxlength="300" rows="3" placeholder="Desde cuándo jugás, en qué clubes estuviste"></textarea></label>
+      <label class="no-llenar" aria-hidden="true">No llenes esto<input name="web" tabindex="-1" autocomplete="off"></label>
+      <button type="submit" class="boton">Mandar</button></div>
+    <p role="status"></p></form>
   <p id="invitacion-sumate"><a class="boton" href="#guia">Ver cómo sacar la SS</a></p>
   <p><a class="mas" href="app.html">Bajar River Haxball, la app del club</a></p>
 </div></section>
@@ -635,6 +645,9 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
   <div class="gol-fecha" id="gol-fecha" hidden></div>
   <div class="archivo-goles" id="archivo-goles" hidden><h2>Goles de River</h2>
     <p class="vacio" style="margin:0">Cada gol que metió River, semana por semana, sacado de las recs. Tocá uno para verlo.</p>
+    <div class="filtro-goles" id="filtro-goles"><label>De quién<select id="fg-autor"><option value="">Todos</option></select></label><label>Contra<select id="fg-rival"><option value="">Todos</option></select></label><label>Cómo fue<select id="fg-tipo"><option value="">De cualquier forma</option></select></label><button type="button" class="ver-todos" id="fg-sacar" hidden>Sacar los filtros</button></div>
+    <div id="goles-filtrados" hidden><h3 id="fg-cuantos" role="status"></h3><ol class="lista-goles-semana" id="fg-lista"></ol><button type="button" class="ver-todos" id="fg-mas" hidden></button></div>
+    <div id="por-semana">
     <div class="semanas" id="semanas" role="group" aria-label="Semana"></div>
     <div id="bloque-fecha"><h3>Gol de la fecha</h3><p class="aclara" id="aclara-fecha"></p>
       <ul class="lista-goles-semana" id="goles-fecha-semana"></ul></div>
@@ -644,7 +657,7 @@ dialog.ver-gol.compartido .vg-cancha{flex:1;min-height:0;aspect-ratio:auto}
       <ol class="lista-goles-semana" id="lujos-resto" hidden></ol></div>
     <h3 id="titulo-resto">Todos los goles de la semana</h3>
     <ol class="lista-goles-semana" id="lista-goles-semana"></ol>
-    <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button></div>
+    <button type="button" class="ver-todos" id="ver-goles" aria-expanded="false" aria-controls="lista-goles-semana" hidden></button></div></div>
 </div></section>
 
 
@@ -1744,6 +1757,26 @@ const Portada = (() => {
   return {empezar, pausar: () => { enVentana = true; decidir(); }, volver: () => { enVentana = false; decidir(); }};
 })();
 
+// ----- los filtros: por autor, rival y cómo fue, en todas las semanas; el mejor puntaje del bot primero -----
+const COMO_FUE = [["lejos", "De lejos", (c) => c.dist >= 20], ["fuerte", "Muy fuerte", (c) => c.kmh >= 90], ["primera", "De primera", (c) => c.estilo?.primera], ["rf", "De RF", (c) => c.estilo?.rf], ["pared", "Con pase de pared", (c) => c.estilo?.paredes > 0], ["filtrado", "De pase filtrado", (c) => c.estilo?.filtrado > 0], ["jugada", "De cuatro pases o más", (c) => c.estilo?.pases >= 4], ["robo", "Tras robarla", (c) => c.estilo?.recuperacion], ["asist", "Con asistencia", (c) => c.asist], ["fecha", "Nominados y ganadores", (c) => c.ganador || c.nominado]];
+function filtrarGoles(lista) {
+  const buenos = lista.filter((c) => !c.contra), cuenta = (k) => { const m = new Map(); for (const c of buenos) if (c[k] && !/^\?+$/.test(c[k])) m.set(c[k], (m.get(c[k]) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])); };
+  const llenar = (id, l) => $(id).insertAdjacentHTML("beforeend", l.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join(""));
+  llenar("fg-autor", cuenta("autor").map(([v, n]) => [v, `${v} (${n})`])); llenar("fg-rival", cuenta("rival").map(([v, n]) => [v, `${v} (${n})`]));
+  const tipos = COMO_FUE.map(([v, t, f]) => [v, t, buenos.filter(f).length]).filter((x) => x[2]); llenar("fg-tipo", tipos.map(([v, t, n]) => [v, `${t} (${n})`]));
+  let ver = 12;
+  const pintar = () => {
+    const [a, r, t] = ["fg-autor", "fg-rival", "fg-tipo"].map((id) => $(id).value), hay = !!(a || r || t), f = COMO_FUE.find((x) => x[0] === t)?.[2];
+    $("goles-filtrados").hidden = $("fg-sacar").hidden = !hay; $("por-semana").hidden = hay; if (!hay) return;
+    const l = buenos.filter((c) => (!a || c.autor === a) && (!r || c.rival === r) && (!f || f(c))).sort((x, y) => (y.pts ?? -1) - (x.pts ?? -1) || (y.ts || 0) - (x.ts || 0));
+    $("fg-cuantos").textContent = l.length ? `${l.length} ${l.length === 1 ? "gol" : "goles"}${l.length > 1 ? ", los mejores primero" : ""}` : "Ninguno con esos filtros";
+    $("fg-lista").innerHTML = l.slice(0, ver).map((c) => `<li><button type="button" class="gol-tarjeta${c.ganador ? " ganador" : ""}" data-k="${esc(c.k)}"><span class="play" aria-hidden="true">▶</span>${c.ganador ? `<em class="sello">🏆 Ganador</em>` : c.nominado ? `<em class="sello">Nominado</em>` : c.pts != null ? `<em class="sello puesto">${c.pts} pts</em>` : ""}<b>${esc(c.autor)}</b><span>vs ${esc(c.rival || "rival sin nombre")} · ${esc(detalleGol(c))}</span></button></li>`).join("");
+    $("fg-mas").hidden = l.length <= ver; $("fg-mas").textContent = `Ver ${Math.min(24, l.length - ver)} más`; $("fg-lista").querySelectorAll("button").forEach((b) => (b.onclick = () => abrirGol(l, b.dataset.k)));
+  };
+  for (const id of ["fg-autor", "fg-rival", "fg-tipo"]) $(id).onchange = () => { ver = 12; pintar(); };
+  $("fg-mas").onclick = () => { ver += 24; pintar(); }; $("fg-sacar").onclick = () => { for (const id of ["fg-autor", "fg-rival", "fg-tipo"]) $(id).value = ""; pintar(); $("fg-autor").focus(); };
+}
+
 // ----- el archivo: una pestaña por semana con todos los goles de River -----
 function archivoDeGoles(lista) {
   const semanas = [...new Set(lista.map((c) => c.semana).filter(Boolean))].sort().reverse();
@@ -1822,7 +1855,7 @@ function archivoDeGoles(lista) {
   };
   $("semanas").innerHTML = semanas.map((s) => `<button type="button" data-s="${esc(s)}" aria-pressed="false">${esc(nombreSemana(s))}</button>`).join("");
   $("semanas").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => mostrar(b.dataset.s)));
-  $("archivo-goles").hidden = false;
+  $("archivo-goles").hidden = false; filtrarGoles(lista);
   const clipUrl = new URLSearchParams(location.search).get("clip") || new URLSearchParams(location.search).get("gol");
   const semanaClip = clipUrl?.match(/^lujo:(\d{4}-\d{2}):\d+$/)?.[1];
   mostrar(semanas.includes(semanaClip) ? semanaClip : semanas[0]);
@@ -2238,5 +2271,6 @@ document.addEventListener("error", (e) => {
 </script>
 <script src="club.js"></script>
 <script src="carrera.js"></script>
+<script src="sumate.js"></script>
 </body>
 </html>
