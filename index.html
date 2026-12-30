@@ -958,7 +958,9 @@ function afiche(proximos, jugados) {
       `<li>${esc(competencia(e))} vs ${esc(e.rival || "a confirmar")}<span>${corta(e.ts)} ${hora(e.ts)}</span></li>`).join("")}</ul>` : ""}
     ${enlacesCalendario()}`;
   const dos = (n) => String(n).padStart(2, "0");
+  let enVivo = "";
   const tic = () => {
+    if (enVivo && $("afiche").classList.contains("en-vivo")) return;
     const falta = Math.round(p.ts - Date.now() / 1000), c = $("cuenta");
     c.className = falta <= 0 ? "texto" : "";
     c.textContent = falta <= 0 ? (falta > -2 * 3600 ? "Se está jugando" : "Ya se jugó") : falta >= 48 * 3600 ? `${Math.round(falta / 86400)} días`
@@ -966,6 +968,15 @@ function afiche(proximos, jugados) {
   };
   tic();
   setInterval(tic, 1000);
+  // el marcador en vivo, si alguien del club lo está jugando con River Haxball
+  let antes = "";
+  const mirar = async () => {
+    const va = Date.now() / 1000 - p.ts; if (document.hidden || va < -300 || va > 80 * 60) return;
+    const v = await fetch("/api/vivo").then((r) => (r.ok ? r.json() : {})).catch(() => ({})), hay = v.partido === p.ts;
+    $("afiche").classList.toggle("en-vivo", hay); if (!hay) return; const s = `${v.gf} - ${v.gc}`, c = $("cuenta");
+    enVivo = s; c.className = antes && antes !== s ? "cambio" : ""; c.textContent = s; antes = s; $("afiche").querySelector(".cuando").textContent = "En vivo. Se actualiza solo.";
+  };
+  mirar(); setInterval(mirar, 20000);
 }
 
 /* ---------- Discord: miembros (los publica River Bot) y conectados ahora (widget del server, si está activado) ---------- */

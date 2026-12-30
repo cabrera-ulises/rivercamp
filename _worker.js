@@ -114,6 +114,15 @@ async function amigos(request, env, ctx, ruta) {
     await env.CLIPS.put(clave, "", { customMetadata: { d: encodeURIComponent(JSON.stringify(x)) } });
     return respuesta({ ok: true });
   }
+  if (ruta === "/vivo" && request.method === "PUT") {  // el marcador del partido que se está jugando, para la portada
+    let d; try { const t = await request.text(); d = t.length < 300 ? JSON.parse(t) : null; } catch { d = null; }
+    const goles = (n) => Number.isInteger(n) && n >= 0 && n <= 40, ahora = Date.now() / 1000;
+    if (!d || !Number.isInteger(d.partido) || !goles(d.gf) || !goles(d.gc)) return respuesta({ error: "Pedido inválido" }, 400);
+    const r = await fetch(`${ORIGEN}/datos.json`, { cf: { cacheTtl: 120, cacheEverything: true } }), prox = r.ok ? (await r.json()).proximos : null;
+    if (!(prox || []).some((p) => p.ts === d.partido) || ahora < d.partido - 600 || ahora > d.partido + 80 * 60) return respuesta({ error: "No hay partido a esta hora." }, 409);
+    await env.CLIPS.put(EN_VIVO, JSON.stringify({ partido: d.partido, gf: d.gf, gc: d.gc, ts: Date.now(), quien: yo.id }), { httpMetadata: { contentType: "application/json" } });
+    return respuesta({ ok: true });
+  }
   if (ruta === "" && request.method === "GET") {
     const l = await env.CLIPS.list({ prefix: PREFIJO_AMIGOS, limit: 500, include: ["customMetadata"] }), ahora = Date.now(), salida = [], viejos = [];
     for (const o of l.objects) {
@@ -163,6 +172,11 @@ const PREFIJO_SUMATE = "sumate/cola/", MARCA_SUMATE = "sumate/hoy/", MAX_SUMATE 
 async function vivoElBot(env) {
   const x = env.CLIPS ? await env.CLIPS.get(ESTADO_STAFF) : null, e = x ? await x.json().catch(() => null) : null;
   return respuesta({ hace: e?.ts ? Math.round((Date.now() - e.ts) / 1000) : null, en: e?.en || null });
+}
+const EN_VIVO = "vivo/marcador.json";
+async function marcadorEnVivo(env) {  // sin decir quién lo mandó; a los 6 minutos sin noticias no se muestra
+  const x = env.CLIPS ? await env.CLIPS.get(EN_VIVO) : null, e = x ? await x.json().catch(() => null) : null;
+  return respuesta(e && Date.now() - e.ts < 6 * 60000 ? { partido: e.partido, gf: e.gf, gc: e.gc } : {});
 }
 async function sumate(request, env) {
   if (!env.CLIPS) return respuesta({ error: "Todavía no está configurado." }, 503);
@@ -349,6 +363,7 @@ export default {
       if (request.method === "GET") return leerIA(env, nombre);
       return new Response("Método no permitido", { status: 405, headers: { Allow: "GET, PUT" } });
     }
+    if (url.pathname === "/api/vivo" && request.method === "GET") return marcadorEnVivo(env);
     if (url.pathname === "/api/bot" && request.method === "GET") return vivoElBot(env);
     if (url.pathname === "/api/sumate") return sumate(request, env);
     if (url.pathname === "/api/staff" || url.pathname.startsWith("/api/staff/")) return staff(request, env, url.pathname.slice("/api/staff".length));

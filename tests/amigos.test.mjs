@@ -9,7 +9,7 @@ const gente = { "llave-de-uli-1234": { u: { id: "100000000000000001", global_nam
   "llave-de-afuera-1": { u: { id: "100000000000000003", username: "otro" }, app: CLUB.app, g: ["1"] },
   "llave-de-otra-app": { u: { id: "100000000000000001", username: "pota" }, app: "999", g: [CLUB.id] } };
 globalThis.fetch = async (url, o = {}) => {
-  if (String(url).endsWith("/datos.json")) return Response.json({ discord: CLUB });
+  if (String(url).endsWith("/datos.json")) return Response.json({ discord: CLUB, proximos: globalThis.prox || [] });
   const p = gente[(o.headers?.Authorization || "").slice(7)]; if (!p) return new Response("", { status: 401 });
   return Response.json(url.endsWith("/guilds") ? p.g.map((id) => ({ id })) : { application: { id: p.app }, user: p.u });
 };
@@ -39,4 +39,14 @@ test("se ve lo que cada uno manda, se borra y vence", async () => {
   assert.equal((await pedir("PUT", "/yo", { pase: uli, cuerpo: { estado: "x" } })).s, 400);
   env.CLIPS.m.get("amigos/100000000000000001").uploaded = new Date(Date.now() - 7 * 60e3); assert.deepEqual((await pedir("GET", "", { pase: igna })).d.amigos, []); assert.equal(env.CLIPS.m.size, 0);
   await pedir("PUT", "/yo", { pase: uli, cuerpo: { estado: "menu" } }); await pedir("DELETE", "/yo", { pase: uli }); assert.equal(env.CLIPS.m.size, 0);
+});
+
+test("el marcador en vivo: sólo con pase, sólo del partido programado y a su hora, y sin decir quién lo manda", async () => {
+  const { d: { pase } } = await entrar("llave-de-uli-1234"), ts = Math.floor(Date.now() / 1000) - 600, guardado = new Map(), e = { ...env, CLIPS: { ...env.CLIPS, async put(k, v) { guardado.set(k, v); }, async get(k) { return guardado.has(k) ? { json: async () => JSON.parse(guardado.get(k)) } : null; } } };
+  const ver = async () => (await worker.fetch(new Request("https://x.dev/api/vivo"), e, {})).json(), va = (cuerpo, p = pase) => pedir("PUT", "/vivo", { pase: p, cuerpo, e });
+  assert.deepEqual(await ver(), {}); globalThis.prox = [{ ts, rival: "Boca" }, { ts: ts + 90000 }];
+  assert.equal((await va({ partido: ts, gf: 1, gc: 0 }, "a.b")).s, 401); assert.equal((await va({ partido: ts, gf: -1, gc: 0 })).s, 400); assert.equal((await va({ partido: ts, gf: "1", gc: 0 })).s, 400);
+  assert.equal((await va({ partido: ts + 90000, gf: 1, gc: 0 })).s, 409); assert.equal((await va({ partido: ts + 5, gf: 1, gc: 0 })).s, 409);
+  assert.equal((await va({ partido: ts, gf: 2, gc: 1 })).s, 200); assert.deepEqual(await ver(), { partido: ts, gf: 2, gc: 1 });
+  const ahora = Date.now; Date.now = () => ahora() + 7 * 6e4; try { assert.deepEqual(await ver(), {}); } finally { Date.now = ahora; }
 });
